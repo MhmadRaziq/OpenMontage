@@ -1,0 +1,58 @@
+[
+  {
+    "id": "pilot-span-1",
+    "lessonId": "rational-0",
+    "bookEditionId": "synthetic-math7-s1-u2-v1",
+    "file": "sources/rational-0.txt",
+    "pageStart": 24,
+    "pageEnd": 24,
+    "sourceType": "supplement",
+    "reviewed": true,
+    "provenance": {
+      "sourceTitle": "مواد تدريبية أصلية — العمليات على الأعداد النسبية",
+      "importedAt": "2026-11-23T00:00:00.000Z"
+    }
+  },
+  {
+    "id": "pilot-span-2",
+    "lessonId": "rational-1",
+    "bookEditionId": "synthetic-math7-s1-u2-v1",
+    "file": "sources/rational-1.txt",
+    "pageStart": 25,
+    "pageEnd": 25,
+    "sourceType": "supplement",
+    "reviewed": true,
+    "provenance": {
+      "sourceTitle": "مواد تدريبية أصلية — العمليات على الأعداد النسبية",
+      "importedAt": "2026-11-23T00:00:00.000Z"
+    }
+  },
+  {
+    "id": "pilot-span-3",
+    "lessonId": "rational-2",
+    "bookEditionId": "synthetic-math7-s1-u2-v1",
+    "file": "sources/rational-2.txt",
+    "pageStart": 26,
+    "pageEnd": 26,
+    "sourceType": "supplement",
+    "reviewed": true,
+    "provenance": {
+      "sourceTitle": "مواد تدريبية أصلية — العمليات على الأعداد النسبية",
+      "importedAt": "2026-11-23T00:00:00.000Z"
+    }
+  },
+  {
+    "id": "pilot-span-4",
+    "lessonId": "rational-3",
+    "bookEditionId": "synthetic-math7-s1-u2-v1",
+    "file": "sources/rational-3.txt",
+    "pageStart": 27,
+    "pageEnd": 27,
+    "sourceType": "supplement",
+    "reviewed": true,
+    "provenance": {
+      "sourceTitle": "مواد تدريبية أصلية — العمليات على الأعداد النسبية",
+      "importedAt": "2026-11-23T00:00:00.000Z"
+    }
+  }
+]

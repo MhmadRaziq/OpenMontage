@@ -1,0 +1,20 @@
+/* Generated document canvas only. Platform navigation/toolbars keep UI fonts. */
+.workspace article.paper,.print-document,.assessment-root{font-family:Tahoma,Arial,"Noto Sans Arabic",sans-serif}
+.workspace .paper :is(input,textarea){font-family:inherit}
+.paper .question--practical{height:auto;min-height:0;padding-block:24px;border-block-start:1px solid #dce2ea;text-align:start;overflow-wrap:anywhere;min-width:0}
+.paper .question--practical .question-head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 16px}
+.paper .question--practical .question-head strong{font-size:19px;line-height:1.6}
+.paper .question--practical .edit-trigger{position:static;flex:none;margin-inline-start:auto;min-height:40px;display:inline-flex;align-items:center;gap:6px}
+.paper .question--practical p{font-size:16px;line-height:1.9;margin:8px 0;white-space:pre-wrap}
+.editor-problem-statement{padding:14px 16px;background:#f5f8fc;border-inline-start:3px solid #5980a8;border-radius:8px;margin-block:12px 16px}
+.editor-problem-statement>strong{font-size:17px}
+.editor-practical-parts{display:grid;gap:12px;margin-block:14px}
+.editor-practical-part{padding:12px 0;min-width:0}
+.editor-practical-part+.editor-practical-part{border-block-start:1px solid #edf0f4}
+.editor-practical-part h3{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;margin:0;font-size:17px;line-height:1.7}
+.editor-practical-part h3>span:last-child{white-space:nowrap;color:#52617a;font-size:14px;font-weight:400}
+.question-source{font-size:13px;color:#6b7280;margin-block-start:14px}
+.question-source summary{cursor:pointer;padding-block:8px}
+.question-source p{font-size:13px!important}
+@media screen{.preview-sheet .assessment-document{min-height:0}.preview-sheet .assessment-part{margin-block:12px}.preview-sheet .assessment-answer-space{display:none}.preview-sheet .assessment-part-header{align-items:baseline;gap:10px}.preview-sheet .assessment-problem-statement{background:#f5f8fc;border-inline-start:3px solid #5980a8;padding:12px;line-height:1.9}.preview-sheet .assessment-source-note{font-size:10px;color:#6b7280}}
+@media(max-width:600px){.paper .question--practical{padding-block:18px}.paper .question--practical .question-head strong{font-size:17px}.paper .question--practical p{font-size:15px}.editor-problem-statement{padding:12px}.editor-practical-part h3{font-size:16px}.paper .question--practical .question-editor{width:100%;box-sizing:border-box}}

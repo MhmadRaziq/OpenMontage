@@ -1,0 +1,197 @@
+/* Shared by the legacy worksheet document and the structured assessment renderer. */
+.unified-question {
+  box-sizing: border-box;
+  margin-block: 0;
+  padding: 10px 0;
+  border-block-end: 1px solid #e3e6ea;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.unified-question:last-child {
+  border-block-end: 0;
+}
+
+.unified-question-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-end: 3px;
+  line-height: 1.7;
+}
+
+.unified-question-heading > strong {
+  min-width: 22px;
+  font-size: 10.5pt;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+.unified-question-marks {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  padding: 1px 7px;
+  border: 1px solid #d8dde4;
+  border-radius: 10px;
+  color: #364152;
+  font-size: 9pt;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.unified-question-prompt {
+  margin: 2px 0 7px;
+  font-size: 11pt;
+  line-height: 1.95;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+
+.unified-question-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px 18px;
+  margin: 6px 0 2px;
+  padding: 0;
+  list-style: none;
+}
+
+.unified-question-options--single-column {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.unified-question-options--boolean {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+.unified-question-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  min-width: 0;
+  margin: 0;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+
+.unified-option-label {
+  flex: 0 0 1.1em;
+  font-weight: 700;
+  line-height: 1.9;
+  text-align: center;
+}
+
+.unified-option-marker {
+  display: inline-flex;
+  flex: 0 0 1em;
+  justify-content: center;
+  align-items: baseline;
+  line-height: 1.9;
+  text-align: center;
+}
+
+.unified-option-text {
+  display: block;
+  flex: 1 1 auto;
+  min-width: 0;
+  line-height: 1.9;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.unified-question-option--correct {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.unified-answer-space {
+  box-sizing: border-box;
+  min-width: 0;
+  margin: 8px 0 2px;
+  break-inside: avoid;
+}
+
+.unified-answer-space--short_answer,
+.unified-answer-space--long_answer,
+.unified-answer-space--written,
+.unified-answer-space--practical_scenario {
+  display: grid;
+  gap: 18px;
+}
+
+.unified-answer-line {
+  display: block;
+  min-height: 1px;
+  border-block-end: 1px dotted #9da5af;
+}
+
+.unified-answer-label {
+  display: block;
+  margin-block-end: 5px;
+  font-weight: 700;
+}
+
+.unified-answer-space--algorithm {
+  display: grid;
+  gap: 5px;
+}
+
+.unified-algorithm-line {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  min-height: 1.8em;
+  border-block-end: 1px dotted #9da5af;
+}
+
+.unified-algorithm-line > bdi {
+  flex: 0 0 auto;
+  font-weight: 700;
+}
+
+.unified-answer-space--flowchart,
+.unified-answer-space--diagram_area {
+  min-height: 42mm;
+  padding: 6px;
+  border: 1px solid #aeb7c2;
+  border-radius: 3px;
+}
+
+.unified-question-part {
+  margin-block: 6px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+@media screen and (max-width: 600px) {
+  .unified-question-options:not(.unified-question-options--boolean) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media print {
+  .unified-question,
+  .unified-question-part,
+  .unified-question-option,
+  .unified-answer-space {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .unified-question-marks {
+    color: #000;
+  }
+
+  .unified-answer-space--flowchart,
+  .unified-answer-space--diagram_area {
+    border-color: #777;
+    background: #fff;
+  }
+}

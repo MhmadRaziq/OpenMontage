@@ -1,0 +1,230 @@
+{
+  "title": "ورقة عمل: توظيف الخوارزميات لإيجاد حلول برمجية",
+  "instructions": "أجب عن الأسئلة الآتية. عدد الأسئلة: 10، والدرجة الكلية: 13 علامة.",
+  "insufficientSource": false,
+  "lowConfidence": false,
+  "groundingSuspect": false,
+  "questions": [
+    {
+      "type": "mcq",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "ما الخوارزمية؟",
+      "expression": null,
+      "options": [
+        "خطوات رياضية ومنطقية متسلسلة لحل مشكلة",
+        "مجموعة من النتائج المطلوبة فقط",
+        "طريقة لعرض البيانات دون معالجتها",
+        "خطوات تُنفّذ عشوائياً دون ترتيب"
+      ],
+      "answer": "خطوات رياضية ومنطقية متسلسلة لحل مشكلة",
+      "marks": 1,
+      "rubric": "علامة واحدة لاختيار الإجابة الصحيحة.",
+      "sourcePages": [
+        43
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:algorithm"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:algorithm"
+      ]
+    },
+    {
+      "type": "mcq",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "أيّ الأمثلة الآتية يعبّر عن خوارزمية متسلسلة؟",
+      "expression": null,
+      "options": [
+        "حساب متوسط ثلاث علامات",
+        "اختيار مسار وفق نتيجة اختبار شرط",
+        "إعادة الخطوات عدداً من المرات",
+        "تصنيف العدد إلى موجب أو سالب أو صفر"
+      ],
+      "answer": "حساب متوسط ثلاث علامات",
+      "marks": 1,
+      "rubric": "علامة واحدة لاختيار الإجابة الصحيحة.",
+      "sourcePages": [
+        44
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:sequential"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:sequential"
+      ]
+    },
+    {
+      "type": "mcq",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "كيف تعمل الخوارزمية ذات التفرع؟",
+      "expression": null,
+      "options": [
+        "تختبر شرطاً وتختار مسار التعليمات وفق نتيجة الاختبار",
+        "تنفّذ التعليمات من البداية إلى النهاية دون اختبار",
+        "تعيد الخطوات نفسها عدداً محدداً من المرات دائماً",
+        "تُخرج النتائج قبل إدخال البيانات ومعالجتها"
+      ],
+      "answer": "تختبر شرطاً وتختار مسار التعليمات وفق نتيجة الاختبار",
+      "marks": 1,
+      "rubric": "علامة واحدة لاختيار الإجابة الصحيحة.",
+      "sourcePages": [
+        45
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:branching"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:branching"
+      ]
+    },
+    {
+      "type": "mcq",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "في مثال طباعة الأعداد من 1 إلى 20 ومربعاتها، ما الذي يحدث للعداد في كل مرة؟",
+      "expression": null,
+      "options": [
+        "يزداد بمقدار واحد",
+        "ينقص بمقدار واحد",
+        "يبقى دون تغيير",
+        "يُستبدل بمدخل جديد"
+      ],
+      "answer": "يزداد بمقدار واحد",
+      "marks": 1,
+      "rubric": "علامة واحدة لاختيار الإجابة الصحيحة.",
+      "sourcePages": [
+        48
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:loop"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:loop"
+      ]
+    },
+    {
+      "type": "true_false",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "ينتقل التفكير الاستنباطي من قاعدة عامة إلى استنتاج محدد.",
+      "expression": null,
+      "options": [],
+      "answer": "صحيح",
+      "marks": 1,
+      "rubric": "علامة واحدة للإجابة الصحيحة.",
+      "sourcePages": [
+        41
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:deduction"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:deduction"
+      ]
+    },
+    {
+      "type": "true_false",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "ينتقل التفكير الاستقرائي من قاعدة عامة إلى استنتاج محدد.",
+      "expression": null,
+      "options": [],
+      "answer": "خطأ",
+      "marks": 1,
+      "rubric": "علامة واحدة للإجابة الصحيحة.",
+      "sourcePages": [
+        41
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:induction"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:induction"
+      ]
+    },
+    {
+      "type": "true_false",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "يشمل التحقق من الخوارزمية فحص وضوح التعبير وتسلسل الخطوات وصحة المدخلات والمعالجة والمخرجات.",
+      "expression": null,
+      "options": [],
+      "answer": "صحيح",
+      "marks": 1,
+      "rubric": "علامة واحدة للإجابة الصحيحة.",
+      "sourcePages": [
+        38
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:algorithm_validation"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:algorithm_validation"
+      ]
+    },
+    {
+      "type": "short",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "في بناء خوارزمية لحساب صافي راتب موظف، اذكر عناصر المسألة التي ينبغي تحديدها.",
+      "expression": null,
+      "options": [],
+      "answer": "تُحدَّد بيانات الموظف، وعمليات احتساب الراتب الأساسي والعلاوات والخصومات والضريبة، والمخرج المطلوب وهو صافي الراتب.",
+      "marks": 2,
+      "rubric": "علامة لذكر بيانات الموظف وعمليات احتساب الراتب؛ وعلامة لذكر صافي الراتب بوصفه المخرج المطلوب.",
+      "sourcePages": [
+        37,
+        38
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:salary_problem"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:salary_problem"
+      ]
+    },
+    {
+      "type": "short",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "اذكر مراحل حل المسألة بالحاسوب كما وردت في الدرس، بدءاً من صياغة الحل.",
+      "expression": null,
+      "options": [],
+      "answer": "فهم المسألة، وكتابة الخوارزمية وتمثيلها بمخطط سير، ثم كتابة البرنامج وترجمته وتنفيذه واختباره وتصحيح أخطائه.",
+      "marks": 2,
+      "rubric": "علامة لذكر فهم المسألة وكتابة الخوارزمية وتمثيلها بمخطط سير؛ وعلامة لذكر كتابة البرنامج وترجمته وتنفيذه واختباره وتصحيح أخطائه.",
+      "sourcePages": [
+        42
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:problem_solving"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:problem_solving"
+      ]
+    },
+    {
+      "type": "short",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "prompt": "صف عمل الخوارزمية التكرارية، واذكر دور العداد والشرط في مثال طباعة الأعداد من 1 إلى 20 ومربعاتها.",
+      "expression": null,
+      "options": [],
+      "answer": "تعيد الخوارزمية التكرارية تسلسل الخطوات عدة مرات. في المثال يُزاد العداد في كل مرة، ويُستخدم شرط للعودة وتكرار الخطوات.",
+      "marks": 2,
+      "rubric": "علامة لبيان أن الخوارزمية تعيد تسلسل الخطوات؛ وعلامة لذكر زيادة العداد واستخدام الشرط للعودة.",
+      "sourcePages": [
+        48
+      ],
+      "sourceEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:loop"
+      ],
+      "requiresVisualContext": false,
+      "answerEvidence": [
+        "final-lesson-8326ed3317055cb1fd65:concept:loop"
+      ]
+    }
+  ]
+}

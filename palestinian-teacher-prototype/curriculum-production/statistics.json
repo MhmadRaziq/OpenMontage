@@ -1,0 +1,41 @@
+{
+  "academicYear": "2026/27",
+  "distinctValidatedOfficialPdfs": 294,
+  "observedCoreRequirements": 356,
+  "verifiedExactScopeFiles": 319,
+  "verifiedPdfCandidates": 349,
+  "publishedAssignments": 258,
+  "publishedBookEditions": 230,
+  "confirmedRequirements": 259,
+  "observedStatusCounts": {
+    "CURRENT_CONFIRMED": 258,
+    "CURRENT_UNCONFIRMED": 65,
+    "CURRENT_PROBABLE": 29,
+    "BROKEN_OFFICIAL": 1,
+    "UNKNOWN": 3
+  },
+  "wholeDatabaseStatusCounts": {
+    "CURRENT_CONFIRMED": 258,
+    "CURRENT_UNCONFIRMED": 65,
+    "CURRENT_PROBABLE": 29,
+    "BROKEN_OFFICIAL": 1,
+    "UNKNOWN": 606,
+    "LEGACY": 10
+  },
+  "historicalAndLegacyBookEditions": 10,
+  "currentBranchPathsInPortal": 14,
+  "publishedGrades": 12,
+  "namedSchoolSpecialtiesMatched": [
+    "أوتوميكاترونكس",
+    "التجميل",
+    "التصميم الداخلي والديكور",
+    "التصميم الچرافيكي",
+    "التكييف والتبريد",
+    "تكنولوجيا المباني الذكية",
+    "كهرباء استعمال",
+    "كهرباء السيارات"
+  ],
+  "vocationalRowsWithSchoolEvidence": 13,
+  "ministryAssignmentRows": 98,
+  "ministryScopeRows": 8
+}

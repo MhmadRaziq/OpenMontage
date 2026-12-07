@@ -1,0 +1,139 @@
+.monthly-exam-screen {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.monthly-exam-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.monthly-badge {
+  border: 1px solid var(--color-primary-edge);
+  background: var(--color-primary-wash);
+  border-radius: var(--radius-pill);
+  padding: 6px 12px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.monthly-form-grid,
+.monthly-report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+
+.monthly-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.monthly-form input,
+.monthly-form select {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.monthly-form > button {
+  margin-top: 16px;
+}
+
+.monthly-report {
+  margin: 20px 0;
+}
+
+.monthly-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  padding: 10px 12px;
+  background: var(--color-surface);
+}
+
+.monthly-field span {
+  color: var(--color-text-muted);
+  font-size: 12px;
+}
+
+.monthly-field strong {
+  font-size: 16px;
+}
+
+.monthly-equation {
+  margin: 16px 0;
+  font-size: 18px;
+}
+
+.monthly-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.monthly-status {
+  border-radius: var(--radius-pill);
+  padding: 4px 10px;
+  font-size: 12px;
+  direction: ltr;
+}
+
+.monthly-status--ok {
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+}
+
+.monthly-status--fail {
+  background: var(--color-danger-wash);
+  color: var(--color-danger);
+}
+
+.monthly-previews {
+  display: grid;
+  gap: 16px;
+}
+
+.monthly-preview-sheet {
+  margin-top: 12px;
+  overflow-x: auto;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  padding: 12px;
+}
+
+.monthly-print-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin-block: 16px;
+}
+
+.monthly-print-actions .print-guidance {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+@media print {
+  .monthly-preview-sheet {
+    margin: 0;
+    overflow: visible;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+  }
+}

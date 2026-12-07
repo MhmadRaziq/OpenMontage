@@ -1,0 +1,23 @@
+import {test,expect} from '@playwright/test';
+test('returning teacher resumes, reuses settings and reaches saved work without providers', async({page},info)=>{
+ const forbidden:string[]=[]; const errors:string[]=[];
+ page.on('pageerror', e=>errors.push(e.message));
+ await page.route('**/*',r=>{const u=new URL(r.request().url());if(!['localhost','127.0.0.1'].includes(u.hostname)||/\/api\/.*(generate|regenerate)/.test(u.pathname)){forbidden.push(u.pathname);return r.abort();}return r.continue();});
+ await page.request.post('/api/local/session',{headers:{Origin:'http://127.0.0.1:5261'},data:{}});
+ await page.goto('/app');
+ const resume=page.locator('.tp-daily-resume');await expect(resume).toBeVisible();
+ await expect(resume.locator('p')).not.toBeEmpty();
+ const title=await resume.locator('h2').innerText();
+ await page.screenshot({path:info.outputPath('daily-dashboard.png'),fullPage:true});
+ await resume.getByRole('button',{name:'متابعة المستند',exact:true}).click();
+ await expect(page.locator('.document-editing-workspace')).toBeVisible();
+ await page.goto('/app');await expect(resume.locator('small')).toHaveText('آخر مستند فتحته');await expect(resume.locator('h2')).toHaveText(title);
+ await resume.getByRole('button',{name:'إنشاء بنفس الإعدادات',exact:true}).click();
+ await expect(page.locator('main')).toHaveAttribute('data-workspace-page','config');
+ await page.goto('/app');
+ await page.locator('.tp-recent .resource-open').nth(1).click();await expect(page.locator('.document-editing-workspace')).toBeVisible();
+ await page.goto('/app');await expect(resume.locator('h2')).not.toHaveText(title);
+ await page.locator('.tp-recent').getByRole('button',{name:/المحفوظات/}).click();await expect(page.locator('main')).toHaveAttribute('data-workspace-page','saved');
+ await page.goto('/app');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ expect(forbidden).toEqual([]);expect(errors).toEqual([]);
+});

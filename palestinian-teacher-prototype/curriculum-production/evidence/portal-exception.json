@@ -1,0 +1,9 @@
+{
+  "requirement_id": "",
+  "url": "https://elearn.edu.ps/c11h/#religion",
+  "term": "2",
+  "pdf": "https://elearn.azureedge.net/Books/c11/11h/re11-hp2.pdf",
+  "found": true,
+  "link_label": "تحميل الكتاب | فصل ثاني",
+  "checked_with": "Playwright exact link in the m2 subject panel; the m1/m2 tab markup shares the same fragment id."
+}

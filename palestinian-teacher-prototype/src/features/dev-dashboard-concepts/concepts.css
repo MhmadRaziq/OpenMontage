@@ -1,0 +1,1709 @@
+/* ============================================================
+   Dev Dashboard Concepts — Shared shell styles
+   RTL-native. 84px persistent rail + 216px overlay expansion.
+   No new dependencies. Custom CSS only.
+   ============================================================ */
+
+:root {
+  --concept-rail-width: 84px;
+  --concept-overlay-width: 216px;
+  --concept-transition: 180ms cubic-bezier(0.2, 0, 0, 1);
+  --concept-hero-max-height: 164px;
+  --concept-radius: 10px;
+  --concept-border: var(--color-border);
+  --concept-surface: var(--color-surface);
+  --concept-text: var(--color-text-primary);
+  --concept-muted: var(--color-text-muted);
+}
+
+/* ------------------------------------------------------------
+   Base shell
+   ------------------------------------------------------------ */
+.concept-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  direction: rtl;
+  font-family: var(--font-ui);
+  background: var(--color-canvas);
+  color: var(--color-text-primary);
+}
+
+.concept-main {
+  flex: 1;
+  min-width: 0;
+  /* Keep workspace clear of the persistent 84px rail. */
+  padding-inline-end: var(--concept-rail-width);
+  padding-block: var(--space-4);
+}
+
+/* ------------------------------------------------------------
+   Persistent rail (always 84px, right edge)
+   ------------------------------------------------------------ */
+.concept-rail {
+  position: fixed;
+  inset-block-start: 0;
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  width: var(--concept-rail-width);
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ------------------------------------------------------------
+   Overlay panel (216px, slides over workspace from right)
+   Starts hidden off-screen, translates into place.
+   Workspace never shifts.
+   ------------------------------------------------------------ */
+.concept-overlay {
+  position: fixed;
+  inset-block-start: 0;
+  inset-block-end: 0;
+  inset-inline-end: var(--concept-rail-width);
+  width: var(--concept-overlay-width);
+  transform: translateX(100%);
+  transition: transform var(--concept-transition);
+  z-index: 25;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.concept-overlay.open {
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .concept-overlay {
+    transition: none;
+  }
+}
+
+/* ------------------------------------------------------------
+   Rail item — icon only when collapsed, icon+label when expanded
+   RTL: label reads first (start/right), icon trails (end/left)
+   ------------------------------------------------------------ */
+.concept-nav-item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: start;
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border: 0;
+  background: transparent;
+  color: var(--color-text-muted);
+  font: var(--type-meta) var(--font-ui);
+  cursor: pointer;
+  position: relative;
+  border-radius: var(--concept-radius);
+  transition: background var(--concept-transition), color var(--concept-transition);
+}
+
+.concept-nav-item:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  color: var(--color-primary);
+}
+
+.concept-nav-item[aria-current="page"] {
+  color: var(--color-primary-text);
+  font-weight: var(--weight-semibold);
+  background: var(--color-primary-wash);
+}
+
+.concept-nav-item[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0;
+  width: 3px;
+  height: 20px;
+  background: var(--color-primary);
+  transform: translateY(-50%);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+}
+
+.concept-nav-glyph {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-control);
+  background: var(--color-surface-subtle);
+  margin-inline-start: var(--space-2);
+  flex-shrink: 0;
+  transition: background var(--concept-transition);
+}
+
+.concept-nav-item:hover .concept-nav-glyph,
+.concept-nav-item[aria-current="page"] .concept-nav-glyph {
+  background: var(--color-primary-wash);
+}
+
+.concept-nav-item svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.concept-nav-label {
+  flex: 1;
+  min-width: 0;
+  text-align: start;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Tooltip shown only when rail is collapsed */
+.concept-nav-tooltip {
+  position: absolute;
+  inset-inline-end: 100%;
+  inset-block-start: 50%;
+  transform: translateY(-50%) translateX(8px);
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--concept-transition), transform var(--concept-transition);
+  z-index: 40;
+  box-shadow: var(--shadow-float);
+}
+
+.concept-nav-item:hover .concept-nav-tooltip,
+.concept-nav-item:focus-visible .concept-nav-tooltip {
+  opacity: 1;
+  transform: translateY(-50%) translateX(4px);
+}
+
+/* ------------------------------------------------------------
+   Account — avatar only when collapsed
+   ------------------------------------------------------------ */
+.concept-account {
+  margin-block-start: auto;
+  padding: var(--space-3);
+}
+
+.concept-avatar {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--color-surface-subtle);
+  color: var(--color-text-primary);
+  font-weight: var(--weight-semibold);
+  font-size: var(--type-meta);
+  border: 0;
+  cursor: pointer;
+}
+
+.concept-account-expanded {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.concept-account-name {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-primary);
+  font-weight: var(--weight-semibold);
+}
+
+.concept-account-role {
+  display: block;
+  font: var(--type-micro) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+/* ------------------------------------------------------------
+   Rail brand
+   ------------------------------------------------------------ */
+.concept-brand {
+  padding: var(--space-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.concept-brand-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-control);
+  border: 0;
+  background: var(--color-surface-subtle);
+  color: var(--color-primary);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.concept-brand-btn svg {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
+/* ------------------------------------------------------------
+   Topbar
+   ------------------------------------------------------------ */
+.concept-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border-subtle);
+  margin-block-end: var(--space-4);
+  background: var(--color-surface);
+}
+
+.concept-breadcrumb {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+/* ------------------------------------------------------------
+   Hero / command center base
+   ------------------------------------------------------------ */
+.concept-hero {
+  max-height: var(--concept-hero-max-height);
+  overflow: hidden;
+  margin-block-end: var(--space-6);
+}
+
+.concept-hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.concept-hero-greeting {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  margin-block-end: var(--space-1);
+}
+
+.concept-hero-title {
+  font: var(--type-title) var(--font-ui);
+  color: var(--color-text-primary);
+  margin: 0;
+  line-height: var(--leading-title);
+}
+
+.concept-hero-subtitle {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  margin-block-start: var(--space-1);
+}
+
+/* ------------------------------------------------------------
+   Buttons
+   ------------------------------------------------------------ */
+.concept-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font: var(--type-meta) var(--font-ui);
+  font-weight: var(--weight-medium);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  transition: background var(--concept-transition), border-color var(--concept-transition), color var(--concept-transition);
+}
+
+.concept-btn:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.concept-btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.concept-btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.concept-btn-secondary {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.concept-btn-secondary:hover:not(:disabled) {
+  background: var(--color-surface);
+  border-color: var(--color-border-strong);
+}
+
+.concept-btn-quiet {
+  background: transparent;
+  border: 0;
+  color: var(--color-text-muted);
+  padding: 0;
+  text-align: start;
+}
+
+.concept-btn-quiet:hover:not(:disabled) {
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.concept-section {
+  margin-block-end: var(--space-8);
+}
+
+.concept-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block-end: var(--space-3);
+}
+
+.concept-section-title {
+  font: var(--type-label) var(--font-ui);
+  color: var(--color-text-secondary);
+  font-weight: var(--weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.concept-text-btn {
+  background: transparent;
+  border: 0;
+  color: var(--color-text-muted);
+  font: var(--type-meta) var(--font-ui);
+  cursor: pointer;
+  padding: 0;
+}
+
+.concept-text-btn:hover:not(:disabled) {
+  color: var(--color-primary);
+}
+
+/* ------------------------------------------------------------
+   List item base
+   ------------------------------------------------------------ */
+.concept-list-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--concept-radius);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: border-color var(--concept-transition), background var(--concept-transition);
+}
+
+.concept-list-row:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-subtle);
+}
+
+.concept-list-icon {
+  width: 32px;
+  height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-control);
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+  flex-shrink: 0;
+}
+
+.concept-list-icon svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+
+.concept-list-title {
+  font: var(--type-body) var(--font-ui);
+  color: var(--color-text-primary);
+  font-weight: var(--weight-medium);
+  margin: 0;
+}
+
+.concept-list-meta {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  margin-block-start: var(--space-0_5);
+  display: block;
+}
+
+.concept-list-flex {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ============================================================
+   Concept B — Teacher Desk specific styles
+   ============================================================ */
+
+.concept-desk-hero {
+  margin-block-end: var(--space-6);
+}
+
+.concept-desk-surface {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--concept-radius);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.concept-desk-item {
+  flex: 1;
+  min-width: 0;
+}
+
+.concept-desk-item.concept-desk-actions {
+  flex: 0 0 auto;
+  width: 220px;
+}
+
+.concept-desk-badge {
+  display: inline-block;
+  font: var(--type-micro) var(--font-ui);
+  color: var(--color-primary-text);
+  background: var(--color-primary-wash);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  margin-block-end: var(--space-1);
+}
+
+.concept-desk-title {
+  font: var(--type-title) var(--font-ui);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-1);
+  line-height: var(--leading-title);
+}
+
+.concept-desk-meta {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  margin-block-end: var(--space-3);
+}
+
+.concept-desk-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font: var(--type-meta) var(--font-ui);
+  font-weight: var(--weight-medium);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  transition: background var(--concept-transition), border-color var(--concept-transition);
+  width: 100%;
+  text-align: start;
+}
+
+.concept-desk-btn:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.concept-desk-btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.concept-desk-btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.concept-desk-btn-secondary {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.concept-desk-btn-secondary:hover:not(:disabled) {
+  background: var(--color-surface);
+  border-color: var(--color-border-strong);
+}
+
+.concept-desk-divider {
+  width: 1px;
+  background: var(--color-border);
+  align-self: stretch;
+  margin: var(--space-3) 0;
+}
+
+.concept-desk-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--concept-radius);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: border-color var(--concept-transition), background var(--concept-transition);
+}
+
+.concept-desk-row:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface-subtle);
+}
+
+.concept-desk-tab {
+  font: var(--type-micro) var(--font-ui);
+  color: var(--color-primary);
+  background: var(--color-primary-wash);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  flex-shrink: 0;
+}
+
+.concept-nav-item-desk .concept-nav-glyph-desk {
+  width: 36px;
+  height: 36px;
+}
+
+.concept-nav-item-desk .concept-nav-glyph-desk svg {
+  width: 20px;
+  height: 20px;
+}
+
+.concept-nav-label-desk {
+  font-size: var(--type-body);
+  font-weight: var(--weight-medium);
+}
+
+/* ------------------------------------------------------------
+   Concept C — Focus Workspace specific styles
+   ============================================================ */
+
+.concept-command-hero {
+  margin-block-end: var(--space-6);
+}
+
+.concept-command-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-block-end: var(--space-4);
+}
+
+.concept-command-title {
+  font: var(--type-display) var(--font-ui);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-1);
+  line-height: var(--leading-display);
+}
+
+.concept-command-subtitle {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.concept-command-group {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.concept-command-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font: var(--type-meta) var(--font-ui);
+  font-weight: var(--weight-medium);
+  padding: var(--space-2) var(--space-3);
+  cursor: pointer;
+  transition: background var(--concept-transition), border-color var(--concept-transition);
+  white-space: nowrap;
+}
+
+.concept-command-btn:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.concept-command-btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.concept-command-btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+.concept-command-btn-secondary {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border);
+  color: var(--color-text-primary);
+}
+
+.concept-command-btn-quiet {
+  background: transparent;
+  border: 0;
+  color: var(--color-text-muted);
+  padding: 0;
+  text-align: start;
+}
+
+.concept-command-btn-quiet:hover:not(:disabled) {
+  color: var(--color-primary);
+  background: transparent;
+}
+
+.concept-command-continue {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--concept-radius);
+  background: var(--color-surface);
+}
+
+.concept-command-label {
+  font: var(--type-micro) var(--font-ui);
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.concept-command-current {
+  font: var(--type-body) var(--font-ui);
+  color: var(--color-text-primary);
+  font-weight: var(--weight-medium);
+}
+
+.concept-table-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background var(--concept-transition);
+}
+
+.concept-table-row:last-child {
+  border-bottom: 0;
+}
+
+.concept-table-row:hover {
+  background: var(--color-surface-subtle);
+}
+
+.concept-table-title {
+  font: var(--type-body) var(--font-ui);
+  color: var(--color-text-primary);
+  font-weight: var(--weight-medium);
+  margin: 0;
+}
+
+.concept-table-meta {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  margin-block-start: var(--space-0_5);
+}
+
+.concept-table-date {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.concept-nav-item-focus .concept-nav-glyph-focus {
+  width: 28px;
+  height: 28px;
+  background: transparent;
+}
+
+.concept-nav-item-focus .concept-nav-glyph-focus svg {
+  width: 16px;
+  height: 16px;
+}
+
+.concept-nav-item-focus.concept-nav-item-active .concept-nav-glyph-focus {
+  background: var(--color-primary-wash);
+}
+
+.concept-nav-label-focus {
+  font-size: var(--type-meta);
+  font-weight: var(--weight-medium);
+}
+
+/* ------------------------------------------------------------
+   Concept A — inline-style replacements (CSS classes)
+   ------------------------------------------------------------ */
+.concept-a-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.concept-a-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.concept-a-arrow {
+  margin-inline-start: 4px;
+}
+
+.concept-a-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.concept-a-overlay-inner {
+  padding: 20px 16px;
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ------------------------------------------------------------
+   Concept B — inline-style replacements (CSS classes)
+   ------------------------------------------------------------ */
+.concept-b-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.concept-b-arrow {
+  margin-inline-start: 4px;
+}
+
+.concept-b-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.concept-b-overlay-inner {
+  padding: 20px 16px;
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.concept-b-rail-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: var(--space-2) var(--space-1);
+}
+
+.concept-b-rail-inner {
+  padding-inline: 8px;
+}
+
+.concept-desk-action-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* ------------------------------------------------------------
+   Concept C — rail nav
+   ------------------------------------------------------------ */
+.concept-c-rail-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--space-1) 0;
+}
+
+.concept-c-rail-inner {
+  padding-inline: 4px;
+}
+
+/* ------------------------------------------------------------
+   Concept C — inline-style replacements (CSS classes)
+   ------------------------------------------------------------ */
+.concept-c-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.concept-c-arrow {
+  margin-inline-start: 4px;
+}
+
+.concept-c-table {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.concept-c-overlay-inner {
+  padding: 16px 12px;
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ============================================================
+   Concepts Index page styles
+   ============================================================ */
+
+.concepts-index-header {
+  margin-block-end: 40px;
+}
+
+.concepts-index-title {
+  font: var(--type-display) var(--font-ui);
+  color: var(--color-text-primary);
+  margin: 0 0 12px;
+}
+
+.concepts-index-desc {
+  font: var(--type-body) var(--font-ui);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.concepts-index-view-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-block-end: 40px;
+}
+
+.concepts-index-view-btn {
+  font-size: var(--type-meta);
+}
+
+.concepts-index-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 24px;
+}
+
+.concepts-index-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  background: var(--color-surface);
+}
+
+.concepts-index-card-name {
+  font: var(--type-title) var(--font-ui);
+  color: var(--color-text-primary);
+  margin: 0 0 12px;
+}
+
+.concepts-index-card-char {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-secondary);
+  margin: 0 0 24px;
+  font-weight: var(--weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.concepts-index-card-spec {
+  margin: 0;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.concepts-index-card-spec dt {
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-secondary);
+  margin-block: 8px 0;
+}
+
+.concepts-index-card-spec dd {
+  margin: 0 0 8px;
+  color: var(--color-text-primary);
+}
+
+.concepts-index-card-btn {
+  width: 100%;
+}
+
+.concepts-index-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.concepts-index-card-list {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  padding: 20px;
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.concepts-index-card-id {
+  flex: 0 0 auto;
+  font-size: 48px;
+  line-height: 1;
+}
+
+.concepts-index-card-list-body {
+  flex: 1;
+}
+
+.concepts-index-card-list-goal {
+  flex: 0 0 auto;
+  text-align: start;
+}
+
+.concepts-index-card-goal {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  margin: 0 0 12px;
+}
+
+.concepts-index-footer {
+  margin-block-start: 80px;
+  padding-block-start: 24px;
+  border-top: 1px solid var(--color-border);
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.concepts-index-footer-note {
+  margin: 0 0 12px;
+}
+
+.concepts-index-footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline-flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ============================================================
+   Concept D — Refined Teacher Workspace
+   Rail: 72px, RIGHT edge. Workspace permanently reserves its gutter.
+   Expansion: 220px overlay ABOVE the rail. Workspace never moves.
+   ============================================================ */
+
+.concept-d {
+  --concept-rail-width: 72px;
+  --concept-overlay-width: 220px;
+}
+
+/* Permanent 72px reservation on the rail side.
+   In RTL the rail is at inline-start (right edge). */
+.concept-d .concept-main {
+  padding-inline-start: var(--concept-rail-width);
+  padding-inline-end: 0;
+  padding-block: 0;
+}
+
+/* Canonical content container — hero, recent work and materials share
+   exactly the same inline edges. */
+.concept-d-container {
+  padding-inline: 28px;
+}
+
+.concept-d-body {
+  padding-block: 26px 32px;
+}
+
+/* ------------------------------------------------------------
+   Rail (72px, right edge)
+   ------------------------------------------------------------ */
+.concept-rail.concept-d-rail {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+  width: var(--concept-rail-width);
+  background: var(--color-surface);
+  border-inline-end: 1px solid var(--color-border-subtle);
+}
+
+.concept-d .concept-brand {
+  padding: 12px 0;
+}
+
+.concept-d-brand-btn {
+  width: 44px;
+  height: 44px;
+}
+
+.concept-d-brand-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.concept-d-rail-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+}
+
+.concept-d-rail-spacer {
+  flex: 1;
+}
+
+.concept-d .concept-account {
+  margin-block-start: 0;
+  padding: 0 0 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.concept-nav-item-d {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.concept-nav-item-d .concept-nav-glyph-d {
+  width: 28px;
+  height: 28px;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+
+.concept-nav-item-d .concept-nav-glyph-d svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Active state: soft wash + 3px edge indicator on the rail's inner edge */
+.concept-nav-item-d.concept-nav-item-active {
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+}
+
+.concept-nav-item-d.concept-nav-item-active::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0;
+  width: 3px;
+  height: 20px;
+  background: var(--color-primary);
+  transform: translateY(-50%);
+  border-radius: 0 3px 3px 0;
+}
+
+.concept-avatar-d {
+  width: 44px;
+  height: 44px;
+  font-size: var(--type-meta);
+  flex: none;
+}
+
+/* ------------------------------------------------------------
+   Overlay (220px) — sits ABOVE the reserved rail, anchored right.
+   One coherent panel: covers the rail, expands 148px inward.
+   ------------------------------------------------------------ */
+.concept-overlay.concept-d-overlay {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+  width: var(--concept-overlay-width);
+  z-index: 40;
+  background: var(--color-surface);
+  border-inline-end: 1px solid var(--color-border);
+  box-shadow: var(--shadow-float);
+}
+
+.concept-d-overlay-inner {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.concept-d-overlay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 12px;
+  border-block-end: 1px solid var(--color-border-subtle);
+}
+
+.concept-d-overlay-title {
+  font: var(--type-label) var(--font-ui);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+}
+
+.concept-d-overlay-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-block: 10px;
+}
+
+.concept-d-overlay-nav-item {
+  width: 100%;
+  height: 44px;
+  min-height: 44px;
+  padding-inline: 10px;
+  justify-content: flex-start;
+  gap: 10px;
+  border-radius: 8px;
+}
+
+.concept-d-overlay-nav-item .concept-nav-glyph-d {
+  width: 24px;
+  height: 24px;
+}
+
+.concept-d-overlay-nav-item .concept-nav-label-d {
+  font: var(--type-body) var(--font-ui);
+  font-weight: var(--weight-medium);
+  white-space: nowrap;
+}
+
+.concept-d-overlay-nav-item.concept-nav-item-active::before {
+  inset-inline-end: -10px;
+  height: 24px;
+}
+
+.concept-d-overlay-footer {
+  margin-block-start: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 4px 4px;
+  border-block-start: 1px solid var(--color-border-subtle);
+}
+
+.concept-d-overlay-footer .concept-account-name {
+  display: block;
+  font: var(--type-body) var(--font-ui);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-primary);
+}
+
+.concept-d-overlay-footer .concept-account-role {
+  display: block;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+/* ------------------------------------------------------------
+   Topbar — compact 56px, product identity + quiet utilities
+   ------------------------------------------------------------ */
+.concept-d-topbar {
+  height: 56px;
+  display: flex;
+  align-items: center;
+  background: var(--color-surface);
+  border-block-end: 1px solid var(--color-border-subtle);
+}
+
+.concept-d-topbar-inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.concept-d-brandmark {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.concept-d-brand-name {
+  font: 15px/1 var(--font-arabic);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-primary);
+}
+
+.concept-d-brand-context {
+  padding-inline-start: 10px;
+  border-inline-start: 1px solid var(--color-border);
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.concept-d-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.concept-d-icon-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: background var(--concept-transition), color var(--concept-transition);
+}
+
+.concept-d-icon-btn:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  color: var(--color-primary);
+}
+
+/* ------------------------------------------------------------
+   Hero — 180px, 65/35 RTL grid, one faint grid motif
+   ------------------------------------------------------------ */
+.concept-d-hero {
+  margin-block-end: 28px;
+}
+
+.concept-d-hero-surface {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 30%);
+  align-items: center;
+  column-gap: 28px;
+  height: 184px;
+  padding-inline: 24px;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.concept-d-hero-motif {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--color-border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-border) 1px, transparent 1px);
+  background-size: 28px 28px;
+  opacity: 0.05;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to left, #000, transparent 62%);
+  mask-image: linear-gradient(to left, #000, transparent 62%);
+}
+
+.concept-d-hero-primary {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 32px;
+}
+
+.concept-d-hero-intro {
+  min-width: 0;
+}
+
+.concept-d-hero-greeting {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+}
+
+.concept-d-hero-title {
+  margin: 2px 0 0;
+  font: 30px/1.25 var(--font-arabic);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-primary);
+}
+
+.concept-d-hero-current {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+
+.concept-d-hero-current-label {
+  font: var(--type-micro) var(--font-ui);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+  letter-spacing: 0.04em;
+  margin-block-end: 2px;
+}
+
+.concept-d-lesson-subject {
+  font: var(--type-body) var(--font-ui);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+}
+
+.concept-d-lesson-meta {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-block-end: 8px;
+}
+
+.concept-d-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding-inline: 14px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-primary-edge, var(--color-border));
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+  font: var(--type-meta) var(--font-ui);
+  font-weight: var(--weight-semibold);
+  cursor: pointer;
+  transition: background var(--concept-transition), border-color var(--concept-transition);
+}
+
+.concept-d-hero-btn:hover:not(:disabled) {
+  background: var(--color-surface);
+  border-color: var(--color-primary);
+}
+
+.concept-d-hero-actions {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-inline-start: 1px solid var(--color-border-subtle);
+  padding-inline-start: 24px;
+}
+
+.concept-d-hero-section-label {
+  font: var(--type-micro) var(--font-ui);
+  font-weight: var(--weight-semibold);
+  color: var(--color-text-muted);
+  letter-spacing: 0.05em;
+}
+
+.concept-d-action-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.concept-d-action-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 34px;
+  padding-inline: 12px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-primary);
+  font: var(--type-meta) var(--font-ui);
+  font-weight: var(--weight-medium);
+  text-align: start;
+  cursor: pointer;
+  transition: background var(--concept-transition), border-color var(--concept-transition);
+}
+
+.concept-d-action-btn:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.concept-d-action-btn-primary {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: var(--weight-semibold);
+}
+
+.concept-d-action-btn-primary:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+}
+
+/* ------------------------------------------------------------
+   Sections
+   ------------------------------------------------------------ */
+.concept-d-section {
+  margin-block-end: 28px;
+}
+
+.concept-d-section:last-child {
+  margin-block-end: 0;
+}
+
+.concept-d-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-block-end: 12px;
+}
+
+.concept-d-section-title {
+  margin: 0;
+  font: var(--type-title) var(--font-arabic);
+  font-weight: var(--weight-bold);
+  color: var(--color-text-primary);
+}
+
+.concept-d-text-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-text-muted);
+  font: var(--type-meta) var(--font-ui);
+  cursor: pointer;
+}
+
+.concept-d-text-btn:hover:not(:disabled) {
+  color: var(--color-primary);
+  background: var(--color-primary-wash);
+}
+
+/* ------------------------------------------------------------
+   Recent work — compact 58px rows, hairline separators
+   ------------------------------------------------------------ */
+.concept-d-recent-list {
+  border-block-start: 1px solid var(--color-border-subtle);
+}
+
+.concept-d-recent-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 58px;
+  padding-inline: 6px;
+  border-block-end: 1px solid var(--color-border-subtle);
+  transition: background var(--concept-transition);
+}
+
+.concept-d-recent-row:hover {
+  background: var(--color-surface-subtle);
+}
+
+.concept-d-recent-icon {
+  width: 32px;
+  height: 32px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+}
+
+.concept-d-recent-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+  flex: 1;
+}
+
+.concept-d-recent-title {
+  font: var(--type-body) var(--font-ui);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.concept-d-recent-meta {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.concept-d-recent-date {
+  flex: none;
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.concept-d-open-btn {
+  flex: none;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-primary);
+  font: var(--type-meta) var(--font-ui);
+  font-weight: var(--weight-medium);
+  cursor: pointer;
+}
+
+.concept-d-open-btn:hover:not(:disabled) {
+  background: var(--color-primary-wash);
+}
+
+/* ------------------------------------------------------------
+   Teaching materials — compact 3-column grid
+   ------------------------------------------------------------ */
+.concept-d-materials {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 960px;
+  margin-inline-end: auto;
+}
+
+.concept-d-material {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  min-width: 0;
+  text-align: start;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background var(--concept-transition), border-color var(--concept-transition);
+}
+
+.concept-d-material:hover:not(:disabled) {
+  background: var(--color-surface-subtle);
+  border-color: var(--color-border-strong);
+}
+
+.concept-d-material-icon {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  background: var(--color-surface-subtle);
+  color: var(--color-primary);
+}
+
+.concept-d-material-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.concept-d-material-subject {
+  font: var(--type-body) var(--font-ui);
+  font-weight: var(--weight-medium);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.concept-d-material-grade {
+  font: var(--type-meta) var(--font-ui);
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+/* ------------------------------------------------------------
+   Focus visible
+   ------------------------------------------------------------ */
+.concept-d-icon-btn:focus-visible,
+.concept-d-action-btn:focus-visible,
+.concept-d-open-btn:focus-visible,
+.concept-d-hero-btn:focus-visible,
+.concept-d-material:focus-visible,
+.concept-d-text-btn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: var(--focus-offset);
+}
+
+@media (max-width: 1100px) {
+  .concept-d-hero-surface {
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    min-height: 180px;
+    row-gap: 16px;
+    padding-block: 20px;
+  }
+
+  .concept-d-hero-actions {
+    border-inline-start: 0;
+    padding-inline-start: 0;
+    border-block-start: 1px solid var(--color-border-subtle);
+    padding-block-start: 14px;
+  }
+}
+
+/* ------------------------------------------------------------
+   Focus visible
+   ------------------------------------------------------------ */
+.concept-nav-item:focus-visible,
+.concept-brand-btn:focus-visible,
+.concept-avatar:focus-visible,
+.concept-btn:focus-visible,
+.concept-text-btn:focus-visible,
+.concept-desk-btn:focus-visible,
+.concept-command-btn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: var(--focus-offset);
+}

@@ -1,0 +1,601 @@
+[
+  {
+    "url": "https://elearn.edu.ps/c12/12s/cur12s/",
+    "final": "https://elearn.edu.ps/c12/12s/cur12s/",
+    "grade": 12,
+    "branch": "scientific",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدراسي 12 علمي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الرّجوع إلى الصّف",
+        "https://elearn.edu.ps/c12/12s/"
+      ]
+    ],
+    "rows": [
+      [
+        "الفيزياء",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/py12-s.pdf",
+        ""
+      ],
+      [
+        "التّربية الإسلاميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/re12-s.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/en12s.pdf",
+        ""
+      ],
+      [
+        "العلوم الحياتيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/sc12s.pdf",
+        ""
+      ],
+      [
+        "الرّياضيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/ma12-s.pdf",
+        ""
+      ],
+      [
+        "التّكنولوجيا",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/it12s.pdf",
+        ""
+      ],
+      [
+        "التّربية المسيحيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/ch12si.pdf",
+        ""
+      ],
+      [
+        "المطالعة والقواعد والعروض والتعبير",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/ar12-s1.pdf",
+        ""
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12s/ch12s.pdf",
+        ""
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "الجدول الدوري",
+        "https://elearn.azureedge.net/Books/c10/Science10PeriodicTable.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12in/cur12in/",
+    "final": "https://elearn.edu.ps/c12/12in/cur12in/",
+    "grade": 12,
+    "branch": "industrial",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدراسي 12 صناعي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الرّجوع إلى الصف",
+        "https://elearn.edu.ps/c12/12in/"
+      ]
+    ],
+    "rows": [
+      [
+        "التّربية الإسلاميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/re12-in.pdf",
+        ""
+      ],
+      [
+        "التصميم الچرافيكي",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/12mgf.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/en12in.pdf",
+        ""
+      ],
+      [
+        "الرسم الصناعي",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/dr12in.pdf",
+        ""
+      ],
+      [
+        "الرّياضيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/ma12-in.pdf",
+        ""
+      ],
+      [
+        "التّكنولوجيا",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/it12in.pdf",
+        ""
+      ],
+      [
+        "اللغة العربية، مهني",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/aram12in.pdf",
+        ""
+      ],
+      [
+        "الفيزياء",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/py12-in.pdf",
+        ""
+      ],
+      [
+        "التّربية المسيحيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/ch12in.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12agr/cur12agr/",
+    "final": "https://elearn.edu.ps/c12/12agr/cur12agr/",
+    "grade": 12,
+    "branch": "agricultural",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدراسي 12 زراعي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "تحميل الكتاب",
+        "https://elearn.edu.ps/c12/12agr/cur12agr/#"
+      ],
+      [
+        "الرّجوع إلى الصّف",
+        "https://elearn.edu.ps/c12/12agr/"
+      ]
+    ],
+    "rows": [
+      [
+        "التّربية الإسلاميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/re12-agr.pdf",
+        ""
+      ],
+      [
+        "العلوم الحياتية",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/sc12agr.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/en12agr.pdf",
+        ""
+      ],
+      [
+        "التّربية المسيحيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/ch12agr.pdf",
+        ""
+      ],
+      [
+        "اللغة العربية، المهني",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/aram12agr.pdf",
+        ""
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/chem12agr.pdf",
+        ""
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "الجدول الدوري",
+        "https://elearn.azureedge.net/Books/c10/Science10PeriodicTable.pdf",
+        ""
+      ],
+      [
+        "التّكنولوجيا",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/agr12it.pdf",
+        ""
+      ],
+      [
+        "الرياضيات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12agr/ma12agr.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12h/cur12h/",
+    "final": "https://elearn.edu.ps/c12/12h/cur12h/",
+    "grade": 12,
+    "branch": "literary",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدّراسيّ 12 أدبي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الرّجوع إلى الصف",
+        "https://elearn.edu.ps/c12/12h/"
+      ]
+    ],
+    "rows": [
+      [
+        "الأدب والبلاغة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/ar12-h2.pdf",
+        ""
+      ],
+      [
+        "المطالعة والقواعد والعروض والتعبير",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/ar12-h1.pdf",
+        ""
+      ],
+      [
+        "English | Reading Plus",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/enr12h.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/en12h.pdf",
+        ""
+      ],
+      [
+        "التّربية المسيحيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/ch12h.pdf",
+        ""
+      ],
+      [
+        "الثقافة العلميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/sc12h.pdf",
+        ""
+      ],
+      [
+        "الرّياضيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/ma12h.pdf",
+        ""
+      ],
+      [
+        "التّربية الإسلاميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/re12-h.pdf",
+        ""
+      ],
+      [
+        "الدراسات الجغرافية",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/ge12h.pdf",
+        ""
+      ],
+      [
+        "الدراسات التاريخية",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/dira12h.pdf",
+        ""
+      ],
+      [
+        "التّكنولوجيا",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12h/it12h.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12re/cur12re/",
+    "final": "https://elearn.edu.ps/c12/12re/cur12re/",
+    "grade": 12,
+    "branch": "sharia",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدّراسيّ 12 شرعي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الرّجوع إلى الصف",
+        "https://elearn.edu.ps/c12/12re/"
+      ]
+    ],
+    "rows": [
+      [
+        "الأدب والبلاغة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/ar12-re2.pdf",
+        ""
+      ],
+      [
+        "المطالعة والقواعد والعروض والتعبير",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/ar12-re1.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/en12re.pdf",
+        ""
+      ],
+      [
+        "الفقه الإسلامي “المعاملات”",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/12reif.pdf",
+        ""
+      ],
+      [
+        "الحديث الشريف وعلومه",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/12reoh.pdf",
+        ""
+      ],
+      [
+        "القرآن الكريم وعلومه",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/12reoq.pdf",
+        ""
+      ],
+      [
+        "الرّياضيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/ma12re.pdf",
+        ""
+      ],
+      [
+        "الدراسات التاريخية",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/dira12re.pdf",
+        ""
+      ],
+      [
+        "التّكنولوجيا",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12re/it12re.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12ri/cur12ri/",
+    "final": "https://elearn.edu.ps/c12/12ri/cur12ri/",
+    "grade": 12,
+    "branch": "entrepreneurship",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدراسي 12 ريادي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الرّجوع إلى الصّف",
+        "https://elearn.edu.ps/c12/12ri/"
+      ]
+    ],
+    "rows": [
+      [
+        "التّربية الإسلاميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/re12-ri.pdf",
+        ""
+      ],
+      [
+        "إدارة واقتصاد",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/ae12ri.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/en12ri.pdf",
+        ""
+      ],
+      [
+        "المحاسبة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/ac12ri.pdf",
+        ""
+      ],
+      [
+        "الرّياضيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/ma12ri.pdf",
+        ""
+      ],
+      [
+        "التّكنولوجيا",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/it12ri.pdf",
+        ""
+      ],
+      [
+        "اللغة العربية | المهني",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/ar12-ri1.pdf",
+        ""
+      ],
+      [
+        "المشاريع الصغيرة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/sp12ri.pdf",
+        ""
+      ],
+      [
+        "التّربية المسيحيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12ri/ch12ri.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12it/cur12it/",
+    "final": "https://elearn.edu.ps/c12/12it/cur12it/",
+    "grade": 12,
+    "branch": "technological",
+    "kind": "cards",
+    "status": 200,
+    "title": "المنهاج الدراسي 12 تكنولوجي – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الرّجوع إلى الصف",
+        "https://elearn.edu.ps/c12/12it/"
+      ]
+    ],
+    "rows": [
+      [
+        "التّربية الإسلاميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/re12-it.pdf",
+        ""
+      ],
+      [
+        "إتصالات وإلكترونيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/ee12it.pdf",
+        ""
+      ],
+      [
+        "English",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/en12it.pdf",
+        ""
+      ],
+      [
+        "التّربية المسيحيّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/ch12it.pdf",
+        ""
+      ],
+      [
+        "الثقافة العلميّة",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/sc12it.pdf",
+        ""
+      ],
+      [
+        "الرّياضيّات",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/ma12it.pdf",
+        ""
+      ],
+      [
+        "المطالعة والقواعد والعروض والتعبير",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/ar12-it1.pdf",
+        ""
+      ],
+      [
+        "البرمجة والأتمتة",
+        "unknown",
+        "الفصل الأوّل",
+        "https://elearn.azureedge.net/Books/c12/12it/prog12itp1.pdf",
+        ""
+      ],
+      [
+        "البرمجة والأتمتة",
+        "unknown",
+        "الفصل الثّاني",
+        "https://elearn.azureedge.net/Books/c12/12it/prog12itp2.pdf",
+        ""
+      ],
+      [
+        "الرّيادة في الأعمال",
+        "unknown",
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12it/ri12it.pdf",
+        ""
+      ]
+    ],
+    "tables": []
+  }
+]

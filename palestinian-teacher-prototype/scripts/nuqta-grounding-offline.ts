@@ -1,0 +1,15 @@
+import { writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+import { textbookRepository } from '../server/curriculum/textbook.ts';
+import { readReconstruction } from '../server/curriculum/reconstruction-dev.ts';
+import { prepareBundlePackInput } from '../server/curriculum/grounding-pack.ts';
+import { buildBundle, nuqtaProvider } from '../server/curriculum/grounding-source.ts';
+const repository = textbookRepository();
+const dir = '.ai-cache/nuqta-grounding-source';
+const lesson = repository.getLessonSource('lesson-01-01');
+const bundle = await buildBundle({pdf:repository.pdf, edition:repository.source.bookEditionId, lessonId:'lesson-01-01', pages:lesson.pages.map(page => page.page), dir, provider:nuqtaProvider('http://127.0.0.1:11439'), fallback:page => Boolean(readReconstruction(repository.source.bookEditionId,repository.audited[page-1]))});
+await writeFile(join(dir,'bundle.json'),JSON.stringify(bundle,null,2),{mode:0o600});
+const request=await prepareBundlePackInput(bundle);
+await writeFile(join(dir,'provider-ready.json'),JSON.stringify(request,null,2),{mode:0o600});
+console.log('Estimate:',JSON.stringify(request.estimate));
+console.log('Pages:',JSON.stringify(bundle.pages.map(p=>({page:p.physicalPage,hash:p.image.sha256,chars:p.ocr.text.length,lines:p.ocr.text.split('\n').length,flags:p.qualityFlags,cache:p.cache,fallback:p.fallbackReconstructedTextAvailable}))));

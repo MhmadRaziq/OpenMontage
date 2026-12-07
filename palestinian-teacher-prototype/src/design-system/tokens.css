@@ -1,0 +1,285 @@
+/* ============================================================
+   منصة المعلم — Canonical UI token source (Phase 1)
+   Single authority for color, typography, spacing, radius,
+   elevation, control heights, focus and disabled semantics.
+   Context tokens that are deliberately NOT global (workspace
+   rail metrics, library hue) live in src/design-tokens.css.
+   MASTER: design-system/palestinian-teacher-platform/MASTER.md
+   ============================================================ */
+
+/* ---- Fonts ------------------------------------------------- */
+@font-face {
+  font-family: 'Alexandria';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  src: url(../assets/fonts/alexandria-arabic.woff2) format('woff2');
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;
+}
+@font-face {
+  font-family: 'Alexandria';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  src: url(../assets/fonts/alexandria-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Legacy asset retained for historical content. Generated documents do not select BeIN. */
+@font-face {
+  font-family: "BeIN";
+  src: url("../assets/fonts/bein-normal.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* ---- Static light theme (fallback for browsers without light-dark) ---- */
+:root {
+  color-scheme: light;
+
+  /* Palette */
+  --color-canvas: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f0f3f8;
+  --color-border: #e3e9f1;
+  --color-border-strong: #c9d3e0;
+  --color-text-primary: #16233a;
+  --color-text-secondary: #5c6e87;
+  --color-text-muted: #5c6e87;
+  --color-text-disabled: #93a1b5;
+
+  --color-primary: #0f714b;
+  --color-primary-hover: #0b5c3d;
+  --color-primary-active: #094e33;
+  --color-primary-wash: #eaf5f0;
+  --color-primary-edge: #9ccdb8;
+  --color-primary-text: #0b6241;
+  --color-on-primary: #ffffff;
+
+  --color-secondary: #3f55a8;
+  --color-secondary-wash: #edf0fa;
+  --color-secondary-edge: #b9c4e8;
+  --color-secondary-text: #34497f;
+
+  --color-success: #0f714b;
+  --color-success-wash: #eaf5f0;
+
+  --color-warning: #8a5a0b;
+  --color-warning-wash: #fbf3df;
+  --color-warning-edge: #e3c98b;
+
+  --color-danger: #b3364b;
+  --color-danger-wash: #fbeef0;
+  --color-danger-edge: #e8b7bf;
+
+  --color-focus: #0f714b;
+
+  /* Typography */
+  --font-ui: "Alexandria", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-arabic: "Alexandria", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-workspace: "Alexandria", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-latin-math: Arial, sans-serif;
+  /* Formal document context only (see assessment.css) */
+  --font-document: Tahoma, Arial, "Noto Sans Arabic", sans-serif;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+
+  --type-display: 28px;
+  --type-title: 18px;
+  --type-card: 16px;
+  --type-body: 14px;
+  --type-reading: 15px;
+  --type-label: 13px;
+  --type-meta: 12px;
+  --type-micro: 11px;
+  --type-metric: 28px;
+
+  /* Legacy role aliases (kept so components keep working) */
+  --type-page: var(--type-display);
+  --type-section: var(--type-title);
+
+  --leading-display: 1.35;
+  --leading-title: 1.4;
+  --leading-card: 1.45;
+  --leading-body: 1.7;
+  --leading-reading: 1.75;
+  --leading-label: 1.45;
+  --leading-meta: 1.5;
+  --leading-arabic: var(--leading-body);
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* Spacing — 4px grid */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+
+  /* Radius — 3 steps + pill */
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-surface: 16px;
+  --radius-band: 16px;
+  --radius-pill: 999px;
+  /* Legacy aliases */
+  --radius-sm: var(--radius-control);
+  --radius-md: var(--radius-card);
+  --radius-lg: var(--radius-surface);
+
+  /* Elevation — 3 tinted levels */
+  --shadow-1: 0 1px 2px #14243d0a;
+  --shadow-2: 0 4px 16px #14243d14;
+  --shadow-3: 0 16px 40px #14243d24;
+  --shadow-card: var(--shadow-1);
+  --shadow-float: var(--shadow-2);
+  --shadow-paper: 0 5px 24px #14243d12;
+
+  /* Controls */
+  --control-sm: 34px;
+  --control-height: 40px;
+  --control-lg: 44px;
+  --control-touch: 44px;
+  --row-height: 60px;
+
+  /* States */
+  --focus-ring-width: 2px;
+  --focus-offset: 2px;
+  --disabled-opacity: 0.55;
+
+  /* Motion */
+  --motion-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Base document */
+  background: var(--color-canvas);
+  color: var(--color-text-primary);
+  font-family: var(--font-ui);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+}
+
+/* ---- Theme-aware palette (modern browsers) ----------------- */
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --color-canvas: light-dark(#f5f7fa, #101826);
+    --color-surface: light-dark(#ffffff, #182335);
+    --color-surface-subtle: light-dark(#f0f3f8, #202e44);
+    --color-border: light-dark(#e3e9f1, #2e3d55);
+    --color-border-strong: light-dark(#c9d3e0, #44546e);
+    --color-text-primary: light-dark(#16233a, #eaf0f9);
+    --color-text-secondary: light-dark(#5c6e87, #b9c7d9);
+    --color-text-muted: light-dark(#5c6e87, #9daec5);
+    --color-text-disabled: light-dark(#93a1b5, #6c7d95);
+
+    --color-primary: light-dark(#0f714b, #4cc08d);
+    --color-primary-hover: light-dark(#0b5c3d, #5ecfa0);
+    --color-primary-active: light-dark(#094e33, #6fd9ae);
+    --color-primary-wash: light-dark(#eaf5f0, #17352a);
+    --color-primary-edge: light-dark(#9ccdb8, #2b5c47);
+    --color-primary-text: light-dark(#0b6241, #8fe3bd);
+    --color-on-primary: light-dark(#ffffff, #0c231a);
+
+    --color-secondary: light-dark(#3f55a8, #9fb0ec);
+    --color-secondary-wash: light-dark(#edf0fa, #232f52);
+    --color-secondary-edge: light-dark(#b9c4e8, #3c4a7d);
+    --color-secondary-text: light-dark(#34497f, #b9c6f2);
+
+    --color-success: light-dark(#0f714b, #4cc08d);
+    --color-success-wash: light-dark(#eaf5f0, #17352a);
+
+    --color-warning: light-dark(#8a5a0b, #efc97e);
+    --color-warning-wash: light-dark(#fbf3df, #33291a);
+    --color-warning-edge: light-dark(#e3c98b, #5c4a26);
+
+    --color-danger: light-dark(#b3364b, #ffa9b8);
+    --color-danger-wash: light-dark(#fbeef0, #3a2229);
+    --color-danger-edge: light-dark(#e8b7bf, #6e3a45);
+
+    --color-focus: light-dark(#0f714b, #4cc08d);
+  }
+}
+
+/* ---- One global focus treatment ---------------------------- */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-focus);
+  outline-offset: var(--focus-offset);
+}
+
+/* ---- One disabled treatment -------------------------------- */
+:disabled,
+[aria-disabled="true"] {
+  opacity: var(--disabled-opacity);
+  cursor: not-allowed;
+}
+/* Disabled controls never lift, glow or change border on hover. */
+:disabled:hover,
+[aria-disabled="true"]:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* ---- Legacy semantic aliases -------------------------------
+   The app still references these names. They now resolve to the
+   single canonical system rather than to a second palette. */
+:root {
+  --action: var(--color-primary);
+  --action-hover: var(--color-primary-hover);
+  --blue: var(--color-primary);
+  --blue-wash: var(--color-primary-wash);
+  --mint: var(--color-primary-wash);
+  --gold: var(--color-warning);
+  --gold-wash: var(--color-warning-wash);
+  --surface: var(--color-surface);
+  --layer: var(--color-surface-subtle);
+  --border: var(--color-border);
+  --muted: var(--color-text-muted);
+
+  --color-action-green: var(--color-primary);
+  --color-action-green-hover: var(--color-primary-hover);
+  --color-action-green-soft: var(--color-primary-wash);
+  --color-action-green-text: var(--color-primary-text);
+  --color-warning-soft: var(--color-warning-wash);
+  --color-brand-blue: var(--color-secondary);
+  --color-brand-blue-soft: var(--color-secondary-wash);
+}
+
+/* ---- Static-light fallback for legacy light-dark() rules ----
+   Browsers without light-dark() support drop those declarations.
+   Re-assert the core surfaces so the app stays usable (light). */
+@supports not (color: light-dark(#fff, #000)) {
+  :root,
+  body {
+    color-scheme: light;
+    background: var(--color-canvas);
+    color: var(--color-text-primary);
+  }
+  :where(.navigation, .topbar, .panel, .resource-list, .resource-row, .catalog-card,
+    .task-card, .pair-card, .continue-card, .book-card, .paper, .hero, .sticky-action,
+    dialog, .tabs, .source-note, .warning, .notice, .trial-banner, .empty) {
+    background-color: var(--color-surface);
+    border-color: var(--color-border);
+    color: var(--color-text-primary);
+  }
+  :where(input:not([type="checkbox"], [type="radio"]), select, textarea) {
+    background-color: var(--color-surface);
+    border-color: var(--color-border-strong);
+    color: var(--color-text-primary);
+  }
+  :where(small, .muted, .lead, .breadcrumb, .page-footnote) {
+    color: var(--color-text-muted);
+  }
+}

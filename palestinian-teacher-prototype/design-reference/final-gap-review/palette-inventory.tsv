@@ -1,0 +1,493 @@
+file	line	role	value
+src/design-tokens.css	46	shared token	#f8fafd
+src/design-tokens.css	46	shared token	#111927
+src/design-tokens.css	47	shared token	#ffffff
+src/design-tokens.css	47	shared token	#182333
+src/design-tokens.css	48	shared token	#f3f6fb
+src/design-tokens.css	48	shared token	#202e42
+src/design-tokens.css	49	shared token	#e4eaf2
+src/design-tokens.css	49	shared token	#35455d
+src/design-tokens.css	50	shared token	#172338
+src/design-tokens.css	50	shared token	#edf2fa
+src/design-tokens.css	51	shared token	#43546d
+src/design-tokens.css	51	shared token	#d4dfed
+src/design-tokens.css	52	shared token	#586981
+src/design-tokens.css	52	shared token	#b8c8dd
+src/design-tokens.css	53	shared token	#2559bc
+src/design-tokens.css	53	shared token	#96bbff
+src/design-tokens.css	54	shared token	#ebf2ff
+src/design-tokens.css	54	shared token	#263b5b
+src/design-tokens.css	55	shared token	#12754f
+src/design-tokens.css	55	shared token	#157b57
+src/design-tokens.css	56	shared token	#0b603f
+src/design-tokens.css	56	shared token	#116447
+src/design-tokens.css	57	shared token	#ecf8f1
+src/design-tokens.css	57	shared token	#1a3b33
+src/design-tokens.css	58	shared token	#146644
+src/design-tokens.css	58	shared token	#a3ebd1
+src/design-tokens.css	59	shared token	#76520f
+src/design-tokens.css	59	shared token	#f1d08c
+src/design-tokens.css	60	shared token	#fff6df
+src/design-tokens.css	60	shared token	#3c3424
+src/design-tokens.css	61	shared token	#9c3046
+src/design-tokens.css	61	shared token	#ffb2c0
+src/design-tokens.css	62	shared token	#172e5007
+src/design-tokens.css	63	shared token	#172e501c
+src/design-tokens.css	64	shared token	#172e5012
+src/design-tokens.css	78	shared token	#4054a4
+src/design-tokens.css	78	shared token	#b9c6ff
+src/design-tokens.css	79	shared token	#4054a4
+src/design-tokens.css	79	shared token	#465cac
+src/design-tokens.css	80	shared token	#31448f
+src/design-tokens.css	80	shared token	#374b97
+src/design-tokens.css	81	shared token	#edf0ff
+src/design-tokens.css	81	shared token	#293956
+src/design-tokens.css	82	shared token	#dde4f1
+src/design-tokens.css	82	shared token	#40516a
+src/design-tokens.css	83	shared token	#1e2d4d
+src/design-tokens.css	83	shared token	#edf2fa
+src/design-tokens.css	84	shared token	#f6f8fc
+src/design-tokens.css	84	shared token	#111927
+src/design-tokens.css	89	shared token	#172e5026
+src/design-tokens.css	90	shared token	#fff0f1
+src/design-tokens.css	90	shared token	#452e3d
+src/design-tokens.css	91	shared token	linear-gradient(
+src/design-tokens.css	91	shared token	#3b4e96
+src/design-tokens.css	91	shared token	#4258aa
+src/design-tokens.css	91	shared token	#36578b
+src/design-tokens.css	92	shared token	linear-gradient(
+src/design-tokens.css	93	shared token	radial-gradient(
+src/design-tokens.css	94	shared token	linear-gradient(
+src/design-tokens.css	95	shared token	linear-gradient(
+src/features/auth/auth.css	62	feature-specific color or effect	#fff
+src/features/auth/auth.css	67	feature-specific color or effect	#fff
+src/features/auth/auth.css	67	feature-specific color or effect	#dadce0
+src/features/auth/auth.css	67	feature-specific color or effect	#1f1f1f
+src/features/auth/auth.css	68	feature-specific color or effect	#edf4ff
+src/features/auth/auth.css	97	feature-specific color or effect	radial-gradient(
+src/features/auth/auth.css	159	illustration or decorative effect	#719bd944
+src/features/auth/auth.css	167	feature-specific color or effect	#d6e8ff
+src/features/auth/auth.css	168	feature-specific color or effect	linear-gradient(
+src/features/auth/auth.css	168	feature-specific color or effect	#35568a
+src/features/auth/auth.css	168	feature-specific color or effect	#1d365e
+src/features/auth/auth.css	169	feature-specific color or effect	#799bd5
+src/features/auth/auth.css	172	feature-specific color or effect	#142747
+src/features/auth/auth.css	172	feature-specific color or effect	#060d21a6
+src/features/auth/auth.css	175	illustration or decorative effect	#a6dddf
+src/features/auth/auth.css	179	feature-specific color or effect	radial-gradient(
+src/features/auth/auth.css	180	feature-specific color or effect	radial-gradient(
+src/features/auth/auth.css	210	feature-specific color or effect	#10203f
+src/features/auth/auth.css	210	feature-specific color or effect	#e6ecf5
+src/features/books-library.css	31	feature-specific color or effect	repeating-linear-gradient(
+src/features/books-library.css	33	feature-specific color or effect	#26396316
+src/features/books-library.css	37	feature-specific color or effect	linear-gradient(
+src/features/books-library.css	37	feature-specific color or effect	#566db8
+src/features/books-library.css	37	feature-specific color or effect	#5368ad
+src/features/books-library.css	37	feature-specific color or effect	#34468e
+src/features/books-library.css	38	feature-specific color or effect	#596ab0
+src/features/books-library.css	38	feature-specific color or effect	#8291c8
+src/features/books-library.css	39	feature-specific color or effect	#f1f5ff
+src/features/books-library.css	39	feature-specific color or effect	#26396324
+src/features/books-library.css	45	feature-specific color or effect	linear-gradient(
+src/features/books-library.css	45	feature-specific color or effect	#e1b578
+src/features/books-library.css	45	feature-specific color or effect	#9382bd
+src/features/books-library.css	45	feature-specific color or effect	#dad1f5
+src/features/books-library.css	65	feature-specific color or effect	#2b3d6217
+src/features/books-library.css	138	feature-specific color or effect	#f3edf8
+src/features/books-library.css	138	feature-specific color or effect	#382f4a
+src/features/books-library.css	145	feature-specific color or effect	#f1f5fa
+src/features/landing.css	2	public landing	#0b1736
+src/features/landing.css	3	public landing	#5c687e
+src/features/landing.css	4	public landing	#2469ea
+src/features/landing.css	5	public landing	#1b56ca
+src/features/landing.css	6	public landing	#edf4ff
+src/features/landing.css	7	public landing	#cbdcf9
+src/features/landing.css	8	public landing	#fff
+src/features/landing.css	9	public landing	#f8fafd
+src/features/landing.css	10	public landing	#e6ecf5
+src/features/landing.css	11	public landing	#163b8014
+src/features/landing.css	11	public landing	#2469ea29
+src/features/landing.css	61	public landing	linear-gradient(
+src/features/landing.css	80	public landing	#fff
+src/features/landing.css	96	public landing	#2054a6
+src/features/landing.css	96	public landing	#e2edff
+src/features/landing.css	96	public landing	#bcd2f5
+src/features/landing.css	98	public landing	#2e557d
+src/features/landing.css	98	public landing	linear-gradient(
+src/features/landing.css	98	public landing	#f1faff
+src/features/landing.css	98	public landing	#c6e4fa
+src/features/landing.css	99	public landing	#437eb123
+src/features/landing.css	99	public landing	#9abfdc76
+src/features/landing.css	107	public landing	#a5bfee
+src/features/landing.css	108	public landing	#c9dbf765
+src/features/landing.css	131	public landing	#fff
+src/features/landing.css	136	public landing	#173f8010
+src/features/landing.css	136	public landing	#173f8010
+src/features/landing.css	140	public landing	linear-gradient(
+src/features/landing.css	140	public landing	#fff
+src/features/landing.css	140	public landing	#fff
+src/features/landing.css	145	public landing	#ffffff
+src/features/landing.css	145	public landing	#e2e8f1
+src/features/landing.css	145	public landing	#183e5518
+src/features/landing.css	164	public landing	linear-gradient(
+src/features/landing.css	174	public landing	#2852972a
+src/features/landing.css	174	public landing	#88acd76e
+src/features/landing.css	174	public landing	#19345d2a
+src/features/landing.css	181	public landing	#fff
+src/features/landing.css	181	public landing	#183f5c24
+src/features/landing.css	192	public landing	radial-gradient(
+src/features/landing.css	201	public landing	#fff
+src/features/landing.css	201	public landing	#192f6208
+src/features/landing.css	212	public landing	#fff
+src/features/landing.css	221	public landing	#cdd9ef
+src/features/landing.css	223	public landing	#fff
+src/features/landing.css	235	public landing	linear-gradient(
+src/features/landing.css	251	public landing	#fff
+src/features/landing.css	251	public landing	#192f6220
+src/features/landing.css	264	public landing	#fff
+src/features/landing.css	318	public landing	#192f621e
+src/features/landing.css	329	public landing	#fff
+src/features/landing.css	329	public landing	#20354913
+src/features/landing.css	329	public landing	#20354915
+src/features/landing.css	556	public landing	#dce8ef
+src/features/landing.css	557	public landing	linear-gradient(
+src/features/landing.css	557	public landing	#fff
+src/features/landing.css	557	public landing	#e4edf6
+src/features/landing.css	557	public landing	#cadceb
+src/features/landing.css	557	public landing	#2749681a
+src/features/landing.css	560	public landing	linear-gradient(
+src/features/landing.css	560	public landing	#fff
+src/features/landing.css	560	public landing	#e6e6f7
+src/features/landing.css	561	public landing	#d5e2ee
+src/features/landing.css	570	public landing	#20354927
+src/polish.css	100	legacy or cross-route base style	#eeedff
+src/polish.css	100	legacy or cross-route base style	#312e54
+src/polish.css	100	legacy or cross-route base style	#5346b1
+src/polish.css	100	legacy or cross-route base style	#c1b9ff
+src/polish.css	294	document preview or print	#fff
+src/polish.css	296	legacy or cross-route base style	#d2d9e2
+src/polish.css	296	legacy or cross-route base style	#f6f8fb
+src/polish.css	296	legacy or cross-route base style	#182338
+src/premium.css	3	illustration or decorative effect	#2035490a
+src/premium.css	3	illustration or decorative effect	#20354917
+src/premium.css	3	illustration or decorative effect	#3156791a
+src/premium.css	5	illustration or decorative effect	#2459a9
+src/premium.css	5	illustration or decorative effect	#dcf0ff
+src/premium.css	5	illustration or decorative effect	#bbd7f3
+src/premium.css	6	illustration or decorative effect	#404caa
+src/premium.css	6	illustration or decorative effect	#e3e7ff
+src/premium.css	6	illustration or decorative effect	#c4cbf3
+src/premium.css	7	illustration or decorative effect	#136d53
+src/premium.css	7	illustration or decorative effect	#d9f4e7
+src/premium.css	7	illustration or decorative effect	#aadcc6
+src/premium.css	8	illustration or decorative effect	#6942a6
+src/premium.css	8	illustration or decorative effect	#eee2ff
+src/premium.css	8	illustration or decorative effect	#d7c4ef
+src/premium.css	9	illustration or decorative effect	#a44748
+src/premium.css	9	illustration or decorative effect	#ffe7df
+src/premium.css	9	illustration or decorative effect	#f0c7bc
+src/premium.css	10	illustration or decorative effect	#895918
+src/premium.css	10	illustration or decorative effect	#fff0ce
+src/premium.css	10	illustration or decorative effect	#edd49e
+src/premium.css	11	illustration or decorative effect	#216f82
+src/premium.css	11	illustration or decorative effect	#dbf4f7
+src/premium.css	11	illustration or decorative effect	#b5dfe5
+src/premium.css	25	illustration or decorative effect	linear-gradient(
+src/premium.css	25	illustration or decorative effect	#fff
+src/premium.css	27	illustration or decorative effect	#ffffffdd
+src/premium.css	27	illustration or decorative effect	#25436022
+src/premium.css	36	illustration or decorative effect	linear-gradient(
+src/premium.css	36	illustration or decorative effect	#ffffff95
+src/premium.css	43	illustration or decorative effect	#fff9
+src/premium.css	43	illustration or decorative effect	#233b5410
+src/premium.css	63	illustration or decorative effect	linear-gradient(
+src/premium.css	94	illustration or decorative effect	radial-gradient(
+src/premium.css	94	illustration or decorative effect	#fff
+src/premium.css	95	illustration or decorative effect	linear-gradient(
+src/premium.css	95	illustration or decorative effect	#fff
+src/premium.css	95	illustration or decorative effect	#f7fafc
+src/premium.css	98	illustration or decorative effect	#172338
+src/premium.css	100	illustration or decorative effect	#172338
+src/premium.css	127	illustration or decorative effect	#f4f7fb
+src/premium.css	128	illustration or decorative effect	#172338
+src/premium.css	130	illustration or decorative effect	#dce7f4
+src/premium.css	137	illustration or decorative effect	#263c58
+src/premium.css	143	illustration or decorative effect	#e8edf4
+src/premium.css	150	illustration or decorative effect	#ccd7e5
+src/premium.css	155	illustration or decorative effect	#586981
+src/premium.css	157	illustration or decorative effect	#fbfdff
+src/premium.css	158	illustration or decorative effect	#e6edf6
+src/premium.css	163	illustration or decorative effect	#e4ebf4
+src/premium.css	164	illustration or decorative effect	#557aa014
+src/premium.css	165	illustration or decorative effect	#e6edf4
+src/premium.css	166	illustration or decorative effect	#627990
+src/premium.css	168	illustration or decorative effect	#637890
+src/premium.css	169	illustration or decorative effect	#e6edf4
+src/premium.css	171	illustration or decorative effect	#183959
+src/premium.css	172	illustration or decorative effect	#becad9
+src/premium.css	194	illustration or decorative effect	#fff
+src/premium.css	196	illustration or decorative effect	#20354922
+src/premium.css	196	illustration or decorative effect	#2035490e
+src/premium.css	210	illustration or decorative effect	#9a83bf35
+src/premium.css	216	illustration or decorative effect	#164b95
+src/premium.css	216	illustration or decorative effect	linear-gradient(
+src/premium.css	216	illustration or decorative effect	#eef8ff
+src/premium.css	216	illustration or decorative effect	#b7d8fd
+src/premium.css	216	illustration or decorative effect	#4785c523
+src/premium.css	216	illustration or decorative effect	#99badd76
+src/premium.css	217	illustration or decorative effect	#215950
+src/premium.css	217	illustration or decorative effect	linear-gradient(
+src/premium.css	217	illustration or decorative effect	#effbf3
+src/premium.css	217	illustration or decorative effect	#b1dfd5
+src/premium.css	217	illustration or decorative effect	#47857023
+src/premium.css	217	illustration or decorative effect	#99c8c176
+src/premium.css	218	illustration or decorative effect	#fff6
+src/premium.css	229	illustration or decorative effect	#84a1c640
+src/shell.css	26	legacy or cross-route base style	#c4d8eb
+src/shell.css	26	legacy or cross-route base style	#587099
+src/shell.css	35	legacy or cross-route base style	#a3d6ba
+src/shell.css	35	legacy or cross-route base style	#487d6a
+src/shell.css	69	legacy or cross-route base style	#27395d0d
+src/shell.css	131	legacy or cross-route base style	#16714f
+src/shell.css	131	legacy or cross-route base style	#a8ead3
+src/shell.css	153	legacy or cross-route base style	#14365c20
+src/shell.css	315	legacy or cross-route base style	#eaf8f1
+src/shell.css	315	legacy or cross-route base style	#1b392f
+src/shell.css	316	legacy or cross-route base style	#11754f
+src/shell.css	316	legacy or cross-route base style	#aae7cf
+src/shell.css	319	legacy or cross-route base style	#edf4ff
+src/shell.css	319	legacy or cross-route base style	#213853
+src/shell.css	327	legacy or cross-route base style	#fff0f4
+src/shell.css	327	legacy or cross-route base style	#462d3c
+src/shell.css	328	legacy or cross-route base style	#a8405c
+src/shell.css	328	legacy or cross-route base style	#f1b3cb
+src/shell.css	331	legacy or cross-route base style	#f4efff
+src/shell.css	331	legacy or cross-route base style	#352c48
+src/shell.css	332	legacy or cross-route base style	#694ab6
+src/shell.css	332	legacy or cross-route base style	#cfbfff
+src/shell.css	335	legacy or cross-route base style	#e9f9fb
+src/shell.css	335	legacy or cross-route base style	#1c3743
+src/shell.css	336	legacy or cross-route base style	#1b687f
+src/shell.css	336	legacy or cross-route base style	#a7e2f6
+src/shell.css	476	legacy or cross-route base style	#9bd8b8
+src/shell.css	476	legacy or cross-route base style	#427867
+src/shell.css	565	legacy or cross-route base style	#107753
+src/shell.css	566	legacy or cross-route base style	#55657a
+src/shell.css	567	legacy or cross-route base style	#e6edf4
+src/shell.css	574	legacy or cross-route base style	#f4f7fb
+src/shell.css	589	legacy or cross-route base style	#275dc4
+src/style.css	5	legacy or cross-route base style	#172033
+src/style.css	5	legacy or cross-route base style	#e8eef8
+src/style.css	6	legacy or cross-route base style	#f8fafc
+src/style.css	6	legacy or cross-route base style	#101722
+src/style.css	8	legacy or cross-route base style	#117850
+src/style.css	8	legacy or cross-route base style	#147b59
+src/style.css	9	legacy or cross-route base style	#56657b
+src/style.css	9	legacy or cross-route base style	#b8c6d9
+src/style.css	10	legacy or cross-route base style	#e4eaf1
+src/style.css	10	legacy or cross-route base style	#32435b
+src/style.css	33	legacy or cross-route base style	#fff
+src/style.css	33	legacy or cross-route base style	#172232
+src/style.css	41	legacy or cross-route base style	#bb9aa3
+src/style.css	41	legacy or cross-route base style	#32435b
+src/style.css	42	legacy or cross-route base style	#fcf8f8
+src/style.css	42	legacy or cross-route base style	#202e42
+src/style.css	50	legacy or cross-route base style	#fff
+src/style.css	55	legacy or cross-route base style	#0b6141
+src/style.css	55	legacy or cross-route base style	#883c57
+src/style.css	59	legacy or cross-route base style	#f5e9ed
+src/style.css	59	legacy or cross-route base style	#472c39
+src/style.css	60	legacy or cross-route base style	#9d6274
+src/style.css	60	legacy or cross-route base style	#96647a
+src/style.css	61	legacy or cross-route base style	#65253a
+src/style.css	61	legacy or cross-route base style	#f5bdce
+src/style.css	69	legacy or cross-route base style	#aa8044
+src/style.css	77	legacy or cross-route base style	#fff
+src/style.css	77	legacy or cross-route base style	#211b20
+src/style.css	92	legacy or cross-route base style	#fff
+src/style.css	118	legacy or cross-route base style	#6d6362
+src/style.css	118	legacy or cross-route base style	#becbe0
+src/style.css	122	legacy or cross-route base style	#f4e8ec
+src/style.css	122	legacy or cross-route base style	#432b36
+src/style.css	132	legacy or cross-route base style	#faf7f3
+src/style.css	132	legacy or cross-route base style	#202e42
+src/style.css	146	legacy or cross-route base style	#8c7d79
+src/style.css	146	legacy or cross-route base style	#becbe0
+src/style.css	159	legacy or cross-route base style	#827675
+src/style.css	159	legacy or cross-route base style	#becbe0
+src/style.css	165	legacy or cross-route base style	#b5aaa4
+src/style.css	165	legacy or cross-route base style	#becbe0
+src/style.css	174	legacy or cross-route base style	#ece7df
+src/style.css	174	legacy or cross-route base style	#202e42
+src/style.css	175	legacy or cross-route base style	#6c6257
+src/style.css	175	legacy or cross-route base style	#becbe0
+src/style.css	208	legacy or cross-route base style	#726563
+src/style.css	208	legacy or cross-route base style	#becbe0
+src/style.css	214	legacy or cross-route base style	#fff
+src/style.css	214	legacy or cross-route base style	#172232
+src/style.css	225	legacy or cross-route base style	#866345
+src/style.css	225	legacy or cross-route base style	#202e42
+src/style.css	234	legacy or cross-route base style	#eee3df
+src/style.css	234	legacy or cross-route base style	#37262f
+src/style.css	235	legacy or cross-route base style	#e5d5d0
+src/style.css	235	legacy or cross-route base style	#32435b
+src/style.css	246	legacy or cross-route base style	#78615f
+src/style.css	246	legacy or cross-route base style	#becbe0
+src/style.css	264	legacy or cross-route base style	#dfc9c1
+src/style.css	264	legacy or cross-route base style	#202e42
+src/style.css	275	legacy or cross-route base style	#fffcf7
+src/style.css	275	legacy or cross-route base style	#202e42
+src/style.css	277	legacy or cross-route base style	#6a37331a
+src/style.css	284	legacy or cross-route base style	#dfd1ca
+src/style.css	284	legacy or cross-route base style	#202e42
+src/style.css	328	legacy or cross-route base style	#9a8c86
+src/style.css	328	legacy or cross-route base style	#becbe0
+src/style.css	336	legacy or cross-route base style	#967352
+src/style.css	336	legacy or cross-route base style	#becbe0
+src/style.css	337	legacy or cross-route base style	#f6efe6
+src/style.css	337	legacy or cross-route base style	#202e42
+src/style.css	345	legacy or cross-route base style	#172232
+src/style.css	355	legacy or cross-route base style	#eee9e3
+src/style.css	355	legacy or cross-route base style	#32435b
+src/style.css	366	legacy or cross-route base style	#f0e8e6
+src/style.css	366	legacy or cross-route base style	#202e42
+src/style.css	367	legacy or cross-route base style	#8f5e5b
+src/style.css	367	legacy or cross-route base style	#becbe0
+src/style.css	370	legacy or cross-route base style	#eee9df
+src/style.css	370	legacy or cross-route base style	#202e42
+src/style.css	371	legacy or cross-route base style	#8c7149
+src/style.css	371	legacy or cross-route base style	#becbe0
+src/style.css	374	legacy or cross-route base style	#e8eeeb
+src/style.css	374	legacy or cross-route base style	#29372f
+src/style.css	375	legacy or cross-route base style	#667c71
+src/style.css	375	legacy or cross-route base style	#becbe0
+src/style.css	395	legacy or cross-route base style	#9b9189
+src/style.css	395	legacy or cross-route base style	#becbe0
+src/style.css	399	legacy or cross-route base style	#9a743a
+src/style.css	399	legacy or cross-route base style	#becbe0
+src/style.css	402	legacy or cross-route base style	#f5e5c2
+src/style.css	402	legacy or cross-route base style	#785f36
+src/style.css	409	legacy or cross-route base style	#776a69
+src/style.css	409	legacy or cross-route base style	#becbe0
+src/style.css	415	legacy or cross-route base style	#b0a09c
+src/style.css	415	legacy or cross-route base style	#becbe0
+src/style.css	418	legacy or cross-route base style	#172232
+src/style.css	436	legacy or cross-route base style	#f5eaed
+src/style.css	436	legacy or cross-route base style	#202e42
+src/style.css	455	legacy or cross-route base style	#8d817b
+src/style.css	455	legacy or cross-route base style	#becbe0
+src/style.css	456	legacy or cross-route base style	#f6f3ee
+src/style.css	456	legacy or cross-route base style	#202e42
+src/style.css	468	legacy or cross-route base style	#fffdf9ed
+src/style.css	468	legacy or cross-route base style	#221c21f5
+src/style.css	477	legacy or cross-route base style	#442a2810
+src/style.css	496	legacy or cross-route base style	#53343c10
+src/style.css	504	legacy or cross-route base style	#f3e7eb
+src/style.css	504	legacy or cross-route base style	#202e42
+src/style.css	523	legacy or cross-route base style	#827771
+src/style.css	523	legacy or cross-route base style	#becbe0
+src/style.css	524	legacy or cross-route base style	#eeebe5
+src/style.css	524	legacy or cross-route base style	#202e42
+src/style.css	555	legacy or cross-route base style	#574b49
+src/style.css	555	legacy or cross-route base style	#becbe0
+src/style.css	578	legacy or cross-route base style	#eee8e2
+src/style.css	578	legacy or cross-route base style	#32435b
+src/style.css	605	legacy or cross-route base style	#81706b
+src/style.css	605	legacy or cross-route base style	#becbe0
+src/style.css	634	legacy or cross-route base style	#ded5ce
+src/style.css	634	legacy or cross-route base style	#32435b
+src/style.css	637	legacy or cross-route base style	#fff
+src/style.css	637	legacy or cross-route base style	#172232
+src/style.css	638	legacy or cross-route base style	#172033
+src/style.css	638	legacy or cross-route base style	#becbe0
+src/style.css	664	legacy or cross-route base style	#eee
+src/style.css	664	legacy or cross-route base style	#32435b
+src/style.css	674	legacy or cross-route base style	#f3f0e9
+src/style.css	674	legacy or cross-route base style	#352e24
+src/style.css	675	legacy or cross-route base style	#ae946e
+src/style.css	675	legacy or cross-route base style	#32435b
+src/style.css	681	legacy or cross-route base style	#fff2e5
+src/style.css	681	legacy or cross-route base style	#3f2a20
+src/style.css	682	legacy or cross-route base style	#88501e
+src/style.css	682	legacy or cross-route base style	#ffcca2
+src/style.css	709	legacy or cross-route base style	#faf7f1ed
+src/style.css	709	legacy or cross-route base style	#1c171bf5
+src/style.css	720	legacy or cross-route base style	#e2ccd2
+src/style.css	720	legacy or cross-route base style	#32435b
+src/style.css	735	legacy or cross-route base style	#ebe6e0
+src/style.css	735	legacy or cross-route base style	#2a2228
+src/style.css	745	legacy or cross-route base style	#172232
+src/style.css	747	legacy or cross-route base style	#35202412
+src/style.css	755	legacy or cross-route base style	#172232
+src/style.css	756	legacy or cross-route base style	#ddd6ce
+src/style.css	756	legacy or cross-route base style	#32435b
+src/style.css	760	legacy or cross-route base style	#41252c08
+src/style.css	768	legacy or cross-route base style	#95857c
+src/style.css	768	legacy or cross-route base style	#becbe0
+src/style.css	779	legacy or cross-route base style	#8b7c74
+src/style.css	779	legacy or cross-route base style	#becbe0
+src/style.css	786	legacy or cross-route base style	#eee7df
+src/style.css	786	legacy or cross-route base style	#32435b
+src/style.css	787	legacy or cross-route base style	#fcfaf6
+src/style.css	787	legacy or cross-route base style	#202e42
+src/style.css	794	legacy or cross-route base style	#e5dcd4
+src/style.css	794	legacy or cross-route base style	#32435b
+src/style.css	797	legacy or cross-route base style	#84736a
+src/style.css	797	legacy or cross-route base style	#becbe0
+src/style.css	802	legacy or cross-route base style	#e4eaf1
+src/style.css	802	legacy or cross-route base style	#32435b
+src/style.css	814	legacy or cross-route base style	#95847a
+src/style.css	814	legacy or cross-route base style	#becbe0
+src/style.css	841	legacy or cross-route base style	#cfc4bb
+src/style.css	841	legacy or cross-route base style	#32435b
+src/style.css	846	legacy or cross-route base style	#f4f7fb
+src/style.css	846	legacy or cross-route base style	#202e42
+src/style.css	847	legacy or cross-route base style	#e2d6cd
+src/style.css	847	legacy or cross-route base style	#32435b
+src/style.css	859	legacy or cross-route base style	#a32434
+src/style.css	859	legacy or cross-route base style	#ffacb6
+src/style.css	862	legacy or cross-route base style	#f3eee5
+src/style.css	862	legacy or cross-route base style	#202e42
+src/style.css	869	legacy or cross-route base style	#e4dbd3
+src/style.css	869	legacy or cross-route base style	#32435b
+src/style.css	874	legacy or cross-route base style	#fdfbf8
+src/style.css	874	legacy or cross-route base style	#202e42
+src/style.css	882	legacy or cross-route base style	#f2e4e8
+src/style.css	882	legacy or cross-route base style	#202e42
+src/style.css	891	legacy or cross-route base style	#eee3df
+src/style.css	891	legacy or cross-route base style	#37262f
+src/style.css	907	legacy or cross-route base style	#8b7971
+src/style.css	907	legacy or cross-route base style	#becbe0
+src/style.css	916	legacy or cross-route base style	#9a8b83
+src/style.css	916	legacy or cross-route base style	#becbe0
+src/style.css	921	legacy or cross-route base style	#d7e3f0
+src/style.css	921	legacy or cross-route base style	#32435b
+src/style.css	924	legacy or cross-route base style	#24101433
+src/style.css	927	legacy or cross-route base style	#2c1c2466
+src/style.css	942	legacy or cross-route base style	#d9c7bf
+src/style.css	942	legacy or cross-route base style	#32435b
+src/style.css	1281	legacy or cross-route base style	#117850
+src/style.css	1281	legacy or cross-route base style	#a8ead3
+src/style.css	1284	legacy or cross-route base style	#117850
+src/style.css	1284	legacy or cross-route base style	#a8ead3
+src/style.css	1285	legacy or cross-route base style	#fffcf7
+src/style.css	1285	legacy or cross-route base style	#243957
+src/style.css	1288	legacy or cross-route base style	#dfd1ca
+src/style.css	1288	legacy or cross-route base style	#735461
+src/style.css	1293	legacy or cross-route base style	#fff
+src/style.css	1294	legacy or cross-route base style	#172033
+src/style.css	1295	legacy or cross-route base style	#117850
+src/style.css	1296	legacy or cross-route base style	#56657b
+src/style.css	1297	legacy or cross-route base style	#e4eaf1
+src/style.css	1300	legacy or cross-route base style	#fff
+src/style.css	1300	legacy or cross-route base style	#172232
+src/style.css	1301	legacy or cross-route base style	#172033
+src/style.css	1301	legacy or cross-route base style	#e8eef8
+src/style.css	1312	legacy or cross-route base style	#dfd6cc
+src/style.css	1321	legacy or cross-route base style	#ddd
+src/style.css	1346	legacy or cross-route base style	#fff
+src/style.css	1347	legacy or cross-route base style	#000
+src/style.css	1378	legacy or cross-route base style	#ccc
+src/style.css	1389	legacy or cross-route base style	#000
+src/workspace-system.css	131	feature-specific color or effect	#182d5510
+src/workspace-system.css	161	feature-specific color or effect	linear-gradient(

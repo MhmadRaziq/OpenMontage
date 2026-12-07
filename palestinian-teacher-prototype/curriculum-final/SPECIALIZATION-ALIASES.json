@@ -1,0 +1,122 @@
+[
+  {
+    "canonical_id": "specialization-automechatronics",
+    "alias_ar": "أوتوميكاترونكس السيارات",
+    "relation": "OFFICIAL_LABEL",
+    "source_url": "https://www.moe.edu.ps/c/30830"
+  },
+  {
+    "canonical_id": "specialization-graphic-design",
+    "alias_ar": "التصميم الچرافيكي",
+    "relation": "HISTORICAL_LABEL",
+    "source_url": "https://elearn.edu.ps/11m/"
+  },
+  {
+    "canonical_id": "specialization-graphic-design",
+    "alias_ar": "التصميم الچرافيكي",
+    "relation": "DATABASE_LABEL",
+    "source_url": "https://elearn.edu.ps/11m/"
+  },
+  {
+    "canonical_id": "specialization-plumbing-central-heating",
+    "alias_ar": "تمديدات صحية وتدفأة مركزية",
+    "relation": "HISTORICAL_LABEL",
+    "source_url": "https://elearn.edu.ps/11m/"
+  },
+  {
+    "canonical_id": "specialization-plumbing-central-heating",
+    "alias_ar": "تمديدات صحية وتدفأة مركزية",
+    "relation": "DATABASE_LABEL",
+    "source_url": "https://elearn.edu.ps/11m/"
+  },
+  {
+    "canonical_id": "specialization-electrical-installations",
+    "alias_ar": "كهرباء استعمال",
+    "relation": "HISTORICAL_LABEL",
+    "source_url": "https://elearn.edu.ps/11m/"
+  },
+  {
+    "canonical_id": "specialization-electrical-installations",
+    "alias_ar": "كهرباء استعمال",
+    "relation": "DATABASE_LABEL",
+    "source_url": "https://elearn.edu.ps/11m/"
+  },
+  {
+    "canonical_id": "specialization-animal-production",
+    "alias_ar": "انتاج حيواني",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.pdf"
+  },
+  {
+    "canonical_id": "specialization-beauty",
+    "alias_ar": "علوم مهنية خاصة تجميل",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D9%84.pdf"
+  },
+  {
+    "canonical_id": "specialization-clothing-design",
+    "alias_ar": "علوم مهنية خاصة ازياء وملابس",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%88%D9%85%D9%84%D8%A7%D8%A8%D8%B3.pdf"
+  },
+  {
+    "canonical_id": "specialization-graphic-design",
+    "alias_ar": "التصميم الچرافيكي",
+    "relation": "OFFICIAL_LABEL",
+    "source_url": "https://elearn.edu.ps/c12/12in/cur12in/"
+  },
+  {
+    "canonical_id": "specialization-renewable-energy",
+    "alias_ar": "طاقة متجددة",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Renewable_energy.pdf"
+  },
+  {
+    "canonical_id": "specialization-industrial-electronics",
+    "alias_ar": "الكترونيات صناعية",
+    "relation": "OFFICIAL_LABEL",
+    "source_url": "https://www.moe.edu.ps/gaza/subjects"
+  },
+  {
+    "canonical_id": "specialization-industrial-electronics",
+    "alias_ar": "الكترونيات صناعية",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Industrial_Electronics.pdf"
+  },
+  {
+    "canonical_id": "specialization-mobile-applications",
+    "alias_ar": "تطبيقات الهواتف",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Mobile_Apps.pdf"
+  },
+  {
+    "canonical_id": "specialization-computer-maintenance",
+    "alias_ar": "صيانة حاسوب",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Computer_maintenance.pdf"
+  },
+  {
+    "canonical_id": "specialization-electrical-installations",
+    "alias_ar": "كهرباء استعمال",
+    "relation": "OFFICIAL_LABEL",
+    "source_url": "https://www.moe.edu.ps/gaza/subjects"
+  },
+  {
+    "canonical_id": "specialization-electrical-installations",
+    "alias_ar": "كهرباء استعمال",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Electricity_use.pdf"
+  },
+  {
+    "canonical_id": "specialization-automotive-electrical",
+    "alias_ar": "كهرباء سيارات",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_electricity.pdf"
+  },
+  {
+    "canonical_id": "specialization-automotive-mechanics",
+    "alias_ar": "ميكانيك سيارات",
+    "relation": "REGIONAL_RESOURCE_LABEL",
+    "source_url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_mechanic.pdf"
+  }
+]

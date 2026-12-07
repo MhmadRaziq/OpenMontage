@@ -1,0 +1,55 @@
+/* ============================================================
+   Radio — canonical radio control.
+   One checked style, primary green only.
+   Consistent 18-20px visual control.
+   Proper focus ring.
+   Label click target.
+   ============================================================ */
+
+/* Radio input — hidden, replaced by custom */
+.radio-input {
+  appearance: none;
+  width: var(--radio-size, 18px);
+  height: var(--radio-size, 18px);
+  flex-shrink: 0;
+  border: 2px solid var(--color-border);
+  border-radius: 50%;
+  position: relative;
+  cursor-pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+/* Checked state - primary green */
+.radio-input:checked {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.radio-input:checked::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  border: solid var(--color-on-primary);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Focus-visible */
+.radio-input:focus-visible {
+  outline: none;
+  border-color: var(--color-primary-edge);
+  box-shadow: var(--shadow-1);
+}
+
+/* Disabled */
+.radio-input:disabled {
+  opacity: var(--disabled-opacity);
+  cursor: not-allowed;
+}
+
+/* Label text */
+.radio-label {
+  font: var(--type-meta);
+  color: var(--color-text-primary);
+  cursor-pointer;
+}

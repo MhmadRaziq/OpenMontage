@@ -1,0 +1,878 @@
+[
+  {
+    "url": "https://elearn.edu.ps/c11s/",
+    "final": "https://elearn.edu.ps/c11s/",
+    "grade": 11,
+    "branch": "scientific",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 11 علمي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/en11s.pdf",
+        "eng-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11s/ma11-sp1.pdf",
+        "math-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p1.pdf",
+        "arabic-p1"
+      ],
+      [
+        "الفيزياء",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11s/py11-sp1.pdf",
+        "physics-p1"
+      ],
+      [
+        "الكيمياء",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s-p1.pdf",
+        "chemistry-p1"
+      ],
+      [
+        "العلوم الحياتية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11s/sc11s-p1.pdf",
+        "biology-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11s/re11-sp1.pdf",
+        "religion-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/en11s.pdf",
+        "english-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/ma11-sp2.pdf",
+        "math-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p2.pdf",
+        "arabic-p2"
+      ],
+      [
+        "الفيزياء",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/py11-sp2.pdf",
+        "physics-p2"
+      ],
+      [
+        "الكيمياء",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s-p2.pdf",
+        "chemistry-p2"
+      ],
+      [
+        "العلوم الحياتية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/sc11s-p2.pdf",
+        "biology-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/re11-sp2.pdf",
+        "religion-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11en/",
+    "final": "https://elearn.edu.ps/c11en/",
+    "grade": 11,
+    "branch": "industrial",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 11 صناعي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf",
+        "arabic"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11n/re11-inp1.pdf",
+        "religion-p1"
+      ],
+      [
+        "الرياضيات | صناعي",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11n/ma11-inp1.pdf",
+        "math-p1"
+      ],
+      [
+        "الرسم الصناعي",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP1.pdf",
+        "artificialDrawing-p1"
+      ],
+      [
+        "الفيزياء",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11n/py11-inp1.pdf",
+        "physics-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf",
+        "arabic"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11n/re11-inp2.pdf",
+        "religion"
+      ],
+      [
+        "الرياضيات | صناعي",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11n/ma11-inp2.pdf",
+        "math-p2"
+      ],
+      [
+        "الرسم الصناعي",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP2.pdf",
+        "artificialDrawing-p2"
+      ],
+      [
+        "الفيزياء",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11n/py11-inp2.pdf",
+        "physics-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11agr/",
+    "final": "https://elearn.edu.ps/c11agr/",
+    "grade": 11,
+    "branch": "agricultural",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 11 زراعي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11agr/ma11agr.pdf",
+        "math"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf",
+        "arabic"
+      ],
+      [
+        "علم الزراعة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "",
+        "plantology-p1"
+      ],
+      [
+        "الكيمياء",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11agr/ch11agr-p1.pdf",
+        "chemistry-p1"
+      ],
+      [
+        "العلوم الحياتية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11agr/sc11agr-p1.pdf",
+        "biology-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11agr/re11-agrp1.pdf",
+        "religion-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf",
+        "it"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11agr/ma11agr.pdf",
+        "math"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf",
+        "arabic"
+      ],
+      [
+        "علم الزراعة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "",
+        "plantology-p2"
+      ],
+      [
+        "الكيمياء",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11agr/ch11agr-p2.pdf",
+        "chemistry-p2"
+      ],
+      [
+        "العلوم الحياتية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11agr/sc11agr-p2.pdf",
+        "biology-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11n/re11-inp2.pdf",
+        "religion"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf",
+        "it"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11h/",
+    "final": "https://elearn.edu.ps/c11h/",
+    "grade": 11,
+    "branch": "literary",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 11 أدبي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "اللغة الإنجليزية | Reading Plus",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/enr11h.pdf",
+        "readingPlus"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf",
+        "math"
+      ],
+      [
+        "المطالعة و القواعد",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h1p1.pdf",
+        "arabic-p1"
+      ],
+      [
+        "الأدب و البلاغة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf",
+        "adab"
+      ],
+      [
+        "الدراسات الجغرافية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11h/ge11hp1.pdf",
+        "geography-p1"
+      ],
+      [
+        "الدراسات التاريخية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11h/dira11hp1.pdf",
+        "history-p1"
+      ],
+      [
+        "الثقافة العلمية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/sc11h.pdf",
+        "science"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11n/re11-inp1.pdf",
+        "religion"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "اللغة الإنجليزية | Reading Plus",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/enr11h.pdf",
+        "readingPlus"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf",
+        "math"
+      ],
+      [
+        "المطالعة و القواعد",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h1p2.pdf",
+        "arabic-p2"
+      ],
+      [
+        "الأدب و البلاغة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf",
+        "adab"
+      ],
+      [
+        "الدراسات الجغرافية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11h/ge11hp2.pdf",
+        "geography-p2"
+      ],
+      [
+        "الدراسات التاريخية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11h/dira11hp2.pdf",
+        "history-p2"
+      ],
+      [
+        "الثقافة العلمية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/sc11h.pdf",
+        "science"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11h/re11-hp2.pdf",
+        "religion"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11re/",
+    "final": "https://elearn.edu.ps/c11re/",
+    "grade": 11,
+    "branch": "sharia",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 11 شرعي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf",
+        "math"
+      ],
+      [
+        "المطالعة و القواعد",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h1p1.pdf",
+        "arabic-p1"
+      ],
+      [
+        "الأدب و البلاغة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf",
+        "adab"
+      ],
+      [
+        "الدراسات التاريخية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11h/dira11hp1.pdf",
+        "history-p1"
+      ],
+      [
+        "القرآن الكريم و علومه",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11req.pdf",
+        "QuraanScience"
+      ],
+      [
+        "الحديث الشريف وعلومه",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11reh.pdf",
+        "HadithScience"
+      ],
+      [
+        "العقيدة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11rec.pdf",
+        "3aqida"
+      ],
+      [
+        "الفقه الإسلامي وأصوله",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11reif.pdf",
+        "fiqh"
+      ],
+      [
+        "أساليب الدعوة وفن الخطاب",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11ream.pdf",
+        "da3wah"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf",
+        "technology"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "english"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf",
+        "math"
+      ],
+      [
+        "المطالعة و القواعد",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "",
+        "arabic-p2"
+      ],
+      [
+        "الأدب و البلاغة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf",
+        "adab"
+      ],
+      [
+        "الدراسات التاريخية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11re/dira11rep2.pdf",
+        "history-p2"
+      ],
+      [
+        "القرآن الكريم و علومه",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11req.pdf",
+        "QuraanScience"
+      ],
+      [
+        "الحديث الشريف وعلومه",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11reh.pdf",
+        "HadithScience"
+      ],
+      [
+        "العقيدة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11rec.pdf",
+        "3aqida"
+      ],
+      [
+        "الفقه الإسلامي وأصوله",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11reif.pdf",
+        "fiqh"
+      ],
+      [
+        "أساليب الدعوة وفن الخطاب",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11re/11ream.pdf",
+        "da3wah"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf",
+        "technology"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11ri/",
+    "final": "https://elearn.edu.ps/c11ri/",
+    "grade": 11,
+    "branch": "entrepreneurship",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 11 ريادي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "eng-p1"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "1",
+        "تحميل الكتاب | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p1.pdf",
+        "ar-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11n/re11-inp1.pdf",
+        "re-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11ri/ma11ri.pdf",
+        "ma-p1"
+      ],
+      [
+        "إدارة واقتصاد",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11ri/ae11rip1.pdf",
+        "management-p1"
+      ],
+      [
+        "المحاسبة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c11/11ri/ac11rip1.pdf",
+        "acc-p1"
+      ],
+      [
+        "المشاريع الصغيرة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11ri/sp11ri.pdf",
+        "smallProj-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11ri/it11ri.pdf",
+        "tech"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "ch"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+        "eng-p2"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "2",
+        "تحميل الكتاب | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p2.pdf",
+        "ar-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11ri/re11-rip2.pdf",
+        "rel-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11ri/ma11ri.pdf",
+        "math-p2"
+      ],
+      [
+        "إدارة واقتصاد",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11ri/ae11rip2.pdf",
+        "managment-p2"
+      ],
+      [
+        "المحاسبة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c11/11ri/ac11rip2.pdf",
+        "acc-p2"
+      ],
+      [
+        "المشاريع الصغيرة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11ri/sp11ri.pdf",
+        "smallProj"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11ri/it11ri.pdf",
+        "tech"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf",
+        "ch"
+      ]
+    ],
+    "tables": []
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "source": "moe",
+    "kind": "root",
+    "url": "https://moe.edu.ps/"
+  },
+  {
+    "source": "moe",
+    "kind": "root",
+    "url": "https://moe.edu.ps/pal-books"
+  },
+  {
+    "source": "moe",
+    "kind": "root",
+    "url": "https://moe.edu.ps/pcdc"
+  },
+  {
+    "source": "eschool",
+    "kind": "root",
+    "url": "https://eschool.edu.ps/"
+  },
+  {
+    "source": "eschool",
+    "kind": "root",
+    "url": "https://www.eschool.edu.ps/"
+  },
+  {
+    "source": "ibnsina",
+    "kind": "root",
+    "url": "https://ibnsina.ps/ar"
+  },
+  {
+    "source": "nerd",
+    "kind": "root",
+    "url": "https://nerd.ps/"
+  },
+  {
+    "source": "moe",
+    "kind": "select_catalog",
+    "grade": 12,
+    "url": "https://www.moe.edu.ps/class12/books"
+  },
+  {
+    "source": "moe",
+    "kind": "root",
+    "url": "https://www.moe.edu.ps/pal-books"
+  },
+  {
+    "source": "moe",
+    "kind": "root",
+    "url": "https://www.moe.edu.ps/gaza"
+  },
+  {
+    "source": "moe",
+    "kind": "select_catalog",
+    "url": "https://www.moe.edu.ps/gaza/subjects"
+  },
+  {
+    "source": "moe",
+    "kind": "root",
+    "grade": 11,
+    "url": "https://www.moe.edu.ps/gaza/books-11"
+  }
+]

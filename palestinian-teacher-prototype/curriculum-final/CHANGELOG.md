@@ -1,0 +1,12 @@
+# Curriculum reconciliation changelog
+
+- Registered 46 grade-placed specialization scopes under 36 canonical specialization identities, including one identity whose grade and parent remain unknown. Added the 14 missing database placements with explicit evidence and status. Added two Grade 12 provisional branch records to the normalized audit model.
+- Recorded evidenced Arabic aliases by source and kept the four automotive specializations separate. Gaza package labels are retained as regional evidence. A combined Plant Production and Food Processing title stays attached as a related resource.
+- Reclassified 13 unsupported scope rows in the decision ledger. Two Grade 10 rows reference a shared supplemental periodic table. Eleven Grade 11 rows belong to the vocational umbrella pending exact placement. Their source records remain available for audit.
+- Mapped five subject-term gaps, including two Semester 1 Agriculture subjects, Graphic Design with unknown term, and a single Grade 12 Sharia Creed scope overlapping both semesters. Open book and term questions remain on the corresponding records.
+- Registered the validated Grade 12 Industrial Graphic Design pilot PDF from existing local comparison storage. Reused the validated Literary Technology file for the byte-identical Grade 12 Agricultural library URL. The Agricultural and Industrial associations retain their unresolved terms.
+- Reviewed the 91 unconfirmed file-to-assignment rows and 34 edition conflicts. Retained the independently tracked historical offerings, broken alternatives, manual-applicability cases, and prior extra records. No historical records were removed.
+- Recorded 44 indexed lesson starts over three archival specialization editions. Each retains PDF and printed-page provenance. The 11 production editions with existing outlines retain their earlier review state.
+- Preserved the 258 previously confirmed teacher selections. Private evidence, drafts, legacy records, and unresolved candidates remain outside the published teacher catalog.
+
+Regenerate the final artifacts with `python3 curriculum-final/normalize.py` from the project directory. It uses the existing evidence snapshots and private PDF registry. Apply the migrations to a local database before calling the existing `npm run curriculum:ingest -- --final` with its local database connection. The reconciliation runs within the existing import transaction.

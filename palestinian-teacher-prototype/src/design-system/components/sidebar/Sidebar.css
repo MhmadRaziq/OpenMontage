@@ -1,0 +1,178 @@
+/* ============================================================
+   Sidebar — application shell navigation for Arabic RTL.
+   Two variants: expanded (232px labeled) and compact (icon rail).
+   All colors from token system. No raw hex, no arbitrary radii.
+   ============================================================ */
+
+/* ---- Expanded (desktop, >= 1200px) ---- */
+
+/* Root */
+.sidebar-expanded {
+  width: 232px;
+  flex-shrink: 0;
+  direction: rtl;
+}
+
+/* Brand */
+.sidebar-brand {
+  padding: var(--space-4) var(--space-3);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+.sidebar-brand-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-control);
+  background: var(--color-surface-subtle);
+  color: var(--color-text-secondary);
+  margin-inline: auto;
+  font-size: var(--type-body);
+  transition: background 0.15s ease;
+}
+.sidebar-brand-btn:hover { background: var(--color-surface); }
+.sidebar-brand-btn:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-primary-edge);
+  outline-offset: var(--focus-offset);
+}
+.sidebar-brand-btn:focus-visible .icon-primary { display: block; }
+.sidebar-brand-btn:focus-visible .icon-secondary { display: none; }
+.sidebar-brand .sr-only { position: absolute; inset: 0; width: 0; height: 0; overflow: hidden; }
+
+/* Nav */
+.sidebar-nav {
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-block: var(--space-3) var(--space-2);
+}
+.sidebar-nav-item {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-control);
+  color: var(--color-text-primary);
+  font: var(--type-meta);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.sidebar-nav-item:hover:not(:disabled) { background: var(--color-surface-subtle); color: var(--color-primary); }
+.sidebar-nav-item:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-primary-edge);
+  outline-offset: var(--focus-offset);
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+}
+.sidebar-nav-item[aria-current="page"] {
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+  font-weight: var(--weight-semibold);
+}
+
+/* Active marker — 3px logical-inline-start green bar */
+.sidebar-nav-item[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--color-primary);
+  transform: translateY(-50%);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+}
+
+/* --- Compact ( < 1200px) --- */
+
+/* Root */
+.sidebar-compact {
+  width: 64px;
+  flex-shrink: 0;
+  direction: rtl;
+}
+
+/* Brand icon only */
+.sidebar-compact .sidebar-brand { display: none; }
+.sidebar-compact .sidebar-brand-btn {
+  width: 40px;
+  height: 40px;
+  margin-inline: auto;
+}
+
+/* Nav links — icons only, with tooltip on hover/focus */
+.sidebar-compact .sidebar-nav { gap: var(--space-1); }
+.sidebar-compact .sidebar-nav-item {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.sidebar-compact .sidebar-nav-item .nav-glyph {
+  width: 100%;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sidebar-compact .sidebar-nav-item:hover:not(:disabled) .nav-glyph .icon-tooltip {
+  opacity: 1;
+}
+.sidebar-compact .sidebar-nav-item:focus-visible .nav-glyph .icon-tooltip {
+  opacity: 1;
+  background: var(--color-primary-wash);
+  border-radius: var(--radius-control);
+}
+.sidebar-compact .sidebar-nav-item:focus-visible { outline: 2px solid var(--color-primary-edge); outline-offset: 2px; }
+
+/* Tooltip for compact icons */
+.nav-glyph .icon-tooltip {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: var(--space-1) var(--space-2);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  font: var(--type-meta);
+  color: var(--color-text-primary);
+  white-space: nowrap;
+  opacity: 0;
+  transition: opacity 0.15s ease, background 0.15s ease;
+  z-index: 1;
+  min-width: 100px;
+  text-align: center;
+}
+
+/* Trial */
+.sidebar-trial-compact {
+  margin-block: var(--space-2);
+  font: var(--type-meta);
+  color: var(--color-text-muted);
+}
+.sidebar-trial-compact .trial-compact-label { color: var(--color-primary); }
+
+/* Footer */
+.sidebar-footer {
+  margin-block: var(--space-3) var(--space-2);
+  padding-inline: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+  direction: ltr; /* text ltr in arabic layout */
+}
+.footer-text { font: var(--type-meta); color: var(--color-text-muted); }
+.footer-settings {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+.footer-settings .icon { width: 16px; height: 16px; }
+.footer-trial { font: var(--type-meta); color: var(--color-primary); margin-inline-start: var(--space-2); }

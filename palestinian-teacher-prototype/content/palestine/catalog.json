@@ -1,0 +1,188 @@
+{
+  "grades": [
+    {
+      "id": "g7",
+      "number": 7,
+      "labelAr": "الصف السابع"
+    },
+    {
+      "id": "g8",
+      "number": 8,
+      "labelAr": "الصف الثامن"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "math",
+      "labelAr": "الرياضيات"
+    },
+    {
+      "id": "science",
+      "labelAr": "العلوم"
+    }
+  ],
+  "semesters": [
+    {
+      "id": "s1",
+      "number": 1,
+      "labelAr": "الفصل الأول"
+    },
+    {
+      "id": "s2",
+      "number": 2,
+      "labelAr": "الفصل الثاني"
+    }
+  ],
+  "bookEditions": [
+    {
+      "id": "synthetic-math7-s1-u2-v1",
+      "gradeId": "g7",
+      "subjectId": "math",
+      "semesterId": "s1",
+      "titleAr": "كتاب الرياضيات",
+      "editionLabel": "طبعة العرض ١",
+      "status": "draft",
+      "synthetic": true
+    },
+    {
+      "id": "synthetic-science8-s1-v1",
+      "gradeId": "g8",
+      "subjectId": "science",
+      "semesterId": "s1",
+      "titleAr": "كتاب العلوم",
+      "editionLabel": "طبعة العرض ١",
+      "status": "draft",
+      "synthetic": true
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "bookEditionId": "synthetic-math7-s1-u2-v1",
+      "titleAr": "الوحدة الأولى · الأعداد والمقارنة",
+      "order": 1
+    },
+    {
+      "id": "u2",
+      "bookEditionId": "synthetic-math7-s1-u2-v1",
+      "titleAr": "الوحدة الثانية · العمليات على الأعداد",
+      "order": 2
+    },
+    {
+      "id": "u3",
+      "bookEditionId": "synthetic-math7-s1-u2-v1",
+      "titleAr": "الوحدة الثالثة · التعبيرات الجبرية",
+      "order": 3
+    },
+    {
+      "id": "cell",
+      "bookEditionId": "synthetic-science8-s1-v1",
+      "titleAr": "الوحدة الأولى · الخلية والحياة",
+      "order": 1
+    },
+    {
+      "id": "energy",
+      "bookEditionId": "synthetic-science8-s1-v1",
+      "titleAr": "الوحدة الثانية · الطاقة",
+      "order": 2
+    }
+  ],
+  "lessons": [
+    {
+      "id": "compare-0",
+      "unitId": "u1",
+      "titleAr": "مقارنة الأعداد",
+      "order": 1
+    },
+    {
+      "id": "compare-1",
+      "unitId": "u1",
+      "titleAr": "ترتيب الأعداد",
+      "order": 2
+    },
+    {
+      "id": "compare-2",
+      "unitId": "u1",
+      "titleAr": "القيمة المطلقة",
+      "order": 3
+    },
+    {
+      "id": "rational-0",
+      "unitId": "u2",
+      "titleAr": "جمع الأعداد النسبية",
+      "order": 1
+    },
+    {
+      "id": "rational-1",
+      "unitId": "u2",
+      "titleAr": "طرح الأعداد النسبية",
+      "order": 2
+    },
+    {
+      "id": "rational-2",
+      "unitId": "u2",
+      "titleAr": "ضرب الأعداد النسبية",
+      "order": 3
+    },
+    {
+      "id": "rational-3",
+      "unitId": "u2",
+      "titleAr": "الكسور المتكافئة",
+      "order": 4
+    },
+    {
+      "id": "algebra-0",
+      "unitId": "u3",
+      "titleAr": "المتغيرات",
+      "order": 1
+    },
+    {
+      "id": "algebra-1",
+      "unitId": "u3",
+      "titleAr": "حل المعادلات",
+      "order": 2
+    },
+    {
+      "id": "algebra-2",
+      "unitId": "u3",
+      "titleAr": "ترتيب العمليات",
+      "order": 3
+    },
+    {
+      "id": "cell-0",
+      "unitId": "cell",
+      "titleAr": "أجزاء الخلية",
+      "order": 1
+    },
+    {
+      "id": "cell-1",
+      "unitId": "cell",
+      "titleAr": "الخلية النباتية والحيوانية",
+      "order": 2
+    },
+    {
+      "id": "cell-2",
+      "unitId": "cell",
+      "titleAr": "وظائف العضيات",
+      "order": 3
+    },
+    {
+      "id": "energy-0",
+      "unitId": "energy",
+      "titleAr": "صور الطاقة",
+      "order": 1
+    },
+    {
+      "id": "energy-1",
+      "unitId": "energy",
+      "titleAr": "تحولات الطاقة",
+      "order": 2
+    },
+    {
+      "id": "energy-2",
+      "unitId": "energy",
+      "titleAr": "ترشيد الطاقة",
+      "order": 3
+    }
+  ]
+}

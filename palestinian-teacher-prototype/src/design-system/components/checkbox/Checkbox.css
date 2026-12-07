@@ -1,0 +1,54 @@
+/* ============================================================
+   Checkbox — canonical check control.
+   One checked style, primary green only.
+   Consistent 18px visual control.
+   Proper focus ring.
+   ============================================================ */
+
+/* Checkbox input — hidden, replaced by custom */
+.checkbox-input {
+  appearance: none;
+  width: var(--checkbox-size, 18px);
+  height: var(--checkbox-size, 18px);
+  flex-shrink: 0;
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-control);
+  position: relative;
+  cursor-pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+/* Checked state */
+.checkbox-input:checked {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.checkbox-input:checked::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border: solid var(--color-on-primary);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* Focus-visible */
+.checkbox-input:focus-visible {
+  outline: none;
+  border-color: var(--color-primary-edge);
+  box-shadow: var(--shadow-1);
+}
+
+/* Disabled */
+.checkbox-input:disabled {
+  opacity: var(--disabled-opacity);
+  cursor: not-allowed;
+}
+
+//* Label text */
+.checkbox-label {
+  font: var(--type-meta);
+  color: var(--color-text-primary);
+  cursor-pointer;
+}

@@ -1,0 +1,37 @@
+/* ============================================================
+   Toast — one toast/status notification pattern.
+   Variants: success, error, warning, info.
+   Role=status / alert semantics.
+   RTL position.
+   ============================================================ */
+
+/* Toast base */
+.toast {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  min-width: 200px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  font: var(--type-meta);
+  line-height: var(--line-tight);
+}
+
+/* Variant backgrounds */
+.toast-success .toast { background: var(--color-primary-wash); border-color: var(--color-primary-edge); color: var(--color-primary-text); }
+.toast-error .toast { background: var(--color-danger-wash); border-color: var(--color-danger); color: var(--color-danger-text); }
+.toast-warning .toast { background: var(--color-warning-wash); border-color: var(--color-warning); color: var(--color-warning-text); }
+.toast-info .toast { background: var(--color-surface-subtle); border-color: var(--color-border); color: var(--color-text-primary); }
+
+/* Icon */
+.toast-icon {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  color: inherit;
+}
+
+/* RTL: align right in Arabic layout */
+.toast[dir="rtl"] { justify-content: flex-end; }

@@ -1,0 +1,154 @@
+/* ============================================================
+   منصة المعلم — Design Tokens (reference copy)
+   Source of truth: MASTER.md. Adopt later into src/design-tokens.css.
+   Conventions: light-dark() mirrors the app's current approach;
+   a static light fallback precedes the light-dark() layer for
+   older browsers (Chrome <123 / Safari <17.5 / Firefox <120).
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* ---- Typography ---------------------------------------- */
+  --font-arabic: "Alexandria", "Noto Sans Arabic", Tahoma, sans-serif;
+  --font-document: "Noto Naskh Arabic", "Amiri", "Noto Sans Arabic", Tahoma, serif;
+
+  --type-display: 26px;  --leading-display: 1.35;  /* page h1 */
+  --type-title: 18px;    --leading-title: 1.4;    /* section h2 */
+  --type-card: 16px;     --leading-card: 1.45;    /* card h3 */
+  --type-body: 14px;     --leading-body: 1.7;     /* default */
+  --type-reading: 15px;  --leading-reading: 1.75; /* long-form */
+  --type-label: 13px;    --leading-label: 1.4;
+  --type-meta: 12px;     --leading-meta: 1.5;     /* app-UI floor */
+  --type-micro: 11px;    --leading-micro: 1.2;    /* badges only */
+  --type-metric: 26px;   --leading-metric: 1.2;   /* numeric KPI */
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+
+  /* ---- Spacing (4px grid, density 7/10) ------------------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+
+  /* ---- Sizing --------------------------------------------- */
+  --control-height: 40px;
+  --control-height-compact: 34px;
+  --control-height-hero: 48px;
+  --control-height-touch: 44px;   /* <=850px contexts */
+  --row-height: 60px;
+  --rail-width: 72px;
+  --sidebar-width: 232px;
+  --content-max: 1240px;
+  --wizard-max: 960px;
+  --page-gutter: clamp(24px, 4vw, 56px);
+
+  /* ---- Radius (3 steps + pill) ----------------------------- */
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-surface: 16px;
+  --radius-pill: 9999px;
+
+  /* ---- Elevation (tinted, capped) -------------------------- */
+  --shadow-1: 0 1px 2px #14243d0a;
+  --shadow-2: 0 4px 16px #14243d14;
+  --shadow-3: 0 16px 40px #14243d24;
+
+  /* ---- Motion ---------------------------------------------- */
+  --motion-fast: 150ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-base: 220ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* ---- Static light values (fallback for older browsers) --- */
+  --color-canvas: #f5f7fa;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f0f3f8;
+  --color-border: #e3e9f1;
+  --color-border-strong: #c9d3e0;
+  --color-text-primary: #16233a;
+  --color-text-secondary: #3e5069;
+  --color-text-muted: #5c6e87;
+  --color-text-disabled: #93a1b5;
+  --color-primary: #0f714b;
+  --color-primary-hover: #0b5c3d;
+  --color-primary-active: #094e33;
+  --color-primary-wash: #eaf5f0;
+  --color-primary-edge: #9ccdb8;
+  --color-on-primary: #ffffff;
+  --color-primary-text: #0b6241;
+  --color-secondary: #3f55a8;
+  --color-secondary-wash: #edf0fa;
+  --color-secondary-edge: #b9c4e8;
+  --color-secondary-text: #34497f;
+  --color-warning: #8a5a0b;
+  --color-warning-wash: #fbf3df;
+  --color-warning-edge: #e3c98b;
+  --color-danger: #b3364b;
+  --color-danger-wash: #fbeef0;
+  --color-danger-edge: #e8b7bf;
+  --color-focus: #0f714b;
+}
+
+/* ---- Theme-aware layer (modern browsers) ------------------ */
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --color-canvas: light-dark(#f5f7fa, #101826);
+    --color-surface: light-dark(#ffffff, #182335);
+    --color-surface-subtle: light-dark(#f0f3f8, #202e44);
+    --color-border: light-dark(#e3e9f1, #2e3d55);
+    --color-border-strong: light-dark(#c9d3e0, #44546e);
+    --color-text-primary: light-dark(#16233a, #eaf0f9);
+    --color-text-secondary: light-dark(#3e5069, #c6d2e2);
+    --color-text-muted: light-dark(#5c6e87, #9daec5);
+    --color-text-disabled: light-dark(#93a1b5, #6c7d95);
+    --color-primary: light-dark(#0f714b, #4cc08d);
+    --color-primary-hover: light-dark(#0b5c3d, #5ecfa0);
+    --color-primary-active: light-dark(#094e33, #6fd9ae);
+    --color-primary-wash: light-dark(#eaf5f0, #17352a);
+    --color-primary-edge: light-dark(#9ccdb8, #2b5c47);
+    --color-on-primary: light-dark(#ffffff, #0c231a);
+    --color-primary-text: light-dark(#0b6241, #8fe3bd);
+    --color-secondary: light-dark(#3f55a8, #9fb0ec);
+    --color-secondary-wash: light-dark(#edf0fa, #232f52);
+    --color-secondary-edge: light-dark(#b9c4e8, #3c4a7d);
+    --color-secondary-text: light-dark(#34497f, #b9c6f2);
+    --color-warning: light-dark(#8a5a0b, #efc97e);
+    --color-warning-wash: light-dark(#fbf3df, #33291a);
+    --color-warning-edge: light-dark(#e3c98b, #5c4a26);
+    --color-danger: light-dark(#b3364b, #ffa9b8);
+    --color-danger-wash: light-dark(#fbeef0, #3a2229);
+    --color-danger-edge: light-dark(#e8b7bf, #6e3a45);
+    --color-focus: light-dark(#0f714b, #4cc08d);
+  }
+}
+
+/* ---- Semantic aliases (bridge to current class names) -----
+   These let existing styles adopt the new system incrementally
+   without renaming every custom property at once. */
+:root {
+  --action: var(--color-primary);
+  --action-hover: var(--color-primary-hover);
+  --mint: var(--color-primary-wash);
+  --blue: var(--color-primary);          /* links/text-buttons unify on primary — retire dual accent */
+  --blue-wash: var(--color-primary-wash);
+  --gold: var(--color-warning);
+  --gold-wash: var(--color-warning-wash);
+  --surface: var(--color-surface);
+  --layer: var(--color-surface-subtle);
+  --border: var(--color-border);
+  --muted: var(--color-text-muted);
+}
+
+/* ---- Legacy tokens this system retires (do not reuse) -----
+   --color-brand-blue #2559bc as an accent, workspace indigo as
+   button/action color, rose selected states (#f5e9ed/#65253a),
+   gold-brown focus outline #aa8044, BeIN for UI/body text,
+   Tahoma as primary face, font-weight 650/750, radius 13/15/25px,
+   spacing values 9/13/15/22/27/35px. */

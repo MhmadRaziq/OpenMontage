@@ -1,0 +1,40 @@
+/* ============================================================
+   Card — one canonical primitive with semantic variants.
+   All colors/radii from token system. No arbitrary values.
+   ============================================================ */
+
+/* Card base */
+.card {
+  display: block;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+/* Size variation is handled by container, not card base */
+
+/* Variant colors */
+.card-standard .card { background: var(--color-surface); border-color: var(--color-border); }
+.card-warning .card { background: var(--color-primary-wash); border-color: var(--color-primary-edge); color: var(--color-primary-text); }
+.card-empty .card { background: var(--color-surface-subtle); border-color: var(--color-border-subtle); }
+
+/* State: selected */
+.card-selected .card {
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-1);
+}
+
+/* State: interactive hover (max 1px lift, no shadow+scale) */
+.card-interactive .card:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: var(--color-primary-edge);
+}
+
+/* State: disabled */
+.card-disabled .card { pointer-events: none; opacity: var(--disabled-opacity); }
+
+/* Summary variant — compact */
+.card-summary .card { padding: var(--space-3); }
+.card-summary .card > *:first-child { margin-top: 0; }
+.card-summary .card > *:last-child { margin-bottom: 0; }

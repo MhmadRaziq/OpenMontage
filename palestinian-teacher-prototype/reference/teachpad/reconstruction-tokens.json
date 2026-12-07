@@ -1,0 +1,195 @@
+{
+  "$schema": "teachpad-reconstruction-tokens/1.0",
+  "provenance": {
+    "primary": "reference/teachpad/live/dashboard/css-custom-properties.json (computed at 1440x1000, 2026-12-01)",
+    "secondary": "reference/teachpad/live/*/stylesheets/*.css (extracted authored CSS)",
+    "layout": "reference/teachpad/live/*/layout-summary.json (DOM rects)",
+    "wacz": "reference/teachpad/wacz-analysis/extracted (577 CDX records)",
+    "confidence_scale": ["EXACT", "STRONG", "INFERRED", "UNKNOWN"]
+  },
+  "color": {
+    "brand": {
+      "primary": { "value": "#1677ff", "css": ["--teachpad-blue", "--elif-accent", "hsl(213 100% 54%) via --primary"], "confidence": "EXACT" },
+      "hover": { "value": "#0969e8", "css": ["--teachpad-hoverBlue", "--elif-accent-strong", "--theme-action-bg", "--theme-link"], "confidence": "EXACT" },
+      "soft": { "value": "#e3efff", "css": ["--elif-accent-soft"], "confidence": "EXACT" },
+      "ring": { "value": "#1677ff80", "css": ["--tw-ring-color"], "confidence": "EXACT" },
+      "shadow": { "value": "#1677ff38", "css": ["--teachpad-shadowBlue"], "confidence": "EXACT" }
+    },
+    "ink": {
+      "primary": { "value": "#25262b", "css": ["--teachpad-ink", "--elif-ink"], "confidence": "EXACT" },
+      "strong": { "value": "#0f172a", "css": ["--elif-book-ink-strong", "--elif-ws-ink-strong"], "confidence": "EXACT" },
+      "workspace": { "value": "#1e293b", "css": ["--elif-ws-ink"], "confidence": "EXACT" },
+      "slate900_heading": { "value": "text-slate-900 (#0f172a)", "css": ["Tailwind class on greeting h1"], "confidence": "EXACT" },
+      "muted": { "value": "#6d6f78", "css": ["--teachpad-muted", "--elif-muted"], "confidence": "EXACT" },
+      "secondary": { "value": "#7b7e89", "css": ["--teachpad-secondaryText"], "confidence": "EXACT" },
+      "placeholder": { "value": "#9ca0aa", "css": ["--teachpad-placeholderText"], "confidence": "EXACT" },
+      "slate500_subtitle": { "value": "text-slate-500 (#64748b)", "css": ["Tailwind class on greeting subtitle"], "confidence": "EXACT" }
+    },
+    "surface": {
+      "page_canvas": { "value": "#f7f8fb", "css": ["--teachpad-inputBg", "--elif-bg"], "confidence": "EXACT" },
+      "panel_white": { "value": "#ffffff", "css": ["--elif-panel", "--elif-canvas", "--theme-surface"], "confidence": "EXACT" },
+      "soft_panel": { "value": "#f8ffff", "css": ["--teachpad-softPanel", "clickable-card default hover fallback"], "confidence": "EXACT" },
+      "tag": { "value": "#f5f7fb", "css": ["--teachpad-tagBg"], "confidence": "EXACT" },
+      "header_glass": { "value": "bg-white/80 + backdrop-blur-xl", "css": ["header utility classes"], "confidence": "EXACT" },
+      "rail_glass": { "value": "rgb(255 255 255 / .92) + backdrop-blur(12px)", "css": [".rail-surface"], "confidence": "EXACT" }
+    },
+    "border": {
+      "card": { "value": "#eceef3", "css": ["--teachpad-cardBorder", "--elif-line", "--line-rgb: 236 238 243", "hsl(225 24% 94%) via --border"], "confidence": "EXACT" },
+      "workspace_line": { "value": "#e2e8f0", "css": ["--elif-ws-line"], "confidence": "EXACT" },
+      "line_strong": { "value": "#cbd5e1", "css": ["--elif-ws-line-strong"], "confidence": "EXACT" },
+      "line_soft": { "value": "#f1f5f9", "css": ["--elif-ws-line-soft"], "confidence": "EXACT" }
+    },
+    "status": {
+      "success": { "value": "#059669", "fill": "#10b981", "ink": "#065f46", "line": "#a7f3d0", "soft": "#ecfdf5", "css": ["--elif-ws-success*"], "confidence": "EXACT" },
+      "warning": { "value": "#d97706", "ink": "#b54708", "css": ["--elif-ws-warn", "--elif-warn", "--elif-book-gold"], "confidence": "EXACT" },
+      "danger": { "value": "#ef4444", "error_red": "#eb3b5a", "soft": "#fef3f2", "css": ["--elif-ws-danger", "--teachpad-errorRed", "--elif-danger", "--elif-danger-soft"], "confidence": "EXACT" },
+      "scrim": { "value": "#080e1a73", "alt": "#25262b47", "css": ["--theme-scrim", "--elif-scrim"], "confidence": "EXACT" }
+    },
+    "pastels": {
+      "note": "Used as tool-card tile washes and hover gradients",
+      "aqua": { "value": "#dffafa", "confidence": "EXACT" },
+      "aquaAccent": { "value": "#16a9b6", "confidence": "EXACT" },
+      "green": { "value": "#e5ffc6", "confidence": "EXACT" },
+      "lavender": { "value": "#e9e1ff", "confidence": "EXACT" },
+      "lilac": { "value": "#f2dcff", "confidence": "EXACT" },
+      "mint": { "value": "#c7f7ed", "confidence": "EXACT" },
+      "peach": { "value": "#ffe1d2", "confidence": "EXACT" },
+      "pink": { "value": "#ffdce8", "confidence": "EXACT" },
+      "red": { "value": "#ffd9de", "confidence": "EXACT" },
+      "sky": { "value": "#c9f7fb", "confidence": "EXACT" },
+      "yellow": { "value": "#fff0bf", "confidence": "EXACT" },
+      "streak_gradient": { "value": "linear-gradient(to-r, from-orange-50, to-amber-50) + border-orange-200 + text-orange-700", "css": ["streak pill classes"], "confidence": "EXACT" },
+      "plan_banner_gradient": { "value": "bg-gradient-to-r from-teachpad-tag (#f5f7fb) to-white", "css": ["plan banner classes"], "confidence": "EXACT" },
+      "clickable_card_hovers": { "values": ["linear-gradient(135deg,#dbeafe 0%,#fff 74%)", "linear-gradient(135deg,#dffafa 0%,#fff 74%)", "linear-gradient(135deg,#e6fbf4 0%,#fff 74%)", "#e3efff (blue-100)"], "confidence": "EXACT" }
+    },
+    "elif_reader": {
+      "note": "Book-reader page palette (elif / print documents)",
+      "paper": "#ffffff", "canvas": "#f8fafc", "ink": "#1f2937", "muted": "#64748b", "line": "#e5e7eb",
+      "navy": "#1e3a8a", "book_blue": "#0369a1", "teal": "#0d9488", "teal_line": "#2dd4bf", "teal_soft": "#f0fdfa",
+      "gold": "#d97706", "success": "#166534", "success_fill": "#16a34a", "success_line": "#bbf7d0", "success_soft": "#f0fdf4",
+      "quote_bg": "#f1f7ff", "ribbon": "#edf5fd", "table_head": "#f5ba82", "table_cell": "#fde9d2", "table_alt": "#fff3e5", "table_index": "#f9b977",
+      "book_nav": "#ede8e1", "book_nav_hover": "#e5dfd6", "book_nav_disabled": "#f3eee7", "book_nav_line": "#e2ddd5",
+      "gutter": "44px", "measure": "min(720px, 100%)",
+      "confidence": "EXACT"
+    }
+  },
+  "typography": {
+    "font_family": {
+      "value": "ui-sans-serif, system-ui, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol, Noto Color Emoji",
+      "confidence": "EXACT",
+      "note": "Tailwind default sans stack; no custom UI webfont declared. KaTeX fonts load only for math rendering. Prior TYPOGRAPHY-AUDIT.md agrees."
+    },
+    "mono": { "value": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, Liberation Mono, Courier New, monospace", "confidence": "EXACT" },
+    "display_math": { "value": "KaTeX_Main / KaTeX_SansSerif / KaTeX_Math (declared, unloaded until math renders)", "confidence": "EXACT" },
+    "roles": {
+      "greeting_h1": { "size": "sm:text-4xl (36px/40px), base text-h3 (22px/28px)", "weight": 800, "tracking": "tight", "confidence": "EXACT" },
+      "section_heading": { "note": "Books shelf heading computed 36/40 weight 800 (prior audit)", "confidence": "STRONG" },
+      "page_title": { "note": "ai-tools header 'Choose the classroom tool you need.' 144px-tall reveal-card header", "confidence": "INFERRED" },
+      "body": { "value": "text-sm (14px/20px)", "confidence": "EXACT" },
+      "subtitle": { "value": "text-sm font-medium text-slate-500 (greeting subtitle)", "confidence": "EXACT" },
+      "button": { "value": "text-xs (12px/16px) font-bold for Upgrade; text-sm for nav links", "confidence": "EXACT" },
+      "micro": { "value": "text-micro = 0.75rem/1rem (12px/16px)", "confidence": "EXACT" },
+      "rail_label": { "value": "text-xl font-medium (20px)", "confidence": "EXACT" },
+      "extrabold": { "value": "font-extrabold = 800 (plan banner, greeting)", "confidence": "EXACT" },
+      "card_title": { "note": "book card titles computed 14/20 weight 900 (prior audit)", "confidence": "STRONG" }
+    }
+  },
+  "shape": {
+    "radius": {
+      "card": { "value": "12px", "css": [".rounded-card", "also --radius-card analogue"], "confidence": "EXACT" },
+      "rail_surface": { "value": "16px", "css": [".rail-surface"], "confidence": "EXACT" },
+      "nav_link": { "value": "12px (rounded-xl)", "css": ["rail-nav-link classes"], "confidence": "EXACT" },
+      "stat_icon": { "value": "12px", "css": [".dashboard-stat-icon"], "confidence": "EXACT" },
+      "pill_full": { "value": "999px (rounded-full)", "css": ["streak pill, avatar, theme toggle track"], "confidence": "EXACT" },
+      "ask_bar_collapsed": { "value": "default pill (search bar)", "confidence": "STRONG" },
+      "ask_bar_expanded": { "value": "24px", "css": [".home-ask-bar[data-has-content=true] .gemini-search-bar"], "confidence": "EXACT" },
+      "plan_banner": { "value": "18px (rounded-[18px])", "confidence": "EXACT" },
+      "mobile_menu_button": { "value": "16px (rounded-2xl)", "confidence": "EXACT" }
+    },
+    "shadows": {
+      "e1": { "value": "0 1px 2px #1018280f", "css": [".shadow-e1"], "confidence": "EXACT" },
+      "e2": { "value": "0 4px 12px #10182814", "css": [".shadow-e2"], "confidence": "EXACT" },
+      "card": { "value": "0 5px 18px #1e40640d (stat card)", "confidence": "EXACT" },
+      "header": { "value": "0 10px 28px var(--teachpad-shadowCard) => #1e505a14", "confidence": "EXACT" },
+      "tool_card_tint": { "value": "#1e325012", "css": ["--teachpad-shadowToolCard"], "confidence": "EXACT" },
+      "rail": { "value": "0 12px 32px #1018281f", "css": [".rail-surface"], "confidence": "EXACT" },
+      "premium_hover": { "value": "0 24px 58px #271e5b21 (lg) / 0 18px 42px #271e5b1f (sm)", "css": [".premium-hover*"], "confidence": "EXACT" },
+      "drawer": { "value": "-16px 0 48px #0f172a29, -4px 0 16px #0f172a14", "css": ["--elif-drawer-shadow"], "confidence": "EXACT" },
+      "thumb": { "value": "0 1px 4px #0f172a29 (theme toggle thumb)", "confidence": "EXACT" }
+    }
+  },
+  "spacing": {
+    "rail": {
+      "peek_width": { "value": "72px", "css": ["--rail-peek-w", "--app-rail-w on main in capture"], "confidence": "EXACT" },
+      "expanded_width": { "value": "280px", "css": ["--rail-w"], "confidence": "EXACT" },
+      "gutter": { "value": "12px", "css": ["--rail-gutter", "aside at left-3 (12px)"], "confidence": "EXACT" },
+      "hold_width": { "value": "calc(var(--rail-w) - 42px) = 238px", "css": [".rail-hold"], "confidence": "EXACT" },
+      "nav_link": { "value": "48x48px (h-12 w-12), 52px vertical rhythm (4px gap)", "confidence": "EXACT" },
+      "vertical_center": { "value": "aside fixed left-3 top-1/2 -translate-y-1/2 (floating, vertically centered)", "confidence": "EXACT" },
+      "rail_inner_nav": { "value": "60px wide inside 72px aside (px-1.5 py-2)", "confidence": "EXACT" },
+      "content_padding_left": { "value": "calc(var(--app-rail-w, var(--rail-peek-w)) + var(--rail-gutter) * 2) = 96px collapsed", "css": [".app-content.app-content"], "confidence": "EXACT" }
+    },
+    "page": {
+      "content_max_width": { "value": "1480px", "css": [".app-content max-w-[1480px]"], "confidence": "EXACT" },
+      "observed_grid": { "value": "1208px wide starting at x=152 (1440 viewport, sections mx-auto)", "confidence": "EXACT" },
+      "content_px": { "value": "px-4 sm:px-5 lg:px-6 (16/20/24px)", "confidence": "EXACT" },
+      "content_py": { "value": "py-4 xl:py-5 (16/20px)", "confidence": "EXACT" },
+      "header_height": { "value": "64px (h-16)", "confidence": "EXACT" },
+      "mobile_bottom_nav": { "value": "--mobile-nav-space: calc(72px + env(safe-area-inset-bottom,0px))", "confidence": "EXACT" }
+    },
+    "dashboard": {
+      "greeting_mascot": { "value": "h-20 (80px) base / sm:h-24 (96px)", "confidence": "EXACT" },
+      "ask_bar": { "value": "max-w-[760px], 64px tall collapsed", "confidence": "EXACT" },
+      "stat_card": { "value": "290x126px, min-height 116px, padding 12px, gap 8px; 4-col grid gap 16px", "confidence": "EXACT" },
+      "stat_icon": { "value": "36x40px, radius 12, svg 22x22", "confidence": "EXACT" },
+      "quick_card": { "value": "232x89px, gap 12px, 5 cards", "confidence": "EXACT" },
+      "workshop_card": { "value": "389x176px image, 2 cards + spacing; section 1240x502", "confidence": "EXACT" },
+      "recent_row": { "value": "1174x60px (full-width row inside 1208 grid)", "confidence": "EXACT" },
+      "plan_banner": { "value": "px-4 py-2.5, mb-3, icon tile 32x32, Upgrade h-8", "confidence": "EXACT" },
+      "section_gap": { "value": "gap-6 (24px) between greeting/sections; sections y-gaps 38-90px observed", "confidence": "STRONG" },
+      "upgrade_button": { "value": "76x32 (h-8 rounded-card px-3 text-xs)", "confidence": "EXACT" }
+    },
+    "ai_tools": {
+      "page_header": { "value": "1208x144 reveal-card", "confidence": "EXACT" },
+      "tool_card": { "value": "596x126, 2-col grid gap 12px, 6 cards", "confidence": "EXACT" }
+    },
+    "elif": {
+      "prompt_card": { "value": "354x87, 2x2 grid gap 12px", "confidence": "EXACT" },
+      "composer": { "value": "831x88, textarea 537x48, action buttons 36x36", "confidence": "EXACT" },
+      "chat_side": { "value": "280px right panel (w=280 aside.rail)", "confidence": "EXACT" },
+      "top_bar": { "value": "50px tall (header.bar h=50)", "confidence": "EXACT" }
+    }
+  },
+  "motion": {
+    "durations": {
+      "micro": { "value": ".2s", "css": ["--duration-micro"], "confidence": "EXACT" },
+      "fast": { "value": ".26s", "css": ["--motion-fast"], "confidence": "EXACT" },
+      "panel": { "value": ".38s", "css": ["--motion-panel"], "confidence": "EXACT" },
+      "reveal": { "value": ".65s", "css": ["--duration-reveal"], "confidence": "EXACT" },
+      "rail_expand": { "value": ".56s", "css": [".rail-expand-motion"], "confidence": "EXACT" },
+      "rail_label": { "value": "max-width .38s / opacity .26s", "css": [".rail-label"], "confidence": "EXACT" }
+    },
+    "easings": {
+      "premium": { "value": "cubic-bezier(.16, 1, .3, 1)", "css": ["--ease-premium"], "confidence": "EXACT" },
+      "out": { "value": "cubic-bezier(.2, 0, 0, 1)", "css": ["--ease-out"], "confidence": "EXACT" },
+      "rail": { "value": "cubic-bezier(.22, 1, .36, 1)", "css": [".rail-expand-motion, .rail-label, theme toggle thumb"], "confidence": "EXACT" },
+      "rail_in": { "value": "cubic-bezier(.16, 1, .3, 1)", "css": [".rail transform/opacity .28s/.24s"], "confidence": "EXACT" }
+    },
+    "behaviors": {
+      "premium_hover": { "value": "translateY(-6px) + shadow 0 24px 58px #271e5b21; sm: -4px / 0 18px 42px #271e5b1f; active -2px; duration var(--duration-micro) var(--ease-premium)", "confidence": "EXACT" },
+      "clickable_card": { "value": "transition transform/box-shadow/background .2s; hover bg var(--clickable-card-hover-bg,#f8ffff)", "confidence": "EXACT" },
+      "greeting_reveal": { "value": "700ms linear animate-greeting-reveal (WAAPI observed)", "confidence": "EXACT" },
+      "ask_bar_aura": { "value": "4 layers (blue/green/yellow/pink), 4400ms loop, staggered delays -11000ms", "confidence": "EXACT" },
+      "theme_toggle_thumb": { "value": "transform .3s cubic-bezier(.22,1,.36,1), translate(26px) in dark", "confidence": "EXACT" },
+      "view_transition": { "value": "view-transition-name: elif-composer on .gemini-search-bar/.elif-chat-composer", "confidence": "EXACT" },
+      "reduced_motion": { "value": "reveal-card/slide-in-*/premium-hover/marketing-float/hero-float transitions+animations disabled", "css": ["039.css reduced-motion block"], "confidence": "EXACT" }
+    }
+  },
+  "shell": {
+    "desktop_header": { "value": "fixed inset-x-0 top-0 z-40 h-16 border-b cardBorder bg-white/80 backdrop-blur-xl shadow 0 10px 28px #1e505a14 (mobile variant lg:hidden; desktop row hosts AI Tools/Books links, streak pill, theme toggle, avatar 40x40 ring-4 ring-blue-100)", "confidence": "STRONG" },
+    "rail": { "value": "aside.rail-expand-motion.fixed left-3 top-1/2 -translate-y-1/2 z-40 w-[var(--rail-peek-w)] rounded-16 glass", "confidence": "EXACT" },
+    "mobile_bottom_nav": { "value": "nav.mobile-bottom-nav.fixed (Home, Workshops, Elif, AI Tools, More)", "confidence": "EXACT" },
+    "z_order": { "value": "header z-40, rail z-40, rail-label-floating z-60", "confidence": "EXACT" },
+    "main": { "value": "min-h-screen pb-20 pt-16 (mobile) / lg:pt-0 (desktop)", "confidence": "EXACT" }
+  }
+}

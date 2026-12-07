@@ -1,0 +1,45 @@
+/* ============================================================
+   Banner — one status notification pattern.
+   Variants: info, success, warning, error, trial.
+   Compact productivity density.
+   ============================================================ */
+
+/* Banner base */
+.banner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-control);
+  font: var(--type-meta);
+  line-height: var(--line-tight);
+}
+
+/* Variant backgrounds */
+.banner-info .banner { background: var(--color-surface-subtle); border-color: var(--color-border); }
+.banner-success .banner { background: var(--color-primary-wash); border-color: var(--color-primary-edge); }
+.banner-warning .banner { background: var(--color-warning-wash); border-color: var(--color-warning); }
+.banner-error .banner { background: var(--color-danger-wash); border-color: var(--color-danger); }
+.banner-trial .banner { background: var(--color-surface-subtle); border-color: var(--color-border); }
+
+/* Icon */
+.banner-icon {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  color: inherit;
+}
+
+/* Action and dismiss */
+.banner-action { margin-top: var(--space-1); }
+.banner-dismiss {
+  margin-inline-start: auto;
+  padding: var(--space-1);
+  background: transparent;
+  border: none;
+  color: currentColor;
+  cursor-pointer;
+  font-size: var(--type-sm);
+}

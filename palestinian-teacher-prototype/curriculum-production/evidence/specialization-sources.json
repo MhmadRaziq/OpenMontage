@@ -1,0 +1,139 @@
+{
+  "academic_year": "2026/27",
+  "sources": {
+    "yearbook": {
+      "url": "https://www.moe.edu.ps/uploads/2026_book.pdf#page=26",
+      "date": "2026",
+      "authority": "ministry",
+      "coverage": "2025/26 northern directorates, enrollment only",
+      "note": "Table 8, printed pp. 24–25, PDF pp. 25–26. North Gov. totals confirm Hospitality Grade 11 167 and Grade 12 144, and Home Economics Grade 11 1048 and Grade 12 837. The table identifies branch enrollments, with no specialty-by-school roster and no textbook list."
+    },
+    "yatta": {
+      "url": "https://www.moe.edu.ps/c/30830",
+      "date": "2026-11-05",
+      "authority": "ministry",
+      "coverage": "school-specific",
+      "note": "Opening of Yatta vocational secondary school. The announcement gives school capacity for Grades 11–12 and six offered specialties. It does not specify a textbook."
+    },
+    "kafr": {
+      "url": "https://www.moe.edu.ps/c/30826",
+      "date": "2026-11-01",
+      "authority": "ministry",
+      "coverage": "school-specific Grade 11",
+      "note": "Kafr Rai secondary school workshops expressly serve Grade 11 and include automotive electrical and electrical installations."
+    },
+    "beit": {
+      "url": "https://www.moe.edu.ps/c/30664",
+      "date": "2026-02-16",
+      "authority": "ministry",
+      "coverage": "school-specific, no grades specified",
+      "note": "Beit Rima vocational school announcement identifies smart buildings, interior design and beauty workshops. The event occurred February 15."
+    },
+    "sinjil": {
+      "url": "https://www.moe.edu.ps/c/30580",
+      "date": "2025-11-11",
+      "authority": "ministry",
+      "coverage": "school-specific, no grades specified",
+      "note": "Home Economics branch workshop at Al-Israa Girls Secondary School. Fashion design is mentioned as an earlier workshop."
+    },
+    "jericho": {
+      "url": "https://www.moe.edu.ps/c/30817",
+      "date": "2026-10-22",
+      "authority": "ministry",
+      "coverage": "school-specific, no grades specified",
+      "note": "Opening of fashion design workshops at two secondary schools. Exact equivalence to the 2021 clothing design title remains unverified."
+    },
+    "gaza": {
+      "url": "https://www.moe.edu.ps/gaza/subjects",
+      "date": null,
+      "authority": "ministry",
+      "coverage": "Gaza packages only",
+      "note": "Official instructional packages for specific subjects. Their publication does not establish national adoption, exact book assignment, or cohort year."
+    },
+    "gazaHotel": {
+      "url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Hotelier/%D8%A7%D9%84%D8%AA%D8%AF%D8%A8%D9%8A%D8%B1%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84.pdf",
+      "date": null,
+      "authority": "ministry",
+      "coverage": "Gaza Grade 12 package",
+      "note": "Hotel management/reception document is a regional package. National and 2026/27 cohort applicability are unknown."
+    },
+    "ramallah": {
+      "url": "https://www.moe.edu.ps/c/10774",
+      "date": null,
+      "authority": "ministry",
+      "coverage": "school-specific historical",
+      "note": "Official historical Ramallah Girls vocational school announcement names hospitality and web design among workshops. No 2025/26 Grade 11 or 12 assignment was established."
+    },
+    "qalqilya": {
+      "url": "https://www.moe.edu.ps/c/30227",
+      "date": null,
+      "authority": "ministry",
+      "coverage": "school-specific pre-2025",
+      "note": "Earlier Qalqilya school notice corroborates the existence of several titles. It does not establish a recent assignment."
+    },
+    "exam2021": {
+      "url": "https://moe.edu.ps/c/12970",
+      "date": "2021-08-03",
+      "authority": "ministry",
+      "coverage": "national historical",
+      "note": "The published 2021 exam results identify technological, hospitality and home economics branches historically. No current assignment follows."
+    }
+  },
+  "specialties": {
+    "التجميل": [
+      "yatta",
+      "التجميل",
+      "exact"
+    ],
+    "التصميم الچرافيكي": [
+      "yatta",
+      "التصميم الجرافيكي",
+      "orthographic"
+    ],
+    "أوتوميكاترونكس": [
+      "yatta",
+      "أوتوميكاترونكس السيارات",
+      "explicit automotive expansion"
+    ],
+    "كهرباء استعمال": [
+      "kafr",
+      "كهرباء الاستعمال",
+      "orthographic"
+    ],
+    "التكييف والتبريد": [
+      "yatta",
+      "التكييف والتبريد",
+      "exact"
+    ],
+    "تكنولوجيا المباني الذكية": [
+      "beit",
+      "تكنولوجيا المباني الذكية",
+      "exact"
+    ],
+    "التصميم الداخلي والديكور": [
+      "beit",
+      "التصميم الداخلي والديكور",
+      "exact"
+    ],
+    "كهرباء السيارات": [
+      "kafr",
+      "كهرباء السيارات",
+      "exact"
+    ],
+    "تصميم الملابس": [
+      "jericho",
+      "تصميم الأزياء",
+      "related"
+    ],
+    "اللحام": [
+      "yatta",
+      "الألمنيوم وتشكيل المعادن",
+      "related"
+    ],
+    "الخراطة": [
+      "yatta",
+      "الألمنيوم وتشكيل المعادن",
+      "related"
+    ]
+  }
+}

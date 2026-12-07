@@ -1,0 +1,52 @@
+/* ============================================================
+   Modal — single modal pattern.
+   Correct dialog semantics, focus trap, escape close,
+   focus return, consistent header/body/footer.
+   ============================================================ */
+
+/* Dialog base */
+.modal {
+  border: none;
+  border-radius: var(--radius-control);
+  padding: 0;
+}
+
+/* Modal container */
+.modal-box {
+  position: relative;
+  width: 100%;
+  max-w-full;
+  background: var(--color-surface);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-control);
+  overflow: hidden;
+}
+
+/* Close button */
+.modal-close {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  width: var(--control-sm);
+  height: var(--control-sm);
+  background: transparent;
+  border: none;
+  color: var(--color-text-muted);
+  cursor-pointer;
+  font-size: var(--type-lg);
+  line-height: 1;
+}
+
+.modal-close:hover { color: var(--color-text-primary); }
+.modal-close:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-primary-edge);
+  outline-offset: var(--focus-offset);
+}
+
+/* Focus trap via dialog element */
+dialog:focus { outline: none; }
+
+/* Escape key */
+dialog[open] {
+  -webkit-backface-visibility: hidden;
+}

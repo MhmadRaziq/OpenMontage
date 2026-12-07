@@ -1,0 +1,29 @@
+.document-header-editor{border:1px solid #dce2ea;border-radius:12px;padding:12px;margin-block:12px;font-family:var(--font-workspace)}
+.document-header-editor summary{cursor:pointer;font-weight:600;padding:8px}
+.document-header-editor fieldset{border:0;padding:12px 0 0;margin:0;min-width:0}
+.header-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px}
+.header-fields label{display:grid;gap:6px;min-width:0}.header-fields input,.header-fields textarea{width:100%;box-sizing:border-box}.header-fields input[readonly]{background:#f3f5f8;color:#64748b}.header-fields textarea{min-height:90px}
+.header-emblem-toggle{display:flex;align-items:center;gap:8px;margin-block:14px}.header-emblem-toggle input{width:auto}.header-actions{display:flex;flex-wrap:wrap;gap:10px}.a4-preview-note{font-size:13px;color:#64748b}
+@media screen{
+ .a4-preview-viewport{overflow:auto;max-height:75vh;max-width:100%;background:#e5e7eb;border:1px solid #cbd5e1;padding:16px;direction:rtl;box-sizing:border-box}
+ .a4-preview-pages{position:relative;min-height:297mm;direction:rtl;isolation:isolate}
+ .a4-page-boundary{position:absolute;top:0;width:210mm;height:297mm;border:1px solid #b8c0cc;background:white;box-shadow:0 2px 8px #0002;box-sizing:border-box;z-index:-1}
+ .a4-page-boundary>span{position:absolute;bottom:5mm;inset-inline:0;text-align:center;font:10pt Tahoma,Arial,sans-serif;color:#64748b}
+ .a4-preview-source{width:182mm;padding:14mm;box-sizing:content-box;position:relative}
+ .a4-preview-source .assessment-document,.a4-preview-source>.print-document:not(.assessment-print-document){width:182mm;max-width:none;min-height:0;height:269mm;padding:0;margin:0;column-width:182mm;column-count:1;column-gap:28mm;column-fill:auto;overflow:visible;box-sizing:border-box;font-size:11pt;box-shadow:none;background:transparent}
+ .a4-preview-source .assessment-document--monthly_exam,.a4-preview-source .assessment-document--formal_exam{border:1px solid #000}
+ .a4-preview-source .assessment-instructions{background:#fff}
+ .a4-preview-source .assessment-section{break-inside:auto}.a4-preview-source :is(.assessment-header,.assessment-question,.assessment-part,.assessment-item,.assessment-table tr){break-inside:avoid}.a4-preview-source .assessment-exam-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr)}
+ .a4-preview-source .assessment-exam-crest{width:56px;height:76px;object-fit:contain}.a4-preview-source .assessment-field{white-space:normal;overflow-wrap:anywhere}
+ .a4-preview-source .assessment-exam-scope>span{white-space:normal;overflow-wrap:anywhere}
+}
+@media print{.a4-preview-viewport,.document-header-editor,.a4-preview-note{display:none!important}}
+/* Application-only status and account tools never belong on a printed document. */
+@media print{.save-status,.toast-slot,[data-testid="development-source-badge"],.local-account-switcher{display:none!important}}
+
+@media screen{
+ .a4-preview-source>.print-document:not(.assessment-print-document) h1{font-size:19pt;text-align:center}
+ .a4-preview-source>.print-document:not(.assessment-print-document) p{line-height:1.8}
+ .a4-preview-source>.print-document:not(.assessment-print-document) section{break-inside:avoid;border-bottom:1px solid #ccc;padding:10px 0}
+ .a4-preview-source>.print-document:not(.assessment-print-document) small{display:inline;color:#000}
+}

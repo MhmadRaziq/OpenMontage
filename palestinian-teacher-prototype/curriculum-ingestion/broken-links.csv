@@ -1,0 +1,7 @@
+﻿kind,source,url,final_url,http_status,error
+"navigation","moe","https://moe.edu.ps/pal-books","https://moe.edu.ps/pal-books","500","http_500"
+"navigation","moe","https://moe.edu.ps/pcdc","https://moe.edu.ps/pcdc","404","http_404"
+"navigation","eschool","https://eschool.edu.ps/","https://eschool.edu.ps/","403","http_403"
+"navigation","eschool","https://www.eschool.edu.ps/","https://www.eschool.edu.ps/","403","http_403"
+"navigation","moe","https://www.moe.edu.ps/pal-books","https://www.moe.edu.ps/pal-books","500","http_500"
+"download","official","https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf","https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf","404","broken_download: Unexpected HTTP status or content type: 404, application/xml"

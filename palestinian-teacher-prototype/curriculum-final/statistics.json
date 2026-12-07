@@ -1,0 +1,34 @@
+{
+  "grades": 12,
+  "named_main_branches": 14,
+  "main_paths": 23,
+  "extended_paths": 27,
+  "placed_specializations": 46,
+  "unplaced_specializations": 1,
+  "distinct_specialization_identities": 36,
+  "placed_by_status": {
+    "HISTORICAL_CONFIRMED": 24,
+    "CURRENT_CONFIRMED": 8,
+    "CURRENT_PROBABLE": 6,
+    "CURRENT_UNCONFIRMED": 8
+  },
+  "specializations_with_verified_file_candidate": 33,
+  "baseline_specialization_exact_book_associations": 32,
+  "active_wrong_scopes": 0,
+  "original_wrong_scopes": 13,
+  "current_book_assignments": 258,
+  "known_current_requirements": 259,
+  "file_verified_exact_scope": 319,
+  "observed_core": 356,
+  "observed_core_with_verified_candidate": 349,
+  "validated_official_pdfs": 295,
+  "broken_urls": 12,
+  "unconfirmed_assignments_reviewed": 91,
+  "decisions": 731,
+  "edition_conflicts": {
+    "UNKNOWN": 4,
+    "DISTINCT_RESOURCE": 26,
+    "SAME_EDITION_ALT_URL": 4
+  },
+  "production_with_outlines": 11
+}

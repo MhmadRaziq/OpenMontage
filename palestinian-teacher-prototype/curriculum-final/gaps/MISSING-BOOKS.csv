@@ -1,0 +1,2 @@
+﻿original_gap_id,original_problem,final_status,final_grade,final_branch,final_specialization,final_subject,final_book,evidence,confidence,notes
+gap-331f774f9a72707deed9,MISSING_CURRENT_BOOK,BROKEN_OFFICIAL_NO_REPLACEMENT,11,sharia,,المطالعة والقواعد والعروض والتعبير,ps-book-ff6dbec38ee0bbec200d,https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf,HIGH,Official tab loads. The PDF returned 404 in Playwright; checked official alternatives supplied no replacement.

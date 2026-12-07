@@ -1,0 +1,38 @@
+# Production route and screen inventory
+
+Source of truth: `src/main.tsx:2007–2046`, `src/features/auth/AuthGate.tsx`, `auth/model.ts`, `Shell.tsx destinations`, and `src/lib/creation-route.ts`. Snapshot: 2026-12-02.
+
+A row is a distinct production screen/surface, not necessarily a unique pathname. Internal `/app` states are NOT deep links: opening `/app/resources` would fall through to Home. Debug routes are excluded. Print preview, loading/error overlays, account menus and modals are states of their parent screens, not extra routes. Unknown path fallback is not a supported route. Alias spellings are not counted twice.
+
+26 screen/route families: 5 strong live-reference, 17 partial/older-reference, 4 missing exact screen evidence. Reachability below is code reachability, not a claim that every URL has been exercised. All workspace screens require an authenticated profile; onboarding requires incomplete setup; preview tools expose unavailable functionality honestly.
+
+| Screen | Route / state | Component under src/features unless main.tsx | Production / reachable | Shell | TeachPad equivalent / evidence | Responsive / interaction evidence | Reconstruction |
+|---|---|---|---|---|---|---|---|
+| landing | `/ (alias /landing)` | Landing.tsx | implemented / YES with auth/state prerequisites | public | HIGH: `live/landing-page` | desktop live only / live DOM+CSS | PARTIAL |
+| login | `/login` | auth/AuthGate.tsx → Login | implemented / YES with auth/state prerequisites | auth | HIGH: `live/login-page` | desktop live only / live DOM+CSS | PARTIAL |
+| callback | `/auth/callback` | auth/AuthGate.tsx | implemented / YES with auth/state prerequisites | auth | LOW: `live/login-page` | UNKNOWN / UNKNOWN | NO_REFERENCE |
+| onboarding | `/onboarding` | auth/Onboarding.tsx | implemented / YES with auth/state prerequisites | auth | LOW: `TEACHPAD-SCREEN-MAP.md` | UNKNOWN / UNKNOWN | PARTIAL |
+| dashboard | `/app` | main.tsx App + Shell.tsx | implemented / YES with auth/state prerequisites | workspace | HIGH: `live/dashboard` | desktop live only / live DOM+CSS | BASELINE |
+| tools | `/app → tools state` | Shell.tsx ToolCatalog | implemented / YES with auth/state prerequisites | workspace | HIGH: `live/ai-tools` | desktop live only / live DOM+CSS | PARTIAL |
+| assistant | `/app → assistant state` | Shell.tsx Assistant | implemented / YES with auth/state prerequisites | workspace | HIGH: `live/elif` | desktop live only / live DOM+CSS | NOT_STARTED |
+| books | `/app/books (alias /books)` | BooksLibrary.tsx | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `../../design-reference/teachpad/TEACHPAD-BOOKS-AUDIT.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | PARTIAL |
+| book-details | `/app/books/:assignmentId` | BooksLibrary.tsx | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `../../design-reference/teachpad/TEACHPAD-BOOKS-AUDIT.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | PARTIAL |
+| worksheet-wizard | `/app/create/worksheet` | main.tsx selector/task/config | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| exam-wizard | `/app/create/exam` | main.tsx selector/task/config | implemented / YES with auth/state prerequisites | workspace | LOW: `TEACHPAD-SCREEN-MAP.md` | UNKNOWN / UNKNOWN | NO_REFERENCE |
+| monthly-exam | `/app/create/exam?documentType=monthly_exam` | MonthlyExamTeacherPanel.tsx | implemented / YES with auth/state prerequisites | workspace | LOW: `TEACHPAD-SCREEN-MAP.md` | UNKNOWN / UNKNOWN | NO_REFERENCE |
+| lesson-plan-wizard | `/app/create/lesson-plan` | main.tsx selector/task/config | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| editor | `/app → editor state (opened artifact)` | Editor.tsx / assessment document engine | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `wacz-analysis/extracted/pages/pages.jsonl` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| recent | `/app → resources state` | main.tsx resource list | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| saved | `/app → saved state` | main.tsx resource list | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| settings | `/app → account state` | Account / main.tsx | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| billing | `/app?view=billing` | Billing / main.tsx | implemented / YES with auth/state prerequisites | workspace | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| presentation | `/app?tool=presentation` | FutureTool / main.tsx | preview / YES | workspace preview | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | PARTIAL |
+| notes | `/app?tool=notes` | FutureTool / main.tsx | preview / YES | workspace preview | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | PARTIAL |
+| activity | `/app?tool=activity` | FutureTool / main.tsx | preview / YES | workspace preview | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | PARTIAL |
+| writing | `/app?tool=writing` | FutureTool / main.tsx | preview / YES | workspace preview | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | PARTIAL |
+| contact | `/contact` | PublicInfo.tsx | implemented / YES with auth/state prerequisites | public | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| faq | `/faq` | PublicInfo.tsx | implemented / YES with auth/state prerequisites | public | LOW: `TEACHPAD-SCREEN-MAP.md` | UNKNOWN / UNKNOWN | NO_REFERENCE |
+| privacy | `/privacy` | PublicInfo.tsx | implemented / YES with auth/state prerequisites | public | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+| terms | `/terms` | PublicInfo.tsx | implemented / YES with auth/state prerequisites | public | MEDIUM: `TEACHPAD-SCREEN-MAP.md` | partial older capture; exact breakpoint UNKNOWN / screen map only, inspect before rebuild | NOT_STARTED |
+
+No new LOCKED declaration: `/app` is the supplied baseline, retained without mutation. Complete cross-engine/mobile acceptance must precede LOCKED status. Exams have no proven one-to-one TeachPad exam screen; do not manufacture one from worksheet screenshots. Workshops/streak have reference evidence but no independent production equivalent and are not invented as routes.

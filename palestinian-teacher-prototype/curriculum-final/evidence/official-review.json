@@ -1,0 +1,990 @@
+[
+  {
+    "url": "https://elearn.edu.ps/",
+    "kind": "navigation",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:14.832Z",
+    "title": "البوابة التعليمية الفلسطينية – وزارة التربية والتعليم العالي",
+    "rel": [],
+    "nav": [
+      [
+        "الصف العاشر الأساسي -أكاديمي",
+        "https://elearn.edu.ps/c10_aca"
+      ],
+      [
+        "الصف العاشر الأساسي – مهني",
+        "https://elearn.edu.ps/c10_meh/"
+      ],
+      [
+        "الصف العاشر الأساسي -أكاديمي",
+        "https://elearn.edu.ps/c10_aca"
+      ],
+      [
+        "الصف العاشر الأساسي – مهني",
+        "https://elearn.edu.ps/c10_meh/"
+      ],
+      [
+        "10 أكاديمي",
+        "https://elearn.edu.ps/landing3/c10_aca/"
+      ],
+      [
+        "10 مهني",
+        "https://elearn.edu.ps/landing3/c10_meh/"
+      ],
+      [
+        "الحادي عشر علمي",
+        "https://elearn.edu.ps/landing3/c11s/"
+      ],
+      [
+        "الحادي عشر صناعي",
+        "https://elearn.edu.ps/landing3/c11en/"
+      ],
+      [
+        "الحادي عشر زراعي",
+        "https://elearn.edu.ps/landing3/c11agr/"
+      ],
+      [
+        "الحادي عشر أدبي",
+        "https://elearn.edu.ps/landing3/c11h/"
+      ],
+      [
+        "الحادي عشر شرعي",
+        "https://elearn.edu.ps/landing3/c11re/"
+      ],
+      [
+        "الحادي عشر ريادي",
+        "https://elearn.edu.ps/landing3/c11ri/"
+      ],
+      [
+        "الثاني عشر علمي",
+        "https://elearn.edu.ps/landing3/c12s/"
+      ],
+      [
+        "الثاني عشر صناعي",
+        "https://elearn.edu.ps/landing3/c12in/"
+      ],
+      [
+        "الثاني عشر زراعي",
+        "https://elearn.edu.ps/landing3/c12agr/"
+      ],
+      [
+        "الثاني عشر أدبي",
+        "https://elearn.edu.ps/landing3/c12h/"
+      ],
+      [
+        "الثاني عشر شرعي",
+        "https://elearn.edu.ps/landing3/c12re/"
+      ],
+      [
+        "الثاني عشر ريادي",
+        "https://elearn.edu.ps/landing3/c12ri/"
+      ]
+    ],
+    "text": []
+  },
+  {
+    "url": "https://elearn.edu.ps/11m/",
+    "kind": "vocational",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:15.837Z",
+    "title": "المناهج المهنية | فروع الحادي عشر | الكتب للفصلين الأول والثاني والكتب السنوية – البوابة التعليمية الفلسطينية",
+    "rel": [
+      [
+        "المحاسبة | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/AccountingP1.pdf"
+      ],
+      [
+        "المحاسبة | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/AccountingP2.pdf"
+      ],
+      [
+        "الإدارة والاقتصاد | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ManagementP1.pdf"
+      ],
+      [
+        "الإدارة والاقتصاد | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ManagementP2.pdf"
+      ],
+      [
+        "المشاريع الصغيرة | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-SmallProjects.pdf"
+      ],
+      [
+        "تصميم الملابس | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-FashionDesign.pdf"
+      ],
+      [
+        "الرسم المهني | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-RasemMehany.pdf"
+      ],
+      [
+        "التجميل | نـظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-Tajmeel.pdf"
+      ],
+      [
+        "علم الزراعة | الإنتاج الحيواني والتصنيع الغذائي | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-AnimalsProduction.pdf"
+      ],
+      [
+        "علم الزراعة | الإنتاج النباتي والتصنيع الغذائي | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-PlantsProduction.pdf"
+      ],
+      [
+        "صيانة أجهزة الحاسوب | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ComputerP1.pdf"
+      ],
+      [
+        "صيانة أجهزة الحاسوب | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ComputerP2.pdf"
+      ],
+      [
+        "التنجيد الفني والديكور | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/DecorationP1.pdf"
+      ],
+      [
+        "التنجيد الفني والديكور | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/DecorationP2.pdf"
+      ],
+      [
+        "كهرباء السيارات | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ElectricityofCarsP1.pdf"
+      ],
+      [
+        "كهرباء السيارات | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ElectricityofCarsP2.pdf"
+      ],
+      [
+        "كهرباء استعمال | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ElectricityUseP1.pdf"
+      ],
+      [
+        "كهرباء استعمال | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ElectricityUseP2.pdf"
+      ],
+      [
+        "الإلكترونيات الصناعية | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ElectronicsIndustrialP1.pdf"
+      ],
+      [
+        "الإلكترونيات الصناعية | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ElectronicsIndustrialP2.pdf"
+      ],
+      [
+        "تكنولوجيا المصاعد | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ElevatorTechP1.pdf"
+      ],
+      [
+        "تكنولوجيا المصاعد | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ElevatorTechP2.pdf"
+      ],
+      [
+        "الرسم الصناعي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP1.pdf"
+      ],
+      [
+        "الرسم الصناعي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP2.pdf"
+      ],
+      [
+        "الاتصالات | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/ItessalatP1.pdf"
+      ],
+      [
+        "الاتصالات | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/ItessalatP2.pdf"
+      ],
+      [
+        "الخراطة | تشكيل المعادن | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/KhrataP1.pdf"
+      ],
+      [
+        "الخراطة | التسوية الآلية | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/KhrataP2.pdf"
+      ],
+      [
+        "اللحام | تشكيل المعادن | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/LehamP1.pdf"
+      ],
+      [
+        "اللحام | تشكيل المعادن | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/LehamP2.pdf"
+      ],
+      [
+        "تكنولوجيا المباني الذكية | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/MabaniZakyhP1.pdf"
+      ],
+      [
+        "تكنولوجيا المباني الذكية | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/MabaniZakyhP2.pdf"
+      ],
+      [
+        "مساحة وبناء | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/MasahaBenaP1.pdf"
+      ],
+      [
+        "مساحة وبناء | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/MasahaBenaP2.pdf"
+      ],
+      [
+        "ميكانيكا السيارات | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/MechanicsofCarsP1.pdf"
+      ],
+      [
+        "ميكانيكا السيارات | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/MechanicsofCarsP2.pdf"
+      ],
+      [
+        "النجارة | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/NejaraP1.pdf"
+      ],
+      [
+        "النجارة | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/NejaraP2.pdf"
+      ],
+      [
+        "أوتوميكاترونكس | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/OtomicatronksP1.pdf"
+      ],
+      [
+        "أوتوميكاترونكس | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/OtomicatronksP2.pdf"
+      ],
+      [
+        "الطاقة المتجددة | نظري | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyNaP1.pdf"
+      ],
+      [
+        "الطاقة المتجددة | علم الصناعة | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyNaP2.pdf"
+      ],
+      [
+        "الطاقة المتجددة | عملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyP1.pdf"
+      ],
+      [
+        "الطاقة المتجددة | التدريب العملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyP2.pdf"
+      ],
+      [
+        "ريادة الأعمال | نظري | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/RyadiA3maP1.pdf"
+      ],
+      [
+        "ريادة الأعمال | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/RyadiA3maP2.pdf"
+      ],
+      [
+        "صيانة الآلات المكتبية | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/SyantAlatOfficeP1.pdf"
+      ],
+      [
+        "صيانة الآلات المكتبية | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/SyantAlatOfficeP2.pdf"
+      ],
+      [
+        "صيانة الآلات الصناعية | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/SyantAlatSenayaP1.pdf"
+      ],
+      [
+        "صيانة الآلات الصناعية | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/SyantAlatSenayaP2.pdf"
+      ],
+      [
+        "تجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/TajleesP1.pdf"
+      ],
+      [
+        "تجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/TajleesP2.pdf"
+      ],
+      [
+        "التكييف والتبريد | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/TakeefP1.pdf"
+      ],
+      [
+        "التكييف والتبريد | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/TakeefP2.pdf"
+      ],
+      [
+        "تمديدات صحية وتدفأة مركزية | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/TamdidatSehyaP1.pdf"
+      ],
+      [
+        "تمديدات صحية وتدفأة مركزية | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/TamdidatSehyaP2.pdf"
+      ],
+      [
+        "التصميم الچرافيكي | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-GraphicDesign.pdf"
+      ],
+      [
+        "التصميم الداخلي والديكور | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-Interior.pdf"
+      ],
+      [
+        "تطبيقات الهواتف الذكية | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-SmartPhones.pdf"
+      ],
+      [
+        "تقنيات الصوت وتطبيقاته | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-SoundInfo.pdf"
+      ],
+      [
+        "الحجر والرخام | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-StoneMarble.pdf"
+      ],
+      [
+        "تصميم صفحات الويب | نظري وعملي | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-WebDesign.pdf"
+      ],
+      [
+        "إنتاج الطعام وخدماته | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/FoodProductionP1.pdf"
+      ],
+      [
+        "إنتاج الطعام وخدماته | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/FoodProductionP2.pdf"
+      ],
+      [
+        "التدبير الفندقي والاستقبال | نظري وعملي | الفصل الأول",
+        "https://elearn.azureedge.net/Books/c11/11M/TadbirWsteqbalP1.pdf"
+      ],
+      [
+        "التدبير الفندقي والاستقبال | نظري وعملي | الفصل الثاني",
+        "https://elearn.azureedge.net/Books/c11/11M/TadbirWsteqbalP2.pdf"
+      ],
+      [
+        "المحاسبة الفندقية | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-AccountingFond.pdf"
+      ],
+      [
+        "السياحة | سنوي",
+        "https://elearn.azureedge.net/Books/c11/11M/Ye-Tourism.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": [
+      "تم تحديث هذه المباحث بتاريخ 16 / 02 / 2021 الثلاثاء، الساعة 8:00 مساء",
+      "الاقتصاد المنزلي\tتصميم الملابس | نظري وعملي | سنوي",
+      "الاقتصاد المنزلي\tالرسم المهني | سنوي",
+      "الاقتصاد المنزلي\tالتجميل | نـظري وعملي | سنوي",
+      "الزراعي\tعلم الزراعة | الإنتاج الحيواني والتصنيع الغذائي | نظري وعملي | سنوي",
+      "الزراعي\tعلم الزراعة | الإنتاج النباتي والتصنيع الغذائي | نظري وعملي | سنوي",
+      "الصناعي\tتجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الأول",
+      "الصناعي\tتجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الثاني",
+      "الصناعي\tتطبيقات الهواتف الذكية | نظري وعملي | سنوي",
+      "الفندقي\tإنتاج الطعام وخدماته | نظري وعملي | الفصل الأول",
+      "الفندقي\tإنتاج الطعام وخدماته | نظري وعملي | الفصل الثاني",
+      "الفندقي\tالتدبير الفندقي والاستقبال | نظري وعملي | الفصل الأول",
+      "الفندقي\tالتدبير الفندقي والاستقبال | نظري وعملي | الفصل الثاني"
+    ]
+  },
+  {
+    "url": "https://elearn.edu.ps/c12agr/",
+    "kind": "agriculture",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:16.611Z",
+    "title": "الصف 12 زراعي – البوابة التعليمية الفلسطينية",
+    "rel": [
+      [
+        "علم الزراعة | إنتاج نباتي",
+        "https://elearn.edu.ps/c12agr/#plantProduction"
+      ],
+      [
+        "علم الزراعة | إنتاج حيواني",
+        "https://elearn.edu.ps/c12agr/#animalProduction"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/en12agr.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/ma12agr.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/aram12agr.pdf"
+      ],
+      [
+        "علم الزراعة | إنتاج نباتي",
+        "https://elearn.edu.ps/c12agr/#plantProduction"
+      ],
+      [
+        "علم الزراعة | إنتاج حيواني",
+        "https://elearn.edu.ps/c12agr/#animalProduction"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/chem12agr.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/sc12agr.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/re12-agr.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/ch12agr.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": [
+      "علم الزراعة | إنتاج نباتي",
+      "علم الزراعة | إنتاج حيواني"
+    ]
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12in/cur12in/",
+    "kind": "industrial-library",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:17.268Z",
+    "title": "المنهاج الدراسي 12 صناعي – البوابة التعليمية الفلسطينية",
+    "rel": [
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/re12-in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/12mgf.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/en12in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/dr12in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/ma12-in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/it12in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/aram12in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/py12-in.pdf"
+      ],
+      [
+        "تحميل الكتاب",
+        "https://elearn.azureedge.net/Books/c12/12in/ch12in.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12re/",
+    "kind": "sharia-12",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:18.048Z",
+    "title": "الصف 12 شرعي – البوابة التعليمية الفلسطينية",
+    "rel": [
+      [
+        "العقيدة",
+        "https://elearn.edu.ps/c12re/#3aqida"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/en12re.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/ma12re.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/ar12-re1.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/ar12-re2.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/dira12re.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/12reoq.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/12reoh.pdf"
+      ],
+      [
+        "العقيدة",
+        "https://elearn.edu.ps/c12re/#3aqida"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/12reif.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c11/11re/11ream.pdf"
+      ],
+      [
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/it12re.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": [
+      "العقيدة"
+    ]
+  },
+  {
+    "url": "https://elearn.edu.ps/c11/11re/ar11-re1p2/",
+    "kind": "sharia-missing",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:19.624Z",
+    "title": "اللغة العربية، المطالعة والقواعد | 11 شرعي | الفصل الثاني – البوابة التعليمية الفلسطينية",
+    "rel": [
+      [
+        "حمّل الكتاب من هنا",
+        "https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": [],
+    "bookHttp": 404
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30830",
+    "kind": "yatta-2026",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:20.270Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "rel": [],
+    "nav": [],
+    "text": [
+      "نشر بتاريخ:  05/11/2026 ( آخر تحديث: 05/11/2026 الساعة: 17:06:29 )"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30826",
+    "kind": "kafr-rai-2026",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:20.799Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "rel": [],
+    "nav": [],
+    "text": [
+      "نشر بتاريخ:  01/11/2026 ( آخر تحديث: 01/11/2026 الساعة: 18:28:51 )"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30227",
+    "kind": "qalqilya",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:21.370Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "rel": [],
+    "nav": [],
+    "text": [
+      "نشر بتاريخ:  28/08/2024 ( آخر تحديث: 28/08/2024 الساعة: 16:30:46 )",
+      "تفقد وزير التربية والتعليم العالي د. أمجد برهم، اليوم الأربعاء، المدرسة المهنية \"الحكومية\" الأولى في محافظة قلقيلية، في خطوة تهدف إلى متابعة سير العمل في المدرسة وتقييم جاهزيتها لاستقبال الطلبة وتلبيةاحتياجات المنطقة، وتوفير تعليم مهني متطور وعصري؛ حيث تضم المدرسة مجموعة من التخصصات الصناعية والمهنية مثل: التصميم الداخلي والديكور، وصيانة أجهزة حاسوب، ومساحة وبناء، واتوميكاترونيكس، وكهرباء سيارات، وتطبيقات هواتف ذكية، وتجليس ودهان سيارات؛ وتعد إضافة نوعية للبنية التحتية التعليمية في المحافظة، وقد تم تجهيز المدرسة بمعدات حديثة ومرافق متطورة، بدعم وتمويل من مصادر متعددة لدى الوزارة ومنها سلة التمويل المشترك JFA؛ لضمان بيئة تعليمية ملائمة تلبي احتياجات الطلبة وسوق العمل المحلية."
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30580",
+    "kind": "home-economics",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:21.773Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "rel": [],
+    "nav": [],
+    "text": [
+      "نشر بتاريخ:  11/11/2025 ( آخر تحديث: 11/11/2025 الساعة: 22:08:00 )",
+      "الإعلام التربوي 11/11/2025 افتتحت وزارة التربية والتعليم العالي، بالشراكة مع بلدية سنجل وبدعم من الوكالة التركية للتعاون \"تيكا\"، مشغلاً مهنياً جديداً (فرع الاقتصاد المنزلي) في مدرسة الإسراء الثانوية للبنات التابعة لمديرية تربية بيرزيت، وذلك في إطار جهودها لرفع نسبة الالتحاق بالتعليم المهني وتطوير برامجه. وشارك في مراسم الافتتاح؛ مدير عام التعليم المهني م. جهاد دريدي، ومدير عام الامتحانات محمد مسالمة، ومدير عام تربية بيرزيت نصر أبو حجلة، ورئيس بلدية سنجل د. معتز طوافشة، وكادر من المديرية والمدرسة. وفي هذا السياق، أكد م. دريدي أن هذا المشغل يأتي استكمالاً لمشغل تصميم الأزياء الذي تم افتتاحه العام الماضي، وأن الوزارة ستواصل العمل لتوسيع دائرة التعليم المهني في المنطقة، مشيراً إلى وجود خطة لافتتاح وحدة مهنية للذكور في سنجل العام المقبل، بالتعاون مع البلدية والمجتمع المحلي. من جانبه، شدد طوافشة على أهمية هذا المشروع المشترك الذي يعكس الحرص الكبير؛ لتمكين الطالبات وتعزيز فرصهن في مجالات التعليم المهني، معبراً عن فخره بأن تكون سنجل نموذجاً رائداً في دعم التعليم والتدريب العملي في المنطقة، لافتاً إلى مساعيها المستقبلية لافتتاح مدرسة مهنية في البلدة. يشار إلى أن الوزارة تعكف على توسيع نطاق التعليم المهني والتقني في سياق خطة التعليم من أجل التنمية حيث يعد هذا القطاع من أبرز محاورها."
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/gaza/subjects",
+    "kind": "gaza-programs",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:22.610Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "rel": [
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Graphic_design.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Industrial_Electronics.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Carpentry_decoration.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/web_page_design.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Mobile_Apps.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Renewable_energy.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_mechanic.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_electricity.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Computer_maintenance.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Electricity_use.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83%D9%8A.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D9%8A%D8%A8.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AD%D8%A7%D8%B3%D9%88%D8%A8.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/Food.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%88%D9%85%D9%84%D8%A7%D8%A8%D8%B3.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D9%84.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%A1%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A1%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%D9%A1%D9%83%D9%84%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D9%84%D8%BA%D8%AA%D9%86%D8%A7%20%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84%D8%A9%20%D9%A1%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%A3%20%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A3%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A3%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%A3%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%A4%20%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A4%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A4%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D8%A7%D8%AF%D8%A8%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A3%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%B9%D8%B1%D8%A8%D9%8A%20%20%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A9%20%D9%A1%D9%A2%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A%20%D9%A1%D9%A2%20%D8%BA%D8%B2%D8%A9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D9%87%D9%86%D9%8A%20%D9%A1%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%D9%8A%20%D9%A1%D9%A2%20%D8%BA%D8%B2%D8%A9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%A1%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%B9%D9%84%D9%85%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": [
+      "الثاني عشر - الاقتصاد المنزلي"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/class12/books",
+    "kind": "ministry-grade-12",
+    "status": 200,
+    "observedAt": "2026-11-24T19:44:22.944Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "rel": [
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/MathElmi12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Physics12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Chemistry12%202025%20Tawjihi%20Elmi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/IT%2012%20elmeBook%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Biology12%202025%20Tawjihi%20Elmi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Geography12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Math12Adabi%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Reading%20Plus12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Thaqafeh12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf"
+      ]
+    ],
+    "nav": [],
+    "text": []
+  },
+  {
+    "url": "https://moe.edu.ps/pal-books",
+    "kind": "ministry-index",
+    "status": 500,
+    "observedAt": "2026-11-24T19:44:23.416Z",
+    "title": "حدث خطأ",
+    "rel": [],
+    "nav": [],
+    "text": []
+  },
+  {
+    "url": "https://www.eschool.edu.ps/",
+    "kind": "eschool",
+    "status": 403,
+    "observedAt": "2026-11-24T19:44:23.551Z",
+    "title": "Service unavailable",
+    "rel": [],
+    "nav": [],
+    "text": []
+  }
+]

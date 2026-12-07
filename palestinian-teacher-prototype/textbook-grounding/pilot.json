@@ -1,0 +1,31 @@
+{
+  "assignmentId": "official-375efc827963afb6f9",
+  "bookEditionId": "ps-edition-af90ad4f440bab1d9789",
+  "fileSha256": "4c343a5e21d34a558e94ca775904c9a49b309664f932042874492d13bc3ce567",
+  "pageCount": 108,
+  "contentsPage": 5,
+  "lessonAliases": {
+    "lesson-04-01": {
+      "displayTitleAr": "الكتل والجبهات الهوائية",
+      "aliasesAr": ["الكتل والجبهات والهوائية", "الكتل و الجبهات الهوائية"]
+    }
+  },
+  "pageEvidence": {
+    "26": {
+      "issues": ["SUBSCRIPT_LOST", "SYMBOL_CORRUPTION"],
+      "hasScientificNotation": true,
+      "note": "The printed catalase reaction contains a rightward arrow and subscript 2s. Text extraction drops the arrow and separates the subscripts."
+    },
+    "81": {
+      "issues": ["SUBSCRIPT_LOST", "TABLE_EXTRACTION"],
+      "hasScientificNotation": true,
+      "note": "The printed compound table uses chemical subscripts, including MgBr₂ and K₂O. Extraction uses baseline digits and does not encode table cells."
+    }
+  },
+  "units": [
+    {"title": "الخلية والحياة", "lessons": ["المجاهر", "عالم الخلية", "انقسام الخلايا", "التكاثر"]},
+    {"title": "الطاقة الميكانيكية", "lessons": ["طاقة الحركة", "طاقة الوضع", "قانون حفظ الطاقة"]},
+    {"title": "بنية الذرة", "lessons": ["التوزيع الإلكتروني للذرة", "العناصر والجدول الدوري", "الصيغة الكيميائية"]},
+    {"title": "الجبهات الهوائية والرصد الجوي", "lessons": ["الكتل والجبهات والهوائية", "المنخفضات والمرتفعات الجوية", "الرصد الجوي"]}
+  ]
+}

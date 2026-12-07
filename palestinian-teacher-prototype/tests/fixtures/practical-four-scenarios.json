@@ -1,0 +1,1551 @@
+{
+  "response": {
+    "metadata": {
+      "title": "الامتحان الشهري في التدريب العملي",
+      "documentType": "monthly_exam",
+      "totalMarks": 40,
+      "durationMinutes": 45,
+      "sourceLessonIds": [
+        "final-lesson-8326ed3317055cb1fd65",
+        "final-lesson-b0239d19a828ffe87ca1"
+      ]
+    },
+    "sections": [
+      {
+        "id": "practical-sequential",
+        "title": "السؤال الأول: مسألة متسلسلة — الحساب والتحليل والخوارزمية والمخطط",
+        "purpose": "تحليل مسألة حساب مساحة المستطيل، وتحديد المدخلات والمخرجات والمعالجة، ثم كتابة الخوارزمية ورسم مخطط سير العمليات.",
+        "marks": 10,
+        "evidenceRefs": [
+          "final-lesson-b0239d19a828ffe87ca1:concept:sequential",
+          "final-lesson-b0239d19a828ffe87ca1:concept:design",
+          "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+          "final-lesson-b0239d19a828ffe87ca1:fact:rectangle"
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "kind": "practical_scenario",
+            "prompt": "أجب عن الأجزاء (أ)، (ب)، (ج) بالترتيب.",
+            "problemStatement": "يريد مستخدم حساب مساحة مستطيل. تُدخَل قيمة الطول L وقيمة العرض W، ثم تُحسب المساحة بالعلاقة M=L×W، وتُعرض قيمة M.",
+            "marks": 10,
+            "options": null,
+            "expectedAnswer": "التحليل: المدخلات L وW، والمخرج M، والمعالجة M=L×W. الخوارزمية: البداية، قراءة L وW، حساب M، طباعة M، النهاية. المخطط: بداية ← إدخال L وW ← حساب M=L×W ← إخراج M ← نهاية.",
+            "rubric": [
+              {
+                "point": "تحديد المدخلين L وW والمخرج M والمعالجة M=L×W.",
+                "marks": 3
+              },
+              {
+                "point": "كتابة خطوات الخوارزمية المتسلسلة بترتيب صحيح.",
+                "marks": 3
+              },
+              {
+                "point": "رسم مخطط صحيح يتضمن البداية والإدخال والمعالجة والإخراج والنهاية والأسهم.",
+                "marks": 4
+              }
+            ],
+            "evidenceRefs": [
+              "final-lesson-b0239d19a828ffe87ca1:concept:sequential",
+              "final-lesson-b0239d19a828ffe87ca1:concept:design",
+              "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+              "final-lesson-b0239d19a828ffe87ca1:fact:rectangle"
+            ],
+            "cognitiveLevel": "analysis",
+            "difficulty": "balanced",
+            "questionType": "practical_scenario",
+            "visualRef": null,
+            "comparisonSubjects": null,
+            "comparisonDimensions": null,
+            "parts": [
+              {
+                "id": "q1-a",
+                "prompt": "أ) حلّل المسألة، وحدّد المدخلات والمخرجات والمعالجة.",
+                "marks": 3,
+                "expectedAnswer": "المدخلات: L وW (الطول والعرض). المخرجات: M (مساحة المستطيل). المعالجة: حساب M=L×W.",
+                "rubric": [
+                  {
+                    "point": "تحديد المدخلات L وW.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد المخرج M.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد المعالجة M=L×W.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:design",
+                  "final-lesson-b0239d19a828ffe87ca1:fact:rectangle"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q1-b",
+                "prompt": "ب) اكتب خوارزمية المسألة بخطوات مرقمة.",
+                "marks": 3,
+                "expectedAnswer": "1. البداية. 2. أدخل L وW. 3. احسب M=L×W. 4. اطبع M. 5. النهاية.",
+                "rubric": [
+                  {
+                    "point": "كتابة البداية وإدخال L وW.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة عملية حساب M=L×W.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة إخراج M والنهاية.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:sequential",
+                  "final-lesson-b0239d19a828ffe87ca1:fact:rectangle"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q1-c",
+                "prompt": "ج) ارسم مخطط سير العمليات في مساحة الإجابة، موضحاً البداية والنهاية والإدخال والإخراج والمعالجة والأسهم.",
+                "marks": 4,
+                "expectedAnswer": "شكل البداية ← إدخال L وW ← معالجة M=L×W ← إخراج M ← شكل النهاية، مع أسهم توضح اتجاه الانسياب.",
+                "rubric": [
+                  {
+                    "point": "إظهار البداية والنهاية.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار إدخال L وW برمز الإدخال.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار M=L×W كمعالجة وإخراج M.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "وصل الخطوات بأسهم مرتبة وواضحة.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+                  "final-lesson-b0239d19a828ffe87ca1:concept:sequential",
+                  "final-lesson-b0239d19a828ffe87ca1:fact:rectangle"
+                ],
+                "visualRef": null,
+                "items": []
+              }
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "practical-branching",
+        "title": "السؤال الثاني: مسألة ذات تفرع — القرار والتحليل والخوارزمية والمخطط",
+        "purpose": "تحليل مسألة مقارنة ثلاثة أعداد واختيار الأكبر، وتحديد المدخلات والمخرجات والمعالجة، ثم كتابة خوارزمية ذات تفرع ورسم مخطط سير العمليات.",
+        "marks": 10,
+        "evidenceRefs": [
+          "final-lesson-b0239d19a828ffe87ca1:concept:branching",
+          "final-lesson-b0239d19a828ffe87ca1:concept:design",
+          "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+          "final-lesson-b0239d19a828ffe87ca1:relationship:2"
+        ],
+        "questions": [
+          {
+            "id": "q2",
+            "kind": "practical_scenario",
+            "prompt": "أجب عن الأجزاء (أ)، (ب)، (ج) بالترتيب.",
+            "problemStatement": "تُدخَل ثلاثة أعداد A وB وC، ويُراد فحصها بالمقارنات الشرطية لتحديد القيمة العظمى وطباعتها.",
+            "marks": 10,
+            "options": null,
+            "expectedAnswer": "التحليل: المدخلات A وB وC، والمخرج القيمة العظمى، والمعالجة إجراء المقارنات الشرطية لتحديدها. الخوارزمية: البداية، قراءة A وB وC، فحص A>B؛ إن تحقق فحص A>C وطباعة A عند تحققه وإلا طباعة C؛ وإن لم يتحقق فحص B>C وطباعة B عند تحققه وإلا طباعة C؛ النهاية. المخطط يتبع القرارات والمسارات نفسها.",
+            "rubric": [
+              {
+                "point": "تحديد المدخلات والمخرج والمعالجة الشرطية.",
+                "marks": 3
+              },
+              {
+                "point": "كتابة خطوات الخوارزمية ذات التفرع بصورة صحيحة.",
+                "marks": 3
+              },
+              {
+                "point": "رسم مخطط يتضمن قرارات ومسارات نعم/لا وإخراج القيمة العظمى.",
+                "marks": 4
+              }
+            ],
+            "evidenceRefs": [
+              "final-lesson-b0239d19a828ffe87ca1:concept:branching",
+              "final-lesson-b0239d19a828ffe87ca1:concept:design",
+              "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+              "final-lesson-b0239d19a828ffe87ca1:relationship:2"
+            ],
+            "cognitiveLevel": "analysis",
+            "difficulty": "balanced",
+            "questionType": "practical_scenario",
+            "visualRef": null,
+            "comparisonSubjects": null,
+            "comparisonDimensions": null,
+            "parts": [
+              {
+                "id": "q2-a",
+                "prompt": "أ) حلّل المسألة، وحدّد المدخلات والمخرجات والمعالجة.",
+                "marks": 3,
+                "expectedAnswer": "المدخلات: A وB وC. المخرجات: القيمة العظمى المطبوعة. المعالجة: مقارنة الأعداد عبر شروط متتابعة لتحديد الأكبر.",
+                "rubric": [
+                  {
+                    "point": "تحديد المدخلات A وB وC.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد المخرج، وهو القيمة العظمى.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد المعالجة بالمقارنات الشرطية.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:design",
+                  "final-lesson-b0239d19a828ffe87ca1:relationship:2"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q2-b",
+                "prompt": "ب) اكتب خوارزمية المسألة بخطوات مرقمة.",
+                "marks": 3,
+                "expectedAnswer": "1. البداية. 2. اقرأ A وB وC. 3. إذا كان A>B، افحص A>C؛ اطبع A إذا تحقق الشرط، وإلا اطبع C. 4. إذا لم يكن A>B، افحص B>C؛ اطبع B إذا تحقق الشرط، وإلا اطبع C. 5. النهاية.",
+                "rubric": [
+                  {
+                    "point": "كتابة البداية وقراءة A وB وC.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة تفرع A>B ثم فحص A>C.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة فرع فحص B>C وإخراج القيمة المناسبة والنهاية.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:branching",
+                  "final-lesson-b0239d19a828ffe87ca1:relationship:2"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q2-c",
+                "prompt": "ج) ارسم مخطط سير العمليات في مساحة الإجابة، موضحاً البداية والنهاية والإدخال والقرارات والإخراج والأسهم.",
+                "marks": 4,
+                "expectedAnswer": "بداية ← إدخال A وB وC ← قرار A>B. مسار نعم يتجه إلى قرار A>C؛ نعم إلى إخراج A ولا إلى إخراج C. مسار لا من القرار الأول يتجه إلى قرار B>C؛ نعم إلى إخراج B ولا إلى إخراج C. تتجه مسارات الإخراج إلى النهاية.",
+                "rubric": [
+                  {
+                    "point": "إظهار البداية وإدخال A وB وC.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار القرارين A>B وA>C ومساريهما.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار القرار B>C ومخارج القيمة المناسبة.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "وصل المسارات بالأسهم إلى النهاية بوضوح.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+                  "final-lesson-b0239d19a828ffe87ca1:concept:branching",
+                  "final-lesson-b0239d19a828ffe87ca1:relationship:2"
+                ],
+                "visualRef": null,
+                "items": []
+              }
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "practical-iterative",
+        "title": "السؤال الثالث: مسألة تكرارية — التكرار والتحليل والخوارزمية والمخطط",
+        "purpose": "تحليل مسألة تكرارية لجمع الأعداد من 1 إلى 10، وتحديد القيم الأولية والمعالجة وشرط الخروج، ثم كتابة الخوارزمية ورسم مخطط سير العمليات.",
+        "marks": 10,
+        "evidenceRefs": [
+          "final-lesson-b0239d19a828ffe87ca1:concept:sum_loop",
+          "final-lesson-b0239d19a828ffe87ca1:concept:loops",
+          "final-lesson-b0239d19a828ffe87ca1:concept:symbols"
+        ],
+        "questions": [
+          {
+            "id": "q3",
+            "kind": "practical_scenario",
+            "prompt": "أجب عن الأجزاء (أ)، (ب)، (ج) بالترتيب.",
+            "problemStatement": "تبدأ عملية جمع الأعداد من 1 إلى 10 بالقيمتين S=1 وM=0. في كل دورة تُنفذ M=M+S ثم S=S+1. إذا أصبح S>10 تُطبع M، وإلا تتكرر عملية الجمع.",
+            "marks": 10,
+            "options": null,
+            "expectedAnswer": "التحليل: المدخلات غير مطلوبة؛ القيم الابتدائية S=1 وM=0، والمخرج M، والمعالجة جمع S في M وزيادة S ثم فحص S>10. الخوارزمية تبدأ بالقيم المذكورة وتكرر التحديثين حتى يتحقق شرط الخروج، ثم تطبع 55. المخطط يوضح التهيئة، والجمع، والزيادة، والقرار، والعودة أو الإخراج.",
+            "rubric": [
+              {
+                "point": "تحديد القيم الابتدائية والمخرج والمعالجة وشرط الخروج.",
+                "marks": 3
+              },
+              {
+                "point": "كتابة الخوارزمية التكرارية بترتيب صحيح.",
+                "marks": 3
+              },
+              {
+                "point": "رسم مخطط التكرار والقرار ومسار العودة والخروج.",
+                "marks": 4
+              }
+            ],
+            "evidenceRefs": [
+              "final-lesson-b0239d19a828ffe87ca1:concept:sum_loop",
+              "final-lesson-b0239d19a828ffe87ca1:concept:loops",
+              "final-lesson-b0239d19a828ffe87ca1:concept:symbols"
+            ],
+            "cognitiveLevel": "analysis",
+            "difficulty": "balanced",
+            "questionType": "practical_scenario",
+            "visualRef": null,
+            "comparisonSubjects": null,
+            "comparisonDimensions": null,
+            "parts": [
+              {
+                "id": "q3-a",
+                "prompt": "أ) حلّل المسألة، وحدّد المدخلات والمخرجات والمعالجة.",
+                "marks": 3,
+                "expectedAnswer": "لا توجد مدخلات من المستخدم؛ القيم الابتدائية S=1 وM=0. المخرج هو M بعد اكتمال الجمع. المعالجة: M=M+S، ثم S=S+1، وفحص S>10 لتحديد التوقف أو العودة.",
+                "rubric": [
+                  {
+                    "point": "تحديد عدم وجود مدخلات مستخدم وذكر القيم الابتدائية S=1 وM=0.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد المخرج M.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد عمليتي التحديث وشرط الخروج.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:sum_loop"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q3-b",
+                "prompt": "ب) اكتب خوارزمية المسألة بخطوات مرقمة.",
+                "marks": 3,
+                "expectedAnswer": "1. البداية. 2. اجعل S=1 وM=0. 3. اجعل M=M+S. 4. اجعل S=S+1. 5. إذا كان S>10 فاطبع M وانتقل إلى النهاية، وإلا عُد إلى الخطوة 3. 6. النهاية.",
+                "rubric": [
+                  {
+                    "point": "كتابة البداية والتهيئة S=1 وM=0.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة عمليتي الجمع والزيادة بترتيبهما.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة شرط S>10 ومسار الطباعة أو العودة والنهاية.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:sum_loop"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q3-c",
+                "prompt": "ج) ارسم مخطط سير العمليات في مساحة الإجابة، موضحاً البداية والنهاية والمعالجة والقرار والإخراج والأسهم.",
+                "marks": 4,
+                "expectedAnswer": "بداية ← تهيئة S=1 وM=0 ← معالجة M=M+S ← معالجة S=S+1 ← قرار S>10. مسار نعم إلى إخراج M ثم النهاية؛ ومسار لا يعود إلى معالجة M=M+S.",
+                "rubric": [
+                  {
+                    "point": "إظهار البداية والتهيئة.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار عمليتي الجمع والزيادة بالترتيب.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار قرار S>10 ومساري نعم ولا.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار إخراج M والنهاية وسهم العودة الواضح.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:sum_loop",
+                  "final-lesson-b0239d19a828ffe87ca1:concept:loops",
+                  "final-lesson-b0239d19a828ffe87ca1:concept:symbols"
+                ],
+                "visualRef": null,
+                "items": []
+              }
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "id": "practical-applications",
+        "title": "السؤال الرابع: مسألة تطبيقية — التطبيق المتكامل والتحليل والخوارزمية والمخطط",
+        "purpose": "تحليل تطبيق تكراري لحساب حاصل ضرب الأعداد من 1 إلى 10، وتحديد القيم الأولية والمعالجة والمخرج، ثم كتابة الخوارزمية ورسم مخطط سير العمليات.",
+        "marks": 10,
+        "evidenceRefs": [
+          "final-lesson-b0239d19a828ffe87ca1:concept:product_loop",
+          "final-lesson-b0239d19a828ffe87ca1:concept:tracing",
+          "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+          "final-lesson-b0239d19a828ffe87ca1:fact:factorial_trace"
+        ],
+        "questions": [
+          {
+            "id": "q4",
+            "kind": "practical_scenario",
+            "prompt": "أجب عن الأجزاء (أ)، (ب)، (ج) بالترتيب.",
+            "problemStatement": "لحساب حاصل ضرب الأعداد من 1 إلى 10، تبدأ القيمتان C=1 وAcc=1. في كل دورة تُنفذ Acc=Acc×C ثم C=C+1. عند تحقق C>10 تُطبع Acc، وإلا تتكرر عملية الضرب. الناتج المطلوب 3628800.",
+            "marks": 10,
+            "options": null,
+            "expectedAnswer": "التحليل: القيم الابتدائية C=1 وAcc=1، ولا توجد مدخلات من المستخدم؛ المخرج Acc، والمعالجة ضرب Acc في C ثم زيادة C وفحص C>10. الخوارزمية تكرر التحديثين حتى يتحقق شرط الخروج، ثم تطبع 3628800. المخطط يوضح التهيئة والضرب والزيادة والقرار ومسار العودة أو الطباعة.",
+            "rubric": [
+              {
+                "point": "تحديد القيم الأولية والمخرج والمعالجة وشرط الخروج.",
+                "marks": 3
+              },
+              {
+                "point": "كتابة خطوات الخوارزمية التكرارية بترتيب صحيح.",
+                "marks": 3
+              },
+              {
+                "point": "رسم مخطط يتضمن الحلقة والقرار ومسار العودة والإخراج.",
+                "marks": 4
+              }
+            ],
+            "evidenceRefs": [
+              "final-lesson-b0239d19a828ffe87ca1:concept:product_loop",
+              "final-lesson-b0239d19a828ffe87ca1:concept:tracing",
+              "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+              "final-lesson-b0239d19a828ffe87ca1:fact:factorial_trace"
+            ],
+            "cognitiveLevel": "analysis",
+            "difficulty": "balanced",
+            "questionType": "practical_scenario",
+            "visualRef": null,
+            "comparisonSubjects": null,
+            "comparisonDimensions": null,
+            "parts": [
+              {
+                "id": "q4-a",
+                "prompt": "أ) حلّل المسألة، وحدّد المدخلات والمخرجات والمعالجة.",
+                "marks": 3,
+                "expectedAnswer": "لا توجد مدخلات من المستخدم؛ القيم الابتدائية C=1 وAcc=1. المخرج Acc ويساوي 3628800. المعالجة: Acc=Acc×C، ثم C=C+1، ثم فحص C>10.",
+                "rubric": [
+                  {
+                    "point": "ذكر القيم الابتدائية C=1 وAcc=1 وعدم وجود مدخلات مستخدم.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد المخرج Acc وقيمته 3628800.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "تحديد عملية الضرب والزيادة وشرط الخروج.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:product_loop",
+                  "final-lesson-b0239d19a828ffe87ca1:fact:factorial_trace"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q4-b",
+                "prompt": "ب) اكتب خوارزمية المسألة بخطوات مرقمة.",
+                "marks": 3,
+                "expectedAnswer": "1. البداية. 2. اجعل C=1 وAcc=1. 3. اجعل Acc=Acc×C. 4. اجعل C=C+1. 5. إذا كان C>10 فاطبع Acc وانتقل إلى النهاية، وإلا عُد إلى الخطوة 3. 6. النهاية.",
+                "rubric": [
+                  {
+                    "point": "كتابة البداية والتهيئة C=1 وAcc=1.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة عمليتي الضرب والزيادة بترتيبهما.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "كتابة شرط C>10 ومسار الطباعة أو العودة والنهاية.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:product_loop",
+                  "final-lesson-b0239d19a828ffe87ca1:fact:factorial_trace"
+                ],
+                "visualRef": null,
+                "items": []
+              },
+              {
+                "id": "q4-c",
+                "prompt": "ج) ارسم مخطط سير العمليات في مساحة الإجابة، موضحاً البداية والنهاية والمعالجة والقرار والإخراج والأسهم.",
+                "marks": 4,
+                "expectedAnswer": "بداية ← تهيئة C=1 وAcc=1 ← معالجة Acc=Acc×C ← معالجة C=C+1 ← قرار C>10. مسار نعم إلى إخراج Acc ثم النهاية؛ ومسار لا يعود إلى معالجة Acc=Acc×C.",
+                "rubric": [
+                  {
+                    "point": "إظهار البداية والتهيئة.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار عمليتي الضرب والزيادة بالترتيب.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار قرار C>10 ومساري نعم ولا.",
+                    "marks": 1
+                  },
+                  {
+                    "point": "إظهار إخراج Acc والنهاية وسهم العودة الواضح.",
+                    "marks": 1
+                  }
+                ],
+                "evidenceRefs": [
+                  "final-lesson-b0239d19a828ffe87ca1:concept:product_loop",
+                  "final-lesson-b0239d19a828ffe87ca1:concept:symbols",
+                  "final-lesson-b0239d19a828ffe87ca1:fact:factorial_trace"
+                ],
+                "visualRef": null,
+                "items": []
+              }
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "packs": [
+    {
+      "key": "ac704b75a129e9da4345e70642dd733f5393fc77fe4e686f0df238f3a9ad7458",
+      "assignmentId": "subject-grade11-industrial-smartphone-practical",
+      "bookEditionId": "ps-edition-e6dc4913be02c0ba8b9c",
+      "pdfSha256": "f31a73c73775deafe27b8d1b71afac215da29b0e56bacf890ffc0178e4d2aaa3",
+      "unitId": "final-unit-a48f7fe9cdf639be8339",
+      "lessonId": "final-lesson-8326ed3317055cb1fd65",
+      "lessonTitle": "توظيف الخوارزميات لإيجاد حلول برمجية",
+      "physicalPages": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "printedPages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "schemaVersion": "2",
+      "promptVersion": "2",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "groundingMode": "VISUAL_ONLY",
+      "concepts": [
+        {
+          "sourcePages": [
+            37,
+            38
+          ],
+          "id": "salary",
+          "label": "تحليل مسألة الرواتب",
+          "explanation": "يتضمن الموقف جمع معطيات الموظف وشروط العلاوات والخصومات، وتحديد صافي الراتب مخرجاً، ثم بناء خوارزمية تكرارية والتحقق منها وتقويمها."
+        },
+        {
+          "sourcePages": [
+            39,
+            40
+          ],
+          "id": "bridge",
+          "label": "ترتيب خطوات عبور العائلة",
+          "explanation": "يعرض النشاط مشكلة عبور خمسة أشخاص بجسر ومصباح، وفق قيود الزمن وسعة الجسر، مع توجيهات مرتبة لنقل الأشخاص والمصباح بين A وB."
+        },
+        {
+          "sourcePages": [
+            40,
+            41
+          ],
+          "id": "logic",
+          "label": "التفكير المنطقي",
+          "explanation": "يساعد فهم المشكلة وجمع معلوماتها واختيار البدائل على التخطيط لحلها. ويعرض الدرس التفكير الاستنباطي والتفكير الاستقرائي نوعين رئيسين منه."
+        },
+        {
+          "sourcePages": [
+            42
+          ],
+          "id": "solution_stages",
+          "label": "مراحل حل المسائل بالحاسوب",
+          "explanation": "تشمل صياغة الحل فهم المسألة وتحديد عناصرها، وكتابة الخوارزمية، وتمثيلها بمخطط سير العمليات. وتشمل مرحلة البرنامج كتابته وترجمته وتنفيذه واختباره وتصحيح أخطائه."
+        },
+        {
+          "sourcePages": [
+            37,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ],
+          "id": "input_process_output",
+          "label": "مدخلات البرنامج ومعالجته ومخرجاته",
+          "explanation": "يتطلب تحليل المسألة تحديد البيانات اللازمة، والعمليات الحسابية والخطوات المنطقية، والنتائج المراد الوصول إليها."
+        },
+        {
+          "sourcePages": [
+            38,
+            43
+          ],
+          "id": "algorithm",
+          "label": "الخوارزمية وأنواعها",
+          "explanation": "الخوارزمية خطوات رياضية ومنطقية متسلسلة لحل مشكلة. ويعرض الدرس الخوارزميات المتسلسلة وذات التفرع والتكرارية."
+        },
+        {
+          "sourcePages": [
+            43,
+            44
+          ],
+          "id": "sequential",
+          "label": "الخوارزمية المتسلسلة",
+          "explanation": "تتتابع تعليماتها من البداية إلى النهاية دون تفرعات أو تكرارات؛ ومن أمثلتها حساب متوسط ثلاث علامات."
+        },
+        {
+          "sourcePages": [
+            43,
+            45,
+            46,
+            47
+          ],
+          "id": "branching",
+          "label": "الخوارزمية ذات التفرع",
+          "explanation": "تختبر شرطاً وتختار مسار التعليمات تبعاً لتحققه أو عدم تحققه. تشمل تطبيقاتها مقارنة عددين وتصنيف عدد أو معدل."
+        },
+        {
+          "sourcePages": [
+            37,
+            38,
+            43,
+            48,
+            49
+          ],
+          "id": "loop",
+          "label": "الخوارزمية التكرارية",
+          "explanation": "تعيد تسلسل خطوات عدداً من المرات. يعرض الدرس مثال طباعة الأعداد من 1 إلى 20 ومربعاتها، وأنشطة تتعلق بالمتسلسلات والعلامات."
+        }
+      ],
+      "facts": [
+        {
+          "sourcePages": [
+            37
+          ],
+          "id": "salary_inputs",
+          "statement": "من معطيات مسألة الراتب المذكورة: اسم الموظف، والشهادة، وسنوات الخدمة، والمواصلات، وعدد الأولاد، والدرجة. وتشمل المعالجة الراتب الأساسي والعلاوات والخصومات والضريبة."
+        },
+        {
+          "sourcePages": [
+            39
+          ],
+          "id": "bridge_constraints",
+          "statement": "يعمل المصباح 29 ثانية، ويحمل الجسر شخصين على الأكثر، وأزمنة عبور الأشخاص هي 1 و3 و6 و8 و12 ثانية."
+        },
+        {
+          "sourcePages": [
+            39
+          ],
+          "id": "bridge_order",
+          "statement": "ترتيب توجيهات العبور: ينتقل الأسرعان إلى B؛ يعود أسرع الموجودين في B بالمصباح إلى A؛ ينتقل الأبطآن من A إلى B؛ يعود أسرع الموجودين في B بالمصباح إلى A؛ ينتقل الأسرعان إلى B؛ يعود أسرع الموجودين في B بالمصباح إلى A؛ ثم ينتقل الشخصان المتبقيان من A إلى B."
+        },
+        {
+          "sourcePages": [
+            40
+          ],
+          "id": "bridge_start",
+          "statement": "يحدد الكتاب أول انتقال بصاحبي الزمنين 1 و3 إلى B، ثم عودة صاحب الزمن 1 بالمصباح إلى A."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "id": "algorithm_name",
+          "statement": "يذكر الكتاب أن الخوارزمية سميت نسبة إلى أبي جعفر محمد بن موسى الخوارزمي."
+        },
+        {
+          "sourcePages": [
+            44
+          ],
+          "id": "average_steps",
+          "statement": "مثال متوسط العلامات: البداية؛ قراءة ع1، ع2، ع3؛ حساب م = (ع1 + ع2 + ع3) ÷ 3؛ طباعة م؛ النهاية."
+        },
+        {
+          "sourcePages": [
+            45
+          ],
+          "id": "minimum_steps",
+          "statement": "مثال الأصغر بين رقمين: البداية؛ قراءة N1 وN2؛ جعل MIN مساوياً لـ N1؛ إذا كان N2 أكبر من MIN فالانتقال إلى الخطوة 6؛ وإلا جعل MIN مساوياً لـ N2؛ ثم طباعة MIN؛ النهاية."
+        },
+        {
+          "sourcePages": [
+            48
+          ],
+          "id": "squares_steps",
+          "statement": "مثال الأعداد ومربعاتها: البداية؛ I=1؛ حساب X=I×I؛ طباعة X وI؛ ثم I=I+1؛ إذا كان I أقل من أو يساوي 20 فالعودة إلى الخطوة 3؛ وإلا النهاية."
+        },
+        {
+          "sourcePages": [
+            48
+          ],
+          "id": "series_activity",
+          "statement": "يعرض نشاط المتسلسلة حدوداً تبدأ بـ 1/10 وتنتهي بـ 10/1، مع زيادة البسط واحداً ونقصان المقام واحداً في كل مرة."
+        },
+        {
+          "sourcePages": [
+            49
+          ],
+          "id": "grades_activity",
+          "statement": "يتناول نشاط آخر علامات 20 طالباً لإيجاد متوسط العلامات وأعلاها وأقلها، دون أن يقدم خطوات الخوارزمية مكتملة."
+        }
+      ],
+      "definitions": [
+        {
+          "sourcePages": [
+            40
+          ],
+          "term": "التفكير المنطقي",
+          "definition": "تفكير يُمارس لمعرفة أسباب المشكلات وعللها واختيار أفضل البدائل للتخلص منها."
+        },
+        {
+          "sourcePages": [
+            41
+          ],
+          "term": "التفكير الاستنباطي (الاستدلالي)",
+          "definition": "استخلاص نتيجة محددة من قاعدة عامة؛ وتكون النتيجة صحيحة إذا كانت القاعدة العامة صحيحة."
+        },
+        {
+          "sourcePages": [
+            41
+          ],
+          "term": "التفكير الاستقرائي",
+          "definition": "الوصول إلى قاعدة عامة من استنتاجات محددة، دون ضمان صحة القاعدة بالضرورة."
+        },
+        {
+          "sourcePages": [
+            42
+          ],
+          "term": "صياغة حل المسألة",
+          "definition": "تحديد الخطوات المتبعة للوصول إلى الحل وضمان صحته."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "term": "مدخلات البرنامج",
+          "definition": "البيانات اللازمة لمعرفة النتائج والمخرجات."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "term": "عمليات المعالجة",
+          "definition": "العمليات الحسابية والخطوات المنطقية التي تُجرى لحل المسألة."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "term": "مخرجات البرنامج",
+          "definition": "النتائج والمعلومات المراد الوصول إليها عند حل المسألة."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "term": "الخوارزمية",
+          "definition": "مجموعة خطوات رياضية ومنطقية متسلسلة لازمة لحل مشكلة."
+        },
+        {
+          "sourcePages": [
+            44
+          ],
+          "term": "الخوارزمية المتسلسلة",
+          "definition": "تعليمات تتتابع من بداية الخوارزمية إلى نهايتها، دون تفرعات أو تكرارات."
+        },
+        {
+          "sourcePages": [
+            45
+          ],
+          "term": "الخوارزمية ذات التفرع",
+          "definition": "خوارزمية تختبر شروطاً وتتبع مسارات تعليمات مختلفة بحسب تحقق الشرط."
+        },
+        {
+          "sourcePages": [
+            48
+          ],
+          "term": "الخوارزمية التكرارية",
+          "definition": "خوارزمية تعيد تسلسل الخطوات نفسه عدداً من المرات."
+        }
+      ],
+      "relationships": [
+        {
+          "sourcePages": [
+            43
+          ],
+          "description": "تُصاغ نتائج التفكير المنطقي للمسألة في خوارزمية توضح طريقة الحل وتساعد في المواقف المشابهة."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "description": "تُجرى المعالجة على المدخلات للوصول إلى مخرجات المسألة."
+        },
+        {
+          "sourcePages": [
+            41
+          ],
+          "description": "تساعد صياغة حلول المسائل في تنمية القدرة على التفكير لحل المشكلات، وكتابة برامج الحاسوب، والتخطيط للحياة اليومية."
+        },
+        {
+          "sourcePages": [
+            38
+          ],
+          "description": "يتحقق العمل على خوارزمية الرواتب من وضوح اللغة وتسلسل الخطوات وصحة المدخلات والمعالجة والمخرجات، ثم يعالج الأخطاء ويقوّم نجاعة الحل."
+        }
+      ],
+      "scientificNotation": [
+        {
+          "sourcePages": [
+            44
+          ],
+          "value": "م = (ع1 + ع2 + ع3) ÷ 3",
+          "context": "معادلة متوسط العلامات الثلاث في المثال المتسلسل."
+        },
+        {
+          "sourcePages": [
+            45
+          ],
+          "value": "Fahrenheit= 9/5 × Celsius -32",
+          "context": "معادلة التحويل كما وردت مطبوعة في نشاط الكتاب."
+        },
+        {
+          "sourcePages": [
+            46
+          ],
+          "value": "f(x) = { x ، x ≥ 0 ؛ -x ، x < 0 }",
+          "context": "اقتران القيمة المطلقة المعطى في نشاط التفرع."
+        },
+        {
+          "sourcePages": [
+            48
+          ],
+          "value": "X=I×I؛ I=I+1؛ I ≤ 20",
+          "context": "حساب المربع وزيادة العداد وشرط العودة في مثال الخوارزمية التكرارية."
+        },
+        {
+          "sourcePages": [
+            48
+          ],
+          "value": "1/10 + 2/9 + 3/8 + 4/7 + 5/6 + 6/5 + 7/4 + 8/3 + 9/2 + 10/1",
+          "context": "المتسلسلة المعطاة في النشاط التكراري."
+        }
+      ],
+      "tables": [
+        {
+          "sourcePages": [
+            37,
+            38
+          ],
+          "title": "العمل الكامل",
+          "summary": "يعرض خطوات العمل في مسألة الرواتب: جمع البيانات وتحليلها، والتخطيط، والتنفيذ، والتحقق، والتوثيق والتقديم، والتقويم، مع المنهجية والموارد."
+        },
+        {
+          "sourcePages": [
+            47
+          ],
+          "title": "المعدّل والتقدير",
+          "summary": "يربط الجدول المعدّل بالتقدير: 16 ≤ المعدّل «جيد جداً»، و14 ≤ المعدّل < 16 «جيد»، و12 ≤ المعدّل < 14 «حسن»، و10 ≤ المعدّل < 12 «مقبول»، والمعدّل < 10 «غير ناجح»."
+        }
+      ],
+      "figures": [
+        {
+          "sourcePages": [
+            39
+          ],
+          "description": "شكل (2-1): أزمة عائلة",
+          "educationalMeaning": "يصور أفراد العائلة والجسر وأزمنة العبور المختلفة لتطبيق ترتيب خطوات الحل تحت القيود."
+        },
+        {
+          "sourcePages": [
+            41
+          ],
+          "description": "شكل (2-2)",
+          "educationalMeaning": "يعرض أهداف تعلم صياغة الحل: التفكير لحل المشكلات، وكتابة برامج للحاسوب، والتخطيط للحياة اليومية."
+        },
+        {
+          "sourcePages": [
+            42
+          ],
+          "description": "شكل (2-3)",
+          "educationalMeaning": "يوضح مكونات صياغة الحل: فهم المسألة، وكتابة الخوارزمية، وتمثيلها بمخطط سير العمليات."
+        },
+        {
+          "sourcePages": [
+            42
+          ],
+          "description": "شكل (2-4)",
+          "educationalMeaning": "يعرض كتابة البرنامج وترجمته إلى لغة الآلة وتنفيذه، واختباره وتصحيح أخطائه."
+        },
+        {
+          "sourcePages": [
+            43
+          ],
+          "description": "شكل (2-5): عناصر حل المسألة",
+          "educationalMeaning": "يميز بين مدخلات البرنامج والمعالجة ومخرجات البرنامج."
+        }
+      ],
+      "learningObjectivesSuggested": [
+        "تحليل مسألة إلى مدخلات ومعالجة ومخرجات.",
+        "التمييز بين التفكير الاستنباطي والتفكير الاستقرائي.",
+        "توضيح مراحل صياغة حل المسألة وكتابة البرنامج وتنفيذه.",
+        "تمييز الخوارزميات المتسلسلة وذات التفرع والتكرارية.",
+        "تتبع ترتيب التعليمات والشروط والعودة في الخوارزميات المعروضة.",
+        "التحقق من خوارزمية حل مسألة الرواتب وتقويمها."
+      ],
+      "questionOpportunities": [
+        {
+          "conceptIds": [
+            "salary",
+            "input_process_output"
+          ],
+          "suggestedType": "short",
+          "sourcePages": [
+            37,
+            38
+          ]
+        },
+        {
+          "conceptIds": [
+            "bridge"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            39,
+            40
+          ]
+        },
+        {
+          "conceptIds": [
+            "logic"
+          ],
+          "suggestedType": "mcq",
+          "sourcePages": [
+            41
+          ]
+        },
+        {
+          "conceptIds": [
+            "solution_stages"
+          ],
+          "suggestedType": "short",
+          "sourcePages": [
+            42
+          ]
+        },
+        {
+          "conceptIds": [
+            "algorithm",
+            "sequential",
+            "branching",
+            "loop"
+          ],
+          "suggestedType": "mcq",
+          "sourcePages": [
+            43,
+            44,
+            45,
+            48
+          ]
+        },
+        {
+          "conceptIds": [
+            "sequential"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            44
+          ]
+        },
+        {
+          "conceptIds": [
+            "branching"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            45,
+            46,
+            47
+          ]
+        },
+        {
+          "conceptIds": [
+            "loop"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            48,
+            49
+          ]
+        }
+      ],
+      "generatedAt": "2026-12-05T10:41:02.533Z",
+      "responseModel": "gpt-6.1-terra",
+      "originalInputTokens": 29588,
+      "originalEstimatedUsd": 0.047313
+    },
+    {
+      "key": "8e8c64092ccfeccfc64085263bee6eaaa4fb175cc06c0a1cf908fb8bef9a4963",
+      "assignmentId": "subject-grade11-industrial-smartphone-practical",
+      "bookEditionId": "ps-edition-e6dc4913be02c0ba8b9c",
+      "pdfSha256": "f31a73c73775deafe27b8d1b71afac215da29b0e56bacf890ffc0178e4d2aaa3",
+      "unitId": "final-unit-a48f7fe9cdf639be8339",
+      "lessonId": "final-lesson-b0239d19a828ffe87ca1",
+      "lessonTitle": "توظيف مخطط سير العمليات لإيجاد حلول برمجية",
+      "physicalPages": [
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "printedPages": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "schemaVersion": "2",
+      "promptVersion": "2",
+      "provider": "openai",
+      "model": "gpt-6.1-terra",
+      "groundingMode": "VISUAL_ONLY",
+      "concepts": [
+        {
+          "sourcePages": [
+            52
+          ],
+          "id": "flowchart",
+          "label": "مخطط سير العمليات",
+          "explanation": "تمثيل بياني لخطوات الخوارزمية من البداية إلى النهاية، يُظهر الصورة العامة للحل قبل ترجمته إلى لغة برمجة."
+        },
+        {
+          "sourcePages": [
+            52
+          ],
+          "id": "symbols",
+          "label": "رموز المخطط واتجاه الانسياب",
+          "explanation": "تُستخدم أشكال مختلفة للبداية والنهاية، والإدخال والإخراج، والمعالجة، والقرار، والتوصيل، وتُبيّن الأسهم اتجاه الانسياب المنطقي."
+        },
+        {
+          "sourcePages": [
+            50,
+            53,
+            54
+          ],
+          "id": "design",
+          "label": "تحليل المسألة وبناء الحل",
+          "explanation": "تبدأ صياغة الحل بفهم المسألة وتحديد المعطيات والمعالجة والمخرجات، ثم كتابة الخوارزمية ورسم المخطط."
+        },
+        {
+          "sourcePages": [
+            53,
+            54,
+            55
+          ],
+          "id": "sequential",
+          "label": "المخطط المتسلسل",
+          "explanation": "تترتب التعليمات في مسار مستقيم من البداية إلى النهاية دون تفرعات. يعرض الدرس مثال حساب مساحة المستطيل بإدخال L وW ثم حساب M=L x W وطباعة M."
+        },
+        {
+          "sourcePages": [
+            55,
+            56
+          ],
+          "id": "branching",
+          "label": "المخطط ذو التفرع",
+          "explanation": "يختبر المخطط شرطاً ويتبع مساراً عند تحققه وآخر عند عدم تحققه؛ ومن تطبيقاته المقارنة بين A وB وC واختيار اسم الشهر وفق الرقم المدخل."
+        },
+        {
+          "sourcePages": [
+            56,
+            57,
+            59
+          ],
+          "id": "loops",
+          "label": "المخطط التكراري",
+          "explanation": "يعيد المخطط تسلسل خطوات عدداً من المرات، وتحدد نتيجة القرار مسار العودة أو الخروج."
+        },
+        {
+          "sourcePages": [
+            56
+          ],
+          "id": "sum_loop",
+          "label": "تكرار جمع الأعداد",
+          "explanation": "في مخطط جمع الأعداد من 1 إلى 10 تبدأ القيمتان S=1 وM=0، ثم تُنفذ M=M+S وS=S+1؛ إذا كان S>10 تُطبع M، وإلا يعود السهم إلى الجمع."
+        },
+        {
+          "sourcePages": [
+            58
+          ],
+          "id": "shapes",
+          "label": "التفرع لإيجاد مساحة شكل",
+          "explanation": "يستخدم النشاط ShapeCode لاختيار شكل القطعة، ويسمح بإعادة إدخال الرمز المختلف. يبيّن المخطط فرع المثلث T بقراءة B,H ثم حساب Area=0.5×B×H، وتبقى فروع أخرى غير مكتملة."
+        },
+        {
+          "sourcePages": [
+            51,
+            59,
+            60
+          ],
+          "id": "tracing",
+          "label": "تتبع الخوارزمية والتحقق منها",
+          "explanation": "تُتبع قيم المتغيرات والمخرجات أثناء التنفيذ وتُقارن بالمخرجات المطلوبة للتحقق من صحة الحل واكتشاف الأخطاء."
+        },
+        {
+          "sourcePages": [
+            59
+          ],
+          "id": "product_loop",
+          "label": "التكرار لحساب حاصل الضرب",
+          "explanation": "يبدأ مثال ضرب الأعداد من 1 إلى 10 بالقيمتين C=1 وAcc=1، ثم ينفذ Acc=Acc×C وC=C+1؛ عند C>10 يطبع Acc، وإلا يعود إلى الضرب."
+        },
+        {
+          "sourcePages": [
+            50,
+            51
+          ],
+          "id": "water",
+          "label": "تطبيق مخطط لحساب مستحقات المياه",
+          "explanation": "يتناول الموقف بناء مخطط تكراري لحساب المبالغ الشهرية، اعتماداً على معطيات منها اسم المشترك والقراءة السابقة والحالية وسعر الوحدة والديون السابقة، مع التحقق من الحل وتقييمه."
+        },
+        {
+          "sourcePages": [
+            60
+          ],
+          "id": "sentinel",
+          "label": "التوقف بقيمة مدخلة",
+          "explanation": "يعرض نشاط جمع الأرقام مخططاً يبدأ بـ Sum=0 ثم يقرأ N ويفحص N=0؛ يتجه فرع Yes إلى طباعة Sum، ويتجه فرع No إلى العملية المكتوبة Sum=N ثم العودة للقراءة. يُستخدم النشاط لتتبع المخطط وفحص صحته."
+        },
+        {
+          "sourcePages": [
+            61
+          ],
+          "id": "decrement_loop",
+          "label": "التكرار بإنقاص المتغير",
+          "explanation": "تعرض أسئلة الوحدة خوارزمية تبدأ بـ x=9 وsum=0، ثم تنفذ sum=sum + x وx=x-3، وتعود إلى الجمع إذا كان x>0، وإلا تطبع sum."
+        },
+        {
+          "sourcePages": [
+            54,
+            55,
+            57,
+            62
+          ],
+          "id": "applications",
+          "label": "تطبيقات صياغة الحل",
+          "explanation": "تتضمن الأنشطة صياغة حلول للمربعات والمجاميع والأجور الإضافية والمتسلسلات، وتعرض أسئلة الوحدة تطبيقات أخرى تشمل تحويل العملات والمضروب والمتوسطات."
+        }
+      ],
+      "facts": [
+        {
+          "sourcePages": [
+            53
+          ],
+          "id": "benefits",
+          "statement": "يسهل المخطط دراسة البرنامج ومراجعته وتعديله واكتشاف أخطائه، ويُستخدم لتوثيق عمليات الإدخال والإخراج والمعالجة."
+        },
+        {
+          "sourcePages": [
+            51,
+            53
+          ],
+          "id": "types",
+          "statement": "يعرض الدرس ثلاثة أنواع: المخطط المتسلسل، وذو التفرع، والتكراري."
+        },
+        {
+          "sourcePages": [
+            53,
+            54
+          ],
+          "id": "rectangle",
+          "statement": "مساحة المستطيل = الطول × العرض، ومحيطه = 2 × (الطول + العرض). أما المخطط المعروض فيحسب المساحة فقط."
+        },
+        {
+          "sourcePages": [
+            57
+          ],
+          "id": "overtime",
+          "statement": "في نشاط الأجور الإضافية، المبلغ الإضافي يساوي عدد الساعات الإضافية مضروباً في أجر الساعة."
+        },
+        {
+          "sourcePages": [
+            58
+          ],
+          "id": "shape_areas",
+          "statement": "يعرض نشاط الأشكال مساحة الدائرة = π × (نصف القطر)²، ومساحة المستطيل = الطول × العرض، ومساحة المثلث = نصف طول القاعدة × الارتفاع."
+        },
+        {
+          "sourcePages": [
+            59
+          ],
+          "id": "factorial_trace",
+          "statement": "في مثال حاصل ضرب الأعداد من 1 إلى 10، يعرض جدول التتبع القيمة Acc=3628800 عند C=11، وتظهر 3628800 في المخرجات."
+        }
+      ],
+      "definitions": [
+        {
+          "sourcePages": [
+            52
+          ],
+          "term": "مخطط سير العمليات (Flowchart)",
+          "definition": "تمثيل بياني للخوارزمية يوضح خطوات حل المسألة من بدايتها إلى نهايتها مع إخفاء التفاصيل الدقيقة لإظهار صورة الحل العامة."
+        },
+        {
+          "sourcePages": [
+            53
+          ],
+          "term": "المخطط المتسلسل",
+          "definition": "تعليمات مرتبة في سلسلة مستقيمة من بداية البرنامج إلى نهايته دون تفرعات."
+        },
+        {
+          "sourcePages": [
+            55
+          ],
+          "term": "المخطط ذو التفرع",
+          "definition": "مخطط يختبر شرطاً ويسلك مساراً وفق تحققه أو عدم تحققه."
+        },
+        {
+          "sourcePages": [
+            56
+          ],
+          "term": "المخطط التكراري",
+          "definition": "مخطط يعيد تسلسل الخطوات نفسه عدداً من المرات."
+        }
+      ],
+      "relationships": [
+        {
+          "sourcePages": [
+            52
+          ],
+          "description": "المستطيل يرمز إلى المعالجة، ومتوازي الأضلاع إلى الإدخال أو الإخراج، والمعين إلى القرار، والشكل مستدير الطرفين إلى البداية أو النهاية، والسهم إلى اتجاه الانسياب، والدائرة إلى التوصيل."
+        },
+        {
+          "sourcePages": [
+            55
+          ],
+          "description": "في مخطط القيمة العظمى تُقرأ A وB وC، ثم يُفحص A>B. عند نعم يُفحص A>C وتُطبع A عند نعم وC عند لا؛ وعند لا في الفحص الأول يُفحص B>C وتُطبع B عند نعم وC عند لا، ثم تتجه المسارات إلى النهاية."
+        },
+        {
+          "sourcePages": [
+            56
+          ],
+          "description": "في مخطط الأشهر يُقرأ الرقم ثم يُفحص الرقم=1؛ عند نعم يُطبع «كانون ثاني»، وعند لا يُفحص الرقم=2؛ عند نعم يُطبع «شباط»، وعند لا يستمر المخطط إلى فحص الرقم=3."
+        },
+        {
+          "sourcePages": [
+            58
+          ],
+          "description": "في مخطط الأشكال يؤدي تحقق ShapeCode=“T” إلى قراءة B,H وحساب Area=0.5×B×H، ثم طباعة Area. أما الرمز غير المقبول فيعيد المسار إلى قراءة ShapeCode."
+        }
+      ],
+      "scientificNotation": [
+        {
+          "sourcePages": [
+            54
+          ],
+          "value": "M=L x W",
+          "context": "معادلة مساحة المستطيل في المخطط المتسلسل."
+        },
+        {
+          "sourcePages": [
+            57
+          ],
+          "value": "1/3 + 2/3 + 1 + 4/3 + 5/3 + 2 + 7/3 + … + N/3",
+          "context": "متسلسلة في نشاط لإيجاد حاصل الجمع."
+        },
+        {
+          "sourcePages": [
+            58
+          ],
+          "value": "Area=0.5×B×H",
+          "context": "عملية حساب مساحة المثلث في فرع T."
+        },
+        {
+          "sourcePages": [
+            62
+          ],
+          "value": "1/(m+1) + 1/(m+2) + 1/(m+3) + ... + 1/(m+n)، m<n",
+          "context": "متسلسلة ضمن تطبيقات أسئلة الوحدة."
+        }
+      ],
+      "tables": [
+        {
+          "sourcePages": [
+            50,
+            51
+          ],
+          "title": "العمل الكامل",
+          "summary": "ينظم الموقف التعليمي في مراحل جمع البيانات والتخطيط والتنفيذ والتحقق والتوثيق والتقويم، مع منهجيات التعلم والموارد."
+        },
+        {
+          "sourcePages": [
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60
+          ],
+          "title": "عناصر المسألة، الخوارزمية، مخطط سير العمليات",
+          "summary": "تربط الجداول بين تحليل المدخلات والمخرجات والمعالجة، وكتابة الخوارزمية وتمثيلها بيانياً؛ بعضها مكتمل وبعضها أنشطة غير مكتملة."
+        },
+        {
+          "sourcePages": [
+            59,
+            60
+          ],
+          "title": "جدول التتبع",
+          "summary": "يعرض جدول مثال الضرب تغير قيمتي C وAcc حتى المخرجات، ويعرض نشاط آخر جدولاً غير مكتمل للمتغيرين N وSum."
+        }
+      ],
+      "figures": [
+        {
+          "sourcePages": [
+            52
+          ],
+          "description": "شكل (6-2): رموز تمثيل مخططات سير العمليات ومعانيها.",
+          "educationalMeaning": "يربط أشكال الرموز بأدوار البداية والنهاية والإدخال والإخراج والمعالجة والقرار والانسياب والتوصيل."
+        },
+        {
+          "sourcePages": [
+            54
+          ],
+          "description": "مخطط مساحة المستطيل.",
+          "educationalMeaning": "يوضح التسلسل: بداية، إدخال L وW، حساب M=L x W، طباعة M، نهاية."
+        },
+        {
+          "sourcePages": [
+            55
+          ],
+          "description": "مخطط القيمة العظمى بين A وB وC.",
+          "educationalMeaning": "يوضح استخدام قرارات متتابعة ومسارات نعم ولا لاختيار القيمة المطبوعة."
+        },
+        {
+          "sourcePages": [
+            56
+          ],
+          "description": "مخطط جمع الأعداد من 1 إلى 10.",
+          "educationalMeaning": "يوضح تهيئة المتغيرات والتجميع وزيادة العداد والعودة عند عدم تحقق شرط الخروج S>10."
+        },
+        {
+          "sourcePages": [
+            58
+          ],
+          "description": "مخطط مساحة الأشكال غير المكتمل.",
+          "educationalMeaning": "يجمع بين اختيار فرع حسب ShapeCode وإعادة المحاولة عند الرمز المختلف، مع إظهار فرع المثلث وطباعة Area."
+        },
+        {
+          "sourcePages": [
+            59
+          ],
+          "description": "مخطط حاصل ضرب الأعداد من 1 إلى 10.",
+          "educationalMeaning": "يوضح تحديث المجمع والعداد، ثم فحص C>10 لتحديد الطباعة أو تكرار الضرب."
+        },
+        {
+          "sourcePages": [
+            60
+          ],
+          "description": "مخطط جمع الأرقام حتى إدخال 0.",
+          "educationalMeaning": "يوفر مخططاً للتتبع والتحقق، وفي فرع عدم التوقف تظهر العملية Sum=N كما هي في الرسم."
+        }
+      ],
+      "learningObjectivesSuggested": [
+        "تفسير مفهوم مخطط سير العمليات وتمييز رموزه ووظائفها.",
+        "تحليل المعطيات والمعالجة والمخرجات وصياغة الخوارزمية والمخطط.",
+        "التمييز بين المخططات المتسلسلة وذات التفرع والتكرارية.",
+        "تتبع القرارات والحلقات وقيم المتغيرات للتحقق من صحة الحل.",
+        "توظيف المخططات في مسائل حسابية وحياتية."
+      ],
+      "questionOpportunities": [
+        {
+          "conceptIds": [
+            "flowchart",
+            "symbols"
+          ],
+          "suggestedType": "mcq",
+          "sourcePages": [
+            52
+          ]
+        },
+        {
+          "conceptIds": [
+            "design",
+            "water"
+          ],
+          "suggestedType": "short",
+          "sourcePages": [
+            50
+          ]
+        },
+        {
+          "conceptIds": [
+            "sequential"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            53,
+            54
+          ]
+        },
+        {
+          "conceptIds": [
+            "branching"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            55,
+            56
+          ]
+        },
+        {
+          "conceptIds": [
+            "sum_loop"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            56
+          ]
+        },
+        {
+          "conceptIds": [
+            "shapes"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            58
+          ]
+        },
+        {
+          "conceptIds": [
+            "product_loop",
+            "tracing"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            59
+          ]
+        },
+        {
+          "conceptIds": [
+            "sentinel",
+            "tracing"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            60
+          ]
+        },
+        {
+          "conceptIds": [
+            "decrement_loop"
+          ],
+          "suggestedType": "mcq",
+          "sourcePages": [
+            61
+          ]
+        },
+        {
+          "conceptIds": [
+            "applications"
+          ],
+          "suggestedType": "problem",
+          "sourcePages": [
+            62
+          ]
+        }
+      ],
+      "generatedAt": "2026-12-05T10:41:44.651Z",
+      "responseModel": "gpt-6.1-terra",
+      "originalInputTokens": 29588,
+      "originalEstimatedUsd": 0.047703
+    }
+  ]
+}

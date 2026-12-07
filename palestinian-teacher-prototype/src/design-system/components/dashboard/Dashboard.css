@@ -1,0 +1,68 @@
+/* ============================================================
+   Dashboard — teacher productivity dashboard for Arabic RTL.
+   Replaces decorative showcase art with real actions and metrics.
+   Uses primitives from UI Component System V2.
+   ============================================================ */
+
+/* Root */
+.dashboard { direction: rtl; }
+
+/* PageHeader used as welcome header */
+.page-header.default { margin-block-end: var(--space-4); }
+
+/* ---- Dashboard Cards ---- */
+
+/* Card base for dashboard */
+.dashboard-card {
+  margin-block: var(--space-3);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+/* Continue Working Card */
+.continue-card .dashboard-card { margin-block: var(--space-2); }
+.continue-card-header { display: flex; align-items: center; justify-content: space-between; margin-block: var(--space-1); }
+.continue-card-title { font: var(--type-body); color: var(--color-text-primary); margin: 0; }
+.continue-card-status { font: var(--type-meta); color: var(--color-text-muted); }
+
+/* Actions Grid */
+.actions-card { padding: var(--space-3); }
+.actions-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: var(--space-2); margin-block: var(--space-2); }
+.action-btn {
+  padding: var(--space-2) var(--space-3);
+  font: var(--type-meta);
+  border-radius: var(--radius-control);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-subtle);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+.action-btn.primary { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
+.action-btn.primary:hover { background: var(--color-primary-hover); }
+.action-btn.secondary { background: var(--color-surface-subtle); color: var(--color-text-primary); border-color: var(--color-border); }
+.action-btn.secondary:hover { background: var(--color-surface); }
+.action-btn.tertiary { background: transparent; color: var(--color-text-primary); border-color: var(--color-primary-edge); }
+.action-btn.tertiary:hover { background: var(--color-primary-wash); }
+
+/* Recent Activity */
+.recent-card { padding: var(--space-3); }
+.recent-list { display: flex; flex-direction: column; gap: var(--space-1); }
+.recent-list p.no-activity { margin: var(--space-2) 0; font: var(--type-meta); color: var(--color-text-muted); text-align: center; }
+
+/* Books Context */
+.books-card { padding: var(--space-3); }
+.books-info { display: flex; flex-direction: column; gap: var(--space-1); margin-block: var(--space-1); }
+.books-info span { font: var(--type-meta); color: var(--color-text-primary); }
+.books-lesson, .books-unit { font: var(--type-meta); color: var(--color-text-muted); }
+.books-continue { align-self: flex-start; }
+
+/* Trial Allowance */
+.dashboard-trial { margin-block: var(--space-2); padding-inline: var(--space-3); border-top: 1px solid var(--color-border-subtle); border-bottom: 1px solid var(--color-border-subtle); }
+.dashboard-trial .trial-label { font: var(--type-meta); color: var(--color-primary); }
+.dashboard-trial .trial-progress { margin-block: var(--space-1); }
+.dashboard-trial .trial-remaining { font: var(--type-meta); color: var(--color-text-primary); }
+
+/* No-data states */
+.dashboard-card .empty-state { margin: auto; }

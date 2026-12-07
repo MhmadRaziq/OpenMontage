@@ -1,0 +1,1542 @@
+/* TeachPad-matched production dashboard — Palestinian Teacher Platform */
+/* Geometry, radii, spacing, card treatment and interaction language follow
+   the observed TeachPad reference (design-reference/teachpad/*). Color and
+   typography are localized: Palestinian green #0F714B accent, Alexandria,
+   Arabic RTL, our own content. */
+
+/* ============================================================
+   Tokens — every colour and font declared at :root
+   ============================================================ */
+:root {
+  --tp-rail: 72px;
+  --tp-overlay: 220px;
+  --tp-gutter: 28px;
+  --tp-ease: cubic-bezier(0.2, 0, 0, 1);
+
+  /* Surfaces — white canvas, subtle warm layering. */
+  --color-canvas: #f6f7fa;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f0f3f8;
+  --color-border: #e3e9f1;
+  --color-border-soft: #eef2f7;
+  --color-border-strong: #c9d3e0;
+
+  /* Text — deep ink, restrained secondary. */
+  --color-text-primary: #16233a;
+  --color-text-secondary: #5c6e87;
+  --color-text-muted: #5c6e87;
+
+  /* Palestinian green — restrained accent, pill primary actions. */
+  --color-primary: #0f714b;
+  --color-primary-hover: #0b5c3d;
+  --color-primary-text: #ffffff;
+  --color-primary-wash: #eaf5f0;
+  --color-primary-edge: #9ccdb8;
+
+  /* Typography scale — Alexandria. */
+  --type-heading: 34px;
+  --type-section: 20px;
+  --type-title: 16px;
+  --type-body: 14px;
+  --type-meta: 13px;
+  --type-micro: 12px;
+
+  /* Radius — card 12/16, control 8, pill 999px (TeachPad primary pills). */
+  --radius-control: 8px;
+  --radius-card: 12px;
+  --radius-surface: 16px;
+  --radius-pill: 999px;
+
+  /* Shadows — cards no resting shadow; hover lift only; float for overlays. */
+  --shadow-card: 0 1px 2px #14243d0a;
+  --shadow-float: 0 16px 34px #16233a12;
+  --shadow-lift: 0 8px 24px #14243d14;
+
+  /* Motion — subtle, respect reduced motion. */
+  --motion-fast: 120ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-base: 200ms cubic-bezier(0.2, 0, 0, 1);
+}
+
+@supports (color: light-dark(#fff, #000)) {
+  :root {
+    --color-canvas: light-dark(#f6f7fa, #101826);
+    --color-surface: light-dark(#ffffff, #182335);
+    --color-surface-soft: light-dark(#f0f3f8, #202e44);
+    --color-border: light-dark(#e3e9f1, #2e3d55);
+    --color-border-soft: light-dark(#eef2f7, #2a3548);
+    --color-border-strong: light-dark(#c9d3e0, #44546e);
+    --color-text-primary: light-dark(#16233a, #eaf0f9);
+    --color-text-secondary: light-dark(#5c6e87, #b9c7d9);
+    --color-text-muted: light-dark(#5c6e87, #9daec5);
+  }
+}
+
+/* Hallmark-adjacent floor: no horizontal overflow. */
+html,
+body {
+  overflow-x: clip;
+}
+
+body:has(.workspace) {
+  background: var(--color-canvas);
+}
+
+/* ============================================================
+   1. Persistent rail — 72px, RIGHT edge (architecture preserved)
+      TeachPad: icon-only desktop rail, 24px glyphs, 8x6px padding,
+      4px row gap, subtle active wash, thin logical marker.
+   ============================================================ */
+@media screen and (min-width: 901px) {
+  .navigation.luxury-rail {
+    position: fixed !important;
+    inset-block: 0 !important;
+    inset-inline-start: 0 !important;
+    inset-inline-end: auto !important;
+    width: var(--tp-rail) !important;
+    min-width: var(--tp-rail) !important;
+    z-index: 30;
+    display: flex !important;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 6px !important;
+    background: transparent !important;
+    border-inline-end: 0 !important;
+    border-inline-start: 0 !important;
+    direction: rtl;
+    gap: 4px !important;
+  }
+
+  .navigation.luxury-rail .rail-brand {
+    width: 44px !important;
+    height: 44px !important;
+    min-height: 44px !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    background: transparent !important;
+    color: var(--color-primary) !important;
+    border-radius: var(--radius-control) !important;
+    flex: none;
+  }
+
+  .navigation.luxury-rail .rail-brand svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .navigation.luxury-rail .rail-brand:hover {
+    background: var(--color-surface-soft) !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center;
+    width: 100%;
+    margin: 0 !important;
+    padding: 0 !important;
+    gap: 4px !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button {
+    position: relative;
+    width: 44px !important;
+    min-width: 44px;
+    height: 44px !important;
+    min-height: 44px !important;
+    padding: 0 !important;
+    border: 0 !important;
+    border-radius: var(--radius-control) !important;
+    background: transparent !important;
+    color: var(--color-text-muted) !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    font: inherit;
+    transition: background 150ms var(--tp-ease), color 150ms var(--tp-ease);
+  }
+
+  .navigation.luxury-rail .desktop-nav button .nav-label {
+    display: none !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button .nav-glyph {
+    width: auto !important;
+    height: auto !important;
+    background: none !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .navigation.luxury-rail .desktop-nav button .nav-glyph svg {
+    width: 22px !important;
+    height: 22px !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button:hover:not(:disabled) {
+    background: var(--color-surface-soft) !important;
+    color: var(--color-text-primary) !important;
+  }
+
+  /* Active: soft wash + accented glyph (TeachPad keeps the rail unframed). */
+  .navigation.luxury-rail .desktop-nav button[aria-current="page"] {
+    background: var(--color-primary-wash) !important;
+    color: var(--color-primary-text) !important;
+    font-weight: var(--weight-semibold) !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button[aria-current="page"] .nav-glyph {
+    color: var(--color-primary) !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button[aria-current="page"]::before {
+    content: none !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button[data-group="library"],
+  .navigation.luxury-rail .desktop-nav button[data-group="settings"] {
+    margin-block-start: 16px !important;
+  }
+
+  .navigation.luxury-rail .desktop-nav button[data-group="library"]::after,
+  .navigation.luxury-rail .desktop-nav button[data-group="settings"]::after {
+    content: "";
+    position: absolute;
+    inset-block-start: -8px;
+    inset-inline: 6px;
+    height: 1px;
+    background: var(--color-border);
+  }
+
+  .navigation.luxury-rail .rail-tail {
+    margin-block-start: auto;
+    padding-block-start: 8px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    border-block-start: 1px solid var(--color-border);
+  }
+
+  .navigation.luxury-rail .rail-toggle {
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 17px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .navigation.luxury-rail .rail-toggle:hover {
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+  }
+
+  .navigation.luxury-rail .rail-avatar {
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+
+  .navigation.luxury-rail .rail-avatar:hover {
+    background: var(--color-primary-wash);
+    color: var(--color-primary-text);
+  }
+
+  /* ============================================================
+     2. Expanded navigation — one 220px panel above the rail (float shadow)
+     ============================================================ */
+  .rail-overlay {
+    position: fixed;
+    inset-block: 0;
+    inset-inline-start: 0;
+    width: var(--tp-overlay);
+    z-index: 40;
+    background: var(--color-surface);
+    border-inline-end: 1px solid var(--color-border);
+    box-shadow: var(--shadow-float);
+    transform: translateX(100%);
+    transition: transform 200ms var(--tp-ease);
+    pointer-events: none;
+    will-change: transform;
+  }
+
+  .rail-overlay.is-open {
+    transform: translateX(0);
+    pointer-events: auto;
+  }
+
+  .rail-overlay-inner {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 12px;
+  }
+
+  .rail-overlay-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2px 4px 12px;
+    border-block-end: 1px solid var(--color-border);
+  }
+
+  .rail-overlay-title {
+    font-size: 12px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-muted);
+  }
+
+  .rail-overlay-close {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .rail-overlay-close:hover {
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+  }
+
+  .rail-overlay-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-block: 10px;
+  }
+
+  .rail-overlay-nav button {
+    width: 100%;
+    min-height: 44px;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0 10px;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-secondary);
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 150ms var(--tp-ease), color 150ms var(--tp-ease);
+  }
+
+  .rail-overlay-nav button .nav-glyph {
+    display: inline-flex;
+    width: 22px;
+    height: 22px;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .rail-overlay-nav button .nav-glyph svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .rail-overlay-nav button:hover:not(:disabled) {
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+  }
+
+  .rail-overlay-nav button[aria-current="page"] {
+    background: var(--color-primary-wash);
+    color: var(--color-primary-text);
+  }
+
+  .rail-overlay-nav button[aria-current="page"] .nav-glyph {
+    color: var(--color-primary);
+  }
+
+  .rail-overlay-foot {
+    margin-block-start: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    padding: 14px 8px 6px;
+    border-block-start: 1px solid var(--color-border);
+  }
+
+  .rail-overlay-foot strong {
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+  }
+
+  .rail-overlay-foot span {
+    font-size: 12px;
+    color: var(--color-text-muted);
+  }
+
+  /* ============================================================
+     3. Workspace reserves the rail gutter, quiet topbar ~64px
+     ============================================================ */
+  .navigation.luxury-rail + .rail-overlay + main.workspace,
+  main.workspace {
+    margin-inline-start: var(--tp-rail) !important;
+    margin-inline-end: 0 !important;
+    max-inline-size: none !important;
+    max-width: none !important;
+    width: auto !important;
+    padding: 0 var(--tp-gutter) 44px !important;
+  }
+
+  .workspace .topbar {
+    height: 64px !important;
+    min-height: 64px !important;
+    margin: 0 calc(var(--tp-gutter) * -1) 0 !important;
+    padding: 0 var(--tp-gutter) !important;
+    background: var(--color-surface);
+    border-block-end: 1px solid var(--color-border) !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+
+  .topbar-context {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+
+  .workspace .topbar .wordmark {
+    font-size: 15px !important;
+    font-weight: var(--weight-bold) !important;
+    color: var(--color-text-primary) !important;
+    background: none;
+    border: 0;
+    padding: 0;
+    min-height: 0;
+    letter-spacing: 0;
+  }
+
+  .workspace .topbar .wordmark:hover {
+    background: none;
+    color: var(--color-primary) !important;
+  }
+
+  .topbar-current {
+    font-size: var(--type-meta);
+    color: var(--color-text-muted);
+    padding-inline-start: 12px;
+    border-inline-start: 1px solid var(--color-border);
+    white-space: nowrap;
+  }
+
+  .topbar-utility {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+  }
+
+  .save-status {
+    font-size: var(--type-meta);
+    color: var(--color-text-muted);
+    margin: 0 6px;
+  }
+
+  .trial-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 32px;
+    padding: 4px 10px;
+    border: 0;
+    border-radius: var(--radius-pill);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: var(--type-meta);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+
+  .trial-note:hover {
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+  }
+
+  .trial-note-dot {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    flex: none;
+  }
+
+  .workspace .theme-toggle {
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    padding: 0;
+    border: 0 !important;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-muted);
+  }
+
+  .workspace .theme-toggle:hover {
+    background: var(--color-surface-soft);
+    color: var(--color-text-primary);
+  }
+
+  .workspace .profile-control > button {
+    min-height: 40px;
+    padding: 2px 8px !important;
+    gap: 4px !important;
+    border: 0 !important;
+    border-radius: var(--radius-control) !important;
+    background: transparent !important;
+  }
+
+  .workspace .profile-control > button:hover {
+    background: var(--color-surface-soft) !important;
+  }
+
+  .workspace .avatar {
+    width: 30px !important;
+    height: 30px !important;
+    border-radius: var(--radius-control) !important;
+  }
+
+  .workspace .profile-name {
+    display: none !important;
+  }
+
+  .profile-caret {
+    color: var(--color-text-muted);
+    display: inline-flex;
+  }
+
+  .profile-caret svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* ============================================================
+     4. Dashboard hero — centred greeting, subtext, wide search pill
+     ============================================================ */
+  .workspace:focus,
+  .workspace:focus-visible {
+    outline: none !important;
+  }
+
+  /* Neutralise the earlier hero-card grid (shell-polish caps it at 200px and
+     splits it into two columns, which clips this dashboard). */
+  .home-feature.lux-today {
+    margin: 24px 0 0 !important;
+    padding: 0 !important;
+    min-block-size: 0 !important;
+    max-block-size: none !important;
+    display: block !important;
+    grid-template-columns: none !important;
+    gap: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-inline-start: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+    isolation: isolate;
+  }
+
+  .lux-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    padding-block: 26px 4px;
+  }
+
+  .lux-greeting {
+    margin: 0;
+    font-size: clamp(30px, 3vw, 40px);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+  }
+
+  .lux-subtext {
+    margin: 0;
+    font-size: 15px;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+  }
+
+  .lux-search {
+    width: 100%;
+    max-width: 720px;
+    margin-block-start: 14px;
+  }
+
+  .lux-search .workspace-search-field {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 48px;
+    padding-inline: 18px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-card);
+    transition: border-color 150ms var(--tp-ease), box-shadow 150ms var(--tp-ease);
+  }
+
+  .lux-search .workspace-search-field:focus-within {
+    border-color: var(--color-primary-edge);
+    box-shadow: 0 0 0 4px var(--color-primary-wash);
+  }
+
+  .lux-search .workspace-search-field svg {
+    width: 18px;
+    height: 18px;
+    color: var(--color-text-muted);
+    flex: none;
+  }
+
+  .lux-search input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-family: var(--font-ui);
+    font-size: 14px;
+  }
+
+  .lux-search input::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  .lux-search input:focus {
+    outline: none;
+  }
+
+  /* ============================================================
+     5. Tool cards — TeachPad stat-card treatment: tinted icon square,
+     tool name, created count, quiet caption, hover lift only.
+     ============================================================ */
+  .lux-tools {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-block-start: 34px;
+  }
+
+  .lux-tile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+    min-height: 96px;
+    padding: 16px 18px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-surface);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-card);
+    text-align: start;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    transition:
+      border-color 150ms var(--tp-ease),
+      transform 120ms var(--tp-ease),
+      box-shadow 150ms var(--tp-ease);
+  }
+
+  .lux-tile:hover {
+    border-color: var(--color-primary-edge);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lift);
+  }
+
+  .lux-tile:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  .lux-tile-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: var(--color-primary-wash);
+    color: var(--color-primary);
+  }
+
+  .lux-tile-icon svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .lux-tile-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    min-width: 0;
+    text-align: start;
+  }
+
+  .lux-tile-copy strong {
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+    line-height: 1.35;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  .lux-tile-count {
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--color-text-primary);
+    letter-spacing: -0.02em;
+  }
+
+  .lux-tile-copy small {
+    font-size: 12px;
+    color: var(--color-text-muted);
+    line-height: 1.3;
+  }
+
+  /* Centred secondary action under the tool row (TeachPad: View All Tools). */
+  .lux-tools-more {
+    display: flex;
+    justify-content: center;
+    margin-block-start: 20px;
+  }
+
+  .lux-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 20px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    cursor: pointer;
+    transition: background 150ms var(--tp-ease), color 150ms var(--tp-ease),
+      border-color 150ms var(--tp-ease), box-shadow 150ms var(--tp-ease);
+  }
+
+  .lux-pill:hover {
+    background: var(--color-primary-wash);
+    border-color: var(--color-primary-edge);
+    color: var(--color-primary);
+    box-shadow: var(--shadow-lift);
+  }
+
+  /* ============================================================
+     6. Work area — two columns: document register + teaching library
+     ============================================================ */
+  .lux-compose {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+    margin-block-start: 40px;
+  }
+
+  .lux-col-main,
+  .lux-col-side {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .lux-col-side {
+    gap: 4px;
+  }
+
+  .lux-section {
+    margin-block-end: 30px;
+  }
+
+  .lux-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-block-end: 6px;
+  }
+
+  .lux-section-head h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0;
+    font-size: var(--type-section);
+    font-weight: 800;
+    color: var(--color-text-primary);
+    letter-spacing: -0.005em;
+  }
+
+  .lux-section-glyph {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: var(--color-primary-wash);
+    color: var(--color-primary);
+  }
+
+  .lux-section-glyph svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .lux-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    min-height: 0;
+    cursor: pointer;
+  }
+
+  .lux-link:hover {
+    background: var(--color-primary-wash);
+    color: var(--color-primary);
+  }
+
+  .lux-link:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  .lux-link svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  /* Recent work — compact document rows, no cards. */
+  .lux-recent.resource-list {
+    background: transparent !important;
+    border: 0 !important;
+    border-block-start: 1px solid var(--color-border) !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    margin-block-start: 10px;
+  }
+
+  .lux-recent .resource-row {
+    min-height: 62px;
+    padding: 0 4px !important;
+    gap: 12px !important;
+    border-block-end: 1px solid var(--color-border) !important;
+    background: transparent;
+    transition: background 140ms var(--tp-ease);
+  }
+
+  .lux-recent .resource-row:hover {
+    background: var(--color-surface-soft);
+  }
+
+  .lux-recent .resource-icon {
+    width: 34px !important;
+    height: 34px !important;
+    border-radius: 10px !important;
+    background: var(--color-primary-wash) !important;
+    color: var(--color-primary) !important;
+    flex: none;
+  }
+
+  .lux-recent .resource-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .lux-recent .resource-icon.tone-mint {
+    background: var(--color-primary-wash) !important;
+    color: var(--color-primary) !important;
+  }
+
+  .lux-recent .resource-open {
+    padding: 0 !important;
+    min-height: 0;
+    justify-content: flex-start !important;
+    align-items: flex-start !important;
+    text-align: start !important;
+  }
+
+  .lux-recent .resource-open strong {
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+  }
+
+  .lux-recent .resource-open small {
+    margin-block-start: 3px;
+    font-size: var(--type-meta);
+    color: var(--color-text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+
+  .lux-recent .resource-date {
+    font-size: var(--type-meta);
+    color: var(--color-text-muted);
+    min-inline-size: 72px;
+    text-align: end;
+    flex: none;
+  }
+
+  .lux-recent .star,
+  .lux-recent .row-menu summary {
+    width: 32px;
+    height: 32px;
+    min-height: 32px;
+    padding: 0 !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0 !important;
+    border-radius: var(--radius-control) !important;
+    background: transparent !important;
+    color: var(--color-text-muted) !important;
+    cursor: pointer;
+  }
+
+  .lux-recent .star:hover,
+  .lux-recent .row-menu summary:hover {
+    background: var(--color-surface-soft) !important;
+    color: var(--color-text-primary) !important;
+  }
+
+  .lux-recent .star svg,
+  .lux-recent .row-menu summary svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  /* Teaching materials — compact subject register with markers. */
+  .lux-library {
+    border-block-start: 1px solid var(--color-border);
+    margin-block-start: 10px;
+  }
+
+  .lux-material {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 56px;
+    padding: 0 4px;
+    border: 0;
+    border-block-end: 1px solid var(--color-border);
+    border-radius: 0;
+    background: transparent;
+    text-align: start;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    transition: background 140ms var(--tp-ease);
+  }
+
+  .lux-material:hover {
+    background: var(--color-surface-soft);
+  }
+
+  .lux-material:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  .lux-material-marker {
+    width: 3px;
+    height: 20px;
+    flex: none;
+    border-radius: 2px;
+    background: var(--color-primary-edge);
+    opacity: 0.7;
+  }
+
+  .lux-material:hover .lux-material-marker {
+    background: var(--color-primary);
+    opacity: 1;
+  }
+
+  .lux-material-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .lux-material-copy strong {
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .lux-material-copy small {
+    font-size: var(--type-meta);
+    font-weight: var(--weight-regular);
+    color: var(--color-text-muted);
+  }
+
+  .lux-material > svg {
+    width: 15px;
+    height: 15px;
+    color: var(--color-text-muted);
+    flex: none;
+  }
+
+  /* Books — the teacher's shelf: quiet rows, quiet spine. */
+  .lux-books {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-block-start: 12px;
+  }
+
+  .lux-book {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 56px;
+    padding: 10px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    text-align: start;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    transition:
+      background 140ms var(--tp-ease),
+      border-color 140ms var(--tp-ease),
+      box-shadow 140ms var(--tp-ease),
+      transform 120ms var(--tp-ease);
+  }
+
+  .lux-book:hover {
+    border-color: var(--color-primary-edge);
+    box-shadow: var(--shadow-lift);
+    transform: translateY(-1px);
+  }
+
+  .lux-book-spine {
+    width: 4px;
+    height: 32px;
+    flex: none;
+    background: var(--color-primary-edge);
+    border-radius: 2px;
+    opacity: 0.9;
+  }
+
+  .lux-book-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .lux-book-copy strong {
+    font-size: 15px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+    line-height: 1.3;
+  }
+
+  .lux-book-copy small {
+    font-size: 12.5px;
+    font-weight: var(--weight-regular);
+    color: var(--color-text-muted);
+    line-height: 1.3;
+  }
+
+  .lux-book > svg {
+    width: 14px;
+    height: 14px;
+    color: var(--color-text-muted);
+    flex: none;
+  }
+
+  /* No decorative shadows on ordinary surfaces. */
+  .workspace .resource-list,
+  .workspace .home-section,
+  .workspace .pair-grid {
+    box-shadow: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .rail-overlay,
+    .navigation.luxury-rail .desktop-nav button,
+    .lux-tile,
+    .lux-book,
+    .lux-material,
+    .lux-link {
+      transition: none !important;
+    }
+    .lux-tile:hover,
+    .lux-book:hover {
+      transform: none !important;
+      box-shadow: none !important;
+    }
+  }
+}
+
+/* ============================================================
+   Small screens — keep the existing bottom bar architecture
+   ============================================================ */
+@media screen and (max-width: 900px) {
+  .navigation.luxury-rail {
+    position: fixed !important;
+    inset-block: auto 0 !important;
+    inset-inline: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    flex-direction: row;
+    padding: 4px 8px env(safe-area-inset-bottom) !important;
+    border-block-start: 1px solid var(--color-border) !important;
+    border-inline-end: 0 !important;
+    z-index: 30;
+  }
+
+  .navigation.luxury-rail .rail-brand,
+  .navigation.luxury-rail .desktop-nav,
+  .navigation.luxury-rail .rail-tail {
+    display: none !important;
+  }
+
+  .navigation.luxury-rail .mobile-nav {
+    display: flex !important;
+    width: 100%;
+    justify-content: space-around;
+    gap: 4px;
+    height: 62px;
+  }
+
+  .navigation.luxury-rail .mobile-nav button {
+    flex-direction: column;
+    min-width: 56px;
+    min-height: 56px;
+    border: 0;
+    background: transparent;
+    font-size: 10px;
+  }
+
+  .rail-overlay {
+    display: none;
+  }
+
+  .navigation.luxury-rail + main.workspace {
+    margin: 0 !important;
+    padding: 0 16px 92px !important;
+  }
+
+  .workspace .topbar {
+    margin: 0 -16px !important;
+    padding: 0 16px !important;
+  }
+
+  .home-feature.lux-today {
+    margin: 16px 0 0 !important;
+    display: block !important;
+    max-block-size: none !important;
+    min-block-size: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-inline-start: 0 !important;
+    box-shadow: none !important;
+  }
+
+  /* Hero */
+  .lux-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    padding-block: 10px 0;
+  }
+
+  .lux-greeting {
+    margin: 0;
+    font-size: 26px !important;
+    font-weight: 800;
+    line-height: 1.3;
+    color: var(--color-text-primary);
+    letter-spacing: -0.01em;
+  }
+
+  .lux-subtext {
+    margin: 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-text-secondary);
+  }
+
+  .lux-search {
+    width: 100%;
+    max-width: 100% !important;
+    margin-block-start: 12px;
+  }
+
+  .lux-search .workspace-search-field {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding-inline: 14px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+  }
+
+  .lux-search .workspace-search-field svg {
+    width: 17px;
+    height: 17px;
+    color: var(--color-text-muted);
+    flex: none;
+  }
+
+  .lux-search input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-text-primary);
+    font-family: var(--font-ui);
+    font-size: 14px;
+  }
+
+  .lux-search input::placeholder {
+    color: var(--color-text-muted);
+  }
+
+  .lux-search input:focus {
+    outline: none;
+  }
+
+  /* Tool cards */
+  .lux-tools {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    margin-block-start: 18px !important;
+  }
+
+  .lux-tile {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    min-height: 0 !important;
+    padding: 14px !important;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    text-align: start;
+    color: var(--color-text-primary);
+    cursor: pointer;
+  }
+
+  .lux-tile-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 11px;
+    background: var(--color-primary-wash);
+    color: var(--color-primary);
+    flex: none;
+  }
+
+  .lux-tile-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .lux-tile-copy {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    min-width: 0;
+    text-align: start;
+  }
+
+  .lux-tile-copy strong {
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+    color: var(--color-text-primary);
+    line-height: 1.35;
+  }
+
+  .lux-tile-copy small {
+    font-size: 11.5px;
+    color: var(--color-text-muted);
+    line-height: 1.4;
+  }
+
+  .lux-tools-more {
+    display: flex;
+    justify-content: center;
+    margin-block-start: 14px;
+  }
+
+  .lux-pill {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 18px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    background: var(--color-surface);
+    color: var(--color-text-secondary);
+    font-size: 13px;
+    font-weight: var(--weight-semibold);
+    cursor: pointer;
+  }
+
+  /* Work area — single column on small screens */
+  .lux-compose {
+    display: block;
+    margin-block-start: 24px;
+  }
+
+  .lux-section {
+    margin-block-end: 24px;
+  }
+
+  .lux-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-block-end: 4px;
+  }
+
+  .lux-section-head h2 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    font-size: 17px !important;
+    font-weight: 800;
+    color: var(--color-text-primary);
+  }
+
+  .lux-section-glyph {
+    width: 28px;
+    height: 28px;
+    min-width: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: var(--color-primary-wash);
+    color: var(--color-primary);
+  }
+
+  .lux-section-glyph svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .lux-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    padding: 4px 6px;
+    border: 0;
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 12.5px;
+    font-weight: var(--weight-semibold);
+    cursor: pointer;
+  }
+
+  .lux-link svg {
+    width: 13px;
+    height: 13px;
+  }
+
+  .lux-recent.resource-list {
+    background: transparent !important;
+    border: 0 !important;
+    border-block-start: 1px solid var(--color-border) !important;
+    border-radius: 0 !important;
+    margin-block-start: 8px;
+  }
+
+  .lux-recent .resource-row {
+    min-height: 56px;
+    border-block-end: 1px solid var(--color-border) !important;
+  }
+
+  .lux-library,
+  .lux-books {
+    display: block !important;
+    margin-block-start: 8px;
+  }
+
+  .lux-material {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 48px !important;
+    padding: 0 4px !important;
+    border: 0;
+    border-block-end: 1px solid var(--color-border);
+    background: transparent;
+    text-align: start;
+    color: var(--color-text-primary);
+    cursor: pointer;
+  }
+
+  .lux-material-marker {
+    width: 3px;
+    height: 18px;
+    flex: none;
+    border-radius: 2px;
+    background: var(--color-primary-edge);
+  }
+
+  .lux-material-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .lux-material-copy strong {
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+  }
+
+  .lux-material-copy small {
+    font-size: 12px;
+    color: var(--color-text-muted);
+  }
+
+  .lux-material > svg,
+  .lux-book > svg {
+    width: 15px;
+    height: 15px;
+    color: var(--color-text-muted);
+    flex: none;
+  }
+
+  .lux-book {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 52px !important;
+    padding: 8px 10px !important;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    text-align: start;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    margin-block-end: 8px;
+  }
+
+  .lux-book-spine {
+    width: 4px;
+    height: 28px;
+    flex: none;
+    border-radius: 2px;
+    background: var(--color-primary-edge);
+  }
+
+  .lux-book-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    flex: 1;
+  }
+
+  .lux-book-copy strong {
+    font-size: 14px;
+    font-weight: var(--weight-semibold);
+  }
+
+  .lux-book-copy small {
+    font-size: 12px;
+    color: var(--color-text-muted);
+  }
+}

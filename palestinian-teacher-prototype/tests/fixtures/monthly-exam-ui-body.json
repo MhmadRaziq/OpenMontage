@@ -1,0 +1,48 @@
+{
+  "task": "exam",
+  "documentType": "monthly_exam",
+  "selection": {
+    "gradeId": "grade-08",
+    "subjectId": "science",
+    "semester": 1,
+    "assignmentId": "official-375efc827963afb6f9",
+    "unitId": "unit-01",
+    "lessonId": "lesson-01-01"
+  },
+  "config": {
+    "rows": [
+      {
+        "type": "mcq",
+        "enabled": true,
+        "count": 5,
+        "marks": 1
+      },
+      {
+        "type": "true_false",
+        "enabled": true,
+        "count": 5,
+        "marks": 1
+      },
+      {
+        "type": "short",
+        "enabled": true,
+        "count": 2,
+        "marks": 2
+      },
+      {
+        "type": "problem",
+        "enabled": true,
+        "count": 2,
+        "marks": 3
+      }
+    ],
+    "target": 20,
+    "duration": 35,
+    "difficulty": "متوازن",
+    "instructions": "",
+    "approach": "تلقائي",
+    "lessonIds": [
+      "lesson-01-01"
+    ]
+  }
+}

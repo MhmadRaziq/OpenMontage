@@ -1,0 +1,493 @@
+[
+  {
+    "url": "https://elearn.edu.ps/landing3/c12s/",
+    "final": "https://elearn.edu.ps/c12s/",
+    "grade": 12,
+    "branch": "scientific",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 12 علمي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/en12s.pdf",
+        "eng12s"
+      ],
+      [
+        "الرياضيات",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/ma12-s.pdf",
+        "ma12s"
+      ],
+      [
+        "المطالعة والقواعد",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/ar12-s1.pdf",
+        "ar12s"
+      ],
+      [
+        "الفيزياء",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/py12-s.pdf",
+        "ph12s"
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/ch12s.pdf",
+        "chem12s"
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "02 | 1 | الكيمياء | الجدول الدوري الحديث | الفصل 1",
+        "https://elearn.edu.ps/2021-%d8%af%d8%b1%d8%b3-1-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-2-%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84/",
+        "chem12s"
+      ],
+      [
+        "العلوم الحياتية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/sc12s.pdf",
+        "sc12s"
+      ],
+      [
+        "التربية الإسلامية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/re12-s.pdf",
+        "re12s"
+      ],
+      [
+        "التكنولوجيا",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/it12s.pdf",
+        "it12s"
+      ],
+      [
+        "التربية المسيحية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12s/ch12si.pdf",
+        "ch12"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/landing3/c12in/",
+    "final": "https://elearn.edu.ps/c12in/",
+    "grade": 12,
+    "branch": "industrial",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 12 صناعي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/en12in.pdf",
+        "english"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/aram12in.pdf",
+        "arabic"
+      ],
+      [
+        "التربية الإسلامية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/re12-in.pdf.",
+        "religion"
+      ],
+      [
+        "الرياضيات | صناعي",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/ma12-in.pdf",
+        "math"
+      ],
+      [
+        "الرسم الصناعي",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/dr12in.pdf",
+        "engDrawing"
+      ],
+      [
+        "الفيزياء",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/py12-in.pdf",
+        "physics"
+      ],
+      [
+        "التكنولوجيا",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/it12in.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12in/ch12in.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/landing3/c12agr/",
+    "final": "https://elearn.edu.ps/c12agr/",
+    "grade": 12,
+    "branch": "agricultural",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 12 زراعي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/en12agr.pdf",
+        "english"
+      ],
+      [
+        "الرياضيات",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/ma12agr.pdf",
+        "math"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/aram12agr.pdf",
+        "arabic"
+      ],
+      [
+        "علم الزراعة | إنتاج نباتي",
+        "unknown",
+        "تحميل الكتاب | فصل أول",
+        "",
+        "plantProduction"
+      ],
+      [
+        "علم الزراعة | إنتاج حيواني",
+        "unknown",
+        "تحميل الكتاب | فصل أول",
+        "",
+        "animalProduction"
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/chem12agr.pdf",
+        "chemsitry"
+      ],
+      [
+        "الكيمياء",
+        "unknown",
+        "02 | 1 | الكيمياء | الجدول الدوري الحديث | الفصل 1",
+        "https://elearn.edu.ps/2021-%d8%af%d8%b1%d8%b3-1-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-2-%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84/",
+        "chemsitry"
+      ],
+      [
+        "العلوم الحياتية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/sc12agr.pdf",
+        "biology"
+      ],
+      [
+        "التربية الإسلامية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/re12-agr.pdf",
+        "religion"
+      ],
+      [
+        "التربية المسيحية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12agr/ch12agr.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/landing3/c12h/",
+    "final": "https://elearn.edu.ps/c12h/",
+    "grade": 12,
+    "branch": "literary",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 12 أدبي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c12/12h/en12h.pdf",
+        "english"
+      ],
+      [
+        "اللغة الإنجليزية | Reading Plus",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c12/12h/enr12h.pdf",
+        "readingPlus"
+      ],
+      [
+        "الرياضيات",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/ma12h.pdf",
+        "math"
+      ],
+      [
+        "المطالعة و القواعد",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/ar12-h1.pdf",
+        "arabic"
+      ],
+      [
+        "الأدب و البلاغة",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/ar12-h2.pdf",
+        "adab"
+      ],
+      [
+        "الدراسات الجغرافية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/ge12h.pdf",
+        "geography"
+      ],
+      [
+        "الدراسات التاريخية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/dira12h.pdf",
+        "history"
+      ],
+      [
+        "الثقافة العلمية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/sc12h.pdf",
+        "science"
+      ],
+      [
+        "التربية الإسلامية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/re12-h.pdf",
+        "religion"
+      ],
+      [
+        "التكنولوجيا",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/it12h.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12h/ch12h.pdf",
+        "christian"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/landing3/c12re/",
+    "final": "https://elearn.edu.ps/c12re/",
+    "grade": 12,
+    "branch": "sharia",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 12 شرعي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/en12re.pdf",
+        "english"
+      ],
+      [
+        "الرياضيات",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/ma12re.pdf",
+        "math"
+      ],
+      [
+        "المطالعة و القواعد",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/ar12-re1.pdf",
+        "arabic"
+      ],
+      [
+        "الأدب و البلاغة",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/ar12-re2.pdf",
+        "adab"
+      ],
+      [
+        "الدراسات التاريخية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/dira12re.pdf",
+        "history"
+      ],
+      [
+        "القرآن الكريم و علومه",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/12reoq.pdf",
+        "quraanScience"
+      ],
+      [
+        "الحديث الشريف وعلومه",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/12reoh.pdf",
+        "hadithScience"
+      ],
+      [
+        "العقيدة",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "",
+        "3aqida"
+      ],
+      [
+        "الفقه الإسلامي وأصوله",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/12reif.pdf",
+        "fiqh"
+      ],
+      [
+        "أساليب الدعوة وفن الخطاب",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c11/11re/11ream.pdf",
+        "da3wah"
+      ],
+      [
+        "التكنولوجيا",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12re/it12re.pdf",
+        "technology"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/landing3/c12ri/",
+    "final": "https://elearn.edu.ps/c12ri/",
+    "grade": 12,
+    "branch": "entrepreneurship",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف 12 ريادي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12ri/en12ri.pdf",
+        "english"
+      ],
+      [
+        "اللغة العربية | مهني",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12ri/ar12-ri1.pdf",
+        "arabic"
+      ],
+      [
+        "التربية الإسلامية",
+        "unknown",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c12/12ri/re12-ri.pdf",
+        "religion"
+      ],
+      [
+        "الرياضيات",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12ri/ma12ri.pdf",
+        "math"
+      ],
+      [
+        "إدارة واقتصاد",
+        "unknown",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c12/12ri/ae12ri.pdf",
+        "management"
+      ],
+      [
+        "المحاسبة",
+        "unknown",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c12/12ri/ac12ri.pdf",
+        "accounting"
+      ],
+      [
+        "المشاريع الصغيرة",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12ri/sp12ri.pdf",
+        "smallProjects"
+      ],
+      [
+        "التكنولوجيا",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12ri/it12ri.pdf",
+        "technology"
+      ],
+      [
+        "التربية المسيحية",
+        "unknown",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c12/12ri/ac12ri.pdf",
+        "Christian"
+      ]
+    ],
+    "tables": []
+  }
+]

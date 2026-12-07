@@ -1,0 +1,61 @@
+/* ============================================================
+   RadioCard — selectable-card pattern for selections such as
+   exam type (شهري / نصفي / نهائي), session type, etc.
+   Supports title, description, icon, badge, selected/disabled.
+   ============================================================ */
+
+/* Radio card base */
+.radio-card {
+  display: inline-flex;
+  flex-direction: column;
+  min-width: 80px;
+  padding: var(--space-3);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+/* Variant: selected */
+.radio-card-selected .radio-card {
+  border-color: var(--color-primary);
+  background: var(--color-primary-wash);
+  color: var(--color-primary-text);
+}
+
+/* Variant: disabled */
+.radio-card-disabled .radio-card {
+  opacity: var(--disabled-opacity);
+  pointer-events: none;
+}
+
+/* Icon */
+.radio-card-icon {
+  width: 20px;
+  height: 20px;
+  color: var(--color-text-primary);
+}
+
+/* Title */
+.radio-card-title {
+  margin: var(--space-1) 0 0;
+  font: var(--type-body);
+  color: var(--color-text-primary);
+  line-height: var(--line-normal);
+  direction: rtl;
+}
+
+/* Description */
+.radio-card-description {
+  margin: var(--space-1) 0 0;
+  font: var(--type-meta);
+  color: var(--color-text-muted);
+  line-height: var(--line-tight);
+  direction: rtl;
+}
+
+/* Badge */
+.radio-card-badge {
+  font: var(--type-meta);
+  color: var(--color-primary);
+}

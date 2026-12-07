@@ -1,0 +1,637 @@
+[
+  {
+    "job": {
+      "url": "https://elearn.edu.ps/cur1/",
+      "grade": 1,
+      "kind": "education_portal_supplement",
+      "source": "moe"
+    },
+    "status": 200,
+    "finalUrl": "https://elearn.edu.ps/cur1/",
+    "seenAt": "2026-11-24T12:58:34.988Z",
+    "books": [
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "لغتنا الجميلة",
+        "title": "لغتنا الجميلة",
+        "url": "https://elearn.azureedge.net/Books/c1/ar1-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "لغتنا الجميلة",
+        "title": "لغتنا الجميلة",
+        "url": "https://elearn.azureedge.net/Books/c1/ar1-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c1/ma1-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c1/ma1-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c1/en1-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c1/en1-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "التربية المسيحية",
+        "title": "التربية المسيحية",
+        "url": "https://elearn.azureedge.net/Books/c1/ch1.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "التربية الوطنية والحياتية",
+        "title": "التربية الوطنية والحياتية",
+        "url": "https://elearn.azureedge.net/Books/c1/tw1-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "التربية الوطنية والحياتية",
+        "title": "التربية الوطنية والحياتية",
+        "url": "https://elearn.azureedge.net/Books/c1/tw1-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "التربية الإسلامية",
+        "title": "التربية الإسلامية",
+        "url": "https://elearn.azureedge.net/Books/c1/re1-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 1,
+        "trackLabel": null,
+        "subjectLabel": "التربية الإسلامية",
+        "title": "التربية الإسلامية",
+        "url": "https://elearn.azureedge.net/Books/c1/re1-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      }
+    ],
+    "title": "المنهاج الدراسي | الصف الأول – البوابة التعليمية الفلسطينية",
+    "trackLabel": null
+  },
+  {
+    "job": {
+      "url": "https://elearn.edu.ps/c4-old/cur4/",
+      "grade": 4,
+      "kind": "education_portal_supplement",
+      "source": "moe"
+    },
+    "status": 200,
+    "finalUrl": "https://elearn.edu.ps/c4-old/cur4/",
+    "seenAt": "2026-11-24T12:58:35.984Z",
+    "books": [
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "لغتنا الجميلة",
+        "title": "لغتنا الجميلة",
+        "url": "https://elearn.azureedge.net/Books/c4/ar4-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "لغتنا الجميلة",
+        "title": "لغتنا الجميلة",
+        "url": "https://elearn.azureedge.net/Books/c4/ar4-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c4/ma4-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c4/ma4-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c4/en4-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c4/en4-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "التربية المسيحية",
+        "title": "التربية المسيحية",
+        "url": "https://elearn.azureedge.net/Books/c4/ch4.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "العلوم والحياة",
+        "title": "العلوم والحياة",
+        "url": "https://elearn.azureedge.net/Books/c4/sc4-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "العلوم والحياة",
+        "title": "العلوم والحياة",
+        "url": "https://elearn.azureedge.net/Books/c4/sc4-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "التنشئة الوطنية والاجتماعية",
+        "title": "التنشئة الوطنية والاجتماعية",
+        "url": "https://elearn.azureedge.net/Books/c4/tw4-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "التنشئة الوطنية والاجتماعية",
+        "title": "التنشئة الوطنية والاجتماعية",
+        "url": "https://elearn.azureedge.net/Books/c4/tw4-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "التربية الإسلامية",
+        "title": "التربية الإسلامية",
+        "url": "https://elearn.azureedge.net/Books/c4/re4-p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 4,
+        "trackLabel": null,
+        "subjectLabel": "التربية الإسلامية",
+        "title": "التربية الإسلامية",
+        "url": "https://elearn.azureedge.net/Books/c4/re4-p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      }
+    ],
+    "title": "المنهاج الدراسي | الصف الرابع – البوابة التعليمية الفلسطينية",
+    "trackLabel": null
+  },
+  {
+    "job": {
+      "url": "https://elearn.edu.ps/c11/11re/cur11re/",
+      "grade": 11,
+      "kind": "education_portal_supplement",
+      "source": "moe"
+    },
+    "status": 200,
+    "finalUrl": "https://elearn.edu.ps/c11/11re/cur11re/",
+    "seenAt": "2026-11-24T12:58:36.881Z",
+    "books": [
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "التكنولوجيا",
+        "title": "التكنولوجيا",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/it11re.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/ma11re.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/en11re.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "العقيدة",
+        "title": "العقيدة",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/11rec.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "الفقه الإسلامي وأصوله",
+        "title": "الفقه الإسلامي وأصوله",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/11reif.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "الحديث الشريف وعلومه",
+        "title": "الحديث الشريف وعلومه",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/11reh.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "القرآن الكريم وعلومه",
+        "title": "القرآن الكريم وعلومه",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/11req.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "الدراسات التاريخية",
+        "title": "الدراسات التاريخية",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/dira11rep1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "الدراسات التاريخية",
+        "title": "الدراسات التاريخية",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/dira11rep2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "الأدب والبلاغة",
+        "title": "الأدب والبلاغة",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/ar11-re2.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "المطالعة والقواعد والعروض والتعبير",
+        "title": "المطالعة والقواعد والعروض والتعبير",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/ar11-re1p1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "المطالعة والقواعد والعروض والتعبير",
+        "title": "المطالعة والقواعد والعروض والتعبير",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 11,
+        "trackLabel": "شرعي",
+        "subjectLabel": "أساليب الدعوة وفن الخطاب",
+        "title": "أساليب الدعوة وفن الخطاب",
+        "url": "https://elearn.azureedge.net/Books/c11/11re/11ream.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      }
+    ],
+    "title": "المنهاج الدراسي 11 شرعي – البوابة التعليمية الفلسطينية",
+    "trackLabel": "شرعي"
+  },
+  {
+    "job": {
+      "url": "https://elearn.edu.ps/c12/12ri/cur12ri/",
+      "grade": 12,
+      "kind": "education_portal_supplement",
+      "source": "moe"
+    },
+    "status": 200,
+    "finalUrl": "https://elearn.edu.ps/c12/12ri/cur12ri/",
+    "seenAt": "2026-11-24T12:58:37.915Z",
+    "books": [
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "التربية الإسلامية",
+        "title": "التربية الإسلامية",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/re12-ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "إدارة واقتصاد",
+        "title": "إدارة واقتصاد",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/ae12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/en12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "المحاسبة",
+        "title": "المحاسبة",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/ac12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/ma12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "التكنولوجيا",
+        "title": "التكنولوجيا",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/it12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "اللغة العربية",
+        "title": "اللغة العربية",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/ar12-ri1.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "المشاريع الصغيرة",
+        "title": "المشاريع الصغيرة",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/sp12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "ريادي",
+        "subjectLabel": "التربية المسيحية",
+        "title": "التربية المسيحية",
+        "url": "https://elearn.azureedge.net/Books/c12/12ri/ch12ri.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      }
+    ],
+    "title": "المنهاج الدراسي 12 ريادي – البوابة التعليمية الفلسطينية",
+    "trackLabel": "ريادي"
+  },
+  {
+    "job": {
+      "url": "https://elearn.edu.ps/c12/12it/cur12it/",
+      "grade": 12,
+      "kind": "education_portal_supplement",
+      "source": "moe"
+    },
+    "status": 200,
+    "finalUrl": "https://elearn.edu.ps/c12/12it/cur12it/",
+    "seenAt": "2026-11-24T12:58:39.041Z",
+    "books": [
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "التربية الإسلامية",
+        "title": "التربية الإسلامية",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/re12-it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "إتصالات وإلكترونيات",
+        "title": "إتصالات وإلكترونيات",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/ee12it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "English",
+        "title": "English",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/en12it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "التربية المسيحية",
+        "title": "التربية المسيحية",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/ch12it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "الثقافة العلمية",
+        "title": "الثقافة العلمية",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/sc12it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "الرياضيات",
+        "title": "الرياضيات",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/ma12it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "المطالعة والقواعد والعروض والتعبير",
+        "title": "المطالعة والقواعد والعروض والتعبير",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/ar12-it1.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "البرمجة والأتمتة",
+        "title": "البرمجة والأتمتة",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/prog12itp1.pdf",
+        "scope": "1",
+        "semesterLabel": "الفصل الأول",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "البرمجة والأتمتة",
+        "title": "البرمجة والأتمتة",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/prog12itp2.pdf",
+        "scope": "2",
+        "semesterLabel": "الفصل الثاني",
+        "kind": "textbook"
+      },
+      {
+        "grade": 12,
+        "trackLabel": "تكنولوجي",
+        "subjectLabel": "الريادة في الأعمال",
+        "title": "الريادة في الأعمال",
+        "url": "https://elearn.azureedge.net/Books/c12/12it/ri12it.pdf",
+        "scope": "unknown",
+        "semesterLabel": "تحميل الكتاب",
+        "kind": "textbook"
+      }
+    ],
+    "title": "المنهاج الدراسي 12 تكنولوجي – البوابة التعليمية الفلسطينية",
+    "trackLabel": "تكنولوجي"
+  }
+]

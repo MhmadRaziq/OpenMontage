@@ -1,0 +1,292 @@
+{
+  "artifactId": "50d91a70-20cc-4eed-aa2a-41c8c074f48b",
+  "owner": "local-teacher-1",
+  "type": "worksheet",
+  "subtype": "worksheet",
+  "scope": {
+    "gradeId": "grade-11",
+    "subjectId": "subject-specialization-mobile-applications",
+    "semesterId": "0",
+    "gradeLabel": "الصف الحادي عشر",
+    "subjectLabel": "تطبيقات الهواتف الذكية",
+    "semesterLabel": "سنوي — الفصلان",
+    "unitIds": [
+      "final-unit-322932ae863fe9dcf24d"
+    ],
+    "unitLabels": [
+      "أساسيات البرمجة"
+    ],
+    "lessonIds": [
+      "final-lesson-8bb347487e4920085671"
+    ],
+    "lessonLabels": [
+      "أساسيات البرمجة في بناء برنامج 1"
+    ],
+    "bookEdition": "ps-edition-e6dc4913be02c0ba8b9c",
+    "sourceLabel": "الكتاب المدرسي · 67، 68، 69، 70، 71، 72، 73، 74، 75، 76، 77، 78، 79، 80، 81، 82، 83، 84، 85، 86، 87، 88، 89، 90، 91، 92، 93، 94"
+  },
+  "originalFingerprint": "6777:78ddeb09",
+  "draftFingerprint": "6777:78ddeb09",
+  "reviewStatus": "APPROVED",
+  "reviewType": "HUMAN",
+  "reviewId": "706c12c1-356e-4d46-8615-653a22d9c683",
+  "reviewerId": "local-teacher-1",
+  "reviewedAt": "2026-12-04T19:05:20.042Z",
+  "version": 2,
+  "basedOnReviewId": "d3eb2835-16de-4e60-97c3-fdac316429ed",
+  "registrationBasis": "Existing teacher READY review; explicit user instruction to register approval for identical FINAL content.",
+  "positiveReference": true,
+  "referenceScope": "Grade 11 / Smartphone Applications / worksheet",
+  "questionFeedback": {},
+  "originalIssues": [
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.0",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.2",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.4",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.5",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.6",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.7",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.8",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.9",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "grade_difficulty_requires_review",
+      "path": "difficulty",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    }
+  ],
+  "draftIssues": [
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.0",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.2",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.4",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.5",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.6",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.7",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.8",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.9",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    },
+    {
+      "code": "grade_difficulty_requires_review",
+      "path": "difficulty",
+      "severity": "WARNING",
+      "repairable": false,
+      "level": "info",
+      "confidence": "LOW",
+      "basis": "REVIEW_REQUIRED"
+    }
+  ],
+  "draftChanges": [],
+  "classifications": [
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.0",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.2",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.4",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.5",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.6",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.7",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.8",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "answer_semantics_requires_review",
+      "path": "questions.9",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    },
+    {
+      "code": "grade_difficulty_requires_review",
+      "path": "difficulty",
+      "presentBefore": true,
+      "presentAfter": true,
+      "classification": "UNCERTAIN",
+      "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+    }
+  ],
+  "qualityComparison": {
+    "engineStatus": "PASS",
+    "score": 100,
+    "teacherDecision": "APPROVED",
+    "documentAgreement": true,
+    "blockingIssues": 0,
+    "warnings": 0,
+    "informationalFindings": 9,
+    "interpretation": "Document acceptance agrees with structural PASS. Informational semantic checks were reviewed at document level; no per-rule TP/FP/missed labels inferred."
+  }
+}

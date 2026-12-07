@@ -1,0 +1,5552 @@
+[
+  {
+    "url": "https://elearn.edu.ps/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:22.593Z",
+    "title": "البوابة التعليمية الفلسطينية – وزارة التربية والتعليم العالي",
+    "nav": [
+      [
+        "الصف 1 – مصادر تعلم",
+        "https://elearn.edu.ps/res-1/"
+      ],
+      [
+        "الصف 2 – مصادر تعلم",
+        "https://elearn.edu.ps/res-2/"
+      ],
+      [
+        "الصف 3 – مصادر تعلم",
+        "https://elearn.edu.ps/res-3/"
+      ],
+      [
+        "الصف 4 – مصادر تعلم",
+        "https://elearn.edu.ps/res-4/"
+      ],
+      [
+        "الصف الأول أساسي",
+        "https://elearn.edu.ps/c1/"
+      ],
+      [
+        "الصف الثاني أساسي",
+        "https://elearn.edu.ps/c2/"
+      ],
+      [
+        "الصف الثالث أساسي",
+        "https://elearn.edu.ps/c3/"
+      ],
+      [
+        "الصف الرابع أساسي",
+        "https://elearn.edu.ps/c4/"
+      ],
+      [
+        "الصف الخامس أساسي",
+        "https://elearn.edu.ps/c5/"
+      ],
+      [
+        "الصف السادس أساسي",
+        "https://elearn.edu.ps/c6/"
+      ],
+      [
+        "الصف السابع أساسي",
+        "https://elearn.edu.ps/c7/"
+      ],
+      [
+        "الصف الثامن أساسي",
+        "https://elearn.edu.ps/c8/"
+      ],
+      [
+        "الصف التاسع أساسي",
+        "https://elearn.edu.ps/c9/"
+      ],
+      [
+        "الصف العاشر الأساسي -أكاديمي",
+        "https://elearn.edu.ps/c10_aca"
+      ],
+      [
+        "الصف العاشر الأساسي – مهني",
+        "https://elearn.edu.ps/c10_meh/"
+      ],
+      [
+        "الصف 11 علمي",
+        "https://elearn.edu.ps/c11s/"
+      ],
+      [
+        "الصف 11 صناعي",
+        "https://elearn.edu.ps/c11en/"
+      ],
+      [
+        "الصف 11 زراعي",
+        "https://elearn.edu.ps/c11agr/"
+      ],
+      [
+        "الصف 11 أدبي",
+        "https://elearn.edu.ps/c11h/"
+      ],
+      [
+        "الصف 11 شرعي",
+        "https://elearn.edu.ps/c11re/"
+      ],
+      [
+        "الصف 11 ريادي",
+        "https://elearn.edu.ps/c11ri/"
+      ],
+      [
+        "الصف 12 علمي",
+        "https://elearn.edu.ps/landing3/c12s/"
+      ],
+      [
+        "الصف 12 صناعي",
+        "https://elearn.edu.ps/landing3/c12in/"
+      ],
+      [
+        "الصف 12 زراعي",
+        "https://elearn.edu.ps/landing3/c12agr/"
+      ],
+      [
+        "الصف 12 أدبي",
+        "https://elearn.edu.ps/landing3/c12h/"
+      ],
+      [
+        "الصف 12 شرعي",
+        "https://elearn.edu.ps/landing3/c12re/"
+      ],
+      [
+        "الصف 12 ريادي",
+        "https://elearn.edu.ps/landing3/c12ri/"
+      ],
+      [
+        "الصف 1 – مصادر تعلم",
+        "https://elearn.edu.ps/res-1/"
+      ],
+      [
+        "الصف 2 – مصادر تعلم",
+        "https://elearn.edu.ps/res-2/"
+      ],
+      [
+        "الصف 3 – مصادر تعلم",
+        "https://elearn.edu.ps/res-3/"
+      ],
+      [
+        "الصف 4 – مصادر تعلم",
+        "https://elearn.edu.ps/res-4/"
+      ],
+      [
+        "الصف الأول أساسي",
+        "https://elearn.edu.ps/c1/"
+      ],
+      [
+        "الصف الثاني أساسي",
+        "https://elearn.edu.ps/c2/"
+      ],
+      [
+        "الصف الثالث أساسي",
+        "https://elearn.edu.ps/c3/"
+      ],
+      [
+        "الصف الرابع أساسي",
+        "https://elearn.edu.ps/c4/"
+      ],
+      [
+        "الصف الخامس أساسي",
+        "https://elearn.edu.ps/c5/"
+      ],
+      [
+        "الصف السادس أساسي",
+        "https://elearn.edu.ps/c6/"
+      ],
+      [
+        "الصف السابع أساسي",
+        "https://elearn.edu.ps/c7/"
+      ],
+      [
+        "الصف الثامن أساسي",
+        "https://elearn.edu.ps/c8/"
+      ],
+      [
+        "الصف التاسع أساسي",
+        "https://elearn.edu.ps/c9/"
+      ],
+      [
+        "الصف العاشر الأساسي -أكاديمي",
+        "https://elearn.edu.ps/c10_aca"
+      ],
+      [
+        "الصف العاشر الأساسي – مهني",
+        "https://elearn.edu.ps/c10_meh/"
+      ],
+      [
+        "الصف 11 علمي",
+        "https://elearn.edu.ps/c11s/"
+      ],
+      [
+        "الصف 11 صناعي",
+        "https://elearn.edu.ps/c11en/"
+      ],
+      [
+        "الصف 11 زراعي",
+        "https://elearn.edu.ps/c11agr/"
+      ],
+      [
+        "الصف 11 أدبي",
+        "https://elearn.edu.ps/c11h/"
+      ],
+      [
+        "الصف 11 شرعي",
+        "https://elearn.edu.ps/c11re/"
+      ],
+      [
+        "الصف 11 ريادي",
+        "https://elearn.edu.ps/c11ri/"
+      ],
+      [
+        "الصف 12 علمي",
+        "https://elearn.edu.ps/landing3/c12s/"
+      ],
+      [
+        "الصف 12 صناعي",
+        "https://elearn.edu.ps/landing3/c12in/"
+      ],
+      [
+        "الصف 12 زراعي",
+        "https://elearn.edu.ps/landing3/c12agr/"
+      ],
+      [
+        "الصف 12 أدبي",
+        "https://elearn.edu.ps/landing3/c12h/"
+      ],
+      [
+        "الصف 12 شرعي",
+        "https://elearn.edu.ps/landing3/c12re/"
+      ],
+      [
+        "الصف 12 ريادي",
+        "https://elearn.edu.ps/landing3/c12ri/"
+      ],
+      [
+        "الصف 1",
+        "https://elearn.edu.ps/landing3/c1/"
+      ],
+      [
+        "الصف 2",
+        "https://elearn.edu.ps/landing3/c2/"
+      ],
+      [
+        "الصف 3",
+        "https://elearn.edu.ps/landing3/c3/"
+      ],
+      [
+        "الصف 4",
+        "https://elearn.edu.ps/landing3/c4/"
+      ],
+      [
+        "الصف 5",
+        "https://elearn.edu.ps/landing3/c5/"
+      ],
+      [
+        "الصف 6",
+        "https://elearn.edu.ps/landing3/c6/"
+      ],
+      [
+        "الصف 7",
+        "https://elearn.edu.ps/landing3/c7/"
+      ],
+      [
+        "الصف 8",
+        "https://elearn.edu.ps/landing3/c8/"
+      ],
+      [
+        "الصف 9",
+        "https://elearn.edu.ps/landing3/c9/"
+      ],
+      [
+        "10 أكاديمي",
+        "https://elearn.edu.ps/landing3/c10_aca/"
+      ],
+      [
+        "10 مهني",
+        "https://elearn.edu.ps/landing3/c10_meh/"
+      ],
+      [
+        "الحادي عشر علمي",
+        "https://elearn.edu.ps/landing3/c11s/"
+      ],
+      [
+        "الحادي عشر صناعي",
+        "https://elearn.edu.ps/landing3/c11en/"
+      ],
+      [
+        "الحادي عشر زراعي",
+        "https://elearn.edu.ps/landing3/c11agr/"
+      ],
+      [
+        "الحادي عشر أدبي",
+        "https://elearn.edu.ps/landing3/c11h/"
+      ],
+      [
+        "الحادي عشر شرعي",
+        "https://elearn.edu.ps/landing3/c11re/"
+      ],
+      [
+        "الحادي عشر ريادي",
+        "https://elearn.edu.ps/landing3/c11ri/"
+      ],
+      [
+        "الثاني عشر علمي",
+        "https://elearn.edu.ps/landing3/c12s/"
+      ],
+      [
+        "الثاني عشر صناعي",
+        "https://elearn.edu.ps/landing3/c12in/"
+      ],
+      [
+        "الثاني عشر زراعي",
+        "https://elearn.edu.ps/landing3/c12agr/"
+      ],
+      [
+        "الثاني عشر أدبي",
+        "https://elearn.edu.ps/landing3/c12h/"
+      ],
+      [
+        "الثاني عشر شرعي",
+        "https://elearn.edu.ps/landing3/c12re/"
+      ],
+      [
+        "الثاني عشر ريادي",
+        "https://elearn.edu.ps/landing3/c12ri/"
+      ]
+    ],
+    "tabs": [],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c1/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:23.547Z",
+    "title": "الصف الأول الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "1",
+        "panel": "ar1-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c1/ar1-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en1-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c1/en1-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma1-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c1/ma1-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re1-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c1/re1-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الوطنية والحياتية",
+        "term": "1",
+        "panel": "tw1-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c1/tw1-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch1",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c1/ch1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "2",
+        "panel": "ar1-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c1/ar1-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "eng1-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c1/en1-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma1-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c1/ma1-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re1-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c1/re1-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الوطنية والحياتية",
+        "term": "2",
+        "panel": "tw1-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c1/tw1-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch1",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c1/ch1.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c2/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:24.584Z",
+    "title": "الصف الثاني الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "1",
+        "panel": "ar2-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c2/ar2-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en2-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c2/en2-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma2-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c2/ma2-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re2-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c2/re2-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الوطنية والحياتية",
+        "term": "1",
+        "panel": "tw2-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c2/tw2-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch2",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c2/ch2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "2",
+        "panel": "ar2-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c2/ar2-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en2-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c2/en2-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma2-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c2/ma2-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re2-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c2/re2-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الوطنية والحياتية",
+        "term": "2",
+        "panel": "tw2-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c2/tw2-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch2",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c2/ch2.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c3/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:25.523Z",
+    "title": "الصف الثالث الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en3-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c3/en3-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma3-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c3/ma3-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc3-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c3/sc3-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "1",
+        "panel": "ar3-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c3/ar3-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re3-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c3/re3-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التنشئة الوطنية والاجتماعية",
+        "term": "1",
+        "panel": "tw3-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c3/tw3-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch3",
+        "books": [
+          [
+            "تحميل الكتاب | فصل سنوي",
+            "https://elearn.azureedge.net/Books/c3/ch3.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en3-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c3/en3-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma3-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c3/ma3-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc3-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c3/sc3-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "2",
+        "panel": "ar3-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c3/ar3-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re3-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c3/re3-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التنشئة الوطنية والاجتماعية",
+        "term": "2",
+        "panel": "tw3-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c3/tw3-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch3",
+        "books": [
+          [
+            "تحميل الكتاب | فصل سنوي",
+            "https://elearn.azureedge.net/Books/c3/ch3.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c4/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:26.458Z",
+    "title": "الصف الرابع الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en4-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c4/en4-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma4-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c4/ma4-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc4-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c4/sc4-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "1",
+        "panel": "ar4-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c4/ar4-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re4-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c4/re4-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التنشئة الوطنية والاجتماعية",
+        "term": "1",
+        "panel": "tw4-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c4/tw4-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch4",
+        "books": [
+          [
+            "تحميل الكتاب | فصل سنوي",
+            "https://elearn.azureedge.net/Books/c4/ch4.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en4-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c4/en4-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma4-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c4/ma4-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc4-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c4/sc4-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "لغتنا الجميلة",
+        "term": "2",
+        "panel": "ar4-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c4/ar4-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re4-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c4/re4-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التنشئة الوطنية والاجتماعية",
+        "term": "2",
+        "panel": "tw4-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c4/tw4-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch4",
+        "books": [
+          [
+            "تحميل الكتاب | فصل سنوي",
+            "https://elearn.azureedge.net/Books/c4/ch4.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c5/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:27.342Z",
+    "title": "الصف الخامس الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en5-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/en5-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma5-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c5/ma5-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "ar5-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c5/ar5-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc5-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c5/sc5-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re5-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c5/re5-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/taj5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "1",
+        "panel": "dira5-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/dira5-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/it5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "1",
+        "panel": "prog5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/prog5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c5/ch5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en5-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/en5-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma5-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c5/ma5-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "ar5-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c5/ar5-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc5-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c5/sc5-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re5-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c5/re5-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/taj5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "2",
+        "panel": "dira5-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/dira5-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/it5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "2",
+        "panel": "prog5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c5/prog5.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch5",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c5/ch5.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c6/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:28.924Z",
+    "title": "الصف السادس الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en6-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/en6-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma6-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c6/ma6-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "ar6-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c6/ar6-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc6-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c6/sc6-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re6-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c6/re6-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/taj6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "1",
+        "panel": "dira6-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/dira6-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/it6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "1",
+        "panel": "prog6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/prog6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c6/ch6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en6-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/en6-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma6-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c6/ma6-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "ar6-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c6/ar6-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc6-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c6/sc6-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re6-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c6/re6-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/taj6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "2",
+        "panel": "dira6-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/dira6-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/it6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "2",
+        "panel": "prog6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c6/prog6.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch6",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c6/ch6.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c7/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:29.998Z",
+    "title": "الصف السابع الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en7-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/en7-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma7-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c7/ma7-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "ar7-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c7/ar7-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc7-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/sc7-p01.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re7-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c7/re7-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/taj7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "1",
+        "panel": "dira7-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/dira7-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/it7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "1",
+        "panel": "prog7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/prog7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c7/ch7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en7-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/en7-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma7-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c7/ma7-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "ar7-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c7/ar7-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc7-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c7/sc7-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re7-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c7/re7-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/taj7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "2",
+        "panel": "dira7-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/dira7-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/it7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "2",
+        "panel": "prog7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c7/prog7.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch7",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c7/ch7.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c8/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:30.848Z",
+    "title": "الصف الثامن الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en8-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/en8-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma8-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c8/ma8-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "ar8-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c8/ar8-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc8-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/sc8-p01.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re8-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c8/re8-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/taj8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "1",
+        "panel": "dira8-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/dira8-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/it8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "1",
+        "panel": "prog8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/prog8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c8/ch8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en8-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/en8-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma8-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c8/ma8-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "ar8-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c8/ar8-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc8-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c8/sc8-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re8-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c8/re8-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/taj8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "2",
+        "panel": "dira8-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/dira8-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/it8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "2",
+        "panel": "prog8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c8/prog8.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch8",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c8/ch8.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c9/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:31.735Z",
+    "title": "الصف التاسع الأساسي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en9-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/en9-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma9-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c9/ma9-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "ar9-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c9/ar9-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "1",
+        "panel": "sc9-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c9/sc9-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re9-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c9/re9-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/taj9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "1",
+        "panel": "dira9-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/dira9-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/it9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "1",
+        "panel": "prog9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/prog9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c9/ch9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en9-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/en9-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "ma9-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c9/ma9-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "ar9-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c9/ar9-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم والحياة",
+        "term": "2",
+        "panel": "sc9-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c9/sc9-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re9-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c9/re9-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/taj9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الاجتماعية",
+        "term": "2",
+        "panel": "dira9-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/dira9-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/it9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "البرمجة",
+        "term": "2",
+        "panel": "prog9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c9/prog9.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch9",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c9/ch9.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c10_aca/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:32.877Z",
+    "title": "الصف العاشر الأساسي | أكاديمي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en10-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/en10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | أكاديمي",
+        "term": "1",
+        "panel": "ma10-aca-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/ma10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | أكاديمي",
+        "term": "1",
+        "panel": "ara10-aca-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/ara10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "1",
+        "panel": "ph10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/py10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "1",
+        "panel": "chem10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/chm10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "1",
+        "panel": "bio10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/sc10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re10-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/re10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/taj10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "جغرافية فلسطين | أكاديمي",
+        "term": "1",
+        "panel": "geo10-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/ge10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/it10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/ch10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en10-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/en10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | أكاديمي",
+        "term": "2",
+        "panel": "ma10-aca-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/ma10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | أكاديمي",
+        "term": "2",
+        "panel": "ara10-aca-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/ara10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "2",
+        "panel": "ph10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/py10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "2",
+        "panel": "chem10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/chm10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "2",
+        "panel": "bio10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/sc10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re10-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/re10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/taj10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "جغرافية فلسطين | أكاديمي",
+        "term": "2",
+        "panel": "gea10-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/ge10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/it10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/ch10.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c10_meh/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:33.651Z",
+    "title": "الصف العاشر الأساسي | مهني – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "en10-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/en10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "ara10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/aram10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | مهني",
+        "term": "1",
+        "panel": "ma10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/mam10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم العامة | مهني",
+        "term": "1",
+        "panel": "sc10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/scm10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم المهنية | نظري",
+        "term": "1",
+        "panel": "meh10-theo",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/scmn10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم المهنية | عملي",
+        "term": "1",
+        "panel": "meh10-pract",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/scma10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re10-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c10/re10-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "1",
+        "panel": "taj10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/taj10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "جغرافية فلسطين",
+        "term": "1",
+        "panel": "geo10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/gem10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/it10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/ch10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "en10-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/en10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "ara10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/aram10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | مهني",
+        "term": "2",
+        "panel": "ma10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/mam10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم العامة | مهني",
+        "term": "2",
+        "panel": "sc10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/scm10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم المهنية | نظري",
+        "term": "2",
+        "panel": "meh10-theo",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/scmn10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم المهنية | عملي",
+        "term": "2",
+        "panel": "meh10-pract",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/scma10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "re1-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c10/re10-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التلاوة والتجويد",
+        "term": "2",
+        "panel": "taj10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/taj10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "جغرافية فلسطين",
+        "term": "2",
+        "panel": "geo10-meh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/gem10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/it10.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch10",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c10/ch10.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11agr/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:35.657Z",
+    "title": "الصف 11 زراعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11agr/ma11agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "1",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "علم الزراعة",
+        "term": "1",
+        "panel": "plantology-p1",
+        "books": []
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "1",
+        "panel": "chemistry-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11agr/ch11agr-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "1",
+        "panel": "biology-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11agr/sc11agr-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "religion-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11agr/re11-agrp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "it",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11agr/ma11agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "2",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "علم الزراعة",
+        "term": "2",
+        "panel": "plantology-p2",
+        "books": []
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "2",
+        "panel": "chemistry-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11agr/ch11agr-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "2",
+        "panel": "biology-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11agr/sc11agr-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11n/re11-inp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "it",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/11m/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:36.571Z",
+    "title": "المناهج المهنية | فروع الحادي عشر | الكتب للفصلين الأول والثاني والكتب السنوية – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [],
+    "rows": [
+      {
+        "cells": [
+          "الريادة والأعمال",
+          "المحاسبة | الفصل الأول"
+        ],
+        "links": [
+          [
+            "المحاسبة | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/AccountingP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الريادة والأعمال",
+          "المحاسبة | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "المحاسبة | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/AccountingP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الريادة والأعمال",
+          "الإدارة والاقتصاد | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الإدارة والاقتصاد | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ManagementP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الريادة والأعمال",
+          "الإدارة والاقتصاد | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الإدارة والاقتصاد | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ManagementP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الريادة والأعمال",
+          "المشاريع الصغيرة | سنوي"
+        ],
+        "links": [
+          [
+            "المشاريع الصغيرة | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-SmallProjects.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الاقتصاد المنزلي",
+          "تصميم الملابس | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "تصميم الملابس | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-FashionDesign.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الاقتصاد المنزلي",
+          "الرسم المهني | سنوي"
+        ],
+        "links": [
+          [
+            "الرسم المهني | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-RasemMehany.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الاقتصاد المنزلي",
+          "التجميل | نـظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "التجميل | نـظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-Tajmeel.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الزراعي",
+          "علم الزراعة | الإنتاج الحيواني والتصنيع الغذائي | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "علم الزراعة | الإنتاج الحيواني والتصنيع الغذائي | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-AnimalsProduction.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الزراعي",
+          "علم الزراعة | الإنتاج النباتي والتصنيع الغذائي | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "علم الزراعة | الإنتاج النباتي والتصنيع الغذائي | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-PlantsProduction.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "صيانة أجهزة الحاسوب | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "صيانة أجهزة الحاسوب | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ComputerP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "صيانة أجهزة الحاسوب | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "صيانة أجهزة الحاسوب | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ComputerP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "التنجيد الفني والديكور | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "التنجيد الفني والديكور | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/DecorationP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "التنجيد الفني والديكور | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "التنجيد الفني والديكور | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/DecorationP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "كهرباء السيارات | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "كهرباء السيارات | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ElectricityofCarsP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "كهرباء السيارات | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "كهرباء السيارات | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ElectricityofCarsP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "كهرباء استعمال | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "كهرباء استعمال | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ElectricityUseP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "كهرباء استعمال | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "كهرباء استعمال | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ElectricityUseP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الإلكترونيات الصناعية | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الإلكترونيات الصناعية | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ElectronicsIndustrialP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الإلكترونيات الصناعية | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الإلكترونيات الصناعية | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ElectronicsIndustrialP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تكنولوجيا المصاعد | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "تكنولوجيا المصاعد | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ElevatorTechP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تكنولوجيا المصاعد | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "تكنولوجيا المصاعد | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ElevatorTechP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الرسم الصناعي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الرسم الصناعي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الرسم الصناعي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الرسم الصناعي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الاتصالات | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الاتصالات | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/ItessalatP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الاتصالات | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الاتصالات | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/ItessalatP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الخراطة | تشكيل المعادن | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الخراطة | تشكيل المعادن | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/KhrataP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الخراطة | التسوية الآلية | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الخراطة | التسوية الآلية | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/KhrataP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "اللحام | تشكيل المعادن | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "اللحام | تشكيل المعادن | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/LehamP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "اللحام | تشكيل المعادن | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "اللحام | تشكيل المعادن | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/LehamP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تكنولوجيا المباني الذكية | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "تكنولوجيا المباني الذكية | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/MabaniZakyhP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تكنولوجيا المباني الذكية | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "تكنولوجيا المباني الذكية | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/MabaniZakyhP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "مساحة وبناء | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "مساحة وبناء | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/MasahaBenaP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "مساحة وبناء | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "مساحة وبناء | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/MasahaBenaP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "ميكانيكا السيارات | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "ميكانيكا السيارات | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/MechanicsofCarsP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "ميكانيكا السيارات | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "ميكانيكا السيارات | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/MechanicsofCarsP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "النجارة | الفصل الأول"
+        ],
+        "links": [
+          [
+            "النجارة | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/NejaraP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "النجارة | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "النجارة | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/NejaraP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "أوتوميكاترونكس | الفصل الأول"
+        ],
+        "links": [
+          [
+            "أوتوميكاترونكس | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/OtomicatronksP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "أوتوميكاترونكس | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "أوتوميكاترونكس | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/OtomicatronksP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الطاقة المتجددة | نظري | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الطاقة المتجددة | نظري | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyNaP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الطاقة المتجددة | علم الصناعة | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الطاقة المتجددة | علم الصناعة | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyNaP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الطاقة المتجددة | عملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "الطاقة المتجددة | عملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الطاقة المتجددة | التدريب العملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "الطاقة المتجددة | التدريب العملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/RenewableEnergyP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "ريادة الأعمال | نظري | الفصل الأول"
+        ],
+        "links": [
+          [
+            "ريادة الأعمال | نظري | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/RyadiA3maP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "ريادة الأعمال | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "ريادة الأعمال | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/RyadiA3maP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "صيانة الآلات المكتبية | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "صيانة الآلات المكتبية | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/SyantAlatOfficeP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "صيانة الآلات المكتبية | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "صيانة الآلات المكتبية | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/SyantAlatOfficeP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "صيانة الآلات الصناعية | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "صيانة الآلات الصناعية | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/SyantAlatSenayaP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "صيانة الآلات الصناعية | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "صيانة الآلات الصناعية | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/SyantAlatSenayaP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "تجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/TajleesP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "تجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/TajleesP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "التكييف والتبريد | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "التكييف والتبريد | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/TakeefP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "التكييف والتبريد | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "التكييف والتبريد | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/TakeefP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تمديدات صحية وتدفأة مركزية | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "تمديدات صحية وتدفأة مركزية | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/TamdidatSehyaP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تمديدات صحية وتدفأة مركزية | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "تمديدات صحية وتدفأة مركزية | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/TamdidatSehyaP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "التصميم الچرافيكي | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "التصميم الچرافيكي | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-GraphicDesign.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "التصميم الداخلي والديكور | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "التصميم الداخلي والديكور | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-Interior.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تطبيقات الهواتف الذكية | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "تطبيقات الهواتف الذكية | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-SmartPhones.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تقنيات الصوت وتطبيقاته | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "تقنيات الصوت وتطبيقاته | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-SoundInfo.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "الحجر والرخام | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "الحجر والرخام | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-StoneMarble.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الصناعي",
+          "تصميم صفحات الويب | نظري وعملي | سنوي"
+        ],
+        "links": [
+          [
+            "تصميم صفحات الويب | نظري وعملي | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-WebDesign.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الفندقي",
+          "إنتاج الطعام وخدماته | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "إنتاج الطعام وخدماته | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/FoodProductionP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الفندقي",
+          "إنتاج الطعام وخدماته | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "إنتاج الطعام وخدماته | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/FoodProductionP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الفندقي",
+          "التدبير الفندقي والاستقبال | نظري وعملي | الفصل الأول"
+        ],
+        "links": [
+          [
+            "التدبير الفندقي والاستقبال | نظري وعملي | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11M/TadbirWsteqbalP1.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الفندقي",
+          "التدبير الفندقي والاستقبال | نظري وعملي | الفصل الثاني"
+        ],
+        "links": [
+          [
+            "التدبير الفندقي والاستقبال | نظري وعملي | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/TadbirWsteqbalP2.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الفندقي",
+          "المحاسبة الفندقية | سنوي"
+        ],
+        "links": [
+          [
+            "المحاسبة الفندقية | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-AccountingFond.pdf"
+          ]
+        ]
+      },
+      {
+        "cells": [
+          "الفندقي",
+          "السياحة | سنوي"
+        ],
+        "links": [
+          [
+            "السياحة | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11M/Ye-Tourism.pdf"
+          ]
+        ]
+      }
+    ],
+    "note": [
+      "تم تحديث هذه المباحث بتاريخ 16 / 02 / 2021 الثلاثاء، الساعة 8:00 مساء",
+      "الاقتصاد المنزلي\tتصميم الملابس | نظري وعملي | سنوي",
+      "الاقتصاد المنزلي\tالرسم المهني | سنوي",
+      "الاقتصاد المنزلي\tالتجميل | نـظري وعملي | سنوي",
+      "الصناعي\tتجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الأول",
+      "الصناعي\tتجليس هياكل المركبات ودهانها | نظري وعملي | الفصل الثاني",
+      "الصناعي\tتطبيقات الهواتف الذكية | نظري وعملي | سنوي",
+      "الفندقي\tإنتاج الطعام وخدماته | نظري وعملي | الفصل الأول",
+      "الفندقي\tإنتاج الطعام وخدماته | نظري وعملي | الفصل الثاني",
+      "الفندقي\tالتدبير الفندقي والاستقبال | نظري وعملي | الفصل الأول",
+      "الفندقي\tالتدبير الفندقي والاستقبال | نظري وعملي | الفصل الثاني",
+      "الفندقي\tالمحاسبة الفندقية | سنوي",
+      "الفندقي\tالسياحة | سنوي",
+      "جميع الحقوق محفوظة ©  | البوابة التعليمية الفلسطينية 2026"
+    ]
+  },
+  {
+    "url": "https://elearn.edu.ps/c11ri/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:37.368Z",
+    "title": "الصف 11 ريادي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "eng-p1",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "1",
+        "panel": "ar-p1",
+        "books": [
+          [
+            "تحميل الكتاب | الفصل الأول",
+            "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "re-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11n/re11-inp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "ma-p1",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11ri/ma11ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "إدارة واقتصاد",
+        "term": "1",
+        "panel": "management-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11ri/ae11rip1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المحاسبة",
+        "term": "1",
+        "panel": "acc-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11ri/ac11rip1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المشاريع الصغيرة",
+        "term": "1",
+        "panel": "smallProj-p1",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11ri/sp11ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "tech",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11ri/it11ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "ch",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "eng-p2",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "2",
+        "panel": "ar-p2",
+        "books": [
+          [
+            "تحميل الكتاب | الفصل الثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "rel-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11ri/re11-rip2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "math-p2",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11ri/ma11ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "إدارة واقتصاد",
+        "term": "2",
+        "panel": "managment-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11ri/ae11rip2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المحاسبة",
+        "term": "2",
+        "panel": "acc-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11ri/ac11rip2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المشاريع الصغيرة",
+        "term": "2",
+        "panel": "smallProj",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11ri/sp11ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "tech",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11ri/it11ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "ch",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11en/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:38.189Z",
+    "title": "الصف 11 صناعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "1",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "religion-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11n/re11-inp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | صناعي",
+        "term": "1",
+        "panel": "math-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11n/ma11-inp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرسم الصناعي",
+        "term": "1",
+        "panel": "artificialDrawing-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "1",
+        "panel": "physics-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11n/py11-inp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "2",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/aram11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11n/re11-inp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | صناعي",
+        "term": "2",
+        "panel": "math-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11n/ma11-inp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرسم الصناعي",
+        "term": "2",
+        "panel": "artificialDrawing-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11M/IndustrialArtP2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "2",
+        "panel": "physics-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11n/py11-inp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11h/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:39.178Z",
+    "title": "الصف 11 أدبي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية | Reading Plus",
+        "term": "1",
+        "panel": "readingPlus",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/enr11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة و القواعد",
+        "term": "1",
+        "panel": "arabic-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h1p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الأدب و البلاغة",
+        "term": "1",
+        "panel": "adab",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الجغرافية",
+        "term": "1",
+        "panel": "geography-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11h/ge11hp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات التاريخية",
+        "term": "1",
+        "panel": "history-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11h/dira11hp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الثقافة العلمية",
+        "term": "1",
+        "panel": "science",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/sc11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11n/re11-inp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية | Reading Plus",
+        "term": "2",
+        "panel": "readingPlus",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/enr11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة و القواعد",
+        "term": "2",
+        "panel": "arabic-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h1p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الأدب و البلاغة",
+        "term": "2",
+        "panel": "adab",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الجغرافية",
+        "term": "2",
+        "panel": "geography-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11h/ge11hp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات التاريخية",
+        "term": "2",
+        "panel": "history-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11h/dira11hp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الثقافة العلمية",
+        "term": "2",
+        "panel": "science",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/sc11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11h/re11-hp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11s/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:40.036Z",
+    "title": "الصف 11 علمي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "eng-p1",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/en11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "math-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11s/ma11-sp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "1",
+        "panel": "arabic-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "1",
+        "panel": "physics-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11s/py11-sp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "1",
+        "panel": "chemistry-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "1",
+        "panel": "biology-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11s/sc11s-p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "1",
+        "panel": "religion-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11s/re11-sp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "1",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "english-p2",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/en11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "math-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/ma11-sp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية",
+        "term": "2",
+        "panel": "arabic-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/ar11-s1p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "2",
+        "panel": "physics-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/py11-sp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "2",
+        "panel": "chemistry-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "2",
+        "panel": "biology-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/sc11s-p2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "2",
+        "panel": "religion-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11s/re11-sp2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/it11s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "2",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11s/ch11s.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11re/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:41.414Z",
+    "title": "الصف 11 شرعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "1",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "1",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة و القواعد",
+        "term": "1",
+        "panel": "arabic-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h1p1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الأدب و البلاغة",
+        "term": "1",
+        "panel": "adab",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات التاريخية",
+        "term": "1",
+        "panel": "history-p1",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c11/11h/dira11hp1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "القرآن الكريم و علومه",
+        "term": "1",
+        "panel": "QuraanScience",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11req.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الحديث الشريف وعلومه",
+        "term": "1",
+        "panel": "HadithScience",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11reh.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العقيدة",
+        "term": "1",
+        "panel": "3aqida",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11rec.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفقه الإسلامي وأصوله",
+        "term": "1",
+        "panel": "fiqh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11reif.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "أساليب الدعوة وفن الخطاب",
+        "term": "1",
+        "panel": "da3wah",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11ream.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "1",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "2",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "2",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ma11h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة و القواعد",
+        "term": "2",
+        "panel": "arabic-p2",
+        "books": []
+      },
+      {
+        "subject": "الأدب و البلاغة",
+        "term": "2",
+        "panel": "adab",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/ar11-h2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات التاريخية",
+        "term": "2",
+        "panel": "history-p2",
+        "books": [
+          [
+            "تحميل الكتاب | فصل ثاني",
+            "https://elearn.azureedge.net/Books/c11/11re/dira11rep2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "القرآن الكريم و علومه",
+        "term": "2",
+        "panel": "QuraanScience",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11req.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الحديث الشريف وعلومه",
+        "term": "2",
+        "panel": "HadithScience",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11reh.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العقيدة",
+        "term": "2",
+        "panel": "3aqida",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11rec.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفقه الإسلامي وأصوله",
+        "term": "2",
+        "panel": "fiqh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11reif.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "أساليب الدعوة وفن الخطاب",
+        "term": "2",
+        "panel": "da3wah",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11re/11ream.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "2",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c11/11h/it11h.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11/11re/cur11re/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:41.833Z",
+    "title": "المنهاج الدراسي 11 شرعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12agr/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:42.483Z",
+    "title": "الصف 12 زراعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "unknown",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/en12agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "unknown",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/ma12agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "unknown",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/aram12agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "علم الزراعة | إنتاج نباتي",
+        "term": "unknown",
+        "panel": "plantProduction",
+        "books": []
+      },
+      {
+        "subject": "علم الزراعة | إنتاج حيواني",
+        "term": "unknown",
+        "panel": "animalProduction",
+        "books": []
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "unknown",
+        "panel": "chemsitry",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/chem12agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "unknown",
+        "panel": "biology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/sc12agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "unknown",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/re12-agr.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "unknown",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12agr/ch12agr.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12agr/cur12agr/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:42.912Z",
+    "title": "المنهاج الدراسي 12 زراعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12ri/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:43.477Z",
+    "title": "الصف 12 ريادي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "unknown",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12ri/en12ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "unknown",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12ri/ar12-ri1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "unknown",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c12/12ri/re12-ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "unknown",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12ri/ma12ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "إدارة واقتصاد",
+        "term": "unknown",
+        "panel": "management",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c12/12ri/ae12ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المحاسبة",
+        "term": "unknown",
+        "panel": "accounting",
+        "books": [
+          [
+            "تحميل الكتاب | فصل أول",
+            "https://elearn.azureedge.net/Books/c12/12ri/ac12ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المشاريع الصغيرة",
+        "term": "unknown",
+        "panel": "smallProjects",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12ri/sp12ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "unknown",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12ri/it12ri.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "unknown",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12ri/ac12ri.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12ri/cur12ri/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:43.924Z",
+    "title": "المنهاج الدراسي 12 ريادي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12in/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:45.353Z",
+    "title": "الصف 12 صناعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "unknown",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/en12in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة العربية | مهني",
+        "term": "unknown",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/aram12in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "unknown",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/re12-in.pdf."
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات | صناعي",
+        "term": "unknown",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/ma12-in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرسم الصناعي",
+        "term": "unknown",
+        "panel": "engDrawing",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/dr12in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "unknown",
+        "panel": "physics",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/py12-in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "unknown",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/it12in.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "unknown",
+        "panel": "Christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12in/ch12in.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/12in/cur12in/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:45.899Z",
+    "title": "المنهاج الدراسي 12 صناعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12h/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:46.638Z",
+    "title": "الصف 12 أدبي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "unknown",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c12/12h/en12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "اللغة الإنجليزية | Reading Plus",
+        "term": "unknown",
+        "panel": "readingPlus",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c12/12h/enr12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "unknown",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/ma12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة و القواعد",
+        "term": "unknown",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/ar12-h1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الأدب و البلاغة",
+        "term": "unknown",
+        "panel": "adab",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/ar12-h2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات الجغرافية",
+        "term": "unknown",
+        "panel": "geography",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/ge12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات التاريخية",
+        "term": "unknown",
+        "panel": "history",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/dira12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الثقافة العلمية",
+        "term": "unknown",
+        "panel": "science",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/sc12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "unknown",
+        "panel": "religion",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/re12-h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "unknown",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/it12h.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "unknown",
+        "panel": "christian",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12h/ch12h.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12s/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:47.602Z",
+    "title": "الصف 12 علمي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "unknown",
+        "panel": "eng12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/en12s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "unknown",
+        "panel": "ma12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/ma12-s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة والقواعد",
+        "term": "unknown",
+        "panel": "ar12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/ar12-s1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الفيزياء",
+        "term": "unknown",
+        "panel": "ph12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/py12-s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الكيمياء",
+        "term": "unknown",
+        "panel": "chem12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/ch12s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العلوم الحياتية",
+        "term": "unknown",
+        "panel": "sc12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/sc12s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية الإسلامية",
+        "term": "unknown",
+        "panel": "re12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/re12-s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "unknown",
+        "panel": "it12s",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/it12s.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التربية المسيحية",
+        "term": "unknown",
+        "panel": "ch12",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12s/ch12si.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12re/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:48.256Z",
+    "title": "الصف 12 شرعي – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [
+      {
+        "subject": "اللغة الإنجليزية",
+        "term": "unknown",
+        "panel": "english",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/en12re.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الرياضيات",
+        "term": "unknown",
+        "panel": "math",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/ma12re.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "المطالعة و القواعد",
+        "term": "unknown",
+        "panel": "arabic",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/ar12-re1.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الأدب و البلاغة",
+        "term": "unknown",
+        "panel": "adab",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/ar12-re2.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الدراسات التاريخية",
+        "term": "unknown",
+        "panel": "history",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/dira12re.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "القرآن الكريم و علومه",
+        "term": "unknown",
+        "panel": "quraanScience",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/12reoq.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "الحديث الشريف وعلومه",
+        "term": "unknown",
+        "panel": "hadithScience",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/12reoh.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "العقيدة",
+        "term": "unknown",
+        "panel": "3aqida",
+        "books": []
+      },
+      {
+        "subject": "الفقه الإسلامي وأصوله",
+        "term": "unknown",
+        "panel": "fiqh",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/12reif.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "أساليب الدعوة وفن الخطاب",
+        "term": "unknown",
+        "panel": "da3wah",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearnps.blob.core.windows.net/public/Books/c11/11re/11ream.pdf"
+          ]
+        ]
+      },
+      {
+        "subject": "التكنولوجيا",
+        "term": "unknown",
+        "panel": "technology",
+        "books": [
+          [
+            "تحميل الكتاب | سنوي",
+            "https://elearn.azureedge.net/Books/c12/12re/it12re.pdf"
+          ]
+        ]
+      }
+    ],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11/11-meh/",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:48.738Z",
+    "title": "11 مهني – البوابة التعليمية الفلسطينية",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": []
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30830",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:50.449Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": [
+      "نشر بتاريخ:  05/11/2026 ( آخر تحديث: 05/11/2026 الساعة: 17:06:29 )",
+      "COPYRIGHT © 2025 MOE.EDU.PS"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30826",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:51.746Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": [
+      "نشر بتاريخ:  01/11/2026 ( آخر تحديث: 01/11/2026 الساعة: 18:28:51 )",
+      "COPYRIGHT © 2025 MOE.EDU.PS"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30227",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:52.256Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": [
+      "تفقد وزير التربية والتعليم العالي د. أمجد برهم، اليوم الأربعاء، المدرسة المهنية \"الحكومية\" الأولى في محافظة قلقيلية، في خطوة تهدف إلى متابعة سير العمل في المدرسة وتقييم جاهزيتها لاستقبال الطلبة وتلبيةاحتياجات المنطقة، وتوفير تعليم مهني متطور وعصري؛ حيث تضم المدرسة مجموعة من التخصصات الصناعية والمهنية مثل: التصميم الداخلي والديكور، وصيانة أجهزة حاسوب، ومساحة وبناء، واتوميكاترونيكس، وكهرباء سيارات، وتطبيقات هواتف ذكية، وتجليس ودهان سيارات؛ وتعد إضافة نوعية للبنية التحتية التعليمية في المحافظة، وقد تم تجهيز المدرسة بمعدات حديثة ومرافق متطورة، بدعم وتمويل من مصادر متعددة لدى الوزارة ومنها سلة التمويل المشترك JFA؛ لضمان بيئة تعليمية ملائمة تلبي احتياجات الطلبة وسوق العمل المحلية.",
+      "COPYRIGHT © 2025 MOE.EDU.PS"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30580",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:52.842Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": [
+      "نشر بتاريخ:  11/11/2025 ( آخر تحديث: 11/11/2025 الساعة: 22:08:00 )",
+      "الإعلام التربوي 11/11/2025 افتتحت وزارة التربية والتعليم العالي، بالشراكة مع بلدية سنجل وبدعم من الوكالة التركية للتعاون \"تيكا\"، مشغلاً مهنياً جديداً (فرع الاقتصاد المنزلي) في مدرسة الإسراء الثانوية للبنات التابعة لمديرية تربية بيرزيت، وذلك في إطار جهودها لرفع نسبة الالتحاق بالتعليم المهني وتطوير برامجه. وشارك في مراسم الافتتاح؛ مدير عام التعليم المهني م. جهاد دريدي، ومدير عام الامتحانات محمد مسالمة، ومدير عام تربية بيرزيت نصر أبو حجلة، ورئيس بلدية سنجل د. معتز طوافشة، وكادر من المديرية والمدرسة. وفي هذا السياق، أكد م. دريدي أن هذا المشغل يأتي استكمالاً لمشغل تصميم الأزياء الذي تم افتتاحه العام الماضي، وأن الوزارة ستواصل العمل لتوسيع دائرة التعليم المهني في المنطقة، مشيراً إلى وجود خطة لافتتاح وحدة مهنية للذكور في سنجل العام المقبل، بالتعاون مع البلدية والمجتمع المحلي. من جانبه، شدد طوافشة على أهمية هذا المشروع المشترك الذي يعكس الحرص الكبير؛ لتمكين الطالبات وتعزيز فرصهن في مجالات التعليم المهني، معبراً عن فخره بأن تكون سنجل نموذجاً رائداً في دعم التعليم والتدريب العملي في المنطقة، لافتاً إلى مساعيها المستقبلية لافتتاح مدرسة مهنية في البلدة. يشار إلى أن الوزارة تعكف على توسيع نطاق التعليم المهني والتقني في سياق خطة التعليم من أجل التنمية حيث يعد هذا القطاع من أبرز محاورها.",
+      "COPYRIGHT © 2025 MOE.EDU.PS"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/c/30664",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:53.195Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": [
+      "نشر بتاريخ:  16/02/2026 ( آخر تحديث: 16/02/2026 الساعة: 05:35:57 )",
+      "COPYRIGHT © 2025 MOE.EDU.PS"
+    ]
+  },
+  {
+    "url": "https://www.moe.edu.ps/gaza/subjects",
+    "status": 200,
+    "observedAt": "2026-11-24T19:27:53.946Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "nav": [],
+    "tabs": [],
+    "rows": [],
+    "note": [
+      "الثاني عشر - الاقتصاد المنزلي",
+      "COPYRIGHT © 2025 MOE.EDU.PS"
+    ]
+  }
+]

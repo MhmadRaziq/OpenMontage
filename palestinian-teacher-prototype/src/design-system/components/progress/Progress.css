@@ -1,0 +1,101 @@
+/* ============================================================
+   Progress — two progress patterns.
+
+   A. Linear progress — wizard progress, trial usage, completion.
+      RTL fill direction: right → left.
+
+   B. Generation stages — reuses existing 4-stage model:
+      preparing, generating, checking, ready.
+      ============================================================ */
+
+/* ---- A. Linear Progress ---- */
+
+/* Progress track */
+.progress {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  height: var(--control-sm);
+  font: var(--type-meta);
+  line-height: 1;
+  direction: rtl;
+}
+
+/* RTL: fill from right to left */
+.progress[dir="rtl"] { direction: rtl; }
+.progress[dir="ltr"] { direction: ltr; }
+
+.progress-track {
+  flex: 1;
+  height: 100%;
+  background: var(--color-surface-subtle);
+  border-radius: var(--radius-sm, 4px);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  transition: width 0.3s ease;
+}
+
+/* Size variant */
+.progress-sm .progress-fill { height: calc(var(--control-sm) * 0.6); }
+.progress-md .progress-fill { height: calc(var(--control-height) * 0.6); }
+
+/* Variant colors */
+.progress-default .progress-fill { background: var(--color-primary); }
+.progress-warning .progress-fill { background: var(--color-warning); }
+.progress-error .progress-fill { background: var(--color-danger); }
+.progress-success .progress-fill { background: var(--color-primary-dark, var(--color-primary)); }
+
+/* Label */
+.progress-label {
+  margin-inline-start: var(--space-1);
+  font: var(--type-meta);
+  color: var(--color-text-muted);
+  direction: ltr;
+}
+
+/* ---- B. Generation Stages ---- */
+
+/* Stage items */
+.progress-stages {
+  display: flex;
+  gap: var(--space-2);
+  font: var(--type-meta);
+}
+
+.progress-stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  color: var(--color-text-muted);
+}
+
+.progress-stage.completed {
+  color: var(--color-primary);
+}
+
+.progress-stage-pending {
+  color: var(--color-text-muted);
+}
+
+.progress-stage-indicator {
+  position: relative;
+  margin-top: var(--space-1);
+  width: 12px;
+  height: 12px;
+  background: var(--color-border-subtle);
+  border-radius: 50%;
+}
+
+.progress-stage-indicator::after {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background: currentColor;
+  border-radius: 50%;
+}

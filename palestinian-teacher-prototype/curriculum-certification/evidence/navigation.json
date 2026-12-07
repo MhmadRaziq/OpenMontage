@@ -1,0 +1,416 @@
+[
+  {
+    "url": "https://elearn.edu.ps/",
+    "final": "https://elearn.edu.ps/",
+    "grade": 0,
+    "branch": "",
+    "kind": "nav",
+    "status": 200,
+    "title": "البوابة التعليمية الفلسطينية – وزارة التربية والتعليم العالي",
+    "pages": [
+      [
+        "الصف 1",
+        "https://elearn.edu.ps/landing3/c1/"
+      ],
+      [
+        "الصف 2",
+        "https://elearn.edu.ps/landing3/c2/"
+      ],
+      [
+        "الصف 3",
+        "https://elearn.edu.ps/landing3/c3/"
+      ],
+      [
+        "الصف 4",
+        "https://elearn.edu.ps/landing3/c4/"
+      ],
+      [
+        "الصف 5",
+        "https://elearn.edu.ps/landing3/c5/"
+      ],
+      [
+        "الصف 6",
+        "https://elearn.edu.ps/landing3/c6/"
+      ],
+      [
+        "الصف 7",
+        "https://elearn.edu.ps/landing3/c7/"
+      ],
+      [
+        "الصف 8",
+        "https://elearn.edu.ps/landing3/c8/"
+      ],
+      [
+        "الصف 9",
+        "https://elearn.edu.ps/landing3/c9/"
+      ],
+      [
+        "10 أكاديمي",
+        "https://elearn.edu.ps/landing3/c10_aca/"
+      ],
+      [
+        "10 مهني",
+        "https://elearn.edu.ps/landing3/c10_meh/"
+      ],
+      [
+        "الحادي عشر علمي",
+        "https://elearn.edu.ps/landing3/c11s/"
+      ],
+      [
+        "الحادي عشر صناعي",
+        "https://elearn.edu.ps/landing3/c11en/"
+      ],
+      [
+        "الحادي عشر زراعي",
+        "https://elearn.edu.ps/landing3/c11agr/"
+      ],
+      [
+        "الحادي عشر أدبي",
+        "https://elearn.edu.ps/landing3/c11h/"
+      ],
+      [
+        "الحادي عشر شرعي",
+        "https://elearn.edu.ps/landing3/c11re/"
+      ],
+      [
+        "الحادي عشر ريادي",
+        "https://elearn.edu.ps/landing3/c11ri/"
+      ],
+      [
+        "الثاني عشر علمي",
+        "https://elearn.edu.ps/landing3/c12s/"
+      ],
+      [
+        "الثاني عشر صناعي",
+        "https://elearn.edu.ps/landing3/c12in/"
+      ],
+      [
+        "الثاني عشر زراعي",
+        "https://elearn.edu.ps/landing3/c12agr/"
+      ],
+      [
+        "الثاني عشر أدبي",
+        "https://elearn.edu.ps/landing3/c12h/"
+      ],
+      [
+        "الثاني عشر شرعي",
+        "https://elearn.edu.ps/landing3/c12re/"
+      ],
+      [
+        "الثاني عشر ريادي",
+        "https://elearn.edu.ps/landing3/c12ri/"
+      ]
+    ],
+    "rows": [],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/oer/",
+    "final": "https://elearn.edu.ps/oer/",
+    "grade": 0,
+    "branch": "",
+    "kind": "nav",
+    "status": 200,
+    "title": "مصادر التعلم المفتوحة – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الفرع العلمي",
+        "https://elearn.edu.ps/oer/c11s/"
+      ],
+      [
+        "الفرع الأدبي",
+        "https://elearn.edu.ps/oer/c11h/"
+      ],
+      [
+        "فرع الريادة والأعمال",
+        "https://elearn.edu.ps/oer/c11ri/"
+      ],
+      [
+        "الفرع الشرعي",
+        "https://elearn.edu.ps/oer/c11re/"
+      ],
+      [
+        "الفرع الصناعي",
+        "https://elearn.edu.ps/oer/c11en/"
+      ],
+      [
+        "الفرع الزراعي",
+        "https://elearn.edu.ps/oer/c11agr/"
+      ],
+      [
+        "الفرع العلمي",
+        "https://elearn.edu.ps/oer/c12s/"
+      ],
+      [
+        "الفرع الأدبي",
+        "https://elearn.edu.ps/oer/c12h/"
+      ],
+      [
+        "فرع الريادة والأعمال",
+        "https://elearn.edu.ps/oer/c12ri/"
+      ],
+      [
+        "الفرع الشرعي",
+        "https://elearn.edu.ps/oer/c12re/"
+      ],
+      [
+        "الفرع الصناعي",
+        "https://elearn.edu.ps/oer/c12in/"
+      ],
+      [
+        "الفرع الزراعي",
+        "https://elearn.edu.ps/oer/c12agr/"
+      ]
+    ],
+    "rows": [],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/",
+    "final": "https://elearn.edu.ps/",
+    "grade": 0,
+    "branch": "",
+    "kind": "nav",
+    "status": 200,
+    "title": "البوابة التعليمية الفلسطينية – وزارة التربية والتعليم العالي",
+    "pages": [
+      [
+        "الصف 1",
+        "https://elearn.edu.ps/landing3/c1/"
+      ],
+      [
+        "الصف 2",
+        "https://elearn.edu.ps/landing3/c2/"
+      ],
+      [
+        "الصف 3",
+        "https://elearn.edu.ps/landing3/c3/"
+      ],
+      [
+        "الصف 4",
+        "https://elearn.edu.ps/landing3/c4/"
+      ],
+      [
+        "الصف 5",
+        "https://elearn.edu.ps/landing3/c5/"
+      ],
+      [
+        "الصف 6",
+        "https://elearn.edu.ps/landing3/c6/"
+      ],
+      [
+        "الصف 7",
+        "https://elearn.edu.ps/landing3/c7/"
+      ],
+      [
+        "الصف 8",
+        "https://elearn.edu.ps/landing3/c8/"
+      ],
+      [
+        "الصف 9",
+        "https://elearn.edu.ps/landing3/c9/"
+      ],
+      [
+        "10 أكاديمي",
+        "https://elearn.edu.ps/landing3/c10_aca/"
+      ],
+      [
+        "10 مهني",
+        "https://elearn.edu.ps/landing3/c10_meh/"
+      ],
+      [
+        "الحادي عشر علمي",
+        "https://elearn.edu.ps/landing3/c11s/"
+      ],
+      [
+        "الحادي عشر صناعي",
+        "https://elearn.edu.ps/landing3/c11en/"
+      ],
+      [
+        "الحادي عشر زراعي",
+        "https://elearn.edu.ps/landing3/c11agr/"
+      ],
+      [
+        "الحادي عشر أدبي",
+        "https://elearn.edu.ps/landing3/c11h/"
+      ],
+      [
+        "الحادي عشر شرعي",
+        "https://elearn.edu.ps/landing3/c11re/"
+      ],
+      [
+        "الحادي عشر ريادي",
+        "https://elearn.edu.ps/landing3/c11ri/"
+      ],
+      [
+        "الثاني عشر علمي",
+        "https://elearn.edu.ps/landing3/c12s/"
+      ],
+      [
+        "الثاني عشر صناعي",
+        "https://elearn.edu.ps/landing3/c12in/"
+      ],
+      [
+        "الثاني عشر زراعي",
+        "https://elearn.edu.ps/landing3/c12agr/"
+      ],
+      [
+        "الثاني عشر أدبي",
+        "https://elearn.edu.ps/landing3/c12h/"
+      ],
+      [
+        "الثاني عشر شرعي",
+        "https://elearn.edu.ps/landing3/c12re/"
+      ],
+      [
+        "الثاني عشر ريادي",
+        "https://elearn.edu.ps/landing3/c12ri/"
+      ]
+    ],
+    "rows": [],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c12/",
+    "final": "https://elearn.edu.ps/c12/",
+    "grade": 12,
+    "branch": "",
+    "kind": "nav",
+    "status": 200,
+    "title": "12 الثاني عشر – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "12 - صناعي",
+        "https://elearn.edu.ps/c12/12in/"
+      ],
+      [
+        "12 - علمي",
+        "https://elearn.edu.ps/c12/12s/"
+      ],
+      [
+        "12 - أدبــي",
+        "https://elearn.edu.ps/c12/12h/"
+      ],
+      [
+        "12 - زراعي",
+        "https://elearn.edu.ps/c12/12agr/"
+      ],
+      [
+        "12 - ريادي",
+        "https://elearn.edu.ps/c12/12ri/"
+      ],
+      [
+        "12 - شرعي",
+        "https://elearn.edu.ps/c12/12re/"
+      ]
+    ],
+    "rows": [],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/cir12/",
+    "final": "https://elearn.edu.ps/cir12/",
+    "grade": 12,
+    "branch": "",
+    "kind": "nav",
+    "status": 200,
+    "title": "كتب منهاج صفوف 12 – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "12 زراعي",
+        "https://elearn.edu.ps/c12/12agr/cur12agr/"
+      ],
+      [
+        "12 صناعي",
+        "https://elearn.edu.ps/c12/12in/cur12in/"
+      ],
+      [
+        "12 علمي",
+        "https://elearn.edu.ps/c12/12s/cur12s/"
+      ],
+      [
+        "12 شرعي",
+        "https://elearn.edu.ps/c12/12re/cur12re/"
+      ],
+      [
+        "12 ريادي",
+        "https://elearn.edu.ps/c12/12ri/cur12ri/"
+      ],
+      [
+        "12 أدبي",
+        "https://elearn.edu.ps/c12/12h/cur12h/"
+      ]
+    ],
+    "rows": [],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c11/11-meh/",
+    "final": "https://elearn.edu.ps/c11/11-meh/",
+    "grade": 11,
+    "branch": "vocational",
+    "kind": "nav",
+    "status": 200,
+    "title": "11 مهني – البوابة التعليمية الفلسطينية",
+    "pages": [
+      [
+        "الفصل الأوّل",
+        "https://elearn.edu.ps/c11/11in/re11-inp1/"
+      ],
+      [
+        "الفصل الثّاني",
+        "https://elearn.edu.ps/c11/11in/re11-inp2/"
+      ],
+      [
+        "الفصل الأوّل",
+        "https://elearn.edu.ps/c11/11in/hw11inp1/"
+      ],
+      [
+        "الفصل الثّاني",
+        "https://elearn.edu.ps/c11/11in/hw11inp2/"
+      ],
+      [
+        "الدّخول للمبحث",
+        "https://elearn.edu.ps/c11/11in/en11in/"
+      ],
+      [
+        "الدّخول للمبحث",
+        "https://elearn.edu.ps/c11/11in/ch11in/"
+      ],
+      [
+        "الدّخول للمبحث",
+        "https://i1.elearn.edu.ps/c11/11in/%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d8%a7%d9%84%d9%85%d8%aa%d8%ac%d8%af%d8%af%d8%a9-11-%d9%85%d9%87%d9%86%d9%8a/"
+      ],
+      [
+        "الفصل الأوّل",
+        "https://elearn.edu.ps/c11/11in/ma11-inp1/"
+      ],
+      [
+        "الفصل الثّاني",
+        "https://elearn.edu.ps/c11/11in/ma11-inp2/"
+      ],
+      [
+        "الدّخول للمبحث",
+        "https://elearn.edu.ps/c11/11in/it11in/"
+      ],
+      [
+        "مكتبة المناهج",
+        "https://elearn.edu.ps/c11/11in/cur11in/"
+      ],
+      [
+        "الدّخول للمبحث",
+        "https://elearn.edu.ps/c11/11in/aram11in/"
+      ],
+      [
+        "الفصل الأوّل",
+        "https://elearn.edu.ps/c11/11in/py11-inp1/"
+      ],
+      [
+        "الفصل الثّاني",
+        "https://elearn.edu.ps/c11/11in/py11-inp2/"
+      ]
+    ],
+    "rows": [],
+    "tables": []
+  }
+]

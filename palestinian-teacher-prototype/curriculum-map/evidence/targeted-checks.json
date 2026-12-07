@@ -1,0 +1,12 @@
+{
+  "checked": "2026-11-24",
+  "method": "Playwright MCP",
+  "qalqilya": {
+    "url": "https://www.moe.edu.ps/c/30227",
+    "publication_date": "2024-08-28"
+  },
+  "sharia": {
+    "url": "https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf",
+    "http_status": 404
+  }
+}

@@ -1,0 +1,168 @@
+/* Scoped dev-only inspection styles. No shared/design-system selectors are modified. */
+.prompt-preview-screen {
+  --prompt-preview-ink: var(--color-text-primary);
+  --prompt-preview-muted: var(--color-text-secondary);
+  --prompt-preview-line: var(--color-border);
+  --prompt-preview-surface: var(--color-surface);
+  --prompt-preview-soft: var(--color-surface-subtle);
+  --prompt-preview-accent: var(--color-primary);
+  box-sizing: border-box;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  color: var(--prompt-preview-ink);
+  background: var(--color-canvas);
+  min-height: 100vh;
+  font-family: inherit;
+}
+
+.prompt-preview-screen *,
+.prompt-preview-screen *::before,
+.prompt-preview-screen *::after {
+  box-sizing: border-box;
+}
+
+.prompt-preview-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--prompt-preview-line);
+}
+
+.prompt-preview-header h1 {
+  margin: 0 0 6px;
+  font-size: 22px;
+}
+
+.prompt-preview-header p {
+  margin: 0;
+  color: var(--prompt-preview-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.prompt-preview-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+}
+
+.prompt-preview-badge {
+  border: 1px solid #2f7a56;
+  border-radius: var(--radius-pill);
+  background: var(--color-canvas);
+  color: #1d6444;
+  padding: 5px 11px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.prompt-preview-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-block: 16px;
+}
+
+.prompt-preview-toolbar button {
+  border: 1px solid var(--color-text-muted);
+  border-radius: var(--radius-control);
+  background: #fff;
+  color: #2b3b56;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.prompt-preview-toolbar button[aria-pressed="true"] {
+  border-color: var(--prompt-preview-accent);
+  background: var(--color-primary-wash);
+  color: #174a80;
+  font-weight: 700;
+}
+
+.prompt-preview-toolbar a {
+  color: var(--prompt-preview-accent);
+  font-size: 13px;
+}
+
+.prompt-preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.prompt-preview-card {
+  border: 1px solid var(--prompt-preview-line);
+  border-radius: var(--radius-control);
+  background: var(--prompt-preview-surface);
+  padding: 12px 14px;
+}
+
+.prompt-preview-card span {
+  display: block;
+  color: var(--prompt-preview-muted);
+  font-size: var(--type-meta);
+  margin-bottom: 4px;
+}
+
+.prompt-preview-card strong {
+  font-size: 16px;
+}
+
+.prompt-preview-details {
+  border: 1px solid var(--prompt-preview-line);
+  border-radius: var(--radius-control);
+  background: var(--prompt-preview-surface);
+  margin-bottom: 10px;
+  overflow: hidden;
+}
+
+.prompt-preview-details summary {
+  cursor: pointer;
+  padding: 12px 14px;
+  font-weight: 700;
+  font-size: 14px;
+  background: var(--prompt-preview-soft);
+}
+
+.prompt-preview-details pre {
+  margin: 0;
+  padding: 14px;
+  max-height: 460px;
+  overflow: auto;
+  background: #fff;
+  color: var(--color-text-secondary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  direction: ltr;
+  text-align: left;
+}
+
+.prompt-preview-note {
+  margin-top: 14px;
+  color: var(--prompt-preview-muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media print {
+  .prompt-preview-screen {
+    background: #fff;
+    padding: 0;
+  }
+  .prompt-preview-toolbar,
+  .prompt-preview-badge {
+    display: none;
+  }
+}

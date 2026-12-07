@@ -1,0 +1,47 @@
+/* Pass 02: page-specific forensic ai-tools DOM/CSS, scoped to tools state. */
+.workspace .tp-tools {box-sizing:border-box;inline-size:100%;max-inline-size:1240px;margin-inline:auto;padding:16px; color:#25262b;font-family:ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji";font-size:16px;line-height:24px;}
+.workspace .tp-tools * {box-sizing:border-box;font-family:inherit;}
+.tp-tools-plan {display:flex;align-items:center;gap:12px;min-block-size:62px;margin-block-end:20px;padding:10px 16px;border:1px solid #eceef3;border-radius:18px;background:linear-gradient(to left,#f5f7fb,#fff);}
+.tp-tools-plan-icon {display:grid;place-items:center;inline-size:32px;block-size:32px;flex-shrink:0;border-radius:12px;background:#f5f7fb;color:#6d6f78;}
+.tp-tools-plan p {margin:0;flex:1;font-size:14px;font-weight:800;line-height:20px;}
+.tp-tools-plan p span {color:#6d6f78;font-weight:500;}
+.tp-tools-plan button {min-block-size:32px;padding:6px 12px;border:0;border-radius:12px;background:#1677ff;color:white;font-size:12px;font-weight:700;line-height:16px;}
+.tp-tools-plan button:hover {background:#0969e8;}
+.workspace .tp-tools-header {display:flex;align-items:center;justify-content:space-between;gap:12px;min-block-size:112px;padding:12px 16px;overflow:hidden;border:1px solid #dbeafe;border-radius:28px;background:linear-gradient(to left,#fff,rgba(239,246,255,.6));box-shadow:0 1px 2px #1018280f;animation:tp-tools-reveal 550ms cubic-bezier(.34,1.56,.64,1) both;}
+.tp-tools-header h1 {margin:0;min-inline-size:0;flex:1;font-size:22px;font-weight:800;line-height:1.25;letter-spacing:-.025em;color:#25262b;}
+.tp-tools-header h1 span {display:block;}
+.tp-tools-header em {font-style:normal;color:#1677ff;}
+.tp-tools-art {position:relative;flex-shrink:0;inline-size:96px;block-size:80px;}
+.tp-tools-art span {position:absolute;display:grid;place-items:center;inline-size:44px;block-size:54px;border-radius:12px;border:1px solid #dbeafe;background:#eff6ff;color:#1677ff;box-shadow:0 8px 16px #0f172a12;}
+.tp-tools-art span:nth-child(1) {inset-inline-start:0;inset-block-start:10px;transform:rotate(12deg);}
+.tp-tools-art span:nth-child(2) {inset-inline-start:28%;inset-block-start:0;background:#ecfdf5;transform:rotate(-8deg);color:#059669;}
+.tp-tools-art span:nth-child(3) {inset-inline-end:0;inset-block-end:0;background:#fff0bf;color:#d97706;}
+.workspace .tp-tools-grid {display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin-block-start:32px;}
+.workspace .tp-tool-card {position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;min-inline-size:0;min-block-size:116px;padding:16px;border:1px solid #ffffffb3;border-radius:18px;background:linear-gradient(135deg,#eff6ff,#eff6ff,#fff);box-shadow:0 14px 34px #0f172a12;text-align:start;color:#0f172a;transition:transform 300ms cubic-bezier(.4,0,.2,1),box-shadow 300ms cubic-bezier(.4,0,.2,1);cursor:pointer;}
+.workspace .tp-tool-card:hover {transform:translateY(-2px);box-shadow:0 18px 40px #0f172a1a;}
+.workspace .tp-tool-card:focus-visible {outline:2px solid #1677ff;outline-offset:2px;}
+.tp-tool-icon {display:grid;place-items:center;flex-shrink:0;inline-size:56px;block-size:56px;border-radius:22px;background:var(--tool-wash,#eff6ff);color:var(--tool-ink,#3b82f6);box-shadow:0 0 0 1px var(--tool-edge,#dbeafe),0 14px 30px #0f172a1f,inset 0 1px 0 #ffffffeb;transition:transform 300ms;}
+.tp-tool-icon svg {inline-size:28px;block-size:28px;stroke-width:2.3;}
+.tp-tool-card:hover .tp-tool-icon {transform:scale(1.05);}
+.tp-tool-copy {min-inline-size:0;flex:1;overflow-wrap:anywhere;}
+.tp-tool-copy strong {display:block;font-size:14px;font-weight:800;line-height:1.375;transition:color 300ms;}
+.tp-tool-copy p {margin:4px 0 0;color:#64748b;font-size:12px;font-weight:500;line-height:1.375;}
+.tp-tool-card:hover strong {color:var(--tool-ink,#2563eb);}
+.tp-tool-arrow {display:flex;flex-shrink:0;color:#94a3b8;transform:rotate(90deg);}
+.tp-tool-arrow svg {inline-size:16px;block-size:16px;}
+.workspace .tp-tool-mint {--tool-wash:#ecfdf5;--tool-ink:#059669;--tool-edge:#d1fae5;background:linear-gradient(135deg,#fff,#ecfdf5b3,#fff);}
+.workspace .tp-tool-rose {--tool-wash:#fff1f2;--tool-ink:#f43f5e;--tool-edge:#ffd9de;background:linear-gradient(135deg,#fff,#fff1f2bf,#fff);}
+.workspace .tp-tool-pink {--tool-wash:#fdf2f8;--tool-ink:#ec4899;--tool-edge:#fce7f3;background:linear-gradient(135deg,#fff,#fdf2f8b3,#fff);}
+.workspace .tp-tool-cyan {--tool-wash:#ecfeff;--tool-ink:#0891b2;--tool-edge:#c9f7fb;background:linear-gradient(135deg,#ecfeff,#ecfeffb3,#fff);}
+@keyframes tp-tools-reveal {from{opacity:0;transform:translateY(20px);}to{opacity:1;transform:translateY(0);}}
+@media(min-width:640px){.workspace .tp-tools-header{min-block-size:128px;padding-inline:24px;gap:20px;}.tp-tools-header h1{font-size:28px;}.tp-tools-art{inline-size:160px;block-size:96px;}.workspace .tp-tools-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.workspace .tp-tool-card{min-block-size:126px;padding:20px;gap:16px;}.tp-tool-icon{inline-size:64px;block-size:64px;}.tp-tool-icon svg{inline-size:32px;block-size:32px;}.tp-tool-copy strong{font-size:16px;}}
+@media(min-width:1024px){.workspace .tp-tools{inline-size:min(1240px,100% - 128px);margin-inline-start:calc((100% - min(1240px,100% - 128px))/2 + 36px);margin-inline-end:auto;}.workspace .tp-tools-header{min-block-size:144px;padding-inline:32px;}.tp-tools-header h1{font-size:36px;}.tp-tools-art{inline-size:240px;block-size:112px;}.tp-tools-art span{inline-size:72px;block-size:88px;}}
+@media(min-width:1280px){.workspace .tp-tools-grid{gap:16px;}}
+@media(prefers-reduced-motion:reduce){.workspace .tp-tools-header,.workspace .tp-tool-card,.tp-tool-icon,.tp-tool-copy strong{animation:none;transition:none;}}
+/* The older workspace inset applies to non-home pages. Reset only this state;
+   the reconstructed floating rail is already accounted for by this page's column. */
+main.workspace[data-workspace-page="tools"] {inline-size:100%;max-inline-size:none;margin:0;padding-inline:0;}
+/* Only opt tools out of shell-polish's legacy !important 1320px cap. */
+main.workspace[data-workspace-page="tools"] {max-inline-size:none !important;}
+.workspace .tp-tools-header h1 {line-height:1.25;}
+.workspace .tp-tool-card:focus {outline:2px solid #1677ff;outline-offset:2px;}

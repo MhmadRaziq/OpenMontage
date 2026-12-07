@@ -1,0 +1,2531 @@
+[
+  {
+    "url": "https://www.moe.edu.ps/class12/books",
+    "final": "https://www.moe.edu.ps/class12/books",
+    "grade": 12,
+    "branch": "",
+    "kind": "ministry",
+    "status": 200,
+    "title": "وزارة التربية والتعليم العالي",
+    "pages": [],
+    "rows": [],
+    "tables": [
+      {
+        "section": "كتب الصف الثاني عشر / العلمي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "الكتاب",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "Pupil's Book",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/MathElmi12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الفيزياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Physics12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "الكيمياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Chemistry12%202025%20Tawjihi%20Elmi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "التكنولوجيا",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/IT%2012%20elmeBook%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "الأحياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Biology12%202025%20Tawjihi%20Elmi.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "كتب الصف الثاني عشر/الأدبي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "الكتاب",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "اللغة العربية /المطالعة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية / الأدب والبلاغة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الدراسات الجغرافية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Geography12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "الدراسات التاريخية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "التكنولوجيا",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Math12Adabi%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "Pupil's Book",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "Pupil's Book- Reading Plus",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Reading%20Plus12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "الثقافة العلمية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Thaqafeh12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "كتب الصف الثاني عشر/ الريادة والأعمال",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "الكتاب",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "التكنولوجيا",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "كتب الصف الثاني عشر/ الصناعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "الكتاب",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "كتب الصف الثاني عشر/ الشرعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "الكتاب",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "اللغة العربية /المطالعة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية / الأدب والبلاغة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "التكنولوجيا",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "الدراسات التاريخية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://moe.edu.ps/pal-books",
+    "grade": 0,
+    "branch": "",
+    "kind": "ministry",
+    "status": 500
+  },
+  {
+    "url": "https://www.moe.edu.ps/gaza/subjects",
+    "final": "https://www.moe.edu.ps/gaza/subjects",
+    "grade": 0,
+    "branch": "",
+    "kind": "gaza",
+    "status": 200,
+    "title": "وزارة التربية والتعليم العالي",
+    "pages": [],
+    "rows": [],
+    "tables": [
+      {
+        "section": "الرزم التعليمية- الثاني عشر - صناعي - الرسم الصناعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التصميم الجرافيكي",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Graphic_design.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "الكترونيات صناعية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Industrial_Electronics.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "النجارة والديكور",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Carpentry_decoration.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "تصميم صفحات الويب",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/web_page_design.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "تطبيقات الهواتف",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Mobile_Apps.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "طاقة متجددة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Renewable_energy.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "ميكانيك سيارات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_mechanic.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "كهرباء سيارات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Car_electricity.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "صيانة حاسوب",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Computer_maintenance.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "كهرباء استعمال",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_drawing/Electricity_use.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر - صناعي - علم الصناعة",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التصميم الجرافيكي",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D8%AA%D8%B5%D9%85%D9%8A%D9%85%20%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83%D9%8A.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "الطاقة المتجددة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الكترونيات صناعية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "النجارة والديكور",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%A7%D9%84%D9%86%D8%AC%D8%A7%D8%B1%D8%A9%20%D9%88%D8%A7%D9%84%D8%AF%D9%8A%D9%83%D9%88%D8%B1.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "تطبيقات الهواتف الذكية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "تطبيقات الويب",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%88%D9%8A%D8%A8.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "صيانة حاسوب",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D8%B5%D9%8A%D8%A7%D9%86%D8%A9%20%D8%AD%D8%A7%D8%B3%D9%88%D8%A8.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "ميكانيك سيارات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "كهرباء استعمال",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "كهرباء سيارات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/Industrial/Industrial_science/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر - زراعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "انتاج حيواني",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "الإنتاج النباتي+ التصنيع الغذائي",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/agricultural/Food.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر - اقتصاد منزلي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "الرسم المهني",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "علوم مهنية خاصة ازياء وملابس",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%88%D9%85%D9%84%D8%A7%D8%A8%D8%B3.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "علوم مهنية خاصة تجميل",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D9%84.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الصف الأول",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الوطنية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%A1%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A1%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%D9%A1%D9%83%D9%84%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D9%84%D8%BA%D8%AA%D9%86%D8%A7%20%D8%A7%D9%84%D8%AC%D9%85%D9%8A%D9%84%D8%A9%20%D9%A1%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الصف الثاني",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الوطنية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A%D8%A9%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الصف الثالث",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%A3%20%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A3%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A3%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D9%84%D8%BA%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%A3%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الصف الرابع",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%84%D8%B9%D9%84%D9%88%D9%85%20%D9%88%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9%20%D9%A4%20%D9%88%D8%AD%D8%AF%D8%A7%D8%AA%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%20%D9%A4%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D9%A4%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%B1%D8%A7%D8%A8%D8%B9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الصف الخامس",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4070"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4071"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4072"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4073"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الصف السادس",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4074"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4075"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4076"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4077"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الصف السابع",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4078"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4079"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4080"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4081"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الصف الثامن",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4083"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4085"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4086"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4084"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الصف التاسع",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "العلوم والحياة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4089"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة الانجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4090"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4091"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "لغتنا الجميلة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4092"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الصف العاشر",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "اللغة العربية / المسار المهني",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4094"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4095"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4096"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "العلوم الحياتية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4093"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الفيزياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4097"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "الكيمياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4098"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4099"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "رياضيات مهني",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4100"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الحادي عشر / علمي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4101"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4102"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4103"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "العلوم الحياتية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4104"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الفيزياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4105"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "الكيمياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4106"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4107"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4108"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4185"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الحادي عشر / العلوم الإنسانية",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4109"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية- الأدب والبلاغة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4110"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة العربية- المطالعة والقواعد والعروض والتعبير",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4111"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4112"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الدراسات التاريخية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4113"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "الدراسات الجغرافية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4114"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الثقافة العلمية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4115"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4116"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4117"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4185"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الحادي عشر / ريادة الأعمال",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4118"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4119"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4120"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4121"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4122"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4185"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الحادي عشر / صناعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4126"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4127"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4128"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4129"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الفيزياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4130"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4131"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4185"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر/ علمي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4064"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4063"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4183"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "العلوم الحياتية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4061"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الفيزياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4060"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "الكيمياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4059"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4058"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4057"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4186"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية - الثاني عشر / العلوم الإنسانية",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية- الأدب والبلاغة",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D8%A7%D8%AF%D8%A8%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة العربية- المطالعة والقواعد والعروض والتعبير",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4066"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4183"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الدراسات التاريخية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "الدراسات الجغرافية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AC%D8%BA%D8%B1%D8%A7%D9%81%D9%8A%D8%A7%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الثقافة العلمية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AB%D9%82%D8%A7%D9%81%D8%A9%20%D8%B9%D9%84%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%A3%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "9",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12l/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "10",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4186"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر / ريادة الأعمال",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "مباحث التخصص",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4148"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%B9%D8%B1%D8%A8%D9%8A%20%20%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D8%A9%20%D9%A1%D9%A2%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4183"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B1%D9%8A%D8%A7%D8%AF%D9%8A%20%D9%A1%D9%A2%20%D8%BA%D8%B2%D8%A9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12b/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%A7%D8%AF%D8%A8%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "الكيمياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4149"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "8",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4186"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر/ الصناعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "التربية الإسلامية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%A7%D8%B3%D9%84%D8%A7%D9%85%D9%8A%D8%A9%20%D9%A1%D9%A2%20%D8%B1%D8%B2%D9%85%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "اللغة العربية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%B9%D8%B1%D8%A8%D9%8A%20%D9%85%D9%87%D9%86%D9%8A%20%D9%A1%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "اللغة الإنجليزية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4183"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "4",
+              "الرياضيات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA%20%D8%B9%D9%84%D9%85%D9%8A%20%D9%A1%D9%A2%20%D8%BA%D8%B2%D8%A9%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "5",
+              "الفيزياء",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D9%81%D9%8A%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%A1%D9%A2%20%D8%AC%D9%85%D9%8A%D8%B9%20%D8%A7%D9%84%D9%81%D8%AA%D8%B1%D8%A7%D8%AA%20%D8%BA%D8%B2%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "6",
+              "تكنولوجيا المعلومات",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/storage/app/gaza/subjects/12v/%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%20%D8%B9%D9%84%D9%85%D9%8A%20%D9%A1%D9%A2%20%D9%85%D8%AA%D9%85%D8%A7%D8%B2%D8%AC%D8%A9.pdf"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "7",
+              "التربية المسيحية",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4186"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "section": "الرزم التعليمية- الثاني عشر/ شرعي",
+        "rows": [
+          {
+            "cells": [
+              "#",
+              "المادة",
+              "تحميل"
+            ],
+            "links": []
+          },
+          {
+            "cells": [
+              "1",
+              "الفقه الإسلامي",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4150"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "2",
+              "الحديث الشريف وعلومه",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4151"
+              ]
+            ]
+          },
+          {
+            "cells": [
+              "3",
+              "القرآن الكريم وعلومه",
+              "تحميل"
+            ],
+            "links": [
+              [
+                "تحميل",
+                "https://moe.edu.ps/m/4152"
+              ]
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

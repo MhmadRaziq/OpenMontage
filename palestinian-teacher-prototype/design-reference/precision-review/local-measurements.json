@@ -1,0 +1,3128 @@
+[
+  {
+    "key": "1440x1000",
+    "name": "home",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "tools",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": [
+      1208,
+      552
+    ],
+    "toolCard": [
+      596,
+      126
+    ],
+    "toolTile": [
+      60,
+      60
+    ],
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": [
+      896,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "empty",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": [
+      896,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "worksheet",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "loading",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "editor",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "dialog",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "exam",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "lesson-preparation",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "recent",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": [
+      757,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "saved",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": [
+      602,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "settings",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "profile-menu",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "home",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "tools",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": [
+      1127,
+      552
+    ],
+    "toolCard": [
+      556,
+      126
+    ],
+    "toolTile": [
+      60,
+      60
+    ],
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": [
+      815,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "empty",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": [
+      815,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "worksheet",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "editor",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "dialog",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "exam",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "lesson-preparation",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "recent",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": [
+      673,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "saved",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": [
+      535,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "settings",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "profile-menu",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "home",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "tools",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": [
+      696,
+      540
+    ],
+    "toolCard": [
+      342,
+      126
+    ],
+    "toolTile": [
+      60,
+      60
+    ],
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": [
+      384,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "empty",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": [
+      384,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "worksheet",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "editor",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "dialog",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "exam",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "lesson-preparation",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "recent",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": [
+      405,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "mobile-navigation",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": [
+      405,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "saved",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": [
+      319,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "settings",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "profile-menu",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "home",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "tools",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": [
+      358,
+      884
+    ],
+    "toolCard": [
+      358,
+      116
+    ],
+    "toolTile": [
+      54,
+      54
+    ],
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": [
+      332,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "empty",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": [
+      332,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "worksheet",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "loading",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "editor",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "dialog",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "exam",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "lesson-preparation",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "recent",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": [
+      332,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "mobile-navigation",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": [
+      332,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "saved",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": [
+      332,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "settings",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "profile-menu",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "books",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": [
+      1228,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "book-details",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "lessons",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": [
+      72,
+      1000
+    ],
+    "nav": [
+      59,
+      928
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1262,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "books",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": [
+      1093,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "book-details",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "lessons",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": [
+      72,
+      800
+    ],
+    "nav": [
+      59,
+      728
+    ],
+    "navItem": [
+      59,
+      49
+    ],
+    "navGlyph": [
+      24,
+      24
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      1127,
+      61
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "books",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": [
+      662,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "book-details",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "lessons",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": [
+      768,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      696,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "books",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": [
+      336,
+      44
+    ],
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "book-details",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "lessons",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": [
+      390,
+      64
+    ],
+    "nav": [
+      0,
+      0
+    ],
+    "navItem": [
+      0,
+      0
+    ],
+    "navGlyph": [
+      0,
+      0
+    ],
+    "avatar": [
+      36,
+      36
+    ],
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": [
+      44,
+      44
+    ],
+    "topbar": [
+      358,
+      64
+    ],
+    "panel": null,
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "login",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      1140,
+      560
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "login",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      1140,
+      560
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "login",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      691,
+      570
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "login",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      362,
+      257
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1440x1000",
+    "name": "onboarding",
+    "screen": [
+      1440,
+      1000
+    ],
+    "scroll": 1440,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      1140,
+      583
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "1280x800",
+    "name": "onboarding",
+    "screen": [
+      1280,
+      800
+    ],
+    "scroll": 1280,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      1140,
+      577
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "768x1024",
+    "name": "onboarding",
+    "screen": [
+      768,
+      1024
+    ],
+    "scroll": 768,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      691,
+      570
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  },
+  {
+    "key": "390x844",
+    "name": "onboarding",
+    "screen": [
+      390,
+      844
+    ],
+    "scroll": 390,
+    "rail": null,
+    "nav": null,
+    "navItem": null,
+    "navGlyph": null,
+    "avatar": null,
+    "toolGrid": null,
+    "toolCard": null,
+    "toolTile": null,
+    "editorFont": null,
+    "theme": null,
+    "topbar": null,
+    "panel": [
+      362,
+      505
+    ],
+    "search": null,
+    "font": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif"
+  }
+]

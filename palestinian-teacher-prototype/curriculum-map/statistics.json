@@ -1,0 +1,28 @@
+{
+  "grades_mapped": 12,
+  "current_branches": 14,
+  "historical_or_provisional_branches": 4,
+  "grade_placed_specializations": 46,
+  "unplaced_specializations": 1,
+  "specialization_statuses": {
+    "HISTORICAL": 24,
+    "CURRENT_CONFIRMED": 9,
+    "CURRENT_PROBABLE": 6,
+    "CURRENT_UNCONFIRMED": 8
+  },
+  "missing_scoped_specializations": 14,
+  "wrong_branch_rows": 13,
+  "missing_current_books": 1,
+  "current_status_gaps": 91,
+  "missing_subject_rows": 5,
+  "main_paths_matched": 23,
+  "main_paths": 23,
+  "extended_paths_matched": 25,
+  "extended_paths": 27,
+  "existing_specializations": 32,
+  "current_book_matches": 258,
+  "current_book_requirements": 259,
+  "subjects": 80,
+  "core_assignments": 356,
+  "database_extras": 514
+}

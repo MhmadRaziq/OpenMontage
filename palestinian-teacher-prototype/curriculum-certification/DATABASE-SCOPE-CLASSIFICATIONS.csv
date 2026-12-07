@@ -1,0 +1,9 @@
+grade,branch,label,classification,database_extra_rows,source,additionalSource,action
+"10","","No branch assigned","CURRENT_COMMON_SUBJECT_SCOPE","10","https://elearn.edu.ps/c10-cur10/","","The portal lists shared books. Use the two named paths and explicit shared links. Existing unscoped index records still require individual confirmation."
+"11","vocational","مهني","DUPLICATE_SCOPE","11","https://elearn.edu.ps/11m/","https://elearn.edu.ps/c11/11-meh/","Treat vocational as an umbrella label. The dedicated textbook table specifies branches and the generic landing page links to the industrial library."
+"11","","No branch assigned","THIRD_PARTY_CLASSIFICATION","20","https://elearn.edu.ps/oer/","","Require named branch evidence. An identical file may serve more than one branch when each official listing supports it."
+"12","commercial","تجاري","THIRD_PARTY_CLASSIFICATION","12","https://elearn.edu.ps/cir12/","https://www.moe.edu.ps/class12/books","Keep separate from ريادي unless an official crosswalk confirms an equivalence."
+"12","track-beb88e32d2aa41f674ea","تكنولوجي","LEGACY_CURRICULUM","10","https://moe.edu.ps/c/12970","https://elearn.edu.ps/c12/12it/cur12it/","Preserve the stand-alone library as historical evidence. The 2021 exam confirms the branch existed. Current applicability remains unconfirmed."
+"12","track-93a4a11be20106e57243","صناعي · الرسم الصناعي","GAZA_SUPPLEMENT","0","https://www.moe.edu.ps/gaza/subjects","","Keep this Gaza package heading under industrial."
+"12","track-d9b2a5b9405408287c65","صناعي · علم الصناعة","GAZA_SUPPLEMENT","0","https://www.moe.edu.ps/gaza/subjects","","Keep this Gaza package heading under industrial."
+"12","track-b3c601cf6ec74f0d236e","الاقتصاد المنزلي","GAZA_SUPPLEMENT","0","https://www.moe.edu.ps/gaza/subjects","","This Grade 12 package is official. A current national Grade 12 textbook list remains unconfirmed."

@@ -1,0 +1,9 @@
+﻿grade,branch,classification,isCurrent,source
+"10","","shared_subject_scope","false","https://elearn.edu.ps/c10-cur10/"
+"11","","third_party_classification","false","https://elearn.edu.ps/oer/"
+"11","vocational","duplicate_scope","false","https://elearn.edu.ps/11m/"
+"12","commercial","third_party_classification","false","https://elearn.edu.ps/cir12/"
+"12","track-beb88e32d2aa41f674ea","legacy_branch","false","https://moe.edu.ps/c/12970"
+"12","track-93a4a11be20106e57243","historical_only","false","https://moe.edu.ps/gaza/subjects"
+"12","track-d9b2a5b9405408287c65","historical_only","false","https://moe.edu.ps/gaza/subjects"
+"12","track-b3c601cf6ec74f0d236e","unresolved","false","https://moe.edu.ps/gaza/subjects"

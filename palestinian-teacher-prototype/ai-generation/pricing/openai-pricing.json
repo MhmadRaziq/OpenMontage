@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-11-26",
+  "source": "https://developers.openai.com/api/docs/pricing?context-length=short",
+  "tier": "standard",
+  "context": "short",
+  "currency": "USD",
+  "models": {
+    "gpt-6-luna": { "inputPerMillion": 0.10, "cachedInputPerMillion": 0.01, "outputPerMillion": 0.50 },
+    "gpt-6.1-terra": { "inputPerMillion": 1.00, "cachedInputPerMillion": 0.05, "outputPerMillion": 5.00 }
+  }
+}

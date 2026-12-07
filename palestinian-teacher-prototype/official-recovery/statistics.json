@@ -1,0 +1,25 @@
+{
+  "expected": 687,
+  "counts": {
+    "official_verified": 526,
+    "official_metadata_only": 3,
+    "official_unavailable": 2,
+    "third_party_index_only": 111,
+    "probable_duplicate": 0,
+    "manual_review": 45,
+    "unresolved": 0
+  },
+  "unresolved": 161,
+  "baseline_expected": 427,
+  "baseline_unresolved": 400,
+  "baseline_remaining": 148,
+  "validated_pdfs": 294,
+  "downloaded_urls": 352,
+  "text_extracted": 294,
+  "needs_ocr": 0,
+  "duplicate_groups": 74,
+  "duplicates_resolved": 0,
+  "duplicates_remaining": 74,
+  "reader_ids": 216,
+  "exact_official_alias_groups": 36
+}

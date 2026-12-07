@@ -1,0 +1,73 @@
+/* ============================================================
+   PageHeader — one canonical heading pattern.
+   Replaces the five scattered heading patterns in the app.
+   All typography from token system.
+   ============================================================ */
+
+/* Root */
+.page-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  align-items: stretch;
+}
+
+/* Default vertical rhythm */
+.page-header.default { padding-bottom: var(--space-3); border-bottom: 1px solid var(--color-border-subtle); }
+
+.page-header.compact { padding-bottom: var(--space-2); border-bottom: none; }
+
+/* Title — one source of truth */
+.page-header h1 {
+  margin: 0;
+  font: var(--type-title);
+  color: var(--color-text-primary);
+  line-height: var(--line-normal);
+  direction: rtl;
+  text-align: right;
+}
+
+/* Description */
+.page-header p {
+  margin: var(--space-1) 0 0;
+  font: var(--type-meta);
+  color: var(--color-text-secondary);
+  line-height: var(--line-tight);
+  direction: rtl;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+/* Actions strip (right side) */
+.page-header .actions {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* Meta / secondary info */
+.page-header .meta {
+  margin-top: var(--space-1);
+  font: var(--type-meta);
+  color: var(--color-text-muted);
+  line-height: var(--line-tight);
+  direction: rtl;
+}
+
+/* Breadcrumbs */
+.page-header nav {
+  margin-top: var(--space-1);
+  font: var(--type-meta);
+  color: var(--color-text-muted);
+  direction: rtl;
+}
+
+.page-header nav span {
+  margin-inline-start: var(--space-1);
+}
+
+/* Icon */
+.page-header .icon {
+  flex-shrink: 0;
+  color: var(--color-text-secondary);
+}

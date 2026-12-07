@@ -1,0 +1,7722 @@
+{
+  "ps-edition-35a8cb86ece3286af7a3": {
+    "title": "اللغة العربية",
+    "grade": 12,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "entrepreneurship",
+      "sharia"
+    ],
+    "editionLabel": "الطبعة الثانية",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "233981c3b27c67ea6c0639281df4f8b4e69731157cc08874fbda30dc9e054859",
+      "pageCount": 97
+    }
+  },
+  "ps-edition-431861df1e8011d4a384": {
+    "title": "التربية الإسلامية",
+    "grade": 12,
+    "subjectId": "islamic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "entrepreneurship",
+      "industrial"
+    ],
+    "editionLabel": "الطبعة الثالثة",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "584570a21c4340ff431480e53c606d8931a38226e1b3f0c71c562818f7930ba5",
+      "pageCount": 120
+    }
+  },
+  "ps-edition-53b582a546b7ce2f648e": {
+    "title": "Pupil's Book",
+    "grade": 12,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "55343d480e89359294598b8ae3ac60b297f355a2edb9317658ecc5591bfcdd93",
+      "pageCount": 104
+    }
+  },
+  "ps-edition-5b2c0ca80c77f303bec1": {
+    "title": "الرياضيات",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": "الطبعة الثالثة",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/MathElmi12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "4548a773078546319c095f6aa9d4e70dda6736a0117acbf59a069c601fece11d",
+      "pageCount": 199
+    }
+  },
+  "ps-edition-06818fc69387fe79d8b5": {
+    "title": "الفيزياء",
+    "grade": 12,
+    "subjectId": "physics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": "الطبعة الثانية",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Physics12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "141fc9c01f6c3e2c0631e79fd92dfa0a9a0eced6a531e69062fbb8d5e81819a6",
+      "pageCount": 148
+    }
+  },
+  "ps-edition-1d594125313d5e0261bb": {
+    "title": "الكيمياء",
+    "grade": 12,
+    "subjectId": "chemistry",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": "الطبعة الثانية",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Chemistry12%202025%20Tawjihi%20Elmi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "92f688353635b24908e429af2fad5095e75514cab37d3958e9d4878c29a964ad",
+      "pageCount": 155
+    }
+  },
+  "ps-edition-50c10cded4ddc96fa97c": {
+    "title": "التكنولوجيا",
+    "grade": 12,
+    "subjectId": "technology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": "الطبعة التجريبية",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/IT%2012%20elmeBook%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "180879c8d819836e63bd575ea7a739060493c21d48f582fda4a5385b37118c9b",
+      "pageCount": 107
+    }
+  },
+  "ps-edition-a520232c55cacb206b2b": {
+    "title": "الأحياء",
+    "grade": 12,
+    "subjectId": "biology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": "الطبعة الثالثة",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Biology12%202025%20Tawjihi%20Elmi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "c41623a21eebd9e72697e79f64490314cd0cb764d2a94a64b00cbc0221dee887",
+      "pageCount": 153
+    }
+  },
+  "ps-edition-a00257defd3567ebb3d2": {
+    "title": "اللغة العربية / الأدب والبلاغة",
+    "grade": 12,
+    "subjectId": "subject-da8593857d269975b058",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": "الطبعة الثانية",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "83589c8064b13957a7d9c70dde2382306e75bda2188a6a613dadaa8bb8fa8011",
+      "pageCount": 100
+    }
+  },
+  "ps-edition-d8c51c54aea58c783a90": {
+    "title": "الدراسات الجغرافية",
+    "grade": 12,
+    "subjectId": "subject-5dd5f9e3508fafea6dfc",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": "الطبعة الثالثة",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Geography12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "d5bdce8a2babeb7429f6b948bdd488d3311b5eef8edb77e396ec63351188d445",
+      "pageCount": 128
+    }
+  },
+  "ps-edition-31480112b06f3170c454": {
+    "title": "الدراسات التاريخية",
+    "grade": 12,
+    "subjectId": "subject-1b1f75b72d02779f4f9c",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": "الطبعة الثالثة",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "c61e4baee114e5c7d8ae84d4dd522e00bfb52138dcc60f2eeb194b257068c21a",
+      "pageCount": 104
+    }
+  },
+  "ps-edition-bc27147302b66583a35f": {
+    "title": "التكنولوجيا",
+    "grade": 12,
+    "subjectId": "technology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "entrepreneurship",
+      "sharia"
+    ],
+    "editionLabel": "الطبعة الأولى",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "343db576ea7d1b6f27b8b33e971d7e24a9105d1d187b2aed1d2f5ea2f93108e5",
+      "pageCount": 92
+    }
+  },
+  "ps-edition-5c75241059e508f754a8": {
+    "title": "الرياضيات",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": "الطبعة الثالثة",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Math12Adabi%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "cff75f4be612dd6119e0ab5f5a0839d59ce5fc79e413d173171499f83b4f5e04",
+      "pageCount": 130
+    }
+  },
+  "ps-edition-7b6a387dcae996a9591d": {
+    "title": "Pupil's Book- Reading Plus",
+    "grade": 12,
+    "subjectId": "subject-f9d115a915dadbb5a8a2",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Reading%20Plus12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "74835d45f901dbd0cb17219597a96eff19cd9432c4b5a8d70e28dc9857f41886",
+      "pageCount": 64
+    }
+  },
+  "ps-edition-7a2c04f1bd29d54371eb": {
+    "title": "الثقافة العلمية",
+    "grade": 12,
+    "subjectId": "subject-768378d07994a863f544",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": "الطبعة الأولى",
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://moe.edu.ps/storage/app/class12/Thaqafeh12%202025%20Tawjihi.pdf",
+        "type": "official_moe"
+      }
+    ],
+    "file": {
+      "checksum": "01a582d40f3152c0e87ab6789b0c3820b945196af69f8f0032e83dae70c57d25",
+      "pageCount": 90
+    }
+  },
+  "ps-book-6bd8676b05aac91ea093": {
+    "title": "لغتنا الجميلة – الجزء الأول",
+    "grade": 1,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/5",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-fd04c1ba090aff65ad6f": {
+    "title": "لغتنا الجميلة – الجزء الثاني",
+    "grade": 1,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/6",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f14c2d7e9f2a0d7c089f": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 1,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/9",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5ec28f0155f969dbac51": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 1,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/10",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c8e873dbdfad9992f01a": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 1,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/7",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6969f265a8e163c56948": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 1,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/8",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b78b99fe4f45c10acae7": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 1,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/11",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d565af69c6f175f3c24c": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 1,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/12",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-98f525273782aeb19c50": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 1,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/13",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1547ac699cbc68d16214": {
+    "title": "التربية الوطنية والحياتية – الجزء الأول",
+    "grade": 1,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/14",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-95a7df077dc5549dc471": {
+    "title": "التربية الوطنية والحياتية – الجزء الثاني",
+    "grade": 1,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/15",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b7b0905c0ef6da53e6b0": {
+    "title": "لغتنا الجميلة – الجزء الأول",
+    "grade": 2,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/16",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6f59c278e14dc44273ba": {
+    "title": "لغتنا الجميلة – الجزء الثاني",
+    "grade": 2,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/17",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-440eb7bd662335799c1d": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 2,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/20",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a217dbfbf79f82917c3d": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 2,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/21",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-90b0d75528ee8152d97f": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 2,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/18",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f94123399707db3f9882": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 2,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/19",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d872223d7e2a3190cfb4": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 2,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/25",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b100a3ae96a0dcfbd799": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 2,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/26",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ee4621a5eb6100265003": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 2,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/22",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e0eecb22fb725893f588": {
+    "title": "التربية الوطنية والحياتية – الجزء الأول",
+    "grade": 2,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/23",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0af0ffa0985356bf3cc3": {
+    "title": "التربية الوطنية والحياتية – الجزء الثاني",
+    "grade": 2,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/24",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-696a818749f4318a8dbd": {
+    "title": "لغتنا الجميلة – الجزء الأول",
+    "grade": 3,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/27",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f289ff6a335eb9097665": {
+    "title": "لغتنا الجميلة – الجزء الثاني",
+    "grade": 3,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/28",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0b81941b3782f2adb4fc": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 3,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/31",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-da09894029dbf152a4ce": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 3,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/32",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4f0f33f4b7738b4b9694": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 3,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/29",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-307b04042fceb6ecb0eb": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 3,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/30",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c0aa43230aa385d219a1": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 3,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/34",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-28ee5d72e33129ff28da": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 3,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/35",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4e413586dd2570622707": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 3,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/38",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-479e25f2834b55475a21": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 3,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/39",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6a944215bf79be38cdcb": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 3,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/33",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-33de364a8c5f3494bcff": {
+    "title": "التنشئة الوطنية والاجتماعية – الجزء الأول",
+    "grade": 3,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/36",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6ee4cc3bace034f954bc": {
+    "title": "التنشئة الوطنية والاجتماعية – الجزء الثاني",
+    "grade": 3,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/37",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-66aad106480dc88ebf6e": {
+    "title": "لغتنا الجميلة – الجزء الأول",
+    "grade": 4,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/40",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9a22f8bed650845fc13b": {
+    "title": "لغتنا الجميلة – الجزء الثاني",
+    "grade": 4,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/41",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1112bcbb83082089b086": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 4,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/44",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d61fc96ca5e2d9f10e53": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 4,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/45",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c70373ad53d24fe8340b": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 4,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/42",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1e20f47baacf96a8c7a0": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 4,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/43",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c2a5e9e77f0cf3927c01": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 4,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/47",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-49fa8870cc6d97ae1b1f": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 4,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/48",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d41b8eedae3df9c81fbe": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 4,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/51",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b72253df8f13da7f4fe5": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 4,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/52",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a3d318b36b3ee3f8b3ce": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 4,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/46",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-3f83812dcbb42d10ae68": {
+    "title": "التنشئة الوطنية والاجتماعية – الجزء الأول",
+    "grade": 4,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/49",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-450817a24ae021fa26c1": {
+    "title": "التنشئة الوطنية والاجتماعية – الجزء الثاني",
+    "grade": 4,
+    "subjectId": "subject-68d75a5e5356262f8ede",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/50",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5e7451b8d14d5eac0bce": {
+    "title": "اللغة العربية – الجزء الأول",
+    "grade": 5,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/55",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-37c681e44bb810cd9a79": {
+    "title": "اللغة العربية – الجزء الثاني",
+    "grade": 5,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/56",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-3b0ec01deed74557f4ec": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 5,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/59",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d82d587cad02028ac569": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 5,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/60",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8b408ec3d4e7ec7f353a": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 5,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/57",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-abbaab7c99a4dc71c087": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 5,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/58",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c6f7d518ea62b6a7fa37": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 5,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/53",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c090c04c4608e4750633": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 5,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/54",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4bd316ee1ce970eb5818": {
+    "title": "التلاوة والتجويد – الفصلان الأول والثاني",
+    "grade": 5,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/64",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d0e26c6d46c725330867": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 5,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/65",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-21e34813dff70074f80c": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 5,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/66",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c0fafcd08ef0ee7f1f5d": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 5,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/67",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a456c4ef6f052bcc3880": {
+    "title": "الدراسات الاجتماعية – الجزء الأول",
+    "grade": 5,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/61",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-61b1f8c2be463ef7f4c9": {
+    "title": "الدراسات الاجتماعية – الجزء الثاني",
+    "grade": 5,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/62",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d0dad33b0b10ed0c3dbc": {
+    "title": "البرمجة – الفصلان الأول والثاني",
+    "grade": 5,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/63",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-45c6f4ff862b02b11096": {
+    "title": "التكنولوجيا – الفصلان الأول والثاني",
+    "grade": 5,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/68",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-eba4c0494f1b54f2eb13": {
+    "title": "اللغة العربية – الجزء الأول",
+    "grade": 6,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/71",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c98b0de0890a5fc70551": {
+    "title": "اللغة العربية – الجزء الثاني",
+    "grade": 6,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/72",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ba9e294ab12b493a9aa1": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 6,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/75",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a72cab78c5e7755b8766": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 6,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/76",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e3b64c5f7ee4d516931b": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 6,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/73",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-18d68f83ec6599f98703": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 6,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/74",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-77eb6c32ff39a5003ab5": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 6,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/69",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-fd1f9afde0355e7787c3": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 6,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/70",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-170f5649475c49e9356a": {
+    "title": "التلاوة والتجويد – الفصلان الأول والثاني",
+    "grade": 6,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/80",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4f80e829df75d61fc992": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 6,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/81",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-38e753633c310dc1361c": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 6,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/82",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ea858a85437a5c829407": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 6,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/83",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5ca1abfe4b848971910c": {
+    "title": "الدراسات الاجتماعية – الجزء الأول",
+    "grade": 6,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/77",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a6ef3d5ef8162db16144": {
+    "title": "الدراسات الاجتماعية – الجزء الثاني",
+    "grade": 6,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/78",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a0303fb6209dbb138068": {
+    "title": "البرمجة – الفصلان الأول والثاني",
+    "grade": 6,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/79",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c050e596bfa68f94aee4": {
+    "title": "التكنولوجيا – الفصلان الأول والثاني",
+    "grade": 6,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/84",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ca5f6a15607b5ecbba26": {
+    "title": "اللغة العربية – الجزء الأول",
+    "grade": 7,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/87",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f170d5922cd5f30f58ce": {
+    "title": "اللغة العربية – الجزء الثاني",
+    "grade": 7,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/88",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0a37dda162656d829a0a": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 7,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/91",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e082c51d5277e5df6fdf": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 7,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/92",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5e61c8e3863dcde7c31c": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 7,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/89",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1ef0ccc6dfae053be38f": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 7,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/90",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-12eea29b5ab83539f338": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 7,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/85",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-56cc18f73e03aa753a0d": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 7,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/86",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8ce9bb0016f75971a2a5": {
+    "title": "التلاوة والتجويد – الفصلان الأول والثاني",
+    "grade": 7,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/96",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-90534d0e7f06d441510c": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 7,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/97",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-66d3ec05658252c0a60c": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 7,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/98",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4d78798477a28812253b": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 7,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/99",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-be6ee1fffa51e5ea6b8f": {
+    "title": "الدراسات الاجتماعية – الجزء الأول",
+    "grade": 7,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/93",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b28cdb166f29b5e94423": {
+    "title": "الدراسات الاجتماعية – الجزء الثاني",
+    "grade": 7,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/94",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d9519417b7faf05d4067": {
+    "title": "البرمجة – الفصلان الأول والثاني",
+    "grade": 7,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/95",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-894f0abdd34b7af18112": {
+    "title": "التكنولوجيا – الفصلان الأول والثاني",
+    "grade": 7,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/100",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8872f0c007ccfa3b6f32": {
+    "title": "اللغة العربية – الجزء الأول",
+    "grade": 8,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/103",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-76471c98ba2d9760514f": {
+    "title": "اللغة العربية – الجزء الثاني",
+    "grade": 8,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/104",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f25bac50b36759f1288a": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 8,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/107",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d8202f10664dce7a13b6": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 8,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/108",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a5476640c1fd611c188e": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 8,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/105",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-3274c36920859033c029": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 8,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/106",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-db416f876cd60f2f9ef1": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 8,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/101",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-012a5f67a665b5cadf21": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 8,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/102",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-036414e93526c06f9bdf": {
+    "title": "التلاوة والتجويد – الفصلان الأول والثاني",
+    "grade": 8,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/112",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e5b9ada2bcf210b26dcf": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 8,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/113",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e4ed4228a5fa775b11c3": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 8,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/114",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e2d0df7ece16ccafb2ff": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 8,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/115",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-288382f3873cb3633163": {
+    "title": "الدراسات الاجتماعية – الجزء الأول",
+    "grade": 8,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/109",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-64406c9b21cda57fcd0d": {
+    "title": "الدراسات الاجتماعية – الجزء الثاني",
+    "grade": 8,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/110",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7e868ebb1247223ff448": {
+    "title": "البرمجة – الفصلان الأول والثاني",
+    "grade": 8,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/111",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2863720b4b4355238ace": {
+    "title": "التكنولوجيا – الفصلان الأول والثاني",
+    "grade": 8,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/116",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e0c16be4a018f8fc0b03": {
+    "title": "اللغة العربية – الجزء الأول",
+    "grade": 9,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/119",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-563a728467c0dda3b560": {
+    "title": "اللغة العربية – الجزء الثاني",
+    "grade": 9,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/120",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-95635728577eea1de04b": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 9,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/123",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dd8a2ec5a9da9402ce3b": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 9,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/124",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-582371a0fa7b9c7a1e7e": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 9,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/121",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ac18dde25866f71fb44a": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 9,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/122",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5af778252154d03be7b2": {
+    "title": "العلوم والحياة – الجزء الأول",
+    "grade": 9,
+    "subjectId": "science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/117",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f769fe471245207ce23d": {
+    "title": "العلوم والحياة – الجزء الثاني",
+    "grade": 9,
+    "subjectId": "science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/118",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-fe708485149500dfd228": {
+    "title": "التلاوة والتجويد – الفصلان الأول والثاني",
+    "grade": 9,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/128",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2b697b11b6ca6d35c8b6": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 9,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/129",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0693da77dc2a138e9511": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 9,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/130",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6df7caed6e482f35255a": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 9,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/131",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-fc77028b1bb566c468b9": {
+    "title": "الدراسات الاجتماعية – الجزء الأول",
+    "grade": 9,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/125",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2b838798eb6b30d201aa": {
+    "title": "الدراسات الاجتماعية – الجزء الثاني",
+    "grade": 9,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/126",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-63adcff320ae2c10a638": {
+    "title": "البرمجة – الفصلان الأول والثاني",
+    "grade": 9,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/127",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-21db82d2674ea59e3db7": {
+    "title": "التكنولوجيا – الفصلان الأول والثاني",
+    "grade": 9,
+    "subjectId": "technology",
+    "semesterScope": "both",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/132",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dde0fa265a44ae5262fd": {
+    "title": "اللغة العربية – الجزء الأول",
+    "grade": 10,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/139",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f5bd503cd4f0120e4264": {
+    "title": "اللغة العربية – الجزء الثاني",
+    "grade": 10,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/140",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a82925fe3c29b52d7093": {
+    "title": "English for Palestine – الجزء الأول",
+    "grade": 10,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/145",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/145",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4a60e1cd69d7a0779817": {
+    "title": "English for Palestine – الجزء الثاني",
+    "grade": 10,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/146",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/146",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f593cd126a4ef66fe97a": {
+    "title": "الرياضيات – الجزء الأول",
+    "grade": 10,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/142",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a0a719b3daf8ba032bec": {
+    "title": "الرياضيات – الجزء الثاني",
+    "grade": 10,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/143",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c3701bf8b900b8f8fb57": {
+    "title": "التلاوة والتجويد – الفصلان الأول والثاني",
+    "grade": 10,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/151",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/151",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-fe739368a9fd1a4cd9c5": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 10,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/152",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/152",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8cf0c8337f5478059c0f": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 10,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/153",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/153",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c73c06c5a2697b76dd92": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 10,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/154",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/154",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0baced098258e47a9593": {
+    "title": "الفيزياء – الفصلان الأول والثاني",
+    "grade": 10,
+    "subjectId": "physics",
+    "semesterScope": "both",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/135",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-334376841e4b9b1ebed1": {
+    "title": "الجدول الدوري للعناصر",
+    "grade": 10,
+    "subjectId": "chemistry",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "academic",
+      "vocational",
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/155",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/155",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/155",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/155",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2ff192f6f13674d4f233": {
+    "title": "الكيمياء – الفصلان الأول والثاني",
+    "grade": 10,
+    "subjectId": "chemistry",
+    "semesterScope": "both",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/134",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-acf618bf1c0cc6498dd1": {
+    "title": "العلوم الحياتية – الفصلان الأول والثاني",
+    "grade": 10,
+    "subjectId": "biology",
+    "semesterScope": "both",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/133",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c1db73d2090206505b15": {
+    "title": "جغرافية فلسطين وتاريخها الحديث والمعاصر – الجزء الأول",
+    "grade": 10,
+    "subjectId": "geography",
+    "semesterScope": "1",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/147",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-de22b1cdc1fdd8a79ebd": {
+    "title": "جغرافية فلسطين وتاريخها الحديث والمعاصر – الجزء الثاني",
+    "grade": 10,
+    "subjectId": "geography",
+    "semesterScope": "2",
+    "trackIds": [
+      "academic"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/148",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-49b3b7b1977f4ee30d55": {
+    "title": "المهارات الرقمية – الفصلان الأول والثاني",
+    "grade": 10,
+    "subjectId": "subject-50a15f0cb52af27773a2",
+    "semesterScope": "both",
+    "trackIds": [
+      "academic",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/150",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/150",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-09ca2c8844dc5effc4e1": {
+    "title": "اللغة العربية – المسار المهني",
+    "grade": 10,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/141",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-27deee3bbc7cf5168d1e": {
+    "title": "الرياضيات – المسار المهني",
+    "grade": 10,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/144",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b9c1b8aa481d0f9d2726": {
+    "title": "العلوم العامة – المسار المهني",
+    "grade": 10,
+    "subjectId": "science",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/136",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9d35d92c846098055452": {
+    "title": "جغرافية فلسطين وتاريخها الحديث والمعاصر – المسار المهني",
+    "grade": 10,
+    "subjectId": "geography",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/149",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-974179970c76f87102d1": {
+    "title": "العلوم المهنية – الجزء العملي",
+    "grade": 10,
+    "subjectId": "subject-ac224dd8b71338b33ddb",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/138",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e6fbf7c3f306a87c7d63": {
+    "title": "العلوم المهنية – الجزء النظري",
+    "grade": 10,
+    "subjectId": "subject-ac224dd8b71338b33ddb",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/137",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-689841896de7cecd9976": {
+    "title": "اللغة العربية (1) – الجزء الأول",
+    "grade": 11,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/158",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/158",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/158",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0a433ed9103fa3d3e5d3": {
+    "title": "اللغة العربية (1) – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/159",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/159",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/159",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-96e5253024a163b32d5b": {
+    "title": "English for Palestine – Pupil's Book 11",
+    "grade": 11,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "sharia",
+      "entrepreneurship",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/162",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-57def23db4665817cafe": {
+    "title": "الرياضيات – العلمي والصناعي – الجزء الأول",
+    "grade": 11,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "industrial",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/164",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/164",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/164",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e5e6cb75d1a02655992b": {
+    "title": "الرياضيات – العلمي والصناعي – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "industrial",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/165",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/165",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/165",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-633685ae0cae1426d008": {
+    "title": "التربية الإسلامية – الجزء الأول",
+    "grade": 11,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "entrepreneurship",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/156",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/156",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/156",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/156",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/156",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/156",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f69497e19d51805b3b19": {
+    "title": "التربية الإسلامية – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "entrepreneurship",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/157",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/157",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/157",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/157",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/157",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/157",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ec457d63b1987516b8c1": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 11,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "entrepreneurship",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/176",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/176",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/176",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/176",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/176",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/176",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-477016dd05f4c33caed0": {
+    "title": "التكنولوجيا – العلمي والصناعي والمهني",
+    "grade": 11,
+    "subjectId": "technology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "industrial",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/174",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/174",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/174",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2e9eb13b5045743b1e9c": {
+    "title": "الفيزياء – الجزء الأول",
+    "grade": 11,
+    "subjectId": "physics",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "industrial",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/168",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/168",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/168",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4eb5803caf0e5f91b8d8": {
+    "title": "الفيزياء – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "physics",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "industrial",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/169",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/169",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/169",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-086009f04dd4cd87e8d0": {
+    "title": "الكيمياء – الجزء الأول",
+    "grade": 11,
+    "subjectId": "chemistry",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/170",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/170",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-717b9c5c8ba87ef3c30d": {
+    "title": "الكيمياء – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "chemistry",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/171",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/171",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-058253731d72f0b4d05d": {
+    "title": "العلوم الحياتية – الجزء الأول",
+    "grade": 11,
+    "subjectId": "biology",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/172",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/172",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8b78372936b0fb1bccf2": {
+    "title": "العلوم الحياتية – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "biology",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/173",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/173",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9858efd05d37e0e422fc": {
+    "title": "اللغة العربية (2) – الأدب والبلاغة",
+    "grade": 11,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/160",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/160",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dc54002788b7e15dddc5": {
+    "title": "English for Palestine – Reading Plus 11",
+    "grade": 11,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/163",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-cb99f1af8f5528dce270": {
+    "title": "الرياضيات – الأدبي والشرعي",
+    "grade": 11,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/166",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/166",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1fb2137c49a3274b5eed": {
+    "title": "التكنولوجيا – الأدبي والشرعي والريادي",
+    "grade": 11,
+    "subjectId": "technology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/175",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/175",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/175",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-78f334eb0b46fabb9c4a": {
+    "title": "الدراسات التاريخية – الجزء الأول",
+    "grade": 11,
+    "subjectId": "history",
+    "semesterScope": "1",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/177",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/177",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-58bc1594506168e09162": {
+    "title": "الدراسات التاريخية – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "history",
+    "semesterScope": "2",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/178",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/178",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f58a2ae180d9db02fa45": {
+    "title": "الدراسات الجغرافية – الجزء الأول",
+    "grade": 11,
+    "subjectId": "geography",
+    "semesterScope": "1",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/180",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-681845e5d5021f34bee4": {
+    "title": "الدراسات الجغرافية – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "geography",
+    "semesterScope": "2",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/181",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-55165fe4cd7c03cb58c4": {
+    "title": "الثقافة العلمية",
+    "grade": 11,
+    "subjectId": "subject-768378d07994a863f544",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/179",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-89ad2bb82787a1496c35": {
+    "title": "اللغة العربية – المسار المهني",
+    "grade": 11,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "industrial",
+      "agricultural",
+      "entrepreneurship",
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/161",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/161",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/161",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/161",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-493c055599cc6fb3a0a0": {
+    "title": "الرسم الصناعي – الجزء الأول",
+    "grade": 11,
+    "subjectId": "subject-5a205e6d436becd462c8",
+    "semesterScope": "1",
+    "trackIds": [
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/192",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0f34bb9a213e44574a59": {
+    "title": "الرسم الصناعي – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "subject-5a205e6d436becd462c8",
+    "semesterScope": "2",
+    "trackIds": [
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/193",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f6f10e4cc358377339dc": {
+    "title": "الرياضيات – الريادي والزراعي",
+    "grade": 11,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "agricultural",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/167",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/167",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a01ab63ab3297b521b1c": {
+    "title": "أساليب الدعوة وفن الخطاب",
+    "grade": 11,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/186",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e40c51e75ae8381fe510": {
+    "title": "الحديث الشريف وعلومه",
+    "grade": 11,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/183",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-31c139246bb6a9f3619a": {
+    "title": "العقيدة",
+    "grade": 11,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/184",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4df621b885e1dc5d9759": {
+    "title": "الفقه الإسلامي وأصوله",
+    "grade": 11,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/185",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9a12c8b2526399b1be40": {
+    "title": "القرآن الكريم وعلومه",
+    "grade": 11,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/182",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b6eda05d4a131000370e": {
+    "title": "المشاريع الصغيرة",
+    "grade": 11,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/191",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-bee6d4c241f893481f8e": {
+    "title": "الإدارة والاقتصاد – الجزء الأول",
+    "grade": 11,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "1",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/187",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-279a623ac2babdc3955f": {
+    "title": "الإدارة والاقتصاد – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "2",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/188",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-da6341f05b143490319c": {
+    "title": "المحاسبة – الجزء الأول",
+    "grade": 11,
+    "subjectId": "subject-d3230df5f7c49acbd323",
+    "semesterScope": "1",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/189",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1853bd91c9feb5c17adb": {
+    "title": "المحاسبة – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "subject-d3230df5f7c49acbd323",
+    "semesterScope": "2",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/190",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e0fa892ba3d8fa0a78e8": {
+    "title": "الطاقة المتجددة – الجزء الثاني",
+    "grade": 11,
+    "subjectId": "subject-ac224dd8b71338b33ddb",
+    "semesterScope": "2",
+    "trackIds": [
+      "vocational"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/194",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-334e5f00438a196b29da": {
+    "title": "اللغة العربية (1) – المطالعة والقواعد والعروض والتعبير",
+    "grade": 12,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/195",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/195",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/195",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-95ef0b7288c90dc7dcdc": {
+    "title": "English for Palestine – Pupil's Book 12",
+    "grade": 12,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "sharia",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/198",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/198",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/198",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/198",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/198",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/198",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-231f8a385d453769f9a2": {
+    "title": "الرياضيات – العلمي والصناعي",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/200",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/200",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-32974519d2c9625249cf": {
+    "title": "التربية الإسلامية – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "islamic",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/208",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/208",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/208",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/208",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/208",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-db81031a50b2a6178e7e": {
+    "title": "التربية المسيحية – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "christian",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "industrial",
+      "agricultural",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/209",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/209",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/209",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/209",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/209",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e85b2aa986a6dafc18d7": {
+    "title": "التكنولوجيا – العلمي والصناعي",
+    "grade": 12,
+    "subjectId": "technology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/206",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/206",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b1b83fb53d5c88b14f5d": {
+    "title": "الفيزياء – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "physics",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/203",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/203",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7664d6599b4145872617": {
+    "title": "الكيمياء – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "chemistry",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/204",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/204",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9192fc9680756e049dc3": {
+    "title": "العلوم الحياتية – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "biology",
+    "semesterScope": "both",
+    "trackIds": [
+      "scientific",
+      "agricultural"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/205",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/205",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c694f95c73c210b99428": {
+    "title": "اللغة العربية (2) – الأدب والبلاغة",
+    "grade": 12,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/196",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/196",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-de35c2a6a88ebc32701a": {
+    "title": "English for Palestine – Reading Plus 12",
+    "grade": 12,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/199",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-23a7a506edf93d976b13": {
+    "title": "الرياضيات – الأدبي والشرعي",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/201",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/201",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-491a96e0d85de1a63db9": {
+    "title": "التكنولوجيا – الأدبي والزراعي والريادي والشرعي",
+    "grade": 12,
+    "subjectId": "technology",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "literary",
+      "agricultural",
+      "sharia",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/207",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/207",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/207",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/207",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7d61736491f83deb5cb4": {
+    "title": "الدراسات التاريخية – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "history",
+    "semesterScope": "both",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/210",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/210",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1ddcf4bcd0b05a97b378": {
+    "title": "الدراسات الجغرافية – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "geography",
+    "semesterScope": "both",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/211",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-31bea68288e711169ec3": {
+    "title": "الثقافة العلمية – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "subject-768378d07994a863f544",
+    "semesterScope": "both",
+    "trackIds": [
+      "literary"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/212",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-70c2e0d030049e0255f1": {
+    "title": "اللغة العربية – المسار المهني",
+    "grade": 12,
+    "subjectId": "arabic",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "industrial",
+      "agricultural",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/197",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/197",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/197",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6e8492cec63d15a6d6eb": {
+    "title": "الرسم الصناعي – عائلة الإلكترونيات",
+    "grade": 12,
+    "subjectId": "subject-5a205e6d436becd462c8",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/219",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ab4a0bbd4be71ce9137c": {
+    "title": "التصميم الجرافيكي – الفرع الصناعي",
+    "grade": 12,
+    "subjectId": "subject-be250ec0102e3d4e4ac2",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/220",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0b53df3c32ec299da4f1": {
+    "title": "الرياضيات – الريادي والزراعي",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "agricultural",
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/202",
+        "type": "ibnsina_index"
+      },
+      {
+        "url": "https://ibnsina.ps/ar/files/202",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-902d35a160519e1d2037": {
+    "title": "الحديث الشريف وعلومه – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "both",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/214",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2253964bfd1a0870acfa": {
+    "title": "الفقه الإسلامي – المعاملات",
+    "grade": 12,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/215",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e9978e8e6254a9a8cbff": {
+    "title": "القرآن الكريم وعلومه – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "subject-8e9a51e2f1ce5ad1f257",
+    "semesterScope": "both",
+    "trackIds": [
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/213",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e6fd2bb445891e45f9ec": {
+    "title": "الإدارة والاقتصاد – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "both",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/216",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c0791801cfa9db17c356": {
+    "title": "المشاريع الصغيرة – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "both",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/218",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9438b95de4c89dc14ec7": {
+    "title": "المحاسبة – الفصلان الأول والثاني",
+    "grade": 12,
+    "subjectId": "subject-d3230df5f7c49acbd323",
+    "semesterScope": "both",
+    "trackIds": [
+      "entrepreneurship"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://ibnsina.ps/ar/files/217",
+        "type": "ibnsina_index"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c814260731c7bb11573e": {
+    "title": "لغتنا الجميلة - الفصل الأول",
+    "grade": 1,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-02cd1ce2ca7c69ea25ec": {
+    "title": "لغتنا الجميلة - الفصل الثاني",
+    "grade": 1,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5b555251faa17512f22f": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 1,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b0532dc48c6839211b35": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 1,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9247eb5c96a182df22a2": {
+    "title": "English for Palestine - Term 1",
+    "grade": 1,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dc580ef74fa8c40e7814": {
+    "title": "English for Palestine - Term 2",
+    "grade": 1,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-cf5b01eb597fc9f743b5": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 1,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c53c584c7e4b841683cb": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 1,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0060e8d6a2c69320221a": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 1,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2d0c922becf8d53a67e9": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 1,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-65321b5a49b58b675cfc": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 2,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a07f00d1fcd1151b22d4": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 2,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6dbb5b1fdc4a975bd7c2": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 2,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1b214ceb768672a6df1b": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 2,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-84f388572a3a67e6aec1": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 2,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-eac9965c1374dc48dbae": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 2,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ed82be1e09095d875240": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 2,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-26d6e1432382e4066c64": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 2,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c8ac88801d3d59071656": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 2,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d054e2de6512a55b7766": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 2,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d3cdad7b00bf203f2fc3": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 3,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b9bddd5dc68198889d15": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 3,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-82067ea5d717dc95e50c": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 3,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a7def10721976915a2b2": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 3,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-92c33db8f7372c2556a8": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 3,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9d09ce8aba5e6567290a": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 3,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-cb90006444773cd93a28": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 3,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b1dbebfa62d674e48916": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 3,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7d32683ef4770845f9b6": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 3,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-2dc4d4ae9f99afcd2142": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 3,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e6f39eabf6eb080894bd": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 4,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5ce2fc79a6ab5a1fb710": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 4,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-25a40c49e8208ad94d2c": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 4,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f739039dbe045e0893ab": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 4,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-af7d163f05cc2aa1769d": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 4,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f8c1100307fca751a03e": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 4,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ec25fb8babbaa25b8d7d": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 4,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dabb8d0bb03a5f237702": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 4,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1bccd77a0242df3f6c8f": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 4,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7db2d4f250b3702b36d2": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 4,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dfb5849f4fb21ffcf88e": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 5,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8db22c8936f640f361c9": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f6acf14e5665beeadbe3": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 5,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-55146820a0fde30e07b9": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b8dbbad5780795c7e2d4": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 5,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4726922672b9a8bdf203": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5b97785d5eea834b854f": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 5,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c7e34759eead7c0fff44": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5f9a648910ad56825dfb": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 5,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e8cc7f469411943db219": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8bb2ab3b59962d649e85": {
+    "title": "الدراسات الاجتماعية - الفصل الأول",
+    "grade": 5,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a3a8e5403156686a671f": {
+    "title": "الدراسات الاجتماعية - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b77acd05787573b50bac": {
+    "title": "التكنولوجيا - الفصل الأول",
+    "grade": 5,
+    "subjectId": "technology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e71c64c8d08e1ed2f758": {
+    "title": "التكنولوجيا - الفصل الثاني",
+    "grade": 5,
+    "subjectId": "technology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ae3ca367c43a4202e5ca": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 6,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-556f5c701da2fdfe41bb": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-bb166130e0ceccd1fb17": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 6,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5672a80db4b5120c5049": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-79c98b58978450a50fb0": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 6,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7405d9bc0e782fd093fb": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f87d5bb0ec3cd6a1c0b3": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 6,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7eb47773be9a6a4d30a8": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1157fa0050cfc15edc73": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 6,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c7167302bb98524f4304": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a755b3898d5103683431": {
+    "title": "الدراسات الاجتماعية - الفصل الأول",
+    "grade": 6,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-05fefd857c73f572ff9d": {
+    "title": "الدراسات الاجتماعية - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5492cf56894915d31de9": {
+    "title": "التكنولوجيا - الفصل الأول",
+    "grade": 6,
+    "subjectId": "technology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6dd8176bb517d4ae1a57": {
+    "title": "التكنولوجيا - الفصل الثاني",
+    "grade": 6,
+    "subjectId": "technology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5b1c28d06901d06e036a": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 7,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-323675c05895e85bbd5a": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5988a343b023b497ff7a": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 7,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-64bc35c2c64cad745041": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7d68963daa1e60723489": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 7,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d9353811a2819174ac1a": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-85a9690acd8486bd2025": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 7,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4ef5069caa325d606535": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d8337e6ad8a0bf5231e0": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 7,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8abb0734e5d3b681721f": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-6a837ca6be553dc07bca": {
+    "title": "الدراسات الاجتماعية - الفصل الأول",
+    "grade": 7,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f3a7750457532443c5af": {
+    "title": "الدراسات الاجتماعية - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b2995e313473ab30860a": {
+    "title": "التكنولوجيا - الفصل الأول",
+    "grade": 7,
+    "subjectId": "technology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ff039b8c6cf5709ffcc7": {
+    "title": "التكنولوجيا - الفصل الثاني",
+    "grade": 7,
+    "subjectId": "technology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ddb7801608e5da7aac6c": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 8,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-3406bfc0ed4921f90992": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-3be9d212fe2ae6b8a5fe": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 8,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-fd383385e87b2a59cfaf": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-08c82b565f880cd72077": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 8,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-49f266984a5a48380544": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-230b34b73fd3861315d9": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 8,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-74df0152985cb5048f01": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d2152f10fb3110a897eb": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 8,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-227eb5feff13844d7071": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0738beef3b3b4ed69d86": {
+    "title": "الدراسات الاجتماعية - الفصل الأول",
+    "grade": 8,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ad8e0f9343dd815afa01": {
+    "title": "الدراسات الاجتماعية - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-97bdc66704b83300bfc7": {
+    "title": "التكنولوجيا - الفصل الأول",
+    "grade": 8,
+    "subjectId": "technology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-466ede03a50626ff0580": {
+    "title": "التكنولوجيا - الفصل الثاني",
+    "grade": 8,
+    "subjectId": "technology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-dfaa4572a9c24ffe9beb": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 9,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-79167ac2aad1b7eb4dc4": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8fc2a767b28bd6542655": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 9,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b85fc9eaface5b2f10a8": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-79fa89b42b1556635e8b": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 9,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0fc17e8774c545f2bb24": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7ae545198cecb3414468": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 9,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1233cae1aaa6f24633c5": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d92d852f30b7e16c7bcf": {
+    "title": "العلوم والحياة - الفصل الأول",
+    "grade": 9,
+    "subjectId": "general_science",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-36a120792ec6c6565917": {
+    "title": "العلوم والحياة - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "general_science",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a8ca7a180be9a162ed35": {
+    "title": "الدراسات الاجتماعية - الفصل الأول",
+    "grade": 9,
+    "subjectId": "social_studies",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a322b4e92e819df103c3": {
+    "title": "الدراسات الاجتماعية - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "social_studies",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-4577c950e987cfaa1474": {
+    "title": "التكنولوجيا - الفصل الأول",
+    "grade": 9,
+    "subjectId": "technology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-472a42eacd8c79185559": {
+    "title": "التكنولوجيا - الفصل الثاني",
+    "grade": 9,
+    "subjectId": "technology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c38d535745ac5c7d620b": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 10,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9e5163ce4e42bfada06c": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 10,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-27c82c15ba0a0b7a89f4": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 10,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8002a2520e5aebe4f7c6": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 10,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b42255fbdc492cfee394": {
+    "title": "الفيزياء - الفصل الأول",
+    "grade": 10,
+    "subjectId": "physics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-bcb974d7e5035197a6a5": {
+    "title": "الفيزياء - الفصل الثاني",
+    "grade": 10,
+    "subjectId": "physics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-03dad757c78d839fb814": {
+    "title": "الكيمياء - الفصل الأول",
+    "grade": 10,
+    "subjectId": "chemistry",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b116428e01a8d84af2e7": {
+    "title": "الكيمياء - الفصل الثاني",
+    "grade": 10,
+    "subjectId": "chemistry",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-a8184b288a7d87a537be": {
+    "title": "الأحياء - الفصل الأول",
+    "grade": 10,
+    "subjectId": "biology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f0bd733f662221e3b190": {
+    "title": "الأحياء - الفصل الثاني",
+    "grade": 10,
+    "subjectId": "biology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-066a522cc6aca5aa9cb3": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 11,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-738276ccac5552896a8e": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9154ea2a0705dd6cf675": {
+    "title": "الرياضيات - الفصل الأول",
+    "grade": 11,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5854ac111d826ece207f": {
+    "title": "الرياضيات - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-34751595873bb1d53843": {
+    "title": "English for Palestine - الفصل الأول",
+    "grade": 11,
+    "subjectId": "english",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-1508fef0845ee05cfe85": {
+    "title": "English for Palestine - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "english",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-984a24824a32ee4c5645": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 11,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-36266332b803e595be3a": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e2f539f022af203787ae": {
+    "title": "الفيزياء - الفصل الأول",
+    "grade": 11,
+    "subjectId": "physics",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-cb1a8ae8eb87fdd66583": {
+    "title": "الفيزياء - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "physics",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-07b60d433d11847bd1ce": {
+    "title": "الكيمياء - الفصل الأول",
+    "grade": 11,
+    "subjectId": "chemistry",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b95db0e38b15dc77992e": {
+    "title": "الكيمياء - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "chemistry",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f6bfd5a46819260c3726": {
+    "title": "الأحياء - الفصل الأول",
+    "grade": 11,
+    "subjectId": "biology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-ecf95a24cad26d3cc3aa": {
+    "title": "الأحياء - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "biology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-d8abbdb2be818f6f7be5": {
+    "title": "الجغرافيا - الفصل الأول",
+    "grade": 11,
+    "subjectId": "geography",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c0b88070273d67d179e0": {
+    "title": "الجغرافيا - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "geography",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e414bd10a92042f7fcde": {
+    "title": "التاريخ - الفصل الأول",
+    "grade": 11,
+    "subjectId": "history",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-237e0c8f15a7b5f76f3e": {
+    "title": "التاريخ - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "history",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-7433816af93954317ec2": {
+    "title": "التكنولوجيا - الفصل الأول",
+    "grade": 11,
+    "subjectId": "technology",
+    "semesterScope": "1",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0bc6a05ae8f8a6332b19": {
+    "title": "التكنولوجيا - الفصل الثاني",
+    "grade": 11,
+    "subjectId": "technology",
+    "semesterScope": "2",
+    "trackIds": [],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://minhaj.palcurr.com/p/blog-page_4.html",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e5a1fdbc474310665229": {
+    "title": "اللغة العربية - الفصل الأول",
+    "grade": 12,
+    "subjectId": "arabic",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-e5686e358d9976af3fd5": {
+    "title": "اللغة العربية - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "arabic",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-3b575882fc649406990b": {
+    "title": "English for Palestine 12 - Term 1",
+    "grade": 12,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0daf849f93163caaa9d4": {
+    "title": "English for Palestine 12 - Term 2",
+    "grade": 12,
+    "subjectId": "english",
+    "semesterScope": "unknown",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-070dea9322544ecd3d0a": {
+    "title": "التربية الإسلامية - الفصل الأول",
+    "grade": 12,
+    "subjectId": "islamic",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-da3a305bc0ae6ff22374": {
+    "title": "التربية الإسلامية - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "islamic",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f1354c78d8570548bf5f": {
+    "title": "الرياضيات - الفصل الأول (علمي)",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-f5991f4177563b30cbf4": {
+    "title": "الرياضيات - الفصل الثاني (علمي)",
+    "grade": 12,
+    "subjectId": "mathematics",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "literary",
+      "commercial",
+      "sharia",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-820e7b01cd70e6af94f2": {
+    "title": "الفيزياء - الفصل الأول",
+    "grade": 12,
+    "subjectId": "physics",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-9e636b75405e0ce5e57e": {
+    "title": "الفيزياء - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "physics",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific",
+      "industrial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-0c92d32f999f1f0207a5": {
+    "title": "الكيمياء - الفصل الأول",
+    "grade": 12,
+    "subjectId": "chemistry",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-052828813029a7d034ba": {
+    "title": "الكيمياء - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "chemistry",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-265acb5b9b3b0f2ad52b": {
+    "title": "الأحياء - الفصل الأول",
+    "grade": 12,
+    "subjectId": "biology",
+    "semesterScope": "1",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-c7b7d08f506514604b40": {
+    "title": "الأحياء - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "biology",
+    "semesterScope": "2",
+    "trackIds": [
+      "scientific"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-b76b63c0f6399e830a31": {
+    "title": "التاريخ - الفصل الأول",
+    "grade": 12,
+    "subjectId": "history",
+    "semesterScope": "1",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-52f6f670236521a0afc6": {
+    "title": "التاريخ - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "history",
+    "semesterScope": "2",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-8d10c7a0c6bd7da8bfec": {
+    "title": "الجغرافيا - الفصل الأول",
+    "grade": 12,
+    "subjectId": "geography",
+    "semesterScope": "1",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5507ea066f341ab0de37": {
+    "title": "الجغرافيا - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "geography",
+    "semesterScope": "2",
+    "trackIds": [
+      "literary",
+      "sharia"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-103288a0d27ca1cdd3e1": {
+    "title": "الإدارة والاقتصاد - الفصل الأول",
+    "grade": 12,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "1",
+    "trackIds": [
+      "commercial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-94531a894772657623b0": {
+    "title": "الإدارة والاقتصاد - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "subject-02cedf6bb0f76e65bb2a",
+    "semesterScope": "2",
+    "trackIds": [
+      "commercial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-5d22f11ab966b520b7fb": {
+    "title": "المحاسبة - الفصل الأول",
+    "grade": 12,
+    "subjectId": "subject-d3230df5f7c49acbd323",
+    "semesterScope": "1",
+    "trackIds": [
+      "commercial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  },
+  "ps-book-03bef2de363fdfe549f2": {
+    "title": "المحاسبة - الفصل الثاني",
+    "grade": 12,
+    "subjectId": "subject-d3230df5f7c49acbd323",
+    "semesterScope": "2",
+    "trackIds": [
+      "commercial"
+    ],
+    "editionLabel": null,
+    "academicYearId": null,
+    "sources": [
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "nerd_index"
+      },
+      {
+        "url": "https://www.4tawjihi.com/term-1/",
+        "type": "fallback_candidate"
+      }
+    ],
+    "file": null
+  }
+}

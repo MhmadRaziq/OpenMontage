@@ -1,0 +1,31 @@
+/* ============================================================
+   Context tokens (NOT canonical).
+   Canonical tokens live in src/design-system/tokens.css and are
+   imported first by src/main.tsx. This file only holds scoped
+   context values: the workspace rail metrics and the كتبي
+   (library) decorative hue.
+   ============================================================ */
+
+:root {
+  /* كتبي / library contextual hue (indigo). Decoration only:
+     never used for buttons, links, focus or global selection. */
+  /* Static light fallback first; light-dark() layer after. */
+  --workspace-accent: #3f55a8;
+  --workspace-wash: #edf0fa;
+  --workspace-accent: light-dark(#3f55a8, #9fb0ec);
+  --workspace-wash: light-dark(#edf0fa, #232f52);
+
+  /* Workspace shell metrics (navigation shell is out of Phase 1 scope) */
+  --workspace-control-height: var(--control-height);
+  --workspace-control-radius: var(--radius-control);
+  --workspace-control-hover: var(--color-surface-subtle);
+  --workspace-rail-width: 72px;
+  --workspace-mobile-bar-height: 64px;
+  --workspace-catalog-width: 1208px;
+  --workspace-catalog-card-height: 126px;
+
+  /* Contextual surfaces */
+  --workspace-reading: var(--color-primary);
+  --workspace-trial: linear-gradient(95deg, var(--color-surface) 0%, var(--color-warning-wash) 75%);
+  --workspace-hero: linear-gradient(125deg, var(--color-surface) 35%, var(--color-surface-subtle));
+}

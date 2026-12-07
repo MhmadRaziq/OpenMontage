@@ -1,0 +1,949 @@
+{
+  "schemaVersion": 1,
+  "status": "INSUFFICIENT_TEACHER_FINAL_EVIDENCE",
+  "engineHash": "5e165078e91366e1f2032323ed1922125cda97b8615cad4e6488091a86ef4414",
+  "databaseReadOnly": true,
+  "stateHash": "802f5ba69ca493b8177e49c2d038dc9add4ad3c29640bfcd02df97dfd8f16da6",
+  "inventory": {
+    "documents": 6,
+    "worksheets": 4,
+    "exams": 2,
+    "lessonPlans": 0,
+    "historyVersions": 0,
+    "finalVersions": 0,
+    "editedDrafts": 1,
+    "reviewedDocuments": 0
+  },
+  "classificationCounts": {
+    "TRUE_POSITIVE": 0,
+    "FALSE_POSITIVE": 0,
+    "MISSED_ISSUE": 0,
+    "UNCERTAIN": 53
+  },
+  "documents": [
+    {
+      "artifactId": "6eed51b4-7784-4691-9381-806cb1eebc24",
+      "type": "exam",
+      "subtype": "monthly_exam",
+      "originalFingerprint": "11469:5c5fae23",
+      "draftFingerprint": null,
+      "reviewStatus": "UNCONFIRMED",
+      "matchedValidPackCount": 1,
+      "contextOrigin": "persisted_creation_config",
+      "originalIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.3",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.10",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.11",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.12",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.13",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftIssues": null,
+      "draftChanges": [],
+      "classifications": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.3",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.10",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.11",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.12",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.13",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        }
+      ]
+    },
+    {
+      "artifactId": "81cb9413-ce61-4653-a8e5-aa5a5d7167e5",
+      "type": "exam",
+      "subtype": "monthly_exam",
+      "originalFingerprint": "11765:da2c2791",
+      "draftFingerprint": null,
+      "reviewStatus": "UNCONFIRMED",
+      "matchedValidPackCount": 1,
+      "contextOrigin": "persisted_creation_config",
+      "originalIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.3",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "near_duplicate_question",
+          "path": "questions.9",
+          "severity": "BLOCK",
+          "repairable": true
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.10",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.11",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.12",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.13",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftIssues": null,
+      "draftChanges": [],
+      "classifications": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.3",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "near_duplicate_question",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.10",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.11",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.12",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.13",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        }
+      ]
+    },
+    {
+      "artifactId": "9d00d241-2579-4da9-aea9-42fdf7815210",
+      "type": "worksheet",
+      "subtype": "worksheet",
+      "originalFingerprint": "7037:b5895ac3",
+      "draftFingerprint": null,
+      "reviewStatus": "UNCONFIRMED",
+      "matchedValidPackCount": 1,
+      "contextOrigin": "persisted_creation_config",
+      "originalIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftIssues": null,
+      "draftChanges": [],
+      "classifications": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        }
+      ]
+    },
+    {
+      "artifactId": "ee3c31b5-f67b-482b-92a5-46b230529deb",
+      "type": "worksheet",
+      "subtype": "worksheet",
+      "originalFingerprint": "6143:36a35106",
+      "draftFingerprint": "6392:7b71bf3e",
+      "reviewStatus": "UNCONFIRMED",
+      "matchedValidPackCount": 1,
+      "contextOrigin": "persisted_creation_config",
+      "originalIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.0",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "grade_difficulty_requires_review",
+          "path": "difficulty",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.0",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "grade_difficulty_requires_review",
+          "path": "difficulty",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftChanges": [
+        {
+          "kind": "wording_changed",
+          "path": "questions.ebe9f2e6-7338-4333-ac43-76bfd9ef313b.options"
+        },
+        {
+          "kind": "wording_changed",
+          "path": "questions.6632f357-8b9c-4f61-8c80-3771061bb5fb.options"
+        },
+        {
+          "kind": "wording_changed",
+          "path": "questions.9bdaafe1-e0eb-4548-984d-13858aad0cfa.prompt"
+        },
+        {
+          "kind": "wording_changed",
+          "path": "questions.9bdaafe1-e0eb-4548-984d-13858aad0cfa.options"
+        },
+        {
+          "kind": "wording_changed",
+          "path": "questions.1722e8b5-9ff2-4963-8978-34fd762f82a5.prompt"
+        },
+        {
+          "kind": "answer_key_changed",
+          "path": "questions.1722e8b5-9ff2-4963-8978-34fd762f82a5.rubric"
+        },
+        {
+          "kind": "wording_changed",
+          "path": "questions.e3ed04e1-4f5a-42ef-8028-8d7311725f2a.prompt"
+        },
+        {
+          "kind": "answer_key_changed",
+          "path": "questions.e3ed04e1-4f5a-42ef-8028-8d7311725f2a.answer"
+        },
+        {
+          "kind": "answer_key_changed",
+          "path": "questions.e3ed04e1-4f5a-42ef-8028-8d7311725f2a.rubric"
+        }
+      ],
+      "classifications": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.0",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "grade_difficulty_requires_review",
+          "path": "difficulty",
+          "presentBefore": true,
+          "presentAfter": true,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        }
+      ]
+    },
+    {
+      "artifactId": "f0dcc5b8-deca-4c08-868a-585374dfa421",
+      "type": "worksheet",
+      "subtype": "worksheet",
+      "originalFingerprint": "7337:162f173a",
+      "draftFingerprint": null,
+      "reviewStatus": "UNCONFIRMED",
+      "matchedValidPackCount": 1,
+      "contextOrigin": "persisted_creation_config",
+      "originalIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.1",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.2",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftIssues": null,
+      "draftChanges": [],
+      "classifications": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.1",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.2",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        }
+      ]
+    },
+    {
+      "artifactId": "f91481a3-8fea-4a92-a248-a7486a6e17d3",
+      "type": "worksheet",
+      "subtype": "worksheet",
+      "originalFingerprint": "8917:c9e78805",
+      "draftFingerprint": null,
+      "reviewStatus": "UNCONFIRMED",
+      "matchedValidPackCount": 1,
+      "contextOrigin": "persisted_creation_config",
+      "originalIssues": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.1",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.2",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "duplicate_item_identity",
+          "path": "questions.3.items.0",
+          "severity": "BLOCK",
+          "repairable": false
+        },
+        {
+          "code": "item_answer_semantics_requires_review",
+          "path": "questions.3.items.0",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.3",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "severity": "WARNING",
+          "repairable": false
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "severity": "WARNING",
+          "repairable": false
+        }
+      ],
+      "draftIssues": null,
+      "draftChanges": [],
+      "classifications": [
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.1",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.2",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "duplicate_item_identity",
+          "path": "questions.3.items.0",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "item_answer_semantics_requires_review",
+          "path": "questions.3.items.0",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.3",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.4",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.5",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.6",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.7",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.8",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        },
+        {
+          "code": "answer_semantics_requires_review",
+          "path": "questions.9",
+          "presentBefore": true,
+          "presentAfter": null,
+          "classification": "UNCERTAIN",
+          "reason": "No fresh explicit per-rule teacher adjudication; a changed/unchanged draft is not proof."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1538 @@
+{
+  "teachpad": {
+    "values": {
+      "canvas": {
+        "rect": [
+          0,
+          0,
+          1440,
+          1302
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "rgb(37, 38, 43)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "1000px",
+        "outline": "rgb(37, 38, 43) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          0,
+          0,
+          "2"
+        ]
+      },
+      "rail": {
+        "rect": [
+          12,
+          258,
+          72,
+          484
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "8px 6px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, -242)",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          28,
+          28,
+          "2"
+        ]
+      },
+      "hero": {
+        "rect": [
+          185,
+          259,
+          882,
+          80
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "auto",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "title": {
+        "rect": [
+          185,
+          259,
+          768,
+          80
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "36px",
+        "fontWeight": "800",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.9px",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "titleAccent": {
+        "rect": [
+          185,
+          298,
+          115,
+          43
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.0862745 0.466667 1)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "36px",
+        "fontWeight": "800",
+        "lineHeight": "40px",
+        "letterSpacing": "-0.9px",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.0862745 0.466667 1) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "search": {
+        "rect": [
+          169,
+          412,
+          1174,
+          44
+        ],
+        "backgroundColor": "rgba(255, 255, 255, 0.7)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "12px",
+        "color": "rgb(30, 41, 59)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "padding": "0px 48px 0px 40px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "rgba(0, 0, 0, 0) solid 2px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "class": {
+        "rect": [
+          313,
+          474,
+          101,
+          36
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "8px",
+        "color": "rgb(51, 65, 85)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "900",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "0px 32px 0px 14px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "rgba(0, 0, 0, 0) solid 2px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "subject": {
+        "rect": [
+          422,
+          474,
+          181,
+          36
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "8px",
+        "color": "rgb(51, 65, 85)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "900",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "0px 32px 0px 14px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "rgba(0, 0, 0, 0) solid 2px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "selected": {
+        "rect": [
+          169,
+          474,
+          58,
+          36
+        ],
+        "backgroundColor": "color(srgb 0.0352941 0.411765 0.909804)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "8px",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "900",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "0px 14px",
+        "margin": "0px",
+        "gap": "6px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "inactive": {
+        "rect": [
+          233,
+          474,
+          72,
+          36
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "8px",
+        "color": "rgb(51, 65, 85)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "900",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "0px 14px",
+        "margin": "0px",
+        "gap": "6px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(51, 65, 85) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "card": {
+        "rect": [
+          152,
+          551,
+          229,
+          350
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "16px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "10px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          10,
+          10,
+          "2"
+        ]
+      },
+      "cover": {
+        "rect": [
+          164,
+          563,
+          205,
+          274
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "grid": {
+        "rect": [
+          152,
+          551,
+          1208,
+          715
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "0px",
+        "margin": "24px 0px 0px",
+        "gap": "16px",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "228.797px 228.797px 228.805px 228.797px 228.805px",
+        "icon": [
+          10,
+          10,
+          "2"
+        ]
+      },
+      "cardTitle": {
+        "rect": [
+          167,
+          848,
+          199,
+          20
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "rgb(30, 41, 59)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "fontWeight": "900",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "rgb(30, 41, 59) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "cardHover": {
+        "rect": [
+          152,
+          547,
+          229,
+          350
+        ],
+        "backgroundColor": "rgb(248, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(22, 119, 255, 0.12) 0px 15.9998px 33.9996px 0px",
+        "borderColor": "rgb(197, 221, 255)",
+        "borderWidth": "1px",
+        "borderRadius": "16px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "10px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "matrix(1, 0, 0, 1, 0, -3.99996)",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          10,
+          10,
+          "2"
+        ]
+      },
+      "searchFocus": {
+        "rect": [
+          169,
+          412,
+          1174,
+          44
+        ],
+        "backgroundColor": "rgba(255, 255, 255, 0.7)",
+        "backgroundImage": "none",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "12px",
+        "color": "rgb(30, 41, 59)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "fontWeight": "700",
+        "lineHeight": "20px",
+        "letterSpacing": "normal",
+        "padding": "0px 48px 0px 40px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "rgba(0, 0, 0, 0) none 2px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "inactiveHover": {
+        "rect": [
+          233,
+          474,
+          72,
+          36
+        ],
+        "backgroundColor": "rgba(241, 247, 255, 0.4)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(197, 221, 255)",
+        "borderWidth": "1px",
+        "borderRadius": "8px",
+        "color": "rgb(51, 65, 85)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "900",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "0px 14px",
+        "margin": "0px",
+        "gap": "6px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(51, 65, 85) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "bookTitle": {
+        "rect": [
+          293,
+          376,
+          766,
+          36
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "rgb(15, 23, 42)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "30px",
+        "fontWeight": "900",
+        "lineHeight": "36px",
+        "letterSpacing": "-0.75px",
+        "padding": "0px",
+        "margin": "10px 0px 0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "rgb(15, 23, 42) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": null
+      },
+      "primaryRead": {
+        "rect": [
+          293,
+          460,
+          120,
+          34
+        ],
+        "backgroundColor": "rgb(9, 105, 232)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(9, 105, 232)",
+        "borderWidth": "1px",
+        "borderRadius": "9999px",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "8px 16px",
+        "margin": "0px",
+        "gap": "8px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          14,
+          14,
+          "2"
+        ]
+      },
+      "secondary": {
+        "rect": [
+          423,
+          460,
+          129,
+          34
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "9999px",
+        "color": "rgb(51, 65, 85)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "8px 16px",
+        "margin": "0px",
+        "gap": "8px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(51, 65, 85) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          14,
+          14,
+          "2"
+        ]
+      },
+      "chapter": {
+        "rect": [
+          152,
+          1025,
+          1208,
+          66
+        ],
+        "backgroundColor": "rgb(255, 255, 255)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgba(226, 232, 240, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "22px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "16px 24px",
+        "margin": "12px 0px 0px",
+        "gap": "normal",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          16,
+          16,
+          "2"
+        ]
+      },
+      "expanded": {
+        "rect": [
+          182,
+          657,
+          1148,
+          32
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "0px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "12px",
+        "minWidth": "0px",
+        "minHeight": "0px",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          16,
+          16,
+          "2"
+        ]
+      },
+      "fullCTA": {
+        "rect": [
+          182,
+          931,
+          1148,
+          52
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "linear-gradient(to right, rgb(2, 132, 199), rgb(9, 105, 232), rgb(79, 70, 229))",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(2, 132, 199, 0.25) 0px 10px 25px 0px",
+        "borderColor": "rgb(229, 231, 235)",
+        "borderWidth": "0px",
+        "borderRadius": "16px",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "700",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "14px 24px",
+        "margin": "0px",
+        "gap": "10px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          20,
+          20,
+          "2"
+        ]
+      },
+      "tool": {
+        "rect": [
+          414,
+          766,
+          218,
+          137
+        ],
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "linear-gradient(to right bottom, rgb(236, 253, 245), rgb(240, 253, 244), rgb(220, 252, 231))",
+        "boxShadow": "none",
+        "borderColor": "rgba(167, 243, 208, 0.9)",
+        "borderWidth": "1px",
+        "borderRadius": "16px",
+        "color": "color(srgb 0.145098 0.14902 0.168627)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "24px",
+        "letterSpacing": "normal",
+        "padding": "16px",
+        "margin": "0px",
+        "gap": "normal",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "color(srgb 0.145098 0.14902 0.168627) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          16,
+          16,
+          "2"
+        ]
+      },
+      "primaryHover": {
+        "rect": [
+          293,
+          460,
+          120,
+          34
+        ],
+        "backgroundColor": "rgb(7, 90, 199)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(9, 105, 232)",
+        "borderWidth": "1px",
+        "borderRadius": "9999px",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "8px 16px",
+        "margin": "0px",
+        "gap": "8px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          14,
+          14,
+          "2"
+        ]
+      },
+      "primaryFocus": {
+        "rect": [
+          293,
+          460,
+          120,
+          34
+        ],
+        "backgroundColor": "rgb(7, 90, 199)",
+        "backgroundImage": "none",
+        "boxShadow": "none",
+        "borderColor": "rgb(9, 105, 232)",
+        "borderWidth": "1px",
+        "borderRadius": "9999px",
+        "color": "rgb(255, 255, 255)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "fontWeight": "700",
+        "lineHeight": "16px",
+        "letterSpacing": "normal",
+        "padding": "8px 16px",
+        "margin": "0px",
+        "gap": "8px",
+        "minWidth": "auto",
+        "minHeight": "auto",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "opacity": "1",
+        "transform": "none",
+        "strokeWidth": "1px",
+        "fill": "rgb(0, 0, 0)",
+        "gridTemplateColumns": "none",
+        "icon": [
+          14,
+          14,
+          "2"
+        ]
+      }
+    },
+    "shelfGradient": [
+      {
+        "tag": "DIV",
+        "pseudo": "",
+        "size": [
+          1320,
+          58
+        ],
+        "value": "linear-gradient(to right, rgb(255, 251, 235), rgb(255, 255, 255))",
+        "opacity": "1"
+      },
+      {
+        "tag": "HEADER",
+        "pseudo": "",
+        "size": [
+          1208,
+          144
+        ],
+        "value": "linear-gradient(to right, rgb(255, 255, 255), rgba(241, 247, 255, 0.6))",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "pseudo": "",
+        "size": [
+          205,
+          56
+        ],
+        "value": "linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0))",
+        "opacity": "1"
+      }
+    ],
+    "detailGradient": [
+      {
+        "tag": "DIV",
+        "pseudo": "",
+        "size": [
+          1320,
+          58
+        ],
+        "value": "linear-gradient(to right, rgb(255, 251, 235), rgb(255, 255, 255))",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "pseudo": "",
+        "size": [
+          1208,
+          260
+        ],
+        "value": "linear-gradient(to right, rgb(255, 255, 255), rgb(246, 250, 255), rgb(237, 245, 255))",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "pseudo": "",
+        "size": [
+          482,
+          258
+        ],
+        "value": "linear-gradient(to left, rgba(227, 239, 255, 0.4), rgba(241, 247, 255, 0.2), rgba(0, 0, 0, 0))",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "pseudo": "::before",
+        "size": [
+          96,
+          128
+        ],
+        "value": "linear-gradient(to right, rgb(255, 255, 255), rgb(246, 250, 255), rgb(237, 245, 255))",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "pseudo": "",
+        "size": [
+          218,
+          137
+        ],
+        "value": "linear-gradient(to right bottom, rgb(239, 246, 255), rgb(240, 247, 255), rgb(224, 242, 254))",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "pseudo": "",
+        "size": [
+          218,
+          137
+        ],
+        "value": "linear-gradient(to right bottom, rgb(236, 253, 245), rgb(240, 253, 244), rgb(220, 252, 231))",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "pseudo": "",
+        "size": [
+          218,
+          137
+        ],
+        "value": "linear-gradient(to right bottom, rgb(250, 245, 255), rgb(253, 244, 255), rgb(243, 232, 255))",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "pseudo": "",
+        "size": [
+          218,
+          137
+        ],
+        "value": "linear-gradient(to right bottom, rgb(238, 242, 255), rgb(245, 243, 255), rgb(237, 233, 254))",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "pseudo": "",
+        "size": [
+          218,
+          137
+        ],
+        "value": "linear-gradient(to right bottom, rgb(255, 251, 235), rgb(255, 247, 237), rgb(254, 243, 199))",
+        "opacity": "1"
+      },
+      {
+        "tag": "BUTTON",
+        "pseudo": "",
+        "size": [
+          1148,
+          52
+        ],
+        "value": "linear-gradient(to right, rgb(2, 132, 199), rgb(9, 105, 232), rgb(79, 70, 229))",
+        "opacity": "1"
+      }
+    ],
+    "shelfAssets": [
+      {
+        "format": "inline SVG",
+        "size": [
+          16,
+          16
+        ],
+        "stroke": "2",
+        "fill": "none"
+      },
+      {
+        "format": "inline SVG",
+        "size": [
+          14,
+          14
+        ],
+        "stroke": "2",
+        "fill": "none"
+      },
+      {
+        "format": "webp",
+        "size": [
+          240,
+          112
+        ],
+        "stroke": null,
+        "fill": null
+      },
+      {
+        "format": "jpg",
+        "size": [
+          205,
+          274
+        ],
+        "stroke": null,
+        "fill": null
+      },
+      {
+        "format": "png",
+        "size": [
+          205,
+          274
+        ],
+        "stroke": null,
+        "fill": null
+      }
+    ],
+    "detailAssets": [
+      {
+        "format": "inline SVG",
+        "size": [
+          16,
+          16
+        ],
+        "stroke": "2",
+        "fill": "none"
+      },
+      {
+        "format": "inline SVG",
+        "size": [
+          14,
+          14
+        ],
+        "stroke": "2",
+        "fill": "none"
+      },
+      {
+        "format": "jpg",
+        "size": [
+          94,
+          126
+        ],
+        "stroke": null,
+        "fill": null
+      },
+      {
+        "format": "webp",
+        "size": [
+          144,
+          96
+        ],
+        "stroke": null,
+        "fill": null
+      },
+      {
+        "format": "inline SVG",
+        "size": [
+          20,
+          20
+        ],
+        "stroke": "2",
+        "fill": "none"
+      }
+    ]
+  },
+  "localBaseline": [
+    {
+      "body": [
+        1440,
+        915,
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-heading": [
+        1178,
+        160,
+        "rgb(255, 255, 255)",
+        "none",
+        "20px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-controls": [
+        1178,
+        124,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-card": [
+        223,
+        363,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-cover": [
+        201,
+        268,
+        "color(srgb 0.940157 0.954431 0.981608)",
+        "none",
+        "9px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".navigation": [
+        82,
+        1000,
+        "rgb(255, 255, 255)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-search input": [
+        1144,
+        44,
+        "rgb(255, 255, 255)",
+        "none",
+        "7px",
+        "rgb(23, 32, 51)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ]
+    },
+    {
+      "body": [
+        1280,
+        893,
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-heading": [
+        1096,
+        160,
+        "rgb(255, 255, 255)",
+        "none",
+        "20px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-controls": [
+        1096,
+        124,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-card": [
+        206,
+        341,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-cover": [
+        184,
+        246,
+        "color(srgb 0.940157 0.954431 0.981608)",
+        "none",
+        "9px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".navigation": [
+        82,
+        800,
+        "rgb(255, 255, 255)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-search input": [
+        1062,
+        44,
+        "rgb(255, 255, 255)",
+        "none",
+        "7px",
+        "rgb(23, 32, 51)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ]
+    },
+    {
+      "body": [
+        768,
+        843,
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-heading": [
+        732,
+        101,
+        "rgb(255, 255, 255)",
+        "none",
+        "20px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-controls": [
+        732,
+        124,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-card": [
+        171,
+        294,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-cover": [
+        149,
+        199,
+        "color(srgb 0.940157 0.954431 0.981608)",
+        "none",
+        "9px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".navigation": [
+        768,
+        67,
+        "rgb(255, 255, 255)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-search input": [
+        698,
+        44,
+        "rgb(255, 255, 255)",
+        "none",
+        "7px",
+        "rgb(23, 32, 51)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ]
+    },
+    {
+      "body": [
+        390,
+        836,
+        "rgba(0, 0, 0, 0)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-heading": [
+        354,
+        98,
+        "rgb(255, 255, 255)",
+        "none",
+        "15px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-controls": [
+        354,
+        120,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-card": [
+        171,
+        295,
+        "rgb(255, 255, 255)",
+        "none",
+        "14px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".library-cover": [
+        153,
+        204,
+        "color(srgb 0.940157 0.954431 0.981608)",
+        "none",
+        "9px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".navigation": [
+        390,
+        67,
+        "rgb(255, 255, 255)",
+        "none",
+        "0px",
+        "rgb(23, 35, 56)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ],
+      ".shelf-search input": [
+        332,
+        44,
+        "rgb(255, 255, 255)",
+        "none",
+        "7px",
+        "rgb(23, 32, 51)",
+        "BeIN, \"Noto Sans Arabic\", Tajawal, Arial, sans-serif",
+        "none"
+      ]
+    }
+  ],
+  "fontSpecimens": [
+    {
+      "viewport": "desktop",
+      "font": "BeIN",
+      "loaded": [
+        {
+          "family": "BeIN",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 83,
+      "mixedWidth": 227,
+      "overflow": false
+    },
+    {
+      "viewport": "desktop",
+      "font": "Alexandria",
+      "loaded": [
+        {
+          "family": "Alexandria",
+          "status": "loaded"
+        },
+        {
+          "family": "Alexandria",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 106,
+      "mixedWidth": 291,
+      "overflow": false
+    },
+    {
+      "viewport": "desktop",
+      "font": "IBM Plex Sans Arabic",
+      "loaded": [
+        {
+          "family": "IBM Plex Sans Arabic",
+          "status": "loaded"
+        },
+        {
+          "family": "IBM Plex Sans Arabic",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 86,
+      "mixedWidth": 249,
+      "overflow": false
+    },
+    {
+      "viewport": "desktop",
+      "font": "Noto Kufi Arabic",
+      "loaded": [
+        {
+          "family": "Noto Kufi Arabic",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Kufi Arabic",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 106,
+      "mixedWidth": 288,
+      "overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "font": "BeIN",
+      "loaded": [
+        {
+          "family": "BeIN",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 83,
+      "mixedWidth": 227,
+      "overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "font": "Alexandria",
+      "loaded": [
+        {
+          "family": "Alexandria",
+          "status": "loaded"
+        },
+        {
+          "family": "Alexandria",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 106,
+      "mixedWidth": 291,
+      "overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "font": "IBM Plex Sans Arabic",
+      "loaded": [
+        {
+          "family": "IBM Plex Sans Arabic",
+          "status": "loaded"
+        },
+        {
+          "family": "IBM Plex Sans Arabic",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 86,
+      "mixedWidth": 249,
+      "overflow": false
+    },
+    {
+      "viewport": "mobile",
+      "font": "Noto Kufi Arabic",
+      "loaded": [
+        {
+          "family": "Noto Kufi Arabic",
+          "status": "loaded"
+        },
+        {
+          "family": "Noto Kufi Arabic",
+          "status": "loaded"
+        }
+      ],
+      "arabicWidth": 106,
+      "mixedWidth": 288,
+      "overflow": false
+    }
+  ]
+}

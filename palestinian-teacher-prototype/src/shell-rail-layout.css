@@ -1,0 +1,15 @@
+/* One shared safe-area contract for every production outlet.
+   In RTL inline-start is RIGHT; the existing rail already uses that edge. */
+@media(min-width:1024px){
+ .tp-rail~main.workspace {
+  --shell-rail-expansion-inset:0px;
+  inline-size:calc(100% - var(--shell-rail-base-inset,0px) - var(--shell-rail-expansion-inset))!important;
+  margin-inline-start:calc(var(--shell-rail-base-inset,0px) + var(--shell-rail-expansion-inset));
+  margin-inline-end:0;
+  transition:inline-size .56s var(--tp-ease-rail),margin-inline-start .56s var(--tp-ease-rail);
+ }
+ .tp-rail:is(:hover,:focus-within)~main.workspace {
+  --shell-rail-expansion-inset:calc(var(--tp-rail-w) - var(--tp-rail-peek-w));
+ }
+}
+@media(prefers-reduced-motion:reduce){.tp-rail~main.workspace{transition:none!important;}}

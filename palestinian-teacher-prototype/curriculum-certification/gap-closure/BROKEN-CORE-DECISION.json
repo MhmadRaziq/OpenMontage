@@ -1,0 +1,32 @@
+{
+  "grade": "11",
+  "branch": "sharia",
+  "specialization": "",
+  "semester": "2",
+  "subject": "المطالعة والقواعد والعروض والتعبير",
+  "book_title": "المطالعة والقواعد والعروض والتعبير",
+  "official_page": "https://elearn.edu.ps/c11/11re/cur11re/",
+  "official_pdf_url": "https://elearn.azureedge.net/Books/c11/11re/ar11-re1p2.pdf",
+  "database_book_id": "ps-book-ff6dbec38ee0bbec200d",
+  "coverage_status": "OFFICIAL_LINK_BROKEN",
+  "resource_type": "student_textbook",
+  "core": "true",
+  "requirement_id": "official-ac75066b3d5d76c9b0",
+  "requirement_kind": "",
+  "database_checksum": "",
+  "http_status": 404,
+  "notes": "",
+  "decision": "OFFICIAL_LINK_BROKEN_NO_REPLACEMENT",
+  "confidence": "HIGH",
+  "checked_at": "2026-11-24T13:30:57.139Z",
+  "official_pages": [
+    "https://elearn.edu.ps/c11re/",
+    "https://elearn.edu.ps/c11/11re/",
+    "https://elearn.edu.ps/c11/11re/cur11re/",
+    "https://elearn.edu.ps/category/11brances/ar11-p2/",
+    "https://moe.edu.ps/pal-books",
+    "https://www.moe.edu.ps/gaza/books-11",
+    "https://elearn.edu.ps/c11/11re/ar11-re1p2/"
+  ],
+  "reviewer_note": "The library's explicit second-semester Sharia URL returns 404. Other official pages expose lesson or Gaza package evidence only. No compatible full-book replacement was established."
+}

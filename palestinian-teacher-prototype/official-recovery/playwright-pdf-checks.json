@@ -1,0 +1,209 @@
+[
+  {
+    "grade": 1,
+    "track": null,
+    "source": "https://elearn.edu.ps/c1/",
+    "url": "https://elearn.azureedge.net/Books/c1/ar1-p1.pdf",
+    "final": "https://elearn.azureedge.net/Books/c1/ar1-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 2,
+    "track": null,
+    "source": "https://elearn.edu.ps/c2/",
+    "url": "https://elearn.azureedge.net/Books/c2/ar2-p1.pdf",
+    "final": "https://elearn.azureedge.net/Books/c2/ar2-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 3,
+    "track": null,
+    "source": "https://elearn.edu.ps/c3/",
+    "url": "https://elearn.azureedge.net/Books/c3/en3-p1.pdf",
+    "final": "https://elearn.azureedge.net/Books/c3/en3-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 4,
+    "track": null,
+    "source": "https://elearn.edu.ps/c4/",
+    "url": "https://elearn.azureedge.net/Books/c4/en4-p1.pdf",
+    "final": "https://elearn.azureedge.net/Books/c4/en4-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 5,
+    "track": null,
+    "source": "https://elearn.edu.ps/c5/",
+    "url": "https://elearnps.blob.core.windows.net/public/Books/c5/en5-p1.pdf",
+    "final": "https://elearnps.blob.core.windows.net/public/Books/c5/en5-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 6,
+    "track": null,
+    "source": "https://elearn.edu.ps/c6/",
+    "url": "https://elearnps.blob.core.windows.net/public/Books/c6/en6-p1.pdf",
+    "final": "https://elearnps.blob.core.windows.net/public/Books/c6/en6-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 7,
+    "track": null,
+    "source": "https://elearn.edu.ps/c7/",
+    "url": "https://elearnps.blob.core.windows.net/public/Books/c7/en7-p1.pdf",
+    "final": "https://elearnps.blob.core.windows.net/public/Books/c7/en7-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 8,
+    "track": null,
+    "source": "https://elearn.edu.ps/c8/",
+    "url": "https://elearnps.blob.core.windows.net/public/Books/c8/en8-p1.pdf",
+    "final": "https://elearnps.blob.core.windows.net/public/Books/c8/en8-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 9,
+    "track": null,
+    "source": "https://elearn.edu.ps/c9/",
+    "url": "https://elearnps.blob.core.windows.net/public/Books/c9/en9-p1.pdf",
+    "final": "https://elearnps.blob.core.windows.net/public/Books/c9/en9-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 10,
+    "track": "أكاديمي",
+    "source": "https://elearn.edu.ps/c10_aca/",
+    "url": "https://elearn.azureedge.net/Books/c10/en10-p1.pdf",
+    "final": "https://elearn.azureedge.net/Books/c10/en10-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 10,
+    "track": "مهني",
+    "source": "https://elearn.edu.ps/c10_meh/",
+    "url": "https://elearn.azureedge.net/Books/c10/en10-p1.pdf",
+    "final": "https://elearn.azureedge.net/Books/c10/en10-p1.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 11,
+    "track": "علمي",
+    "source": "https://elearn.edu.ps/c11s/",
+    "url": "https://elearn.azureedge.net/Books/c11/11s/en11s.pdf",
+    "final": "https://elearn.azureedge.net/Books/c11/11s/en11s.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 11,
+    "track": "صناعي",
+    "source": "https://elearn.edu.ps/c11en/",
+    "url": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "final": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 11,
+    "track": "زراعي",
+    "source": "https://elearn.edu.ps/c11agr/",
+    "url": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "final": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 11,
+    "track": "أدبي",
+    "source": "https://elearn.edu.ps/c11h/",
+    "url": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "final": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 11,
+    "track": "شرعي",
+    "source": "https://elearn.edu.ps/c11re/",
+    "url": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "final": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 11,
+    "track": "ريادي",
+    "source": "https://elearn.edu.ps/c11ri/",
+    "url": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "final": "https://elearn.azureedge.net/Books/c11/11n/en11in.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 12,
+    "track": "علمي",
+    "source": "https://elearn.edu.ps/c12s/",
+    "url": "https://elearn.azureedge.net/Books/c12/12s/en12s.pdf",
+    "final": "https://elearn.azureedge.net/Books/c12/12s/en12s.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 12,
+    "track": "صناعي",
+    "source": "https://elearn.edu.ps/c12in/",
+    "url": "https://elearn.azureedge.net/Books/c12/12in/en12in.pdf",
+    "final": "https://elearn.azureedge.net/Books/c12/12in/en12in.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 12,
+    "track": "زراعي",
+    "source": "https://elearn.edu.ps/c12agr/",
+    "url": "https://elearn.azureedge.net/Books/c12/12agr/en12agr.pdf",
+    "final": "https://elearn.azureedge.net/Books/c12/12agr/en12agr.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 12,
+    "track": "أدبي",
+    "source": "https://elearn.edu.ps/c12h/",
+    "url": "https://elearnps.blob.core.windows.net/public/Books/c12/12h/en12h.pdf",
+    "final": "https://elearnps.blob.core.windows.net/public/Books/c12/12h/en12h.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 12,
+    "track": "شرعي",
+    "source": "https://elearn.edu.ps/c12re/",
+    "url": "https://elearn.azureedge.net/Books/c12/12re/en12re.pdf",
+    "final": "https://elearn.azureedge.net/Books/c12/12re/en12re.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  },
+  {
+    "grade": 12,
+    "track": "ريادي",
+    "source": "https://elearn.edu.ps/c12ri/",
+    "url": "https://elearn.azureedge.net/Books/c12/12ri/en12ri.pdf",
+    "final": "https://elearn.azureedge.net/Books/c12/12ri/en12ri.pdf",
+    "status": 200,
+    "type": "application/pdf"
+  }
+]

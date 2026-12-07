@@ -1,0 +1,687 @@
+[
+  {
+    "job": {
+      "source": "moe",
+      "kind": "select_catalog",
+      "grade": 12,
+      "url": "https://www.moe.edu.ps/class12/books"
+    },
+    "status": 200,
+    "finalUrl": "https://www.moe.edu.ps/class12/books",
+    "seenAt": "2026-11-24T11:36:02.892Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "children": [
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "select_catalog",
+        "grade": 12,
+        "url": "https://www.moe.edu.ps/class12/books"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf"
+      }
+    ],
+    "books": [
+      {
+        "title": "اللغة العربية",
+        "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "اللغة العربية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التربية الإسلامية",
+        "url": "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "التربية الإسلامية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "Pupil's Book",
+        "url": "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "Pupil's Book",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الرياضيات",
+        "url": "https://moe.edu.ps/storage/app/class12/MathElmi12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "الرياضيات",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الفيزياء",
+        "url": "https://moe.edu.ps/storage/app/class12/Physics12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "الفيزياء",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الكيمياء",
+        "url": "https://moe.edu.ps/storage/app/class12/Chemistry12%202025%20Tawjihi%20Elmi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "الكيمياء",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التكنولوجيا",
+        "url": "https://moe.edu.ps/storage/app/class12/IT%2012%20elmeBook%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "التكنولوجيا",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الأحياء",
+        "url": "https://moe.edu.ps/storage/app/class12/Biology12%202025%20Tawjihi%20Elmi.pdf",
+        "grade": 12,
+        "trackLabel": "العلمي",
+        "subjectLabel": "الأحياء",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "اللغة العربية /المطالعة",
+        "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "اللغة العربية /المطالعة",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "اللغة العربية / الأدب والبلاغة",
+        "url": "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "اللغة العربية / الأدب والبلاغة",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الدراسات الجغرافية",
+        "url": "https://moe.edu.ps/storage/app/class12/Geography12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "الدراسات الجغرافية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الدراسات التاريخية",
+        "url": "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "الدراسات التاريخية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التكنولوجيا",
+        "url": "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "التكنولوجيا",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التربية الإسلامية",
+        "url": "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "التربية الإسلامية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الرياضيات",
+        "url": "https://moe.edu.ps/storage/app/class12/Math12Adabi%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "الرياضيات",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "Pupil's Book",
+        "url": "https://moe.edu.ps/storage/app/class12/Puplis%20Book12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "Pupil's Book",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "Pupil's Book- Reading Plus",
+        "url": "https://moe.edu.ps/storage/app/class12/Reading%20Plus12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "Pupil's Book- Reading Plus",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الثقافة العلمية",
+        "url": "https://moe.edu.ps/storage/app/class12/Thaqafeh12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الأدبي",
+        "subjectLabel": "الثقافة العلمية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "اللغة العربية",
+        "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الريادة والأعمال",
+        "subjectLabel": "اللغة العربية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التربية الإسلامية",
+        "url": "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الريادة والأعمال",
+        "subjectLabel": "التربية الإسلامية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التكنولوجيا",
+        "url": "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الريادة والأعمال",
+        "subjectLabel": "التكنولوجيا",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التربية الإسلامية",
+        "url": "https://moe.edu.ps/storage/app/class12/Islamic12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الصناعي",
+        "subjectLabel": "التربية الإسلامية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "اللغة العربية /المطالعة",
+        "url": "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الشرعي",
+        "subjectLabel": "اللغة العربية /المطالعة",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "اللغة العربية / الأدب والبلاغة",
+        "url": "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الشرعي",
+        "subjectLabel": "اللغة العربية / الأدب والبلاغة",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "التكنولوجيا",
+        "url": "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الشرعي",
+        "subjectLabel": "التكنولوجيا",
+        "semesterLabel": "",
+        "kind": "textbook"
+      },
+      {
+        "title": "الدراسات التاريخية",
+        "url": "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf",
+        "grade": 12,
+        "trackLabel": "الشرعي",
+        "subjectLabel": "الدراسات التاريخية",
+        "semesterLabel": "",
+        "kind": "textbook"
+      }
+    ],
+    "panels": [],
+    "pdfLinks": [
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ArabicMotalaa12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/ARABICadab12%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/IT%20Adabi12Book%202025%20Tawjihi.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/class12/History12%202025%20Tawjihi.pdf"
+      ]
+    ],
+    "visibleText": "Menu الرئيسية منهاج الصف الثاني عشر اختر الفرع من فضلك اختر الفرع العلمي الأدبي الريادة والأعمال الصناعي الشرعي كتب الصف الثاني عشر/ الشرعي # الكتاب تحميل 1 اللغة العربية /المطالعة تحميل 2 اللغة العربية / الأدب والبلاغة تحميل 3 التكنولوجيا تحميل 4 الدراسات التاريخية تحميل COPYRIGHT © 2025 MOE.EDU.PS",
+    "observedBranches": [
+      {
+        "title": "العلمي",
+        "count": 8
+      },
+      {
+        "title": "الأدبي",
+        "count": 10
+      },
+      {
+        "title": "الريادة والأعمال",
+        "count": 3
+      },
+      {
+        "title": "الصناعي",
+        "count": 1
+      },
+      {
+        "title": "الشرعي",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "job": {
+      "source": "moe",
+      "kind": "root",
+      "url": "https://www.moe.edu.ps/pal-books"
+    },
+    "status": 500,
+    "finalUrl": "https://www.moe.edu.ps/pal-books",
+    "seenAt": "2026-11-24T11:36:03.545Z",
+    "error": "http_500"
+  },
+  {
+    "job": {
+      "source": "moe",
+      "kind": "root",
+      "url": "https://www.moe.edu.ps/gaza"
+    },
+    "status": 200,
+    "finalUrl": "https://www.moe.edu.ps/gaza",
+    "seenAt": "2026-11-24T11:36:03.752Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "children": [
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/gaza#"
+      }
+    ],
+    "books": [],
+    "panels": [],
+    "pdfLinks": [],
+    "visibleText": "Menu التعليم الالكتروني ( غزة) المدارس الافتراضية نظام الدعم الفني والاستعلام التطبيقات الخاصة بالاختبارات التسجيل للثانوية العامة إعلانات وتعليمات تواصل معنا ... info@moe.edu.ps +(970) 2 2983200 COPYRIGHT © 2025 MOE.EDU.PS"
+  },
+  {
+    "job": {
+      "source": "moe",
+      "kind": "select_catalog",
+      "url": "https://www.moe.edu.ps/gaza/subjects"
+    },
+    "status": 200,
+    "finalUrl": "https://www.moe.edu.ps/gaza/subjects",
+    "seenAt": "2026-11-24T11:36:04.208Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "children": [
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/gaza"
+      },
+      {
+        "source": "moe",
+        "kind": "select_catalog",
+        "url": "https://www.moe.edu.ps/gaza/subjects#"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%88%D9%85%D9%84%D8%A7%D8%A8%D8%B3.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D9%84.pdf"
+      }
+    ],
+    "books": [],
+    "panels": [],
+    "pdfLinks": [
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%A7%D8%B2%D9%8A%D8%A7%D8%A1%20%D9%88%D9%85%D9%84%D8%A7%D8%A8%D8%B3.pdf"
+      ],
+      [
+        "تحميل",
+        "https://moe.edu.ps/storage/app/gaza/ProfessionalBranchesGuidancePackages/HomeEconomics/%D8%B9%D9%84%D9%88%D9%85%20%D9%85%D9%87%D9%86%D9%8A%D8%A9%20%D8%AE%D8%A7%D8%B5%D8%A9%20%D8%AA%D8%AC%D9%85%D9%8A%D9%84.pdf"
+      ]
+    ],
+    "visibleText": "Menu الرئيسية المدارس الافتراضية - غزة الرزم التعليمية اختر الصف لاستعراض الرزم التعليمية الخاصة به ! اختر الصف الصف الأول الصف الثاني الصف الثالث الصف الرابع الصف الخامس الصف السادس الصف السابع الصف الثامن الصف التاسع الصف العاشر الحادي عشر - علمي الحادي عشر - أدبي الحادي عشر - ريادةالأعمال الحادي ",
+    "observedBranches": [
+      {
+        "title": "الصف الأول",
+        "count": 4
+      },
+      {
+        "title": "الصف الثاني",
+        "count": 4
+      },
+      {
+        "title": "الصف الثالث",
+        "count": 4
+      },
+      {
+        "title": "الصف الرابع",
+        "count": 4
+      },
+      {
+        "title": "الصف الخامس",
+        "count": 4
+      },
+      {
+        "title": "الصف السادس",
+        "count": 4
+      },
+      {
+        "title": "الصف السابع",
+        "count": 4
+      },
+      {
+        "title": "الصف الثامن",
+        "count": 4
+      },
+      {
+        "title": "الصف التاسع",
+        "count": 4
+      },
+      {
+        "title": "الصف العاشر",
+        "count": 8
+      },
+      {
+        "title": "الحادي عشر - علمي",
+        "count": 9
+      },
+      {
+        "title": "الحادي عشر - أدبي",
+        "count": 10
+      },
+      {
+        "title": "الحادي عشر - ريادةالأعمال",
+        "count": 6
+      },
+      {
+        "title": "الحادي عشر - صناعي",
+        "count": 7
+      },
+      {
+        "title": "الثاني عشر - علمي",
+        "count": 9
+      },
+      {
+        "title": "الثاني عشر- الأدبي",
+        "count": 10
+      },
+      {
+        "title": "الثاني عشر- ريادة الأعمال",
+        "count": 8
+      },
+      {
+        "title": "الثاني عشر - صناعي",
+        "count": 7
+      },
+      {
+        "title": "الثاني عشر - الشرعي",
+        "count": 3
+      },
+      {
+        "title": "الثاني عشر - صناعي - الرسم الصناعي",
+        "count": 10
+      },
+      {
+        "title": "الثاني عشر - صناعي - علم الصناعة",
+        "count": 10
+      },
+      {
+        "title": "الثاني عشر - زراعي",
+        "count": 2
+      },
+      {
+        "title": "الثاني عشر - الاقتصاد المنزلي",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "job": {
+      "source": "moe",
+      "kind": "root",
+      "grade": 11,
+      "url": "https://www.moe.edu.ps/gaza/books-11"
+    },
+    "status": 200,
+    "finalUrl": "https://www.moe.edu.ps/gaza/books-11",
+    "seenAt": "2026-11-24T11:36:04.773Z",
+    "title": "وزارة التربية والتعليم العالي",
+    "children": [
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/homemoe"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/gaza/books-11#"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/11_subjects.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%84%D8%BA%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D8%B3%D8%AA%D8%AF%D8%B1%D8%A7%D9%83%D9%8A%20%D8%AA%D8%AE%D8%B5%D8%B5%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D8%AB%D8%A7%D9%86%D9%88%D9%8A%20_%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%85%D8%A9%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D9%85%D8%B9%D8%AF%D9%84.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%20%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1%20%D8%B7%D8%A7%D9%82%D8%A9%20%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9%20%D8%B7%D9%84%D8%A8%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1%20-%20%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20-%D8%B1%D8%B3%D9%85%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1-%20%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20-%D9%86%D8%B8%D8%B1%D9%8A%20%D9%88%D8%B9%D9%85%D9%84%D9%8A.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%20%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D8%A3%D8%B2%D9%8A%D8%A7%D8%A1.pdf"
+      },
+      {
+        "source": "moe",
+        "kind": "root",
+        "url": "https://www.moe.edu.ps/storage/app/gaza/%D9%86%D8%AC%D8%A7%D8%B1%D8%A9.pdf"
+      }
+    ],
+    "books": [],
+    "panels": [],
+    "pdfLinks": [
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/11_subjects.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D9%82%D8%AA%D8%B1%D8%AD%D8%A9%20%D9%84%D8%BA%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%8A%D8%A9.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D8%B3%D8%AA%D8%AF%D8%B1%D8%A7%D9%83%D9%8A%20%D8%AA%D8%AE%D8%B5%D8%B5%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D8%A7%D9%88%D9%84%20%D8%AB%D8%A7%D9%86%D9%88%D9%8A%20_%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D9%87%D9%85%D8%A9%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA%20%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9%20%D9%85%D8%B9%D8%AF%D9%84.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%20%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1%20%D8%B7%D8%A7%D9%82%D8%A9%20%D9%85%D8%AA%D8%AC%D8%AF%D8%AF%D8%A9%20%D8%B7%D9%84%D8%A8%D8%A9%20%D8%BA%D8%B2%D8%A9.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1%20-%20%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20-%D8%B1%D8%B3%D9%85%20%D8%B5%D9%86%D8%A7%D8%B9%D9%8A.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1-%20%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A7%D8%AA%20-%D9%86%D8%B8%D8%B1%D9%8A%20%D9%88%D8%B9%D9%85%D9%84%D9%8A.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%81%20%D8%A7%D9%84%D8%AD%D8%A7%D8%AF%D9%8A%20%D8%B9%D8%B4%D8%B1%20%D8%B3%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%20%D8%A7%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D9%8A.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%84%D9%85%D9%8A%D9%83%D8%A7%D9%86%D9%8A%D9%83.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D8%AD%D9%8A%D9%88%D8%A7%D9%86%D9%8A.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D9%85%D9%87%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%20%D8%A7%D9%86%D8%AA%D8%A7%D8%AC%20%D9%86%D8%A8%D8%A7%D8%AA%D9%8A.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D8%A3%D8%B2%D9%8A%D8%A7%D8%A1.pdf"
+      ],
+      [
+        "",
+        "https://www.moe.edu.ps/storage/app/gaza/%D9%86%D8%AC%D8%A7%D8%B1%D8%A9.pdf"
+      ]
+    ],
+    "visibleText": "Menu الرئيسية المدرسة الافتراضية- المهارات والمواد المطلوبة # العنوان الصف الفرع الرابط 1 العلوم الحياتية الحادي عشر العلمي 2 الرياضيات الحادي عشر العلمي 3 الفيزياء الحادي عشر العلمي 4 الكيمياء الحادي عشر العلمي 5 مبحث تكنولوجيا المعلومات الحادي عشر العلمي 6 اللغة العربية الحادي عشر العلمي 7 التربية"
+  }
+]

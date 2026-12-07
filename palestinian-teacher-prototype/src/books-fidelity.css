@@ -1,0 +1,52 @@
+/* Pass 03: older measured Books evidence; isolated from Dashboard's shared cards.
+   Current shared shell/tokens win over the older reference's white canvas. */
+main.workspace[data-workspace-page="books"] {inline-size:100%;max-inline-size:none!important;margin:0;padding-inline:0;}
+main[data-workspace-page="books"] .library {--blue:#1677ff;--muted:#6d6f78;--border:#eceef3;--surface:#fff;--shelf-accent:#1677ff;--shelf-edge:#e2e8f0;--shelf-radius:16px;box-sizing:border-box;inline-size:100%;padding:24px 16px 32px;margin-inline:auto;gap:24px;color:#25262b;font-family:ui-sans-serif,system-ui,sans-serif;line-height:24px;}
+main[data-workspace-page="books"] .library * {box-sizing:border-box;font-family:inherit;}
+main[data-workspace-page="books"] .shelf-heading {min-block-size:112px;border:1px solid #dbeafe;border-radius:28px;padding:12px 16px;gap:16px;background:linear-gradient(to left,#fff,#f1f7ff99);box-shadow:0 1px 2px #1018280f;}
+main[data-workspace-page="books"] .shelf-heading h1 {font-size:22px;line-height:27.5px;letter-spacing:-.025em;font-weight:800;color:#25262b;}
+main[data-workspace-page="books"] .shelf-heading h1 span {display:block;color:#1677ff;}
+main[data-workspace-page="books"] .shelf-illustration {inline-size:96px;block-size:80px;}
+main[data-workspace-page="books"] .shelf-folio-notebook {background:linear-gradient(150deg,#60a5fa,#1677ff 76%);border-color:#96c5ff;border-inline-start-color:#bfdbfe;}
+main[data-workspace-page="books"] .shelf-folio-paper {border-color:#dbeafe;background:repeating-linear-gradient(to bottom,#fff 0 10px,#bfdbfe 10px 11px);}
+main[data-workspace-page="books"] .shelf-controls {padding:16px;gap:18px;border:1px solid #eceef3;border-radius:22px;background:#fff;box-shadow:0 14px 34px #0f172a0d;}
+main[data-workspace-page="books"] .workspace-search {margin:0;}
+main[data-workspace-page="books"] .workspace-search-field {min-inline-size:0;}
+main[data-workspace-page="books"] .shelf-controls input {inline-size:100%;block-size:44px;min-block-size:44px;border:1px solid #e2e8f0;border-radius:12px;background:#fff;color:#1e293b;font-size:14px;line-height:20px;font-weight:700;padding:0 40px;box-shadow:none;}
+main[data-workspace-page="books"] .shelf-controls input::placeholder {color:#94a3b8;opacity:1;}
+main[data-workspace-page="books"] .workspace-search-field>svg {color:#94a3b8;inline-size:16px;block-size:16px;}
+main[data-workspace-page="books"] .shelf-filter-row {gap:8px;align-items:center;}
+main[data-workspace-page="books"] .shelf-chips {gap:6px;flex-wrap:wrap;}
+main[data-workspace-page="books"] .shelf-chips button,main[data-workspace-page="books"] .shelf-scope select {min-block-size:44px;border:1px solid #e2e8f0;border-radius:8px;background:#fff;color:#334155;font-size:12px;font-weight:900;line-height:16px;padding:8px 14px;box-shadow:none;}
+main[data-workspace-page="books"] .shelf-scope {min-inline-size:0;display:flex;}
+main[data-workspace-page="books"] .shelf-scope select {max-inline-size:100%;}
+main[data-workspace-page="books"] .shelf-chips button[aria-pressed="true"] {background:#0969e8;color:#fff;border-color:#0969e8;}
+main[data-workspace-page="books"] .shelf-chips button:not([aria-pressed="true"]):hover {background:#eff6ff;color:#1677ff;}
+main[data-workspace-page="books"] .shelf-count {color:#6d6f78;font-size:12px;font-weight:700;}
+main[data-workspace-page="books"] .library-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+main[data-workspace-page="books"] .library-card {position:relative;min-inline-size:0;padding:10px;border:1px solid #e2e8f0;border-radius:16px;background:#fff;box-shadow:none;color:#1e293b;transition:transform 160ms ease,background-color 160ms ease,border-color 160ms ease,box-shadow 160ms ease;}
+main[data-workspace-page="books"] .library-card .library-cover {inline-size:calc(100% - 2px);margin:1px;aspect-ratio:3/4;border-radius:12px;background:#f7f8fb;}
+main[data-workspace-page="books"] .library-cover img {object-fit:contain;}
+main[data-workspace-page="books"] .shelf-card-caption {position:static;padding:8px 3px 3px;gap:4px;}
+main[data-workspace-page="books"] .shelf-card-caption strong {color:#1e293b;font-size:14px;font-weight:900;line-height:20px;}
+main[data-workspace-page="books"] .shelf-card-caption small {color:#94a3b8;font-size:12px;font-weight:700;line-height:16px;}
+main[data-workspace-page="books"] .library-card .shelf-period {position:absolute;inset-inline-start:20px;inset-block-start:20px;max-inline-size:calc(100% - 40px);border-radius:5px;padding:2px 7px;background:#fffffff2;color:#334155;font-size:12px;line-height:16px;font-weight:900;}
+main[data-workspace-page="books"] .library-card-action {display:none;}
+main[data-workspace-page="books"] .library-card:hover {transform:translateY(-4px);background:#f8ffff;border-color:#c5ddff;box-shadow:0 16px 34px #1677ff1f;}
+main[data-workspace-page="books"] :is(.library-card,.shelf-chips button,.shelf-controls input,.shelf-controls select):focus-visible,main[data-workspace-page="books"] .library-card:focus {outline:2px solid #1677ff;outline-offset:2px;}
+main[data-workspace-page="books"] .shelf-empty {border:1px solid #eceef3;border-radius:22px;background:#fff;box-shadow:none;}
+@media(min-width:640px){main[data-workspace-page="books"] .library{padding-inline:36px;}main[data-workspace-page="books"] .library-grid{grid-template-columns:repeat(4,minmax(0,1fr));}main[data-workspace-page="books"] .shelf-heading{min-block-size:128px;padding-inline:24px;}main[data-workspace-page="books"] .shelf-heading h1{font-size:28px;line-height:36px;}main[data-workspace-page="books"] .shelf-illustration{inline-size:160px;block-size:96px;}main[data-workspace-page="books"] .shelf-chips button,main[data-workspace-page="books"] .shelf-scope select{min-block-size:36px;}}
+@media(min-width:1024px){main[data-workspace-page="books"] .library{inline-size:min(1240px,100% - 120px);padding-inline:16px;margin-inline-start:calc((100% - min(1240px,100% - 120px))/2 + 36px);margin-inline-end:auto;}main[data-workspace-page="books"] .shelf-heading{min-block-size:144px;padding:15px 32px;}main[data-workspace-page="books"] .shelf-heading h1{font-size:36px;line-height:40px;}main[data-workspace-page="books"] .shelf-illustration{inline-size:240px;block-size:112px;}}
+@media(min-width:1100px){main[data-workspace-page="books"] .library-grid{grid-template-columns:repeat(5,minmax(0,1fr));}}
+@media(prefers-reduced-motion:reduce){main[data-workspace-page="books"] .library-card{transition:none;}}
+
+/* Keep accessible control labels out of the measured filter-row flow. */
+main[data-workspace-page="books"] .library .sr-only {position:absolute;inline-size:1px;block-size:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+main[data-workspace-page="books"] .shelf-card-caption {min-block-size:53px;}
+
+/* Details retain their own cover sizing; shelf overlays never escape cards. */
+main[data-workspace-page="books"] .library-details {--blue:#1677ff;--shelf-accent:#1677ff;--shelf-accent-strong:#0969e8;--shelf-edge:#e2e8f0;border:1px solid #dbeafe;background:linear-gradient(to left,#fff,#f1f7ff99);font-family:ui-sans-serif,system-ui,sans-serif;}
+main[data-workspace-page="books"] .shelf-book-summary {flex:1;}
+/* Recovered title box max768 and removal of the legacy select's 4px top margin. */
+main[data-workspace-page="books"] .shelf-heading h1 {flex:1;min-inline-size:0;max-inline-size:768px;}
+main[data-workspace-page="books"] .shelf-scope select {margin:0;}

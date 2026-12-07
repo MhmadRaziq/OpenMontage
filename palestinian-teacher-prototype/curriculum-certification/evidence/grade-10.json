@@ -1,0 +1,336 @@
+[
+  {
+    "url": "https://elearn.edu.ps/c10_aca",
+    "final": "https://elearn.edu.ps/c10_aca/",
+    "grade": 10,
+    "branch": "academic",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف العاشر الأساسي | أكاديمي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/en10-p1.pdf",
+        "en10-p1"
+      ],
+      [
+        "الرياضيات | أكاديمي",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/ma10-p1.pdf",
+        "ma10-aca-p1"
+      ],
+      [
+        "اللغة العربية | أكاديمي",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/ara10-p1.pdf",
+        "ara10-aca-p1"
+      ],
+      [
+        "الفيزياء",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/py10.pdf",
+        "ph10"
+      ],
+      [
+        "الكيمياء",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/chm10.pdf",
+        "chem10"
+      ],
+      [
+        "العلوم الحياتية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/sc10.pdf",
+        "bio10"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/re10-p1.pdf",
+        "re10-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/taj10.pdf",
+        "taj10"
+      ],
+      [
+        "جغرافية فلسطين | أكاديمي",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/ge10-p1.pdf",
+        "geo10-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/it10.pdf",
+        "it10"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/ch10.pdf",
+        "ch10"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/en10-p2.pdf",
+        "en10-p2"
+      ],
+      [
+        "الرياضيات | أكاديمي",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/ma10-p2.pdf",
+        "ma10-aca-p2"
+      ],
+      [
+        "اللغة العربية | أكاديمي",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/ara10-p2.pdf",
+        "ara10-aca-p2"
+      ],
+      [
+        "الفيزياء",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/py10.pdf",
+        "ph10"
+      ],
+      [
+        "الكيمياء",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/chm10.pdf",
+        "chem10"
+      ],
+      [
+        "العلوم الحياتية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/sc10.pdf",
+        "bio10"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/re10-p2.pdf",
+        "re10-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/taj10.pdf",
+        "taj10"
+      ],
+      [
+        "جغرافية فلسطين | أكاديمي",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/ge10-p2.pdf",
+        "gea10-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/it10.pdf",
+        "it10"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/ch10.pdf",
+        "ch10"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c10_meh/",
+    "final": "https://elearn.edu.ps/c10_meh/",
+    "grade": 10,
+    "branch": "vocational",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف العاشر الأساسي | مهني – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/en10-p1.pdf",
+        "en10-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/aram10.pdf",
+        "ara10-meh"
+      ],
+      [
+        "الرياضيات | مهني",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/mam10.pdf",
+        "ma10-meh"
+      ],
+      [
+        "العلوم العامة | مهني",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/scm10.pdf",
+        "sc10-meh"
+      ],
+      [
+        "العلوم المهنية | نظري",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/scmn10.pdf",
+        "meh10-theo"
+      ],
+      [
+        "العلوم المهنية | عملي",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/scma10.pdf",
+        "meh10-pract"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c10/re10-p1.pdf",
+        "re10-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/taj10.pdf",
+        "taj10"
+      ],
+      [
+        "جغرافية فلسطين",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/gem10.pdf",
+        "geo10-meh"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/it10.pdf",
+        "it10"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/ch10.pdf",
+        "ch10"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/en10-p2.pdf",
+        "en10-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/aram10.pdf",
+        "ara10-meh"
+      ],
+      [
+        "الرياضيات | مهني",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/mam10.pdf",
+        "ma10-meh"
+      ],
+      [
+        "العلوم العامة | مهني",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/scm10.pdf",
+        "sc10-meh"
+      ],
+      [
+        "العلوم المهنية | نظري",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/scmn10.pdf",
+        "meh10-theo"
+      ],
+      [
+        "العلوم المهنية | عملي",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/scma10.pdf",
+        "meh10-pract"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c10/re10-p2.pdf",
+        "re1-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/taj10.pdf",
+        "taj10"
+      ],
+      [
+        "جغرافية فلسطين",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/gem10.pdf",
+        "geo10-meh"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/it10.pdf",
+        "it10"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c10/ch10.pdf",
+        "ch10"
+      ]
+    ],
+    "tables": []
+  }
+]

@@ -1,0 +1,809 @@
+[
+  {
+    "url": "https://elearn.edu.ps/c5/",
+    "final": "https://elearn.edu.ps/c5/",
+    "grade": 5,
+    "branch": "",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف الخامس الأساسي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/en5-p1.pdf",
+        "en5-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c5/ma5-p1.pdf",
+        "ma5-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c5/ar5-p1.pdf",
+        "ar5-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c5/sc5-p1.pdf",
+        "sc5-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c5/re5-p1.pdf",
+        "re5-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/taj5.pdf",
+        "taj5"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/dira5-p1.pdf",
+        "dira5-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/it5.pdf",
+        "it5"
+      ],
+      [
+        "البرمجة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/prog5.pdf",
+        "prog5"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c5/ch5.pdf",
+        "ch5"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/en5-p2.pdf",
+        "en5-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c5/ma5-p2.pdf",
+        "ma5-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c5/ar5-p2.pdf",
+        "ar5-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c5/sc5-p2.pdf",
+        "sc5-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c5/re5-p2.pdf",
+        "re5-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/taj5.pdf",
+        "taj5"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/dira5-p2.pdf",
+        "dira5-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/it5.pdf",
+        "it5"
+      ],
+      [
+        "البرمجة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c5/prog5.pdf",
+        "prog5"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c5/ch5.pdf",
+        "ch5"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c6/",
+    "final": "https://elearn.edu.ps/c6/",
+    "grade": 6,
+    "branch": "",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف السادس الأساسي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/en6-p1.pdf",
+        "en6-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c6/ma6-p1.pdf",
+        "ma6-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c6/ar6-p1.pdf",
+        "ar6-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c6/sc6-p1.pdf",
+        "sc6-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c6/re6-p1.pdf",
+        "re6-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/taj6.pdf",
+        "taj6"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/dira6-p1.pdf",
+        "dira6-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/it6.pdf",
+        "it6"
+      ],
+      [
+        "البرمجة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/prog6.pdf",
+        "prog6"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c6/ch6.pdf",
+        "ch6"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/en6-p2.pdf",
+        "en6-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c6/ma6-p2.pdf",
+        "ma6-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c6/ar6-p2.pdf",
+        "ar6-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c6/sc6-p2.pdf",
+        "sc6-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c6/re6-p2.pdf",
+        "re6-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/taj6.pdf",
+        "taj6"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/dira6-p2.pdf",
+        "dira6-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/it6.pdf",
+        "it6"
+      ],
+      [
+        "البرمجة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c6/prog6.pdf",
+        "prog6"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c6/ch6.pdf",
+        "ch6"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c7/",
+    "final": "https://elearn.edu.ps/c7/",
+    "grade": 7,
+    "branch": "",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف السابع الأساسي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/en7-p1.pdf",
+        "en7-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c7/ma7-p1.pdf",
+        "ma7-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c7/ar7-p1.pdf",
+        "ar7-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/sc7-p01.pdf",
+        "sc7-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c7/re7-p1.pdf",
+        "re7-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/taj7.pdf",
+        "taj7"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/dira7-p1.pdf",
+        "dira7-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/it7.pdf",
+        "it7"
+      ],
+      [
+        "البرمجة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/prog7.pdf",
+        "prog7"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c7/ch7.pdf",
+        "ch7"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/en7-p2.pdf",
+        "en7-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c7/ma7-p2.pdf",
+        "ma7-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c7/ar7-p2.pdf",
+        "ar7-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c7/sc7-p2.pdf",
+        "sc7-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c7/re7-p2.pdf",
+        "re7-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/taj7.pdf",
+        "taj7"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/dira7-p2.pdf",
+        "dira7-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/it7.pdf",
+        "it7"
+      ],
+      [
+        "البرمجة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c7/prog7.pdf",
+        "prog7"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c7/ch7.pdf",
+        "ch7"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c8/",
+    "final": "https://elearn.edu.ps/c8/",
+    "grade": 8,
+    "branch": "",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف الثامن الأساسي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/en8-p1.pdf",
+        "en8-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c8/ma8-p1.pdf",
+        "ma8-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c8/ar8-p1.pdf",
+        "ar8-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/sc8-p01.pdf",
+        "sc8-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "03 | 2 | العلوم و الحياة | العناصر و الجدول الدوري 1 | الفصل 1",
+        "https://elearn.edu.ps/2021-%d8%af%d8%b1%d8%b3-2-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-2-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d9%88-%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a/",
+        "sc8-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "03 | 2 | العلوم والحياة | العناصر والجدول الدوري 02 | الفصل 1",
+        "https://elearn.edu.ps/09-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-03-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d9%88%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-01-%d8%af%d8%b1%d8%b3-%d9%81-2/",
+        "sc8-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "03 | 2 | العلوم والحياة | العناصر والجدول الدوري 1 | الفصل 1",
+        "https://elearn.edu.ps/09-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-03-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d9%88%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-01-%d8%af%d8%b1%d8%b3-%d9%81/",
+        "sc8-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "03 | 2 | العلوم والحياة | العناصر والجدول الدوري 2 | الفصل 1",
+        "https://elearn.edu.ps/2021-%d8%af%d8%b1%d8%b3-3-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-2-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d8%b5%d8%b1-%d9%88%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-2/",
+        "sc8-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c8/re8-p1.pdf",
+        "re8-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/taj8.pdf",
+        "taj8"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/dira8-p1.pdf",
+        "dira8-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/it8.pdf",
+        "it8"
+      ],
+      [
+        "البرمجة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/prog8.pdf",
+        "prog8"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c8/ch8.pdf",
+        "ch8"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/en8-p2.pdf",
+        "en8-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c8/ma8-p2.pdf",
+        "ma8-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c8/ar8-p2.pdf",
+        "ar8-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c8/sc8-p2.pdf",
+        "sc8-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c8/re8-p2.pdf",
+        "re8-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/taj8.pdf",
+        "taj8"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/dira8-p2.pdf",
+        "dira8-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/it8.pdf",
+        "it8"
+      ],
+      [
+        "البرمجة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c8/prog8.pdf",
+        "prog8"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c8/ch8.pdf",
+        "ch8"
+      ]
+    ],
+    "tables": []
+  },
+  {
+    "url": "https://elearn.edu.ps/c9/",
+    "final": "https://elearn.edu.ps/c9/",
+    "grade": 9,
+    "branch": "",
+    "kind": "tabs",
+    "status": 200,
+    "title": "الصف التاسع الأساسي – البوابة التعليمية الفلسطينية",
+    "pages": [],
+    "rows": [
+      [
+        "اللغة الإنجليزية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/en9-p1.pdf",
+        "en9-p1"
+      ],
+      [
+        "الرياضيات",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c9/ma9-p1.pdf",
+        "ma9-p1"
+      ],
+      [
+        "اللغة العربية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c9/ar9-p1.pdf",
+        "ar9-p1"
+      ],
+      [
+        "العلوم والحياة",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c9/sc9-p1.pdf",
+        "sc9-p1"
+      ],
+      [
+        "التربية الإسلامية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearn.azureedge.net/Books/c9/re9-p1.pdf",
+        "re9-p1"
+      ],
+      [
+        "التلاوة والتجويد",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/taj9.pdf",
+        "taj9"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "1",
+        "تحميل الكتاب | فصل أول",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/dira9-p1.pdf",
+        "dira9-p1"
+      ],
+      [
+        "التكنولوجيا",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/it9.pdf",
+        "it9"
+      ],
+      [
+        "البرمجة",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/prog9.pdf",
+        "prog9"
+      ],
+      [
+        "التربية المسيحية",
+        "1",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c9/ch9.pdf",
+        "ch9"
+      ],
+      [
+        "اللغة الإنجليزية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/en9-p2.pdf",
+        "en9-p2"
+      ],
+      [
+        "الرياضيات",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c9/ma9-p2.pdf",
+        "ma9-p2"
+      ],
+      [
+        "اللغة العربية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c9/ar9-p2.pdf",
+        "ar9-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c9/sc9-p2.pdf",
+        "sc9-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "04 | 1 | العلوم والحياة | الجدول الدوري الحديث | الفصل 2",
+        "https://elearn.edu.ps/2022-%d8%af%d8%b1%d8%b3-1-%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%b5%d9%81-9-%d8%a7%d9%84%d9%81%d8%b5/",
+        "sc9-p2"
+      ],
+      [
+        "العلوم والحياة",
+        "2",
+        "04 | 1 | العلوم والحياة | الجدول الدوري الحديث | الفصل 2",
+        "https://elearn.edu.ps/01-%d8%a7%d9%84%d9%88%d8%ad%d8%af%d8%a9-04-%d8%a7%d9%84%d8%ac%d8%af%d9%88%d9%84-%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%ad%d8%af%d9%8a%d8%ab-%d8%af%d8%b1%d8%b3-%d9%81%d9%8a%d8%af/",
+        "sc9-p2"
+      ],
+      [
+        "التربية الإسلامية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearn.azureedge.net/Books/c9/re9-p2.pdf",
+        "re9-p2"
+      ],
+      [
+        "التلاوة والتجويد",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/taj9.pdf",
+        "taj9"
+      ],
+      [
+        "الدراسات الاجتماعية",
+        "2",
+        "تحميل الكتاب | فصل ثاني",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/dira9-p2.pdf",
+        "dira9-p2"
+      ],
+      [
+        "التكنولوجيا",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/it9.pdf",
+        "it9"
+      ],
+      [
+        "البرمجة",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearnps.blob.core.windows.net/public/Books/c9/prog9.pdf",
+        "prog9"
+      ],
+      [
+        "التربية المسيحية",
+        "2",
+        "تحميل الكتاب | سنوي",
+        "https://elearn.azureedge.net/Books/c9/ch9.pdf",
+        "ch9"
+      ]
+    ],
+    "tables": []
+  }
+]

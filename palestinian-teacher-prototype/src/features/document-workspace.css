@@ -1,0 +1,15 @@
+.document-final-actions,.workspace-versions{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}
+.document-final-actions button,.workspace-versions button{min-height:44px}
+.workspace-versions [aria-pressed=true]{background:#eaf2ff;color:#1467d9}
+.inline-question-tools{border:1px solid #dce2ea;border-radius:12px;padding:14px;margin-block:16px;display:flex;gap:12px;flex-wrap:wrap;align-items:start;min-width:0}
+.inline-question-tools>label{display:grid;gap:6px;flex:1 1 220px;min-width:0}.inline-question-tools :is(input:not([type=checkbox]),select,textarea){max-width:100%;width:100%;box-sizing:border-box}.inline-question-tools input[type=checkbox]{width:auto}
+.inline-question-tools textarea{min-height:70px}.inline-question-tools>details,.inline-question-tools>p{flex-basis:100%;overflow-wrap:anywhere}
+.a4-editable [contenteditable]{cursor:text;white-space:pre-wrap;border-radius:2px;outline:1px dashed transparent;min-width:1em;min-height:1em;display:inline-block}
+.a4-editable [contenteditable]:hover,.a4-editable [contenteditable]:focus{outline-color:#3685e8;background:#f3f8ff}
+.a4-editable [contenteditable]:empty::before{content:'اكتب النص هنا';color:#64748b}
+.a4-editable .assessment-part-prompt[contenteditable],.a4-editable p[contenteditable]{display:block}
+.workspace-more-tools{margin-block:16px}.workspace-more-tools summary{cursor:pointer;padding:12px}
+@media(max-width:600px){.document-final-actions>button{flex:1 1 130px}.inline-question-tools{padding:10px}.document-editing-workspace{min-width:0}}
+@media print{.document-editing-workspace,.inline-question-tools,.workspace-more-tools{display:none!important}}
+
+.question-properties{flex-basis:100%;min-width:0}.question-properties>label{display:block;margin-block:10px}.question-properties summary,.workspace-quality summary{cursor:pointer;padding-block:10px}.question-properties textarea{width:100%}.workspace-quality{margin-block:12px;overflow-wrap:anywhere}

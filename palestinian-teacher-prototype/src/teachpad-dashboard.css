@@ -1,0 +1,1312 @@
+/* ============================================================
+   TeachPad-based production dashboard — implemented strictly
+   from reference/teachpad/DASHBOARD-REBUILD-SPEC.md and
+   reconstruction-tokens.json. Values are evidence-backed
+   (EXACT unless noted). Arabic RTL via logical properties.
+   Loaded LAST in main.tsx so it wins the cascade.
+   ============================================================ */
+
+/* ===== 1. Tokens (reconstruction-tokens.json — EXACT) ===== */
+:root {
+  /* brand + ink + surfaces */
+  --tp-blue: #1677ff;
+  --tp-blue-hover: #0969e8;
+  --tp-blue-soft: #e3efff;
+  --tp-blue-glow: #1677ff38;
+  --tp-ring: #1677ff80;
+  --tp-ink: #25262b;
+  --tp-ink-strong: #0f172a;
+  --tp-muted: #6d6f78;
+  --tp-secondary: #7b7e89;
+  --tp-placeholder: #9ca0aa;
+  --tp-border: #eceef3;
+  --tp-canvas: #f7f8fb;
+  --tp-panel: #ffffff;
+  --tp-soft: #f8ffff;
+  --tp-tag: #f5f7fb;
+  --tp-scrim: #080e1a73;
+  --tp-glass: #ffffffcc;
+  --tp-glass-strong: #fffffff2;
+
+  /* pastel washes (tool tiles + hover gradients) */
+  --tp-pastel-mint: #c7f7ed;
+  --tp-pastel-lavender: #e9e1ff;
+  --tp-pastel-lilac: #f2dcff;
+  --tp-pastel-aqua: #dffafa;
+  --tp-pastel-sky: #c9f7fb;
+  --tp-pastel-yellow: #fff0bf;
+  --tp-pastel-peach: #ffe1d2;
+  --tp-pastel-pink: #ffdce8;
+  --tp-pastel-green: #e5ffc6;
+  --tp-pastel-red: #ffd9de;
+
+  /* status */
+  --tp-success: #059669;
+  --tp-warn: #d97706;
+  --tp-danger: #ef4444;
+
+  /* shell dims */
+  --tp-rail-peek-w: 72px;
+  --tp-rail-w: 280px;
+  --tp-rail-gutter: 12px;
+  --tp-header-h: 64px;
+  /* Desktop content shell. The rail floats inside this gutter instead of
+     stealing content width, so the column keeps the same proportion at every
+     desktop width. 12 (gutter) + 72 (rail) + 48 (breathing) = 132. */
+  --tp-shell-gutter: 132px;
+  --tp-rail-expand: 208px; /* --tp-rail-w − --tp-rail-peek-w */
+
+  /* shadows */
+  --tp-shadow-e1: 0 1px 2px #1018280f;
+  --tp-shadow-e2: 0 4px 12px #10182814;
+  --tp-shadow-card: 0 5px 18px #1e40640d;
+  --tp-shadow-header: 0 10px 28px #1e505a14;
+  --tp-shadow-rail: 0 12px 32px #1018281f;
+  --tp-shadow-hover: 0 24px 58px #271e5b21;
+  --tp-shadow-hover-sm: 0 18px 42px #271e5b1f;
+  --tp-shadow-float: 0 16px 34px #16233a12;
+
+  /* motion (EXACT) */
+  --duration-micro: 0.2s;
+  --motion-fast: 0.26s;
+  --motion-panel: 0.38s;
+  --duration-reveal: 0.65s;
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --tp-ease-rail: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* theme toggle travel — mirrored for RTL (RTL doc #8) */
+  --tp-toggle-shift: -26px;
+}
+
+/* ===== 1b. Dark variant =====
+   The TeachPad reconstruction is a light design; these overrides keep the
+   same structure and rhythm while honouring the product's existing dark
+   theme so the dashboard never renders white-on-white. */
+[data-theme="dark"] {
+  --tp-ink: #e6e9f2;
+  --tp-ink-strong: #f4f6fc;
+  --tp-muted: #a3a8b8;
+  --tp-secondary: #99a1b3;
+  --tp-placeholder: #78808f;
+  --tp-border: #242b3a;
+  --tp-canvas: #0b0e14;
+  --tp-panel: #141922;
+  --tp-soft: #171d27;
+  --tp-tag: #1b2130;
+  --tp-blue-soft: #16233d;
+  --tp-scrim: #05080ecc;
+  --tp-glass: #141922e6;
+  --tp-glass-strong: #141922f2;
+  --tp-shadow-e1: 0 1px 2px #00000059;
+  --tp-shadow-e2: 0 4px 12px #00000066;
+  --tp-shadow-card: 0 5px 18px #0000004d;
+  --tp-shadow-header: 0 10px 28px #00000066;
+  --tp-shadow-rail: 0 12px 32px #00000080;
+  --tp-shadow-hover: 0 24px 58px #00000073;
+  --tp-shadow-hover-sm: 0 18px 42px #00000066;
+  --tp-shadow-float: 0 16px 34px #00000080;
+}
+
+/* ===== 2. Reduced motion (kit §9 — EXACT list behavior) ===== */
+@media (prefers-reduced-motion: reduce) {
+  .tp-rail,
+  .tp-rail *,
+  .tp-header *,
+  .tp-home,
+  .tp-home *,
+  .tp-mobile-nav * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* ===== 3. Base typography for the reconstructed shell + home ===== */
+.tp-rail,
+.tp-header,
+.tp-home,
+.tp-mobile-nav {
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+  font-synthesis: none;
+}
+/* TeachPad accent applies to the reconstructed surfaces only — other pages
+   keep their existing token context. */
+.tp-rail,
+.tp-header,
+.tp-home,
+.tp-mobile-nav {
+  --blue: var(--tp-blue);
+  --blue-wash: var(--tp-blue-soft);
+}
+
+/* ===== 4. Page scaffolding ===== */
+body:has(.tp-rail) {
+  background: var(--tp-canvas);
+}
+main.workspace {
+  padding-block-start: var(--tp-header-h);
+}
+main.workspace {
+  min-block-size: 100dvh;
+  box-sizing: border-box;
+  /* the four-color aura intentionally bleeds past the bar; clip it without
+     creating a scroll container so popovers can still escape vertically */
+  overflow-x: clip;
+}
+/* main is focused programmatically on route change (tabindex="-1") — the
+   shell's global focus ring must not paint a green outline along the page. */
+main.workspace:focus,
+main.workspace:focus-visible {
+  outline: none;
+}
+.tp-home {
+  max-inline-size: 1480px;
+  margin-inline: auto;
+  padding-inline: 16px; /* fixed mobile gutter — never viewport-scaled */
+  padding-block: 16px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px; /* gap-6 rhythm — EXACT */
+}
+@media (min-width: 1024px) {
+  /* Desktop content column.
+     `min(1480px, 100% − 2 × gutter)` gives the column a stable, centred
+     width: 1176px at 1440 (the reference capture), 1016 at 1280, 1336 at
+     1600, capped at 1480 on very wide screens. The rail floats inside the
+     132px gutter, so it never consumes content width and the column can't
+     collapse into a fixed-size strip pinned to one edge. */
+  .tp-home {
+    inline-size: min(1480px, 100% - var(--tp-shell-gutter) * 2);
+    padding-inline: 0;
+    margin-inline: auto;
+    transition:
+      inline-size 0.56s var(--tp-ease-rail),
+      margin-inline-start 0.56s var(--tp-ease-rail);
+  }
+  /* Expanded clearance is owned by the shared shell-rail-layout contract. */
+}
+
+/* ===== 5. Floating rail (kit §5/§6 — EXACT geometry) ===== */
+.tp-rail {
+  position: fixed;
+  inset-inline-start: var(--tp-rail-gutter);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 40;
+  inline-size: var(--tp-rail-peek-w);
+  padding: 8px 6px;
+  border: 1px solid var(--tp-border);
+  border-radius: 16px;
+  background: var(--tp-glass-strong);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--tp-shadow-rail);
+  overflow: visible;
+  transition:
+    inline-size 0.56s var(--tp-ease-rail),
+    padding 0.56s var(--tp-ease-rail);
+}
+.tp-rail:hover,
+.tp-rail:focus-within {
+  inline-size: var(--tp-rail-w);
+}
+.tp-rail-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px; /* 52px rhythm with 48px rows — EXACT */
+  margin: 0;
+  padding: 0;
+}
+.tp-rail-link {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 12px;
+  inline-size: 48px;
+  min-block-size: 48px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--tp-muted);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+  cursor: pointer;
+  overflow: visible;
+  transition: background-color var(--duration-micro) var(--ease-premium),
+    color var(--duration-micro) var(--ease-premium);
+}
+.tp-rail:hover .tp-rail-link,
+.tp-rail:focus-within .tp-rail-link {
+  inline-size: 100%;
+}
+.tp-rail-glyph {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 48px;
+  block-size: 48px;
+  flex: none;
+}
+.tp-rail-glyph svg {
+  inline-size: 24px;
+  block-size: 24px;
+}
+.tp-rail-link:hover:not(:disabled),
+.tp-rail-link:focus-visible {
+  color: var(--tp-blue);
+}
+.tp-rail-link:hover:not(:disabled) .tp-rail-glyph svg,
+.tp-rail-link:focus-visible .tp-rail-glyph svg {
+  filter: drop-shadow(0 0 5px var(--tp-blue-glow));
+}
+.tp-rail-link:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+.tp-rail-link[aria-current="page"] {
+  color: var(--tp-blue);
+  background: var(--tp-blue-soft); /* active bg UNKNOWN in evidence — closest verified wash */
+  font-weight: 700;
+}
+.tp-rail-link:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+/* labels: max-width 0 -> 190px, .38s rail ease + .26s opacity, staggered (EXACT) */
+.tp-rail-label {
+  max-width: 0;
+  opacity: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  transform: translate(8px); /* mirrored slide-in for RTL */
+  transition:
+    max-width 0.38s var(--tp-ease-rail),
+    opacity 0.26s var(--ease-out),
+    transform 0.38s var(--tp-ease-rail);
+  transition-delay: var(--rail-label-delay, 80ms);
+}
+.tp-rail:hover .tp-rail-label,
+.tp-rail:focus-within .tp-rail-label {
+  max-width: 190px;
+  opacity: 1;
+  transform: translate(0);
+}
+.tp-rail-link:hover .tp-rail-label,
+.tp-rail-link:focus-visible .tp-rail-label {
+  color: var(--tp-ink);
+  text-shadow: 0 0 16px #25262b24;
+}
+
+/* ===== 6. Mobile bottom nav (<1024px) ===== */
+.tp-mobile-nav {
+  display: none;
+}
+@media (max-width: 1023px) {
+  .tp-rail {
+    display: none;
+  }
+  main.workspace {
+    padding-inline-start: 0;
+    padding-block-start: var(--tp-header-h);
+    padding-block-end: calc(72px + env(safe-area-inset-bottom, 0px));
+  }
+  .tp-mobile-nav {
+    position: fixed;
+    inset-inline: 0;
+    inset-block-end: 0;
+    z-index: 40;
+    display: flex;
+    justify-content: space-around;
+    gap: 4px;
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom, 0px));
+    background: var(--tp-glass-strong);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-block-start: 1px solid var(--tp-border);
+  }
+  .tp-mobile-nav .tp-mobile-tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-inline-size: 56px;
+    padding: 4px 8px;
+    border: 0;
+    border-radius: 12px;
+    background: transparent;
+    color: var(--tp-muted);
+    font-size: 11px;
+    font-weight: 500;
+    cursor: pointer;
+  }
+  .tp-mobile-nav .tp-mobile-tab svg {
+    inline-size: 22px;
+    block-size: 22px;
+  }
+  .tp-mobile-nav .tp-mobile-tab[aria-current="page"] {
+    color: var(--tp-blue);
+    background: var(--tp-blue-soft);
+    font-weight: 700;
+  }
+}
+
+@media (max-width: 640px) {
+  .tp-header {
+    padding-inline: 12px;
+    gap: 8px;
+  }
+  .tp-header-end {
+    gap: 6px;
+  }
+  .tp-quota-pill {
+    padding-inline: 8px;
+  }
+  .tp-quota-pill .tp-quota-muted {
+    display: none;
+  }
+  .save-status {
+    display: none;
+  }
+}
+
+/* ===== 7. Header (64px glass — kit §3 EXACT) ===== */
+.tp-header {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  block-size: var(--tp-header-h);
+  padding-inline: 16px;
+  background: var(--tp-glass);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+  border-block-end: 1px solid var(--tp-border);
+  box-shadow: var(--tp-shadow-header);
+}
+.tp-header-start,
+.tp-header-end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-inline-size: 0;
+}
+.tp-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+  padding: 4px 6px;
+  border-radius: 12px;
+  color: var(--tp-ink);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+}
+.tp-wordmark:hover {
+  background: var(--tp-tag);
+}
+.tp-wordmark-mark {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 28px;
+  block-size: 28px;
+  border-radius: 8px;
+  background: var(--tp-blue);
+  color: #fff;
+}
+.tp-wordmark-mark svg {
+  inline-size: 18px;
+  block-size: 18px;
+}
+.save-status {
+  font-size: 12px;
+  color: var(--tp-muted);
+}
+/* quota/status pill — the TeachPad header pill slot (streak-pill treatment) */
+.tp-quota-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  block-size: 32px;
+  padding-inline: 10px;
+  border: 1px solid #fed7aa; /* orange-200 */
+  border-radius: 999px;
+  background: linear-gradient(to left, #fffbeb, #fff7ed); /* amber-50 → orange-50, RTL-flipped gradient direction */
+  color: #c2410c; /* orange-700 */
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform var(--duration-micro) var(--ease-premium),
+    box-shadow var(--duration-micro) var(--ease-premium),
+    border-color var(--duration-micro) var(--ease-premium);
+}
+.tp-quota-pill:hover {
+  transform: translateY(-0.5px);
+  border-color: #fdba74; /* orange-300 */
+  box-shadow: var(--tp-shadow-e2);
+}
+.tp-quota-pill .tp-quota-muted {
+  color: #c2410c;
+  opacity: 0.75;
+  font-weight: 700;
+}
+.tp-quota-pill svg {
+  inline-size: 14px;
+  block-size: 14px;
+}
+@media (max-width: 720px) {
+  .tp-quota-pill span {
+    display: none;
+  }
+}
+/* theme toggle — 58×44 track pill, 24px thumb (EXACT) */
+.tp-theme-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  inline-size: 58px;
+  block-size: 44px;
+  flex: none;
+  border: 0;
+  background: transparent;
+  color: var(--tp-muted);
+  cursor: pointer;
+  border-radius: 999px;
+}
+.tp-theme-toggle:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+.tp-toggle-track {
+  position: absolute;
+  inset-block: 6px;
+  inset-inline: 0;
+  border: 1px solid var(--tp-border);
+  border-radius: 999px;
+  background: var(--tp-canvas);
+  transition: border-color 0.22s, background 0.22s;
+}
+.tp-toggle-track svg {
+  position: absolute;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+  inline-size: 15px;
+  block-size: 15px;
+}
+.tp-toggle-track .tp-icon-sun {
+  color: #f59e0b;
+  inset-inline-start: 8px;
+}
+.tp-toggle-track .tp-icon-moon {
+  color: #64748b;
+  opacity: 0.75;
+  inset-inline-end: 8px;
+}
+[data-theme="dark"] .tp-toggle-track .tp-icon-moon {
+  color: #cbd5e1;
+}
+.tp-toggle-thumb {
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-start: 4px;
+  inline-size: 24px;
+  block-size: 24px;
+  border-radius: 50%;
+  background: var(--tp-panel);
+  box-shadow: 0 1px 4px #0f172a29;
+  transition: transform 0.3s var(--tp-ease-rail), background 0.22s;
+}
+.tp-theme-toggle[aria-checked="true"] .tp-toggle-track {
+  border-color: #1677ff66;
+}
+.tp-theme-toggle[aria-checked="true"] .tp-toggle-thumb {
+  background: var(--tp-blue-hover);
+  transform: translateX(var(--tp-toggle-shift));
+}
+.tp-theme-toggle[aria-checked="true"] .tp-icon-sun {
+  color: var(--tp-muted);
+  opacity: 0.6;
+}
+/* account cluster — 40px avatar, ring-4 blue-100 (EXACT) */
+.tp-account {
+  position: relative;
+}
+.tp-account > button {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  padding: 0;
+  border: 2px solid var(--tp-panel);
+  border-radius: 50%;
+  background: var(--tp-panel);
+  box-shadow: var(--tp-shadow-e1);
+  outline: 4px solid #dbeafe; /* ring-4 blue-100 — EXACT */
+  outline-offset: -1px;
+  cursor: pointer;
+  overflow: hidden;
+  transition: transform var(--duration-micro) var(--ease-premium),
+    outline-color var(--duration-micro) var(--ease-premium);
+}
+.tp-account > button:hover {
+  transform: translateY(-0.5px);
+  outline-color: #bfdbfe;
+}
+.tp-account .avatar {
+  inline-size: 100%;
+  block-size: 100%;
+  border-radius: 50%;
+  color: #fff;
+  background: var(--tp-blue);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  place-items: center;
+}
+.tp-account .avatar img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+}
+.tp-account .profile-popover {
+  position: absolute;
+  inset-inline-end: 0;
+  inset-block-start: calc(100% + 8px);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+  min-inline-size: 180px;
+  padding: 6px;
+  background: var(--tp-panel);
+  border: 1px solid var(--tp-border);
+  border-radius: 12px;
+  box-shadow: var(--tp-shadow-float);
+}
+.tp-account .profile-popover button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  inline-size: 100%;
+  padding: 8px 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--tp-ink);
+  font-size: 14px;
+  text-align: start;
+  cursor: pointer;
+}
+.tp-account .profile-popover button:hover {
+  background: var(--tp-tag);
+  color: var(--tp-blue);
+}
+.tp-account .profile-popover svg {
+  inline-size: 16px;
+  block-size: 16px;
+}
+
+/* ===== 8. Plan/quota banner (spec §4.1 — EXACT classes) ===== */
+.tp-plan-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-end: -12px; /* banner sits 12px above the gap-6 rhythm */
+  padding: 10px 16px;
+  border: 1px solid var(--tp-border);
+  border-radius: 18px;
+  background: linear-gradient(to left, var(--tp-panel), var(--tp-tag)); /* from-teachpad-tag to-white, RTL-flipped */
+}
+.tp-plan-copy {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-inline-size: 0;
+}
+.tp-plan-tile {
+  display: grid;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  flex: none;
+  border-radius: 12px;
+  background: var(--tp-tag);
+  color: var(--tp-muted);
+}
+.tp-plan-tile svg {
+  inline-size: 16px;
+  block-size: 16px;
+}
+.tp-plan-text {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--tp-ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tp-plan-text > span {
+  font-weight: 700;
+  color: var(--tp-muted);
+}
+.tp-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  block-size: 32px;
+  padding-inline: 12px;
+  flex: none;
+  border: 0;
+  border-radius: 12px;
+  background: var(--tp-blue);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--tp-shadow-e1);
+  transition: background var(--duration-micro) var(--ease-premium),
+    box-shadow var(--duration-micro) var(--ease-premium),
+    transform var(--duration-micro) var(--ease-premium);
+}
+.tp-btn-primary:hover {
+  background: var(--tp-blue-hover);
+  box-shadow: var(--tp-shadow-e2);
+}
+.tp-btn-primary:active {
+  transform: scale(0.95);
+}
+.tp-btn-primary:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+@media (max-width: 720px) {
+  .tp-plan-text > span {
+    display: none;
+  }
+}
+
+/* ===== 9. Greeting + mascot (spec §4.2/§4.3) ===== */
+.tp-greeting {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-inline: 16px;
+  margin-block-start: 4px;
+  animation: tp-greeting-reveal var(--duration-reveal) var(--ease-premium) both;
+}
+@keyframes tp-greeting-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.tp-mascot {
+  display: block;
+  inline-size: 104px;
+  block-size: 104px;
+  object-fit: contain;
+  margin-block-end: 8px;
+}
+@media (min-width: 640px) {
+  .tp-mascot {
+    inline-size: 128px;
+    block-size: 128px;
+  }
+}
+.tp-greeting h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  font-size: 22px; /* base text-h3 */
+  line-height: 28px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--tp-ink-strong);
+}
+@media (min-width: 640px) {
+  .tp-greeting h1 {
+    font-size: 36px; /* sm:text-4xl — EXACT */
+    line-height: 40px;
+  }
+}
+.tp-greeting-icon {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  flex: none;
+  color: #f59e0b;
+  filter: drop-shadow(0 7px 10px rgba(251, 191, 36, 0.24));
+}
+@media (min-width: 640px) {
+  .tp-greeting-icon {
+    inline-size: 52px;
+    block-size: 52px;
+  }
+}
+.tp-greeting-icon svg {
+  inline-size: 100%;
+  block-size: 100%;
+}
+.tp-greeting-sub {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* ===== 11. Stat/tool cards (spec §4.5 — 290×126, premium-sm hover) ===== */
+.tp-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  justify-items: stretch;
+}
+@media (min-width: 1024px) {
+  .tp-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+.tp-stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px; /* inner gap-8 — EXACT */
+  min-block-size: 126px; /* §8 component dim; §4.5 min-h 116 */
+  padding: 12px; /* p-12 — EXACT */
+  border: 1px solid var(--tp-border);
+  border-radius: 12px; /* r12 — EXACT */
+  background: var(--tp-panel);
+  box-shadow: var(--tp-shadow-card);
+  text-align: start;
+  cursor: pointer;
+  transition: transform var(--duration-micro) var(--ease-premium),
+    box-shadow var(--duration-micro) var(--ease-premium),
+    border-color var(--duration-micro) var(--ease-premium);
+}
+.tp-stat-card:hover {
+  transform: translateY(-4px); /* premium-sm — EXACT */
+  box-shadow: var(--tp-shadow-hover-sm);
+  border-color: #dbe7f5;
+}
+.tp-stat-card:active {
+  transform: translateY(-2px);
+}
+.tp-stat-card:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+.tp-stat-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-inline-size: 0;
+}
+.tp-stat-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 800;
+  color: var(--tp-ink);
+}
+.tp-stat-meta {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--tp-muted);
+}
+.tp-tile {
+  display: grid;
+  place-items: center;
+  inline-size: 36px;
+  block-size: 40px;
+  flex: none;
+  border-radius: 12px;
+}
+.tp-tile svg {
+  inline-size: 22px;
+  block-size: 22px;
+}
+/* pastel mapping — our tone names to TeachPad pastel values */
+.tp-pastel-mint { background: var(--tp-pastel-mint); color: #0f766e; }
+.tp-pastel-indigo { background: var(--tp-pastel-lavender); color: #4f46e5; }
+.tp-pastel-violet { background: var(--tp-pastel-lilac); color: #7c3aed; }
+.tp-pastel-aqua { background: var(--tp-pastel-aqua); color: #0369a1; }
+.tp-pastel-blue { background: var(--tp-pastel-sky); color: #0369a1; }
+.tp-pastel-cyan { background: var(--tp-pastel-sky); color: #0e7490; }
+.tp-pastel-sand { background: var(--tp-pastel-yellow); color: #b45309; }
+.tp-pastel-rose { background: var(--tp-pastel-pink); color: #be185d; }
+.tp-pastel-green { background: var(--tp-pastel-green); color: #3f6212; }
+.tp-pastel-peach { background: var(--tp-pastel-peach); color: #c2410c; }
+.tp-stats-more {
+  display: flex;
+  justify-content: center;
+  margin-block-start: 4px;
+}
+.tp-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  block-size: 34px;
+  padding-inline: 16px;
+  border: 1px solid var(--tp-border);
+  border-radius: 999px;
+  background: var(--tp-panel);
+  color: var(--tp-ink);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background var(--duration-micro) var(--ease-premium),
+    border-color var(--duration-micro) var(--ease-premium),
+    transform var(--duration-micro) var(--ease-premium);
+}
+.tp-pill-btn:hover {
+  background: var(--tp-soft);
+  border-color: #dbe7f5;
+  transform: translateY(-2px);
+}
+.tp-pill-btn:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+
+/* ===== 12. Recent rows (spec §4.6 — 60px rows) ===== */
+.tp-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-block-end: 12px;
+}
+.tp-section-head h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 800;
+  color: var(--tp-ink);
+}
+.tp-text-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  block-size: 30px;
+  padding-inline: 10px;
+  border: 1px solid var(--tp-border);
+  border-radius: 999px;
+  background: var(--tp-panel);
+  color: var(--tp-ink);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background var(--duration-micro) var(--ease-premium);
+}
+.tp-text-btn:hover {
+  background: var(--tp-soft);
+  color: var(--tp-blue);
+}
+.tp-text-btn svg {
+  inline-size: 14px;
+  block-size: 14px;
+}
+.tp-recent-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+/* restyle the existing resourceRows markup into TeachPad 60px rows */
+.tp-recent .resource-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.tp-recent .resource-row {
+  block-size: 60px;
+  min-block-size: 60px;
+  box-sizing: border-box;
+  padding: 0 16px;
+  border: 1px solid var(--tp-border);
+  border-radius: 12px;
+  background: var(--tp-panel);
+  border-block-end: 1px solid var(--tp-border);
+  transition: transform var(--duration-micro) var(--ease-premium),
+    box-shadow var(--duration-micro) var(--ease-premium),
+    background-color var(--duration-micro) var(--ease-premium);
+  will-change: transform;
+}
+.tp-recent .resource-row:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--tp-shadow-hover-sm);
+  background: var(--tp-soft);
+}
+.tp-recent .resource-row:last-child {
+  border-block-end: 1px solid var(--tp-border);
+}
+/* row icons keep the pastel wash in both themes instead of inheriting the
+   shell's theme-flipping --mint/--color-primary pair */
+.tp-recent .resource-icon {
+  inline-size: 40px;
+  block-size: 40px;
+  border-radius: 12px;
+  background: #c7f7ed;
+  color: #0f766e;
+}
+.tp-recent .resource-icon.tone-indigo { background: #e9e1ff; color: #4f46e5; }
+.tp-recent .resource-icon.tone-violet { background: #f2dcff; color: #7c3aed; }
+.tp-recent .resource-icon.tone-blue { background: #c9f7fb; color: #0369a1; }
+.tp-recent .resource-icon.tone-cyan { background: #c9f7fb; color: #0e7490; }
+.tp-recent .resource-icon.tone-sand { background: #fff0bf; color: #b45309; }
+.tp-recent .resource-icon.tone-rose { background: #ffdce8; color: #be185d; }
+.tp-recent .resource-icon.tone-green { background: #e5ffc6; color: #3f6212; }
+.tp-recent .empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 24px 16px;
+  border: 1px dashed var(--tp-border);
+  border-radius: 12px;
+  background: var(--tp-panel);
+  text-align: center;
+}
+.tp-recent .empty h3 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--tp-ink);
+}
+.tp-recent .empty p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--tp-muted);
+}
+
+/* ===== 13. Quick access (spec §4.7 — 232×89, desktop-only, premium hover) ===== */
+.tp-quick {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .tp-quick {
+    display: block;
+  }
+}
+.tp-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 232px); /* spec §4.7 — 232×89 */
+  gap: 12px;
+  justify-content: start;
+}
+.tp-quick-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-block-size: 89px;
+  padding: 12px;
+  border: 1px solid var(--tp-border);
+  border-radius: 12px;
+  background: var(--tp-panel);
+  text-align: start;
+  cursor: pointer;
+  transition: transform var(--duration-micro) var(--ease-premium),
+    box-shadow var(--duration-micro) var(--ease-premium),
+    border-color var(--duration-micro) var(--ease-premium),
+    background var(--duration-micro) var(--ease-premium);
+  will-change: transform;
+  --quick-wash: var(--tp-soft);
+}
+.tp-quick-card.tone-mint {
+  --quick-wash: var(--tp-pastel-mint);
+}
+.tp-quick-card.tone-indigo {
+  --quick-wash: var(--tp-pastel-lavender);
+}
+.tp-quick-card.tone-violet {
+  --quick-wash: var(--tp-pastel-lilac);
+}
+.tp-quick-card.tone-blue {
+  --quick-wash: var(--tp-pastel-aqua);
+}
+.tp-quick-card.tone-cyan {
+  --quick-wash: var(--tp-pastel-sky);
+}
+.tp-quick-card.tone-sand {
+  --quick-wash: var(--tp-pastel-yellow);
+}
+.tp-quick-card.tone-rose {
+  --quick-wash: var(--tp-pastel-pink);
+}
+.tp-quick-card:hover {
+  transform: translateY(-6px); /* premium-hover — EXACT */
+  box-shadow: var(--tp-shadow-hover);
+  background: linear-gradient(135deg, var(--quick-wash) 0%, var(--tp-panel) 74%); /* EXACT gradient pattern */
+}
+.tp-quick-card:active {
+  transform: translateY(-2px);
+}
+.tp-quick-card:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+.tp-quick-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  flex: none;
+  border-radius: 12px;
+  background: var(--quick-wash);
+  color: var(--tp-ink);
+}
+.tp-quick-icon svg {
+  inline-size: 22px;
+  block-size: 22px;
+}
+.tp-quick-copy {
+  min-inline-size: 0;
+}
+.tp-quick-copy strong {
+  display: block;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 700;
+  color: var(--tp-ink);
+}
+.tp-quick-copy small {
+  display: block;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--tp-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== 14. Curriculum context (our functional blocks after TeachPad order) ===== */
+.tp-continue {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--tp-border);
+  border-radius: 12px;
+  background: var(--tp-panel);
+}
+.tp-continue-icon {
+  display: grid;
+  place-items: center;
+  inline-size: 40px;
+  block-size: 40px;
+  flex: none;
+  border-radius: 12px;
+  background: var(--tp-blue-soft);
+  color: var(--tp-blue);
+}
+.tp-continue-icon svg {
+  inline-size: 20px;
+  block-size: 20px;
+}
+.tp-continue > div {
+  flex: 1;
+  min-inline-size: 0;
+}
+.tp-continue small {
+  display: block;
+  font-size: 12px;
+  color: var(--tp-muted);
+}
+.tp-continue h2 {
+  margin: 2px 0;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 800;
+  color: var(--tp-ink);
+}
+.tp-continue p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--tp-muted);
+}
+.tp-materials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+.tp-material {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 1px solid var(--tp-border);
+  border-radius: 12px;
+  background: var(--tp-panel);
+  text-align: start;
+  cursor: pointer;
+  transition: transform var(--duration-micro) var(--ease-premium),
+    box-shadow var(--duration-micro) var(--ease-premium),
+    background-color var(--duration-micro) var(--ease-premium);
+}
+.tp-material:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--tp-shadow-hover-sm);
+  background: var(--tp-soft);
+}
+.tp-material:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+.tp-material .tp-tile {
+  background: var(--tp-tag);
+  color: var(--tp-muted);
+}
+.tp-material-copy {
+  flex: 1;
+  min-inline-size: 0;
+}
+.tp-material-copy strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--tp-ink);
+}
+.tp-material-copy small {
+  font-size: 12px;
+  color: var(--tp-muted);
+}
+.tp-material > svg {
+  inline-size: 16px;
+  block-size: 16px;
+  color: var(--tp-placeholder);
+}
+
+/* header quick links (spec §3 item 2 — h-10, desktop-only) */
+.tp-header-links {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: 8px;
+  padding-inline-start: 12px;
+  border-inline-start: 1px solid var(--tp-border);
+}
+@media (min-width: 900px) {
+  .tp-header-links {
+    display: flex;
+  }
+}
+.tp-header-links button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  block-size: 40px;
+  padding-inline: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--tp-ink);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color var(--duration-micro) var(--ease-premium),
+    color var(--duration-micro) var(--ease-premium);
+}
+.tp-header-links button:hover {
+  background: var(--tp-tag);
+  color: var(--tp-blue);
+}
+.tp-header-links button:focus-visible {
+  outline: 2px solid var(--tp-blue);
+  outline-offset: 2px;
+}
+.tp-header-links svg {
+  inline-size: 17px;
+  block-size: 17px;
+}
+
+/* Recent work: retain the desktop row; let tablet/mobile text determine height. */
+@media (max-width: 1023px) {
+  .tp-recent .resource-row {
+    block-size: auto;
+    min-block-size: 60px;
+    padding: 12px;
+    gap: 12px;
+  }
+  .tp-recent .resource-open {
+    min-inline-size: 0;
+    padding: 0;
+  }
+  .tp-recent .resource-open strong,
+  .tp-recent .resource-open small {
+    display: block;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    unicode-bidi: plaintext;
+    line-height: 1.65;
+    max-block-size: none;
+    overflow: visible;
+    text-overflow: clip;
+  }
+  .tp-recent .resource-open strong { font-size: 14px; }
+  .tp-recent .resource-open small { margin-block-start: 6px; font-size: 12px; }
+  .tp-recent .resource-extra { display: inline; }
+  .tp-recent .resource-date { position: static; flex: none; }
+  .tp-recent .star,
+  .tp-recent .row-menu summary { min-inline-size: 44px; min-block-size: 44px; }
+}
+@media (max-width: 600px) {
+  .tp-recent .resource-row {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) 44px 44px;
+    align-items: start;
+    column-gap: 10px;
+    row-gap: 12px;
+  }
+  .tp-recent .resource-icon { grid-column: 1; grid-row: 1; }
+  .tp-recent .resource-open { grid-column: 2 / -1; grid-row: 1; inline-size: 100%; }
+  .tp-recent .resource-date {
+    grid-column: 1 / 3;
+    grid-row: 2;
+    align-self: center;
+    min-inline-size: 0;
+    overflow-wrap: anywhere;
+    font-size: 12px;
+  }
+  .tp-recent .star { grid-column: 3; grid-row: 2; }
+  .tp-recent .row-menu { grid-column: 4; grid-row: 2; align-self: center; }
+  .tp-recent .row-menu summary { display: grid; place-items: center; padding: 0; }
+}
+
+/* Daily return path: keep the TeachPad card vocabulary and touch targets. */
+.tp-daily-actions, .tp-daily-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tp-daily-resume > .tp-daily-actions { flex: 0 1 auto; }
+.tp-daily-resume h2, .tp-daily-resume p { overflow-wrap: anywhere; }
+.tp-daily-actions button, .tp-daily-links button { min-block-size: 44px; }
+@media (max-width: 600px) {
+  .tp-daily-resume { flex-wrap: wrap; }
+  .tp-daily-resume > .tp-daily-actions { flex: 1 0 100%; }
+  .tp-daily-actions button { flex: 1 1 140px; white-space: normal; }
+  .tp-recent .tp-section-head { flex-wrap: wrap; }
+}

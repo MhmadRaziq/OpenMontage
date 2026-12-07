@@ -1,0 +1,57 @@
+import type { DocumentTypeProfile } from "../../types.ts";
+
+export const worksheetDocumentProfile: DocumentTypeProfile = {
+  id: "worksheet",
+  version: "worksheet-v2",
+  labelAr: "ورقة عمل",
+  purposeAr: "التعلّم والتدريب",
+  headerStyle: "worksheet_light",
+  majorQuestionNumbering: "activities",
+  sectionPlan: [
+    {
+      id: "worksheet-activity-1",
+      titleAr: "نشاط (1): التعرّف والفهم",
+      purposeAr: "تهيئة المتعلّم وربط الأفكار الأساسية بمعنى واضح بدلاً من التذكّر المنفصل.",
+      weight: 0.25,
+      cognitiveLevels: ["knowledge", "understanding"],
+      questionTypeBias: ["definition", "classification", "fill_blank", "matching"],
+      subpartsAllowed: false,
+      answerSpace: "سطر قصير للتعريف أو التصنيف، مع مساحة أوسع عند طلب التعليل.",
+    },
+    {
+      id: "worksheet-activity-2",
+      titleAr: "نشاط (2): التطبيق والممارسة العملية",
+      purposeAr: "توظيف المعرفة في موقف أو مهمة عملية مستندة إلى المادة المصدرية.",
+      weight: 0.45,
+      cognitiveLevels: ["application", "understanding"],
+      questionTypeBias: ["calculation", "table", "image", "performance_task", "experiment", "procedure", "practical_scenario"],
+      subpartsAllowed: true,
+      answerSpace: "مساحة عمل متوسطة مع خطوات أو جدول أو منطقة رسم عند وجود دليل بصري.",
+    },
+    {
+      id: "worksheet-activity-3",
+      titleAr: "نشاط (3): التفكير والمقارنة",
+      purposeAr: "ربط الأفكار وتفسيرها أو مقارنتها بلغة الطالب.",
+      weight: 0.3,
+      cognitiveLevels: ["analysis", "understanding"],
+      questionTypeBias: ["explanation", "comparison", "short_answer", "cause_effect"],
+      subpartsAllowed: true,
+      answerSpace: "سطور للتعليل أو جدول مقارنة بسيط عند ملاءمة نوع السؤال.",
+    },
+  ],
+  minutesPerMark: 2.5,
+  fixedMinutes: 0,
+  guidanceAr: [
+    "لا تُصاغ ورقة العمل كامتحان رسمي، بل كأنشطة متتابعة لكل نشاط غرض تعليمي واحد.",
+    "اجعل كل نشاط يضم بنوداً مترابطة، ولا تكرّر نفس الفكرة بنفس المستوى المعرفي.",
+    "لا يهيمن استرجاع المعلومات المنفصل على النصف الأول؛ استخدمه جسراً قصيراً نحو الفهم أو التطبيق أو التعليل.",
+    "اترك مساحة إجابة تتناسب مع نوع البند؛ ولا تعطي جميع الأسئلة نفس شكل الأسطر النقطية.",
+    "عند توفر رسم أو صورة أو جدول أو تجربة في المادة المصدرية، اجعلها محور نشاط بصري أو عملي واحد على الأقل إن كان مفيداً.",
+  ],
+  pedagogy: {
+    grouping: "activities",
+    recallPolicyAr: "Use recall only as a short bridge to understanding, application, comparison or reasoning. Do not spend multiple early slots on isolated dates, numbers or names unless the evidence makes them pedagogically essential.",
+    visualPolicyAr: "When the supplied GroundingPack contains a usable figure, table, experiment or visual opportunity, include one grounded visual or practical activity and use only source-supported labels. If no usable grounded visual exists, do not invent one.",
+    answerSpacePolicyAr: "Match answer space to response type: a short line for definitions and one-word answers, two lines for a two-step procedure, a simple table or larger space for comparison, working space for calculation, and a diagram area for grounded labeling tasks.",
+  },
+};

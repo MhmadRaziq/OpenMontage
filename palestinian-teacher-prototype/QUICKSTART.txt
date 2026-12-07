@@ -1,0 +1,11 @@
+1) Unzip this bundle into your project root.
+2) Run:
+   node tools/teachpad-forensic/install.mjs
+3) If needed:
+   npm install -D playwright
+   npx playwright install chromium
+4) Start:
+   npm run teachpad:capture
+5) Browse TeachPad manually. Type c + Enter to capture a named state.
+6) Type a + Enter before/after an interaction to capture animation evidence.
+7) Type q + Enter to save/flush HAR + trace and quit.

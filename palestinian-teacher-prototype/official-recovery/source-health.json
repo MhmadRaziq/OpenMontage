@@ -1,0 +1,24 @@
+{
+  "ministry": {
+    "general_catalog": {"url": "https://moe.edu.ps/pal-books", "http_status": 500},
+    "grade_12_catalog": {"url": "https://www.moe.edu.ps/class12/books", "http_status": 200},
+    "gaza_packages": {"url": "https://www.moe.edu.ps/gaza/subjects", "http_status": 200, "resource_type": "supplement"}
+  },
+  "education_portal": {
+    "ministry_navigation": "https://moe.edu.ps/",
+    "url": "https://elearn.edu.ps/",
+    "http_status": 200,
+    "role": "official_moe_textbook_publisher",
+    "observed_cdn_pdf": "https://elearn.azureedge.net/Books/c1/ar1-p1.pdf",
+    "observed_content_type": "application/pdf"
+  },
+  "eschool": {
+    "url": "https://www.eschool.edu.ps/",
+    "http_status": 403,
+    "public_link_recheck": "https://www.eschool.edu.ps/index.php?record_id=44",
+    "public_link_http_status": 403,
+    "status": "official_site_access_restricted"
+  },
+  "ibnsina": {"url": "https://ibnsina.ps/ar", "http_status": 200, "role": "third_party_index"},
+  "nerd": {"url": "https://nerd.ps/", "http_status": 200, "role": "third_party_index"}
+}

@@ -1,0 +1,75 @@
+/* ============================================================
+   NumberStepper — reusable stepper for worksheet/exam builders.
+   RTL safe: minus at inline-start, plus at inline-end.
+   Numeric value stable; no layout jump.
+   ============================================================ */
+
+/* Root */
+.number-stepper {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font: var(--type-meta);
+  direction: rtl;
+}
+
+/* Arabic RTL: minus sits at inline-start (right), plus at inline-end (left) */
+.number-stepper[dir="rtl"] { direction: rtl; }
+.number-stepper[dir="ltr"] { direction: ltr; }
+
+.number-stepper-buttons {
+  display: inline-flex;
+  gap: var(--space-0_5);
+  align-items: center;
+}
+
+/* Minus button — inline-start for Arabic (right) */
+.number-stepper-minus {
+  flex-shrink: 0;
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-control) 0 0 var(--radius-control);
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.number-stepper-minus:hover:not(:disabled) { background: var(--color-primary-wash); }
+.number-stepper-minus:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
+
+/* Value input — stable LTR number, never shifts layout */
+.number-stepper-value {
+  flex: 1;
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-border);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  text-align: center;
+  font: var(--type-body);
+  color: var(--color-text-primary);
+  background: var(--color-surface);
+  caret-color: var(--color-text-primary);
+}
+
+/* Plus button — inline-end for Arabic (left) */
+.number-stepper-plus {
+  flex-shrink: 0;
+  padding: var(--space-1) var(--space-2);
+  border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.number-stepper-plus:hover:not(:disabled) { background: var(--color-primary-wash); }
+.number-stepper-plus:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
+
+/* Disabled state */
+.number-stepper:disabled .number-stepper-minus,
+.number-stepper:disabled .number-stepper-plus,
+.number-stepper:disabled .number-stepper-value {
+  opacity: var(--disabled-opacity);
+  cursor: not-allowed;
+}
