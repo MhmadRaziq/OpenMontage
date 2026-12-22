@@ -6,11 +6,26 @@ import { createServer } from "node:http";
 import { GenerationError } from "../src/lib/generation-contract.ts";
 import type { ModelAdapter } from "./service.ts";
 import { generate } from "./service.ts";
-export function createGenerationServer(provider: ModelAdapter, serverConfig: ServerConfig = loadServerConfig()) {
+import { handleHealthRequest } from "../src/lib/activation-readiness-http.ts";
+import { providerCredentialsPresence } from "./curriculum/provider-readiness.ts";
+import type { VisualPilotSettings } from "./curriculum/visual-pilot.ts";
+
+export function createGenerationServer(provider: ModelAdapter, serverConfig: ServerConfig = loadServerConfig(), visual?: VisualPilotSettings) {
   const local = localIdentity({ dbPath: process.env.LOCAL_TEACHER_DB });
   const authenticate = teacherPrincipal({ local });
+  const providerConfig = providerCredentialsPresence();
   let active = false;
   return createServer(async (req, res) => {
+    // Security headers for all responses
+    res.setHeader("X-Content-Type-Options", "nosniff");
+    res.setHeader("X-Frame-Options", "DENY");
+    res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
+
+    // Health/readiness endpoints — always available, no auth required
+    if (req.url?.startsWith("/api/health") || req.url?.startsWith("/api/ready")) {
+      if (handleHealthRequest(req, res, providerConfig)) return;
+      // Fall through if not a health route
+    }
     if (req.url?.startsWith("/api/local/")) {
       await local.localHttp(req, res, () => { res.writeHead(404).end(); });
       return;
@@ -19,6 +34,7 @@ export function createGenerationServer(provider: ModelAdapter, serverConfig: Ser
       await booksHttp(req, res, () => { res.writeHead(404).end(); }, authenticate, {
         profileDb: process.env.LOCAL_TEACHER_DB, usageControl: true,
         monthlyExamLiveGenerationEnabled: serverConfig.monthlyExamLiveGenerationEnabled,
+        visual,
       });
       return;
     }

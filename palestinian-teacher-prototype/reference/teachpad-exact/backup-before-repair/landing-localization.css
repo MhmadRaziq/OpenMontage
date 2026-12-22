@@ -1,0 +1,38 @@
+/* Localization only. All geometry, neutral colors and motion come from TeachPad. */
+@font-face { font-family: Alexandria; src: url('/fonts/alexandria-arabic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF; }
+@font-face { font-family: Alexandria; src: url('/fonts/alexandria-latin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+html[dir="rtl"] {
+  --font-sans: Alexandria, sans-serif;
+  --theme-action-bg: #0F714B;
+  --theme-link: #0F714B;
+  --teachpad-blue: #0F714B;
+  --teachpad-hoverBlue: #0F714B;
+  --color-blue-600: #0F714B;
+  --tone-text-blue-600: 15 113 75;
+  --tone-text-blue-700: 15 113 75;
+  --tone-bg-blue-600: 15 113 75;
+  --tone-bg-blue-700: 15 113 75;
+  --fixed-text-2563eb: #0F714B;
+  --color-blue-700: #0F714B;
+  --color-blue-500: #0F714B;
+  --theme-marketing-glow: rgb(15 113 75 / 6%);
+}
+html, body { font-family: Alexandria, sans-serif; }
+[dir='rtl'] .text-left { text-align: start; }
+[dir='rtl'] .lucide-arrow-right { scale: -1 1; }
+[dir='rtl'] .lucide-play { scale: -1 1; }
+[dir='rtl'] [class~='ml-0.5'] { margin-left: 0; margin-inline-start: .125rem; }
+[dir='rtl'] [class~='ml-2'] { margin-left: 0; margin-inline-start: .5rem; }
+[dir='rtl'] [class~='pl-3'] { padding-left: 0; padding-inline-start: .75rem; }
+@media (min-width: 64rem) {
+  [dir='rtl'] [class~='lg:-mr-12'] { margin-right: 0; margin-left: -3rem; }
+  [dir='rtl'] [class~='lg:-ml-10'][class~='lg:-mr-2'] { margin-left: -.5rem; margin-right: -2.5rem; }
+  [dir='rtl'] [class~='lg:-ml-10'][class~='lg:-mr-4'] { margin-left: -1rem; margin-right: -2.5rem; }
+}
+[dir='rtl'] [class~='-left-2'] { left: auto; inset-inline-start: -.5rem; }
+[dir='rtl'] #line-gradient stop { stop-color: #0F714B; }
+/* Brand shadow hues only; Tailwind retains its original offsets and blur. */
+[class~='shadow-[0_18px_36px_rgba(37,99,235,0.24)]'] { --tw-shadow: var(--tw-shadow-colored); --tw-shadow-color: rgb(15 113 75 / .24); }
+[class~='shadow-[0_18px_36px_rgba(37,99,235,0.28)]'] { --tw-shadow: var(--tw-shadow-colored); --tw-shadow-color: rgb(15 113 75 / .28); }
+[class~='shadow-[0_8px_20px_rgba(37,99,235,0.25)]'] { --tw-shadow: var(--tw-shadow-colored); --tw-shadow-color: rgb(15 113 75 / .25); }
+[class~='hover:shadow-[0_22px_44px_rgba(37,99,235,0.35)]']:hover { --tw-shadow: var(--tw-shadow-colored); --tw-shadow-color: rgb(15 113 75 / .35); }

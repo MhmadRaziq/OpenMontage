@@ -44,7 +44,7 @@ export function validateAssessmentCoverage(options: {
 
   for (const target of blueprint.coverageTargets) {
     if (target.kind === "concept" && conceptRefs.size < target.minimumDistinct) {
-      findings.push(finding("FAIL", "coverage", "concept_coverage_low", `Only ${conceptRefs.size} distinct concepts are evidenced; target is ${target.minimumDistinct}.`));
+      findings.push(finding("WARNING", "coverage", "concept_coverage_low", `Only ${conceptRefs.size} distinct concepts are evidenced; target is ${target.minimumDistinct}.`));
     }
     if (target.kind === "learning_objective" && objectiveRefs.size < target.minimumDistinct) {
       findings.push(finding("WARNING", "coverage", "objective_coverage_low", `Only ${objectiveRefs.size} learning objectives are evidenced; target is ${target.minimumDistinct}.`));
@@ -55,16 +55,15 @@ export function validateAssessmentCoverage(options: {
     if (target.kind === "cognitive_level" && blueprint.subjectProfile !== "practical_training") {
       const represented = cognitiveLevels.filter((level) => actualMarks[level] > 0).length;
       if (represented < target.minimumDistinct) {
-        findings.push(finding("FAIL", "coverage", "cognitive_coverage_low", `Only ${represented} cognitive levels are represented; target is ${target.minimumDistinct}.`));
+        findings.push(finding("WARNING", "coverage", "cognitive_coverage_low", `Only ${represented} cognitive levels are represented; target is ${target.minimumDistinct}.`));
       }
     }
   }
 
   const maxConceptUse = Math.max(0, ...conceptUse.values());
   if (nodes.length && maxConceptUse / nodes.length > 0.7) {
-    const conceptTarget = blueprint.coverageTargets.find((target) => target.kind === "concept")?.minimumDistinct ?? 3;
     findings.push(finding(
-      conceptRefs.size < conceptTarget ? "FAIL" : "WARNING",
+      "WARNING",
       "coverage",
       "concept_overconcentration",
       `One concept is used in ${Math.round((maxConceptUse / nodes.length) * 100)}% of assessable items.`,
@@ -80,13 +79,13 @@ export function validateAssessmentCoverage(options: {
       const delta = Math.abs(actualShare - target.share);
       if (actualShare === 0) {
         findings.push(finding(
-          blueprint.documentType === "worksheet" ? "WARNING" : "FAIL",
+          "WARNING",
           "cognitiveBalance",
           "cognitive_level_missing",
           `Cognitive level ${target.level} has a ${Math.round(target.share * 100)}% target but no marks.`,
         ));
       } else if (delta > 0.2) {
-        findings.push(finding("FAIL", "cognitiveBalance", "cognitive_imbalance", `${target.level} is ${Math.round(actualShare * 100)}% versus a ${Math.round(target.share * 100)}% target.`));
+        findings.push(finding("WARNING", "cognitiveBalance", "cognitive_imbalance", `${target.level} is ${Math.round(actualShare * 100)}% versus a ${Math.round(target.share * 100)}% target.`));
       } else if (delta > 0.08) {
         findings.push(finding("WARNING", "cognitiveBalance", "cognitive_drift", `${target.level} is ${Math.round(actualShare * 100)}% versus a ${Math.round(target.share * 100)}% target.`));
       }

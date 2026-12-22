@@ -1,0 +1,90 @@
+/* The shared shell supplies layout. Exam uses the shared palette for its form accents. */
+html[data-teachpad-app] .tool-flow-exam {
+ --exam-primary:var(--tool-accent-ink);--exam-soft:var(--tool-accent-soft);--exam-border:var(--tool-accent-border);
+ --exam-surface:#fff;--exam-input:#f7f8fa;--exam-input-border:#e6ecf5;
+ --exam-ink:#25262b;--exam-muted:#6d6f78;--exam-accent-ink:var(--tool-accent-ink);
+ --blue:var(--theme-action-bg);--action:var(--theme-action-bg);--border:var(--exam-border);
+ --surface:var(--exam-surface);--muted:var(--exam-muted);--ink:var(--exam-ink);
+ --color-primary:var(--theme-action-bg);
+ --mint:var(--exam-soft);--color-primary-wash:var(--exam-soft);--color-primary-edge:var(--exam-border);
+ color:var(--teachpad-ink);
+}
+html[data-teachpad-app] .tool-flow-exam [data-tool-page-card] {background:var(--exam-surface);border-color:var(--exam-border);}
+html[data-teachpad-app] .tool-flow-exam .tool-page-header {background:linear-gradient(to bottom left,var(--exam-soft),var(--exam-surface));border-color:var(--exam-border);}
+html[data-teachpad-app] .tool-flow-exam [data-tool-action="back"] {color:var(--teachpad-ink);}
+html[data-teachpad-app] .tool-flow-exam [data-tool-action="back"] svg {color:var(--tool-accent-ink);}
+html[data-teachpad-app] .tool-flow-exam [data-tool-step][aria-current="step"] {box-shadow:0 4px 10px color-mix(in srgb,var(--tool-accent-ink) 30%,transparent);}
+html[data-teachpad-app] .tool-flow-exam .exam-tool-config {display:grid;gap:20px;}
+html[data-teachpad-app] .tool-flow-exam :is(.panel,.creation-options,.teacher-curriculum,.content-picker,.content-unit,.mix-row,.fixture-context-picker) {background:var(--exam-surface);color:var(--exam-ink);border-color:var(--exam-border);}
+html[data-teachpad-app] .tool-flow-exam .panel {border-radius:16px;box-shadow:0 1px 2px #1018280d;}
+html[data-teachpad-app] .tool-flow-exam :is(input,select,textarea) {color:var(--exam-ink);background:var(--exam-input);border-color:var(--exam-input-border);accent-color:var(--exam-primary);}
+html[data-teachpad-app] .tool-flow-exam :is(.exam-type-option,.content-unit-summary,.check,.choices button) {color:var(--exam-ink);background:var(--exam-surface);border-color:var(--exam-border);}
+html[data-teachpad-app] .tool-flow-exam :is(.exam-type-option:has(input:checked),.choices button.selected) {background:var(--exam-soft);border-color:var(--exam-primary);}
+html[data-teachpad-app] .tool-flow-exam .exam-type-option:has(input:checked) {box-shadow:inset 0 0 0 1px var(--exam-border);}
+html[data-teachpad-app] .tool-flow-exam .exam-type-option:has(input:checked) input[type="radio"] {border-color:var(--exam-primary);}
+html[data-teachpad-app] .tool-flow-exam .exam-type-option input[type="radio"]::before {background:var(--exam-primary);}
+html[data-teachpad-app] .tool-flow-exam .exam-type-option .exam-type-glyph {background:var(--exam-soft);color:var(--exam-primary);}
+html[data-teachpad-app] .tool-flow-exam .sticky-action {
+ position:static;
+ margin:0;
+ padding:16px 0 0;
+ border:0;
+ border-block-start:1px solid var(--exam-border);
+ border-radius:0;
+ box-shadow:none;
+ background:transparent;
+}
+html[data-teachpad-app] .tool-flow-exam .sticky-action .primary {background:var(--theme-action-bg);border-color:var(--theme-action-bg);color:#fff;}
+html[data-teachpad-app] .tool-flow-exam .creation-options {margin:0;}
+/* Remove the old page-within-page spacing inside the captured form slot. */
+html[data-teachpad-app] .tool-flow-exam .exam-tool-config > * {margin-block:0;}
+html[data-teachpad-app] .tool-flow-exam .teacher-curriculum {margin:0;padding:0;border:0;box-shadow:none;}
+html[data-teachpad-app] .tool-flow-exam .config-content-head {display:block;}
+html[data-teachpad-app] .tool-flow-exam .config-content-head small {display:none;}
+html[data-teachpad-app] .tool-flow-exam .teacher-curriculum .curriculum-fields > :first-child > .portal-filters {
+ grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));
+}
+html[data-teachpad-app] .tool-flow-exam .content-summary {background:var(--exam-soft);color:var(--exam-ink);}
+html[data-teachpad-app] .tool-flow-exam .tool-page-header .dimensional-tile {
+ --tile-ink:var(--exam-accent-ink);
+ --tile-tint:var(--exam-soft);
+ --tile-edge:var(--exam-border);
+ background:linear-gradient(140deg,var(--exam-surface),var(--exam-soft));
+}
+html[data-teachpad-app] .tool-flow-exam .exam-source-book {
+ grid-column:1 / -1;
+ display:flex;
+ align-items:center;
+ gap:12px;
+ min-inline-size:0;
+ padding:12px;
+ border:1px solid var(--exam-border);
+ border-radius:12px;
+ background:var(--exam-soft);
+ color:var(--exam-ink);
+}
+.exam-source-book > div {min-inline-size:0;overflow-wrap:anywhere;}
+.exam-source-book :is(strong,small) {display:block;}
+.exam-source-book small {color:var(--exam-muted);}
+.exam-source-book-icon {
+ display:grid;
+ place-items:center;
+ flex:none;
+ inline-size:42px;
+ block-size:48px;
+ border-radius:8px;
+ background:var(--exam-surface);
+ color:var(--exam-accent-ink);
+}
+
+/* The app theme supplies neutral form surfaces in dark mode. */
+html[data-teachpad-app]:is(.dark,[data-theme="dark"]) .tool-flow-exam {
+ --exam-surface:var(--theme-surface);--exam-input:var(--teachpad-inputBg);
+ --exam-input-border:var(--teachpad-cardBorder);--exam-ink:var(--teachpad-ink);--exam-muted:var(--teachpad-muted);
+ color-scheme:dark;
+}
+html[data-teachpad-app]:is(.dark,[data-theme="dark"]) .tool-flow-exam :is(h2,h3,.exam-type-title,.fixture-context-chips button) {color:var(--exam-ink);}
+html[data-teachpad-app]:is(.dark,[data-theme="dark"]) .tool-flow-exam :is(.exam-type-marks,.exam-type-picker [data-testid="subject-assessment-scheme"],.sticky-action small) {color:var(--exam-muted);}
+html[data-teachpad-app]:is(.dark,[data-theme="dark"]) .tool-flow-exam .fixture-context-chips button {background:var(--exam-surface);border-color:var(--exam-input-border);}
+html[data-teachpad-app]:is(.dark,[data-theme="dark"]) .tool-flow-exam .fixture-context-chips button[aria-pressed="true"] {background:var(--exam-soft);color:var(--exam-ink);border-color:var(--exam-primary);}
+

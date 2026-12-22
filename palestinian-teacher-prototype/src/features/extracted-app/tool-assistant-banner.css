@@ -1,0 +1,70 @@
+html[data-teachpad-app] .tool-flow .tool-assistant-banner {
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 8px 10px 12px;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 18px;
+  background: var(--teachpad-inputBg);
+  color: var(--teachpad-ink);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.tool-assistant-banner > img {
+  flex: none;
+  border-radius: 50%;
+}
+
+html[data-teachpad-app] .tool-assistant-banner > p {
+  flex: 1;
+  min-inline-size: min(12rem, 100%);
+  margin: 0;
+}
+
+html[data-teachpad-app] .tool-assistant-banner > a,
+html[data-teachpad-app] .tool-assistant-banner > button {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+html[data-teachpad-app] .tool-assistant-banner > a {
+  gap: 4px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  background: var(--theme-action-bg);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+html[data-teachpad-app] .tool-assistant-banner > a:hover {
+  background: var(--teachpad-hoverBlue);
+}
+
+html[data-teachpad-app] .tool-assistant-banner > button {
+  inline-size: 28px;
+  block-size: 28px;
+  padding: 6px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--teachpad-muted);
+  cursor: pointer;
+}
+
+html[data-teachpad-app] .tool-assistant-banner > button:hover {
+  background: var(--theme-surface);
+  color: var(--teachpad-ink);
+}
+
+@media (min-width: 640px) {
+  html[data-teachpad-app] .tool-flow .tool-assistant-banner {
+    padding-left: 16px;
+  }
+}

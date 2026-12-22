@@ -2,6 +2,7 @@ import {
   blueprintQuestionTypes,
   cognitiveLevels,
   palestinianSchoolV1,
+  teacherRowQuestionTypes,
 } from "../../assessment-style/index.ts";
 import { buildAllowedEvidenceRefs, physicalPagesOf } from "../evidence-refs.ts";
 import { assertStrictResponseSchema } from "../strict-schema.ts";
@@ -91,6 +92,10 @@ function validateInput(input: AssessmentPromptInput): void {
   if (blueprint.subjectProfile !== subject) throw new UnsupportedPromptInputError("Blueprint subjectProfile does not match input subject.");
   if (!blueprint.totalMarks || blueprint.totalMarks !== input.requestedMarks) throw new UnsupportedPromptInputError("Blueprint totalMarks does not match requestedMarks.");
   if (!packsOfInput(input).length) throw new UnsupportedPromptInputError("No grounding packs available.");
+  // The compiled sections and the required mix are emitted position by
+  // position, so a mix that no longer matches the blueprint is a caller error.
+  if (input.worksheetQuestionRows && input.worksheetQuestionRows.length !== blueprint.sections.length)
+    throw new UnsupportedPromptInputError("Teacher question mix rows do not match the blueprint sections.");
 }
 
 function packsOfInput(input: AssessmentPromptInput): GroundingPack[] {
@@ -111,7 +116,7 @@ function buildGroundingContext(pack: GroundingPack, input: AssessmentPromptInput
       lessons: packs.map((entry) => ({
         id: entry.lessonId,
         titleAr: entry.lessonTitle,
-        unitId: input.unit?.id ?? entry.unitId,
+        unitId: entry.unitId ?? input.unit?.id,
         unitLabelAr: input.unit?.labelAr,
         physicalPages: entry.physicalPages,
         printedPages: entry.printedPages,
@@ -129,11 +134,34 @@ function buildGroundingContext(pack: GroundingPack, input: AssessmentPromptInput
         statement: fact.statement,
         sourcePages: fact.sourcePages,
       }))),
-      definitions: packs.flatMap((entry) => entry.definitions),
-      relationships: packs.flatMap((entry) => entry.relationships),
-      scientificNotation: packs.flatMap((entry) => entry.scientificNotation),
-      tables: visual.tables,
-      figures: visual.figures,
+      // Positional evidence refs (definition/relationship/notation/table/figure)
+      // must carry their fully-qualified id and lesson id so the model copies
+      // them verbatim instead of inventing an index or mixing lessons.
+      definitions: packs.flatMap((entry) => entry.definitions.map((definition, index) => ({
+        id: `${entry.lessonId}:definition:${index + 1}`,
+        lessonId: entry.lessonId,
+        ...definition,
+      }))),
+      relationships: packs.flatMap((entry) => entry.relationships.map((relationship, index) => ({
+        id: `${entry.lessonId}:relationship:${index + 1}`,
+        lessonId: entry.lessonId,
+        ...relationship,
+      }))),
+      scientificNotation: packs.flatMap((entry) => entry.scientificNotation.map((notation, index) => ({
+        id: `${entry.lessonId}:notation:${index + 1}`,
+        lessonId: entry.lessonId,
+        ...notation,
+      }))),
+      tables: packs.flatMap((entry) => entry.tables.map((table, index) => ({
+        id: `${entry.lessonId}:table:${index + 1}`,
+        lessonId: entry.lessonId,
+        ...table,
+      }))),
+      figures: packs.flatMap((entry) => entry.figures.map((figure, index) => ({
+        id: `${entry.lessonId}:figure:${index + 1}`,
+        lessonId: entry.lessonId,
+        ...figure,
+      }))),
       learningObjectives: packs.flatMap((entry) => entry.learningObjectivesSuggested.map((text, index) => ({
         id: `${entry.lessonId}:objective:${index + 1}`,
         text,
@@ -234,16 +262,19 @@ function buildPedagogy(input: AssessmentPromptInput) {
   };
 }
 
+/** Question types each teacher mix row may emit; shared with the blueprint reconciler. */
+const worksheetTypes: Record<string, readonly string[]> = { ...teacherRowQuestionTypes };
+
 function buildStructure(input: AssessmentPromptInput) {
   const blueprint = input.blueprint;
   const gradeBandProfile = palestinianSchoolV1.gradeBands[blueprint.gradeBand];
   const subjectProfile = palestinianSchoolV1.subjects[blueprint.subjectProfile];
   const documentTypeProfile = palestinianSchoolV1.documentTypes[blueprint.documentType];
   const pedagogy = buildPedagogy(input);
-  const permittedTypes = [...new Set([
+  const permittedTypes = input.worksheetQuestionRows?.flatMap(row => worksheetTypes[row.type] ?? []) ?? (input.subject==="practical_training"?["practical_scenario"]:[...new Set([
     ...blueprint.questionTypeTargets.map((target) => target.type),
     ...subjectProfile.questionTypePreferences.map((preference) => preference.type),
-  ])];
+  ])]);
   return {
     documentType: input.documentType,
     totalMarks: input.requestedMarks,
@@ -260,17 +291,22 @@ function buildStructure(input: AssessmentPromptInput) {
     cognitiveTargets: blueprint.cognitiveTargets
       .filter((target) => target.marks > 0)
       .map((target) => ({ level: target.level, marks: target.marks, sharePercent: Math.round(target.share * 100) })),
-    sections: blueprint.sections.map((section) => ({
+    sections: blueprint.sections.map((section, index) => ({
       id: section.id,
       titleAr: section.titleAr,
       purposeAr: section.purposeAr,
       marks: section.marks,
       cognitiveLevels: section.cognitiveTargets.filter((target) => target.marks > 0).map((target) => target.level),
-      preferredTypes: section.questionTypeTargets.slice(0, 4).map((target) => target.type),
+      preferredTypes: input.worksheetQuestionRows ? worksheetTypes[input.worksheetQuestionRows[index].type] ?? [] : input.subject==="practical_training"?["practical_scenario"]:section.questionTypeTargets.slice(0, 4).map((target) => target.type),
       subpartsAllowed: section.subpartsAllowed,
       answerSpaceAr: section.answerSpace,
     })),
     preferredTypes: permittedTypes,
+    ...(input.worksheetQuestionRows ? {
+      requiredQuestionMix: input.worksheetQuestionRows.map((row, index) => ({
+        ...row, sectionId: blueprint.sections[index].id, questionTypes: worksheetTypes[row.type],
+      })),
+    } : {}),
     discouragedTypes: gradeBandProfile.discouragedQuestionTypes,
     visualOpportunities: blueprint.visualOpportunityTargets
       .filter((target) => target.emphasis === "primary")
@@ -340,8 +376,24 @@ function buildGenerationInstructions(input: AssessmentPromptInput, structure: Re
     },
     structure,
     pedagogyInstructions,
+    // School assessments compile the teacher's full selection. The frozen
+    // Worksheet/Quiz V2.1 contract keeps its published prompt byte-for-byte.
+    ...(structure.documentType !== "worksheet" && structure.documentType !== "quiz" &&
+      (input.teacherOptions.instructions?.trim() || input.teacherOptions.approach) ? {
+      teacherPreferences: {
+        ...(input.teacherOptions.instructions?.trim() ? { instructions: input.teacherOptions.instructions.trim() } : {}),
+        ...(input.teacherOptions.approach ? { approach: input.teacherOptions.approach } : {}),
+        rule: "Honor the teacher's added instructions and selected teaching approach when writing every question. They never override the binding structure, section order, question counts, marks, grounding or evidence rules above.",
+      },
+    } : {}),
+    ...(input.worksheetQuestionRows ? {
+      exactMixRule: "Emit exactly the sections, question counts and per-question marks declared in structure.requiredQuestionMix, in that order, and nothing else. Never emit a question type outside that mix, never add, remove, rename or reorder a section, and never redistribute the declared marks. These rules outrank every general preference above.",
+      worksheetDistractorContract: "For EVERY MCQ, choose one substantive topic term of at least three letters from the stem and repeat that exact word, with the same spelling, in each answer choice, including the correct choice. For example, use العدسة in the stem and in all four plausible choices about the lens. For choices naming pond organisms, use الكائن in the stem and in each choice. Avoid changing the shared word from singular to plural or adding a prefix in only one place. The choices must represent plausible answers in the same category, not unrelated facts from elsewhere in the lesson. Vary the correct answer position. Before submitting, inspect each of the three alternatives separately. If it does not describe the same entity, operation, property or kind of mechanism as the correct option, replace the alternative or choose another grounded question. A question about a mechanism must have four candidate mechanisms for the same device, not historical observations, sample preparation steps, or unrelated entities. For a question about what a source compares something to, every choice must be the same type of analogy and the correct analogy must appear in the cited evidence. Do not use an analogy merely because it is familiar. A cited passage that explicitly lists all four named members of the same category can support single-name choices even where they do not repeat a term.",
+      worksheetAnswerContract: "Check that the answer explicitly supplies every fact, number, step or attribute requested by every verb in the prompt. If a question asks for two numerical values or two observations, state both in the expected answer. Only ask for details supported by the cited evidence. The rubric must assign all the available marks to the requested details.",
+      worksheetSelectionContract: "Each section uses its requiredQuestionMix row. Return exactly count top-level questions worth marks each. MCQ: four plausible distinct choices with shared subject terminology (e.g. four types of lenses, with the noun العدسة included in the question and in each choice); expectedAnswer must match the correct option verbatim. True/false: one grounded statement, options=null, expectedAnswer is exactly صحيح or خطأ. A short-answer section can contain a single-item diagram question when the existing visual policy calls for one. Its one item must reproduce the full assessed task and carry all parent marks, with a complete answer and rubric. For a comparison, end the prompt with من حيث: and the explicit dimensions separated by Arabic commas. In expectedAnswer give one line per requested dimension, formatted dimension: the first subject’s specific answer؛ the second subject’s specific answer. Use explicit factual values for both subjects, including presence or absence. Do not ask a comparison unless the supplied evidence supports both sides for every dimension. These exact mix and format rules take precedence over general question-type preferences.",
+    } : {}),
     answerContract: "Every assessable item needs marks, expectedAnswer, rubric marking points that reconcile to marks, cognitiveLevel, difficulty and questionType.",
-    ...(structure.documentType === "monthly_exam" ? {
+    ...(structure.documentType !== "worksheet" && structure.documentType !== "quiz" ? {
       distinctLearningTargets: "Each major assessable item should primarily test a distinct learning target unless deliberate progression is required. Do not repeat the same comparison/fact in different exam sections.",
       comparisonShape: "For questionType=comparison, comparisonSubjects names the two sides and comparisonDimensions names the aspects; use null for both on other items.",
     } : {}),
@@ -351,19 +403,13 @@ function buildGenerationInstructions(input: AssessmentPromptInput, structure: Re
     } : {}),
     ...(input.subject === "practical_training" ? {
       practicalTrainingContract: {
-        scenarioShape: "Each section contains exactly ONE major question. That question is ONE practical scenario based on a REAL textbook exercise from groundingContext.exerciseItems. The question MUST have exactly three parts in this order: (أ) analysis, (ب) algorithm, (ج) flowchart. Do not replace the three parts with items. Do not invent generic scenarios.",
-        exerciseSelection: "Choose exactly ONE exerciseItem per section from groundingContext.exerciseItems. Use varied exercises across sections — prefer calculations, decisions/repetition, averages, sums, factorial, sequences. Do not repeat near-identical problems. For a 40-mark monthly exam, use 4 substantial problems × 10 marks each.",
-        scenarioPrompt: "CRITICAL: The question MUST include a problemStatement field with the actual exercise problem. The problemStatement must state the concrete problem: who is involved, what are the actual inputs, what processing is required, what is the expected output. Use only concrete data and tasks present in the selected source exercise; never add unsupported numeric values. The prompt field should contain ONLY the part instruction text (أ، ب، ج) — NOT the problem statement. The question must have exactly 3 parts: (أ) analysis, (ب) algorithm, (ج) flowchart. Each part must have its own prompt, marks, expectedAnswer, rubric, evidenceRefs.",
-        analysisPart: "Part (أ): ask the student to identify المدخلات (inputs), المخرجات (outputs), and المعالجة (processing/operations) for THIS exercise's scenario. The expected answer and rubric must explicitly name all three based on the exerciseItem's data. The part's prompt should be 'أ) حلّل المسألة، وحدّد المدخلات والمخرجات والمعالجة.'",
-        algorithmPart: "Part (ب): ask the student to write the algorithm for the same exercise as numbered steps. The expected answer is the numbered algorithm, and the rubric awards the required steps.",
-        flowchartPart: "Part (ج): ask the student to draw مخطط سير العمليات using draw.io (or in the dedicated answer space). Require البداية والنهاية, input/output, processing, decision symbols and arrows. The expected answer must describe the flowchart nodes and connections precisely enough for the teacher to verify the drawing.",
-        marksRule: "Split each question's marks across the three parts as approximately 30% analysis, 30% algorithm and 40% flowchart, using whole marks. The three parts must sum exactly to the question marks. For 40-mark exams: 4 questions × 10 marks each (3+3+4).",
-        questionTypeRule: "Set questionType=practical_scenario on the main question. Parts inherit this type and must obey their existing schema. Never emit mcq or true_false in a practical training exam. Do not use questionType=diagram for part (ج); the flowchart is an assessed part, not a source-figure task.",
-        cognitiveRule: "Set cognitiveLevel exactly per part: part (أ) analysis = understanding, part (ب) algorithm = application, part (ج) flowchart = analysis. With the 30/30/40 mark split this yields understanding ~30%, application ~30%, analysis ~40% across the exam. Do not assign a different cognitive level to any part, and do not use knowledge as a part-level cognitive level.",
-        distinctnessRule: "Each section's exercise must be distinct from the others — different exerciseItem, different situation, different data, and different prompt wording. Do not repeat the same scenario, algorithm steps, or flowchart wording across sections.",
-        evidenceRule: "Every part must cite evidenceRefs from exactly one lesson — the same lesson as its exerciseItem. All parts of one question must belong to the same lesson. Every question MUST reference its exerciseItem's conceptRef (e.g. <lessonId>:concept:<conceptId>) in evidenceRefs to prove it is based on a real source exercise. Never cite the synthetic exercise id (<lessonId>:exercise:...). Never mix two lessons inside one question.",
-        flowchartGrounding: "Base the flowchart on the flowchart conventions supported by the source packs (start/end, input/output, process, decision, arrows). Do not invent symbols or procedures unsupported by the packs. The flowchart is drawn by the student in draw.io; do not attach a source image visualRef to it.",
-        rejectionRule: "Reject any practical question that does not have a concrete source exercise/problem statement from groundingContext.exerciseItems. Generic text like 'مسألة متسلسلة' without a real problem is not acceptable.",
+        scope: "Applies to all practical assessment types: daily_exam (20), monthly_exam (40), daily_exam_2 (20), final_exam (80). The student receives a programming task and implements and tests it on IntelliJ devices during the workshop. Do not depend on a Kotlin compiler on the server.",
+        taskRule: "Every main question requires a concrete coding action: write a complete Kotlin program, complete missing code, modify code, debug, test/predict then correct or extend code, or implement a lesson-grounded programming scenario. Specify input, required behavior, output, and student deliverable. Never reveal the solution in the student prompt.",
+        forbiddenRule: "Never emit MCQ, true/false, definitions, recall-only prompts, 'اذكر', 'عرّف', or theory without writing/testing code. Algorithm or flowchart work may only support a task that also requires an implementable Kotlin program.",
+        sourceRule: "Choose a distinct real exercise from groundingContext.exerciseItems for every main task. Cite its conceptRef in evidenceRefs; source pages and lesson ownership must be preserved. Do not invent an exercise if none is available.",
+        referenceSolutionRule: "For every main question provide a teacher-only practicalReference={language:'kotlin',code,testCases,explanation}. Label the code in the teacher answer key as 'حل نموذجي مقترح'. Include non-placeholder reference code, expected behavior/output or representative input/expectedOutput examples, a concise explanation, and rubric points with partial-credit guidance. This code is a suggested reference and is not claimed to be compiled or executed.",
+        scalingRule: "Scale task count and complexity with marks: daily assessments use fewer focused tasks, monthly covers a broader set, and final covers more lessons with integrated programs. Use different source exercises and task forms; do not repeat identical variants.",
+        questionTypeRule: "Use questionType=practical_scenario. The main task is the scored unit; do not split it into theory-only parts or items.",
       },
     } : {}),
     output: "Return only the JSON object defined by responseSchema.",
@@ -406,13 +452,17 @@ function buildResponseSchema(input: AssessmentPromptInput) {
     marks: mark,
     options: nullableOptions,
     expectedAnswer: { type: "string", minLength: 1 },
+    ...(input.subject === "practical_training" ? { practicalReference: { type: "object", additionalProperties: false, required: ["language", "code", "testCases", "explanation"], properties: {
+      language: { type: "string", enum: ["kotlin"] }, code: { type: "string", minLength: 30 }, explanation: { type: "string", minLength: 10 },
+      testCases: { type: "array", minItems: 2, items: { type: "object", additionalProperties: false, required: ["input", "expectedOutput"], properties: { input: { type: "string" }, expectedOutput: { type: "string", minLength: 1 } } } },
+    } } } : {}),
     rubric: rubricArray,
     evidenceRefs,
     cognitiveLevel: { type: "string", enum: cognitiveLevels },
     difficulty: { type: "string", enum: ["easy", "balanced", "challenging"] },
     questionType: { type: "string" },
     visualRef: nullableCanonicalVisualRef,
-    ...(input.documentType === "monthly_exam" ? {
+    ...(input.documentType !== "worksheet" && input.documentType !== "quiz" ? {
       comparisonSubjects: nullableTextArray,
       comparisonDimensions: nullableTextArray,
     } : {}),
@@ -420,7 +470,9 @@ function buildResponseSchema(input: AssessmentPromptInput) {
   const itemRequired = [
     "id", "kind", "prompt", "marks", "options", "expectedAnswer", "rubric", "evidenceRefs",
     "cognitiveLevel", "difficulty", "questionType", "visualRef",
-    ...(input.documentType === "monthly_exam" ? ["comparisonSubjects", "comparisonDimensions"] : []),
+    ...(input.subject === "practical_training" ? ["practicalReference"] : []),
+    ...(input.documentType !== "worksheet" && input.documentType !== "quiz"
+      ? ["comparisonSubjects", "comparisonDimensions"] : []),
   ] as const;
   const item = {
     type: "object",
@@ -456,10 +508,10 @@ function buildResponseSchema(input: AssessmentPromptInput) {
     required: questionRequired,
     properties: {
       ...questionCommonProperties,
-      ...(input.subject==="practical_training"&&input.documentType==="monthly_exam"?{problemStatement:{type:"string",minLength:20},parts:{type:"array",minItems:3,maxItems:3,items:part},marks:{type:"integer",enum:[10]}}:{}),
-      questionType: { type: "string", enum: input.subject==="practical_training"&&input.documentType==="monthly_exam"?["practical_scenario"]:standardQuestionTypes },
+      ...(input.subject==="practical_training"?{problemStatement:{type:"string",minLength:20},parts:{type:"array",maxItems:0,items:part},marks:mark}:{}),
+      questionType: { type: "string", enum: input.subject==="practical_training"?["practical_scenario"]:standardQuestionTypes },
       visualRef: nullableCanonicalVisualRef,
-      items: { type: "array", ...(input.subject==="practical_training"&&input.documentType==="monthly_exam"?{maxItems:0}:{}), items: item },
+      items: { type: "array", ...(input.subject==="practical_training"?{maxItems:0}:{}), items: item },
     },
   } as const;
   const diagramQuestion = {
@@ -474,7 +526,7 @@ function buildResponseSchema(input: AssessmentPromptInput) {
       items: { type: "array", minItems: 1, items: item },
     },
   } as const;
-  const question = visual.diagramAllowed && !(input.subject==="practical_training"&&input.documentType==="monthly_exam")
+  const question = visual.diagramAllowed && input.subject!=="practical_training"
     ? { anyOf: [diagramQuestion, standardQuestion] } as const
     : { anyOf: [standardQuestion] } as const;
   const section = {
@@ -487,9 +539,59 @@ function buildResponseSchema(input: AssessmentPromptInput) {
       purpose: nullableText,
       marks: mark,
       evidenceRefs,
-      questions: { type: "array", ...(input.subject==="practical_training"&&input.documentType==="monthly_exam"?{minItems:1,maxItems:1}:{}), items: question },
+      questions: { type: "array", ...(input.subject==="practical_training"?{minItems:1,maxItems:1}:{}), items: question },
     },
   } as const;
+  const worksheetSections = input.worksheetQuestionRows?.map((row, index) => {
+    const planned = input.blueprint.sections[index];
+    const permittedTypes = worksheetTypes[row.type];
+    const exactQuestion = {
+      ...standardQuestion,
+      properties: {
+        ...standardQuestion.properties,
+        kind: { type: "string", enum: permittedTypes },
+        questionType: { type: "string", enum: permittedTypes },
+        marks: { type: "integer", enum: [row.marks] },
+        parts: { ...standardQuestion.properties.parts, maxItems: 0 },
+        items: { ...standardQuestion.properties.items, maxItems: 0 },
+        options: row.type === "mcq"
+          ? { type: "array", minItems: 4, maxItems: 4, items: nullableOptions.items }
+          : { type: "null" },
+        expectedAnswer: row.type === "true_false"
+          ? { type: "string", enum: ["صحيح", "خطأ"] }
+          : standardQuestion.properties.expectedAnswer,
+      },
+    };
+    const exactDiagram = {
+      ...diagramQuestion,
+      properties: {
+        ...diagramQuestion.properties,
+        kind: { type: "string", enum: ["diagram"] },
+        options: { type: "null" },
+        marks: { type: "integer", enum: [row.marks] },
+        parts: { ...diagramQuestion.properties.parts, maxItems: 0 },
+        items: { ...diagramQuestion.properties.items, maxItems: 1, items: {
+          ...item,
+          properties: {
+            ...item.properties,
+            marks: { type: "integer", enum: [row.marks] },
+            questionType: { type: "string", enum: [...worksheetTypes.short, "diagram", "diagram_interpretation", "image", "labeling"] },
+            options: { type: "null" },
+          },
+        } },
+      },
+    };
+    return {
+      ...section,
+      properties: {
+        ...section.properties,
+        id: { type: "string", enum: [planned.id] },
+        marks: { type: "integer", enum: [planned.marks] },
+        questions: { type: "array", minItems: row.count, maxItems: row.count,
+          items: { anyOf: row.type === "short" && visual.diagramAllowed ? [exactQuestion, exactDiagram] : [exactQuestion] } },
+      },
+    };
+  });
   const schema = {
     type: "object",
     additionalProperties: false,
@@ -507,7 +609,7 @@ function buildResponseSchema(input: AssessmentPromptInput) {
           sourceLessonIds: { type: "array", items: { type: "string" } },
         },
       },
-      sections: { type: "array", minItems: input.blueprint.sections.length, maxItems: input.blueprint.sections.length, items: section },
+      sections: { type: "array", minItems: input.blueprint.sections.length, maxItems: input.blueprint.sections.length, items: worksheetSections ? { anyOf: worksheetSections } : section },
     },
   } as const;
   assertStrictResponseSchema(schema);

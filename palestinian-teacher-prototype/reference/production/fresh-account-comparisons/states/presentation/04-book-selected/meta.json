@@ -1,0 +1,21 @@
+{
+  "tool": "presentation",
+  "step": "04-book-selected",
+  "route": "http://127.0.0.1:5271/app/create/presentation",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 1983,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك معاينة خطوات الأداة؛ إنشاء هذا النوع غير متاح حاليًا. معاينة عرض تجريبي رجوع مساند يساعدك في إعداد مواد من درسك عبر المحادثة. افتح مساند م",
+  "capturedAt": "2026-12-18T21:04:00.851Z",
+  "note": "Book chosen; every unit heading and lesson tile is listed at once, so there is no separate chapter-selected state."
+}

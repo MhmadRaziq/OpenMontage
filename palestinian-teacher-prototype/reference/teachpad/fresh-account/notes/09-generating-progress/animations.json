@@ -1,0 +1,984 @@
+[
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1334.1, 1636)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 0, 0, 1, 1333.2, 1636)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.965775, -0.259381, 0.259381, 0.965775, 1501.5, 1795.6)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.964915, -0.262563, 0.262563, 0.964915, 1501.29, 1796.96)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.835343, 0.54973, -0.54973, 0.835343, 1660.47, 1707.1)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.83541, 0.549627, -0.549627, 0.83541, 1659.55, 1707.72)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.980495, -0.196543, 0.196543, 0.980495, 1216.37, 1588.34)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.980996, -0.19403, 0.19403, 0.980996, 1217.05, 1588.81)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.964239, -0.265036, 0.265036, 0.964239, 1503.13, 1797.42)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.963806, -0.266603, 0.266603, 0.963806, 1502.46, 1798.25)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.965775, -0.259381, 0.259381, 0.965775, 1501.5, 1795.6)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.964915, -0.262563, 0.262563, 0.964915, 1501.29, 1796.96)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.965775, -0.259381, 0.259381, 0.965775, 1501.5, 1795.6)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.964915, -0.262563, 0.262563, 0.964915, 1501.29, 1796.96)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.965775, -0.259381, 0.259381, 0.965775, 1499.83, 1837.51)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.964915, -0.262563, 0.262563, 0.964915, 1497.94, 1839.32)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, 1.61379e-05, -1.61379e-05, 1, 1512.52, 1643.99)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(1, -1.38791e-06, 1.38791e-06, 1, 1513.49, 1644)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.874477, -0.485068, 0.485068, 0.874477, 1259.83, 1727.68)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.872471, -0.488665, 0.488665, 0.872471, 1258.98, 1728.88)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.874477, -0.485068, 0.485068, 0.874477, 1259.83, 1727.68)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.872471, -0.488665, 0.488665, 0.872471, 1258.98, 1728.88)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.991351, 0.131233, -0.131233, 0.991351, 1585.71, 1641.22)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.984433, 0.175762, -0.175762, 0.984433, 1611.77, 1642.5)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.991351, 0.131233, -0.131233, 0.991351, 1585.71, 1641.22)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.984433, 0.175762, -0.175762, 0.984433, 1611.77, 1642.5)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.999996, -0.00271968, 0.00271968, 0.999996, 1510.91, 1644.21)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.999247, -0.0387969, 0.0387969, 0.999247, 1490.72, 1647.49)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.999996, -0.00271968, 0.00271968, 0.999996, 1510.91, 1644.21)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.999247, -0.0387969, 0.0387969, 0.999247, 1490.72, 1647.49)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.996932, -0.0782715, 0.0782715, 0.996932, 1464.32, 1653.39)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.992885, -0.119078, 0.119078, 0.992885, 1440.41, 1659.81)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.999809, 0.0195277, -0.0195277, 0.999809, 1524.98, 1647.71)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.993774, -0.111418, 0.111418, 0.993774, 1445.14, 1658.96)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.997046, -0.0768051, 0.0768051, 0.997046, 1468.9, 1639.54)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.996794, -0.0800043, 0.0800043, 0.996794, 1468.12, 1641.76)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "CSSTransition",
+    "playState": "running",
+    "currentTime": 0,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "ease",
+      "endDelay": 0,
+      "fill": "backwards",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.992384, -0.123183, 0.123183, 0.992384, 1444.86, 1681.53)",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "matrix(0.992246, -0.124285, 0.124285, 0.992246, 1445.26, 1681.91)",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "pulse",
+    "playState": "running",
+    "currentTime": 4366.68899999836,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "none",
+      "iterationStart": 0,
+      "iterations": null
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "replace",
+        "opacity": "1",
+        "computedOffset": 0
+      },
+      {
+        "offset": 0.5,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "auto",
+        "opacity": "0.5",
+        "computedOffset": 0.5
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "replace",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "pulse",
+    "playState": "running",
+    "currentTime": 4366.68899999836,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "none",
+      "iterationStart": 0,
+      "iterations": null
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "replace",
+        "opacity": "1",
+        "computedOffset": 0
+      },
+      {
+        "offset": 0.5,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "auto",
+        "opacity": "0.5",
+        "computedOffset": 0.5
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "replace",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "pulse",
+    "playState": "running",
+    "currentTime": 4366.68899999836,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "none",
+      "iterationStart": 0,
+      "iterations": null
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "replace",
+        "opacity": "1",
+        "computedOffset": 0
+      },
+      {
+        "offset": 0.5,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "auto",
+        "opacity": "0.5",
+        "computedOffset": 0.5
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+        "composite": "replace",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  }
+]

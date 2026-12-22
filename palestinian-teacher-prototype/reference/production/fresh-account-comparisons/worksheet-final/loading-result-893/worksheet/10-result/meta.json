@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "10-result",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 893,
+  "scrollHeight": 1696,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "🔥 تم الحفظ اختبار تجريبي — المصدر غير معتمد نهائياً العودة إلى الإعدادات / مخرجات ورقة العمل مسودة ورقة عمل الخوارزميات — اختبار آلي الصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية نسخ PDF مشاركة حفظ اللغة العربية الإنجليزية ال",
+  "capturedAt": "2026-12-13T19:49:59.447Z",
+  "note": "Document workspace, student copy, draft state."
+}

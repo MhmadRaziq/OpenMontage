@@ -162,7 +162,7 @@ export function visualArtifactStore(filename: string) {
         return review;
       }));
     },
-    historyAction(owner: string, id: string, input: { action: 'save'|'finalize'|'restore'|'duplicate'; expectedVersion: number; artifact?: unknown; version?: number;quick?:QuickCommand;printApproval?:PrintApproval }) {
+    historyAction(owner: string, id: string, input: { action: 'save'|'finalize'|'restore'|'duplicate'; expectedVersion: number; artifact?: unknown; version?: number;quick?:QuickCommand;printApproval?:PrintApproval;approval?:{version:number;fingerprint:string} }) {
       if (!existsSync(path)) return;
       return withDb(db=>transaction(db,()=>{
         const history=readHistory(db,owner,id);
@@ -197,6 +197,30 @@ export function visualArtifactStore(filename: string) {
           // Legacy saves remain available, while their quality is now recomputed.
           artifact=recheckEditedDocument(artifact,readQuickEditContext(db,artifact));
         }
+        if(input.action==='finalize'&&input.approval){
+          const fingerprint=reviewFingerprint(current);
+          const approvedVersion=input.approval.version;
+          const approvedFingerprint=input.approval.fingerprint;
+          if(approvedVersion!==input.expectedVersion||approvedFingerprint!==fingerprint||reviewFingerprint(artifact)!==fingerprint)throw invalid();
+          const existingApproval=current.generationMeta?.finalApproval;
+          if(current.generationMeta?.artifactState==='FINAL'&&current.generationMeta.reviewStatus==='APPROVED'&&
+            existingApproval?.reviewerId===owner&&existingApproval.fingerprint===fingerprint&&
+            documentContent(artifact)===documentContent(current))return {artifact:current,history};
+          const prior=db.prepare('SELECT record FROM document_teacher_reviews WHERE owner=? AND artifact_id=? AND version_number=? AND fingerprint=? ORDER BY created_at,id LIMIT 1')
+            .get(owner,id,approvedVersion,fingerprint) as {record:string}|undefined;
+          let review=prior?JSON.parse(prior.record) as TeacherDocumentReview:undefined;
+          if(review?.decision!=='READY')review=undefined;
+          if(!review){
+            review={id:crypto.randomUUID(),artifactId:id,reviewerId:owner,reviewType:'HUMAN',createdAt:new Date().toISOString(),fingerprint,version:approvedVersion,decision:'READY',questions:{}};
+            db.prepare('INSERT INTO document_teacher_reviews VALUES (?,?,?,?,?,?,?)').run(review.id,id,owner,review.version,review.fingerprint,review.createdAt,JSON.stringify(review));
+            history.reviews=[...(history.reviews??[]),review];
+          }
+          artifact.generationMeta={...artifact.generationMeta!,artifactState:'FINAL',reviewStatus:'APPROVED',
+            finalApproval:{reviewerId:owner,approvedAt:review.createdAt,version:review.version,fingerprint:review.fingerprint}};
+        }else if(input.action==='save'&&current.generationMeta?.artifactState==='FINAL'&&qualityFingerprint(artifact)!==qualityFingerprint(current)){
+          artifact.generationMeta={...artifact.generationMeta!,artifactState:'DRAFT',reviewStatus:'HUMAN_REVIEW_REQUIRED'};
+          delete artifact.generationMeta.finalApproval;
+        }
         const next=appendVersion(history,artifact,input.action==='restore'?'RESTORED':input.action==='finalize'?'FINAL':'EDITED',restored?.number);
         if(next!==history) writeVersion(db,owner,id,next.versions.at(-1)!);
         db.prepare('UPDATE visual_artifacts SET draft=? WHERE owner=? AND id=?').run(JSON.stringify(artifact),owner,id);
@@ -208,15 +232,20 @@ export function visualArtifactStore(filename: string) {
       return withDb((db) => transaction(db,()=> {
         const row = db.prepare("SELECT original, draft FROM visual_artifacts WHERE id=? AND owner=?").get(id, owner) as RecordRow | undefined;
         if (!row) return;
-        readHistory(db,owner,id);
+        const history=readHistory(db,owner,id);
         const original = JSON.parse(row.original) as Artifact;
         const current=assemble(row);
         const draft = {...editableDraft(input,current),generationMeta:current.generationMeta,creationConfig:current.creationConfig,lastQuickEdit:current.lastQuickEdit,printReadiness:current.printReadiness};
         const changed=qualityFingerprint({...current,...draft})!==qualityFingerprint(current);
-        if(changed){delete draft.printReadiness;if(draft.generationMeta?.quality)draft.generationMeta={...draft.generationMeta,quality:{...draft.generationMeta.quality,status:'NEEDS_RECHECK'}};}
+        if(changed){delete draft.printReadiness;if(draft.generationMeta?.quality)draft.generationMeta={...draft.generationMeta,quality:{...draft.generationMeta.quality,status:'NEEDS_RECHECK'}};
+          if(current.generationMeta?.artifactState==='FINAL'){draft.generationMeta={...draft.generationMeta!,artifactState:'DRAFT',reviewStatus:'HUMAN_REVIEW_REQUIRED'};delete draft.generationMeta.finalApproval;}}
 
         db.prepare("UPDATE visual_artifacts SET draft=? WHERE id=? AND owner=?")
           .run(JSON.stringify(draft), id, owner);
+        if(changed&&current.generationMeta?.artifactState==='FINAL'&&history){
+          const next=appendVersion(history,{...original,...draft},'EDITED');
+          if(next!==history)writeVersion(db,owner,id,next.versions.at(-1)!);
+        }
         return { ...original, ...draft };
       }));
     },
@@ -231,7 +260,8 @@ function editableDraft(input: unknown, original: Artifact) {
   const integer = (value: unknown, min: number, max: number): value is number =>
     typeof value === "number" && Number.isSafeInteger(value) && value >= min && value <= max;
   if (!text(title, 2000) || !text(instructions, 16000) || !text(schoolName, 160) || typeof saved !== "boolean" ||
-    !integer(target, 0, 5000) || !Array.isArray(questions) || questions.length > 160 ||
+    (original.type === "lesson_plan" ? target !== undefined && !integer(target, 0, 5000) : !integer(target, 0, 5000)) ||
+    !Array.isArray(questions) || questions.length > 160 ||
     !Array.isArray(sections) || sections.length !== original.sections.length ||
     (original.type === "lesson_plan" && questions.length > 0)) throw invalid();
   const unique = new Set<string>();

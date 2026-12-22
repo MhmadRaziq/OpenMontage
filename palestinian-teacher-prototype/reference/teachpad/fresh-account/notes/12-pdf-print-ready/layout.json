@@ -1,0 +1,1643 @@
+{
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2,
+    "scrollWidth": 893,
+    "scrollHeight": 4226
+  },
+  "breakpoints": [
+    {
+      "width": 390,
+      "matches": true
+    },
+    {
+      "width": 412,
+      "matches": true
+    },
+    {
+      "width": 640,
+      "matches": true
+    },
+    {
+      "width": 768,
+      "matches": true
+    },
+    {
+      "width": 1024,
+      "matches": false
+    },
+    {
+      "width": 1280,
+      "matches": false
+    },
+    {
+      "width": 1440,
+      "matches": false
+    }
+  ],
+  "elements": [
+    {
+      "tag": "header",
+      "id": "",
+      "className": "fixed inset-x-0 top-0 z-40 flex h-16 items-center justify-between gap-3 border-b border-teachpad-cardBorder bg-white/80 px-4 shadow-[0_10px_28px_var(--teachpad-shadowCard)] backdrop-blur-xl lg:hidden",
+      "attributes": {
+        "class": "fixed inset-x-0 top-0 z-40 flex h-16 items-center justify-between gap-3 border-b border-teachpad-cardBorder bg-white/80 px-4 shadow-[0_10px_28px_var(--teachpad-shadowCard)] backdrop-blur-xl lg:hidden"
+      },
+      "text": "🔥",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 893,
+        "height": 64
+      },
+      "style": {
+        "display": "flex",
+        "position": "fixed",
+        "gap": "12px",
+        "padding": "0px 16px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.22) 0px 10px 28px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(21, 33, 54, 0.8)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue",
+      "attributes": {
+        "aria-label": "Open navigation",
+        "data-tool-action": "navigation_open",
+        "data-tool-surface": "app_shell",
+        "class": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+      },
+      "text": "Open navigation",
+      "value": "",
+      "rect": {
+        "x": 16,
+        "y": 11.5,
+        "width": 40,
+        "height": 40
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "16px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+        "color": "color(srgb 0.647059 0.705882 0.796078)",
+        "backgroundColor": "rgba(21, 33, 54, 0.9)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "block min-w-0 cursor-pointer w-[154px]",
+      "attributes": {
+        "data-tool-action": "navigate",
+        "data-tool-surface": "app_shell",
+        "class": "block min-w-0 cursor-pointer w-[154px]",
+        "href": "/dashboard"
+      },
+      "text": "",
+      "rect": {
+        "x": 315.5,
+        "y": 15.9921875,
+        "width": 154,
+        "height": 31.015625
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "theme-toggle-module__f4CsAa__toggle",
+      "attributes": {
+        "type": "button",
+        "role": "switch",
+        "aria-label": "Dark mode",
+        "title": "Switch to light mode",
+        "aria-checked": "true",
+        "data-theme-toggle": "true",
+        "data-dark": "true",
+        "data-ready": "true",
+        "data-tool-action": "theme_toggle",
+        "data-tool-surface": "header",
+        "data-elif-action": "theme_toggle",
+        "data-elif-surface": "header",
+        "class": "theme-toggle-module__f4CsAa__toggle"
+      },
+      "text": "Dark mode",
+      "value": "",
+      "rect": {
+        "x": 729,
+        "y": 9.5,
+        "width": 58,
+        "height": 44
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "999px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5",
+      "attributes": {
+        "data-tool-action": "streak_open",
+        "data-tool-surface": "streak_pill",
+        "type": "button",
+        "aria-label": "🔥 1-day streak",
+        "aria-haspopup": "dialog",
+        "aria-expanded": "false",
+        "class": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+      },
+      "text": "🔥",
+      "value": "",
+      "rect": {
+        "x": 795,
+        "y": 15.5,
+        "width": 34,
+        "height": 32
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px 10px",
+        "margin": "0px",
+        "borderRadius": "9999px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+        "color": "rgb(224, 196, 174)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "color 0.001s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), fill 0.001s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.001s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.001s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.001s cubic-bezier(0.4, 0, 0.2, 1), transform 0.001s cubic-bezier(0.4, 0, 0.2, 1), filter 0.001s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.001s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "grid h-10 w-10 place-items-center overflow-hidden rounded-full border-2 border-white bg-white shadow-sm ring-4 ring-blue-100 transition active:scale-95 focus-visible:outline-none focus-visible:ring-blue-300",
+      "attributes": {
+        "aria-label": "Open profile",
+        "title": "Open profile",
+        "data-tool-action": "profile_open",
+        "data-tool-surface": "mobile_header",
+        "data-elif-action": "profile_open",
+        "data-elif-surface": "mobile_header",
+        "class": "grid h-10 w-10 place-items-center overflow-hidden rounded-full border-2 border-white bg-white shadow-sm ring-4 ring-blue-100 transition active:scale-95 focus-visible:outline-none focus-visible:ring-blue-300",
+        "href": "/dashboard/profile"
+      },
+      "text": "Open profile",
+      "rect": {
+        "x": 837,
+        "y": 11.5,
+        "width": 40,
+        "height": 40
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "9999px",
+        "boxShadow": "rgb(255, 255, 255) 0px 0px 0px 0px, rgb(32, 52, 85) 0px 0px 0px 4px, rgba(0, 0, 0, 0.05) 0px 1px 2px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "color 0.001s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), fill 0.001s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.001s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.001s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.001s cubic-bezier(0.4, 0, 0.2, 1), transform 0.001s cubic-bezier(0.4, 0, 0.2, 1), filter 0.001s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.001s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "main",
+      "id": "",
+      "className": "min-h-screen pb-20 pt-16 lg:pb-0 lg:pt-0",
+      "attributes": {
+        "class": "min-h-screen pb-20 pt-16 lg:pb-0 lg:pt-0"
+      },
+      "text": "Trial: 3 days left\n\nActive until Dec 15, 2026\n\nManage\nBACK TO INPUTS\nParallel and Intersecting Lines - Revision Notes\n\nParallel and Intersecting Lines\n\nHandwritten\nCopy\nPDF\nShare\nSave\nQuick Overview\n\nThis chapter explores the relationships ",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 893,
+        "height": 4226
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "64px 0px 96px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "span",
+      "id": "",
+      "className": "grid h-8 w-8 shrink-0 place-items-center rounded-card bg-amber-100 text-amber-600",
+      "attributes": {
+        "class": "grid h-8 w-8 shrink-0 place-items-center rounded-card bg-amber-100 text-amber-600"
+      },
+      "text": "",
+      "rect": {
+        "x": 37,
+        "y": 93,
+        "width": 32,
+        "height": 32
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "rgb(220, 204, 163)",
+        "backgroundColor": "rgb(57, 44, 22)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "flex items-center gap-1 text-xs font-bold text-amber-600 transition-colors hover:text-amber-800",
+      "attributes": {
+        "class": "flex items-center gap-1 text-xs font-bold text-amber-600 transition-colors hover:text-amber-800",
+        "href": "/dashboard/billing"
+      },
+      "text": "Manage",
+      "rect": {
+        "x": 758.46875,
+        "y": 101,
+        "width": 65.53125,
+        "height": 16
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "4px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(220, 204, 163)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "color 0.001s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), fill 0.001s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800",
+      "attributes": {
+        "type": "button",
+        "aria-label": "Hide this for now",
+        "class": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+      },
+      "text": "Hide this for now",
+      "value": "",
+      "rect": {
+        "x": 828,
+        "y": 95,
+        "width": 28,
+        "height": 28
+      },
+      "style": {
+        "display": "grid",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "rgb(220, 204, 163)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "color 0.001s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), fill 0.001s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.08em] text-pink-700 transition hover:text-pink-600",
+      "attributes": {
+        "data-tool-action": "back",
+        "data-tool-surface": "notes_generator",
+        "type": "button",
+        "class": "inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.08em] text-pink-700 transition hover:text-pink-600"
+      },
+      "text": "BACK TO INPUTS",
+      "value": "",
+      "rect": {
+        "x": 37,
+        "y": 170,
+        "width": 135.109375,
+        "height": 16
+      },
+      "style": {
+        "display": "inline-flex",
+        "position": "static",
+        "gap": "4px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(224, 174, 200)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "color 0.001s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.001s cubic-bezier(0.4, 0, 0.2, 1), fill 0.001s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.001s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.001s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.001s cubic-bezier(0.4, 0, 0.2, 1), transform 0.001s cubic-bezier(0.4, 0, 0.2, 1), filter 0.001s cubic-bezier(0.4, 0, 0.2, 1), -webkit-backdrop-filter 0.001s cubic-bezier(0.4, 0, 0.2, 1), backdrop-filter 0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h2",
+      "id": "",
+      "className": "mt-2 break-words text-xl font-black text-fg",
+      "attributes": {
+        "class": "mt-2 break-words text-xl font-black text-fg"
+      },
+      "text": "Parallel and Intersecting Lines - Revision Notes",
+      "rect": {
+        "x": 37,
+        "y": 199,
+        "width": 396.203125,
+        "height": 56
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "8px 0px 0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "20px",
+        "lineHeight": "28px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+      "attributes": {
+        "class": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+        "data-tool-action": "handwritten_change",
+        "data-tool-surface": "notes_generator",
+        "type": "button"
+      },
+      "text": "Handwritten",
+      "value": "",
+      "rect": {
+        "x": 445.203125,
+        "y": 183,
+        "width": 125.3203125,
+        "height": 36
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "gap": "8px",
+        "padding": "0px 12px",
+        "margin": "0px",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+      "attributes": {
+        "class": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+        "data-tool-action": "document_copy",
+        "data-tool-surface": "notes_generator",
+        "type": "button"
+      },
+      "text": "Copy",
+      "value": "",
+      "rect": {
+        "x": 578.5234375,
+        "y": 183,
+        "width": 81,
+        "height": 36
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "gap": "8px",
+        "padding": "0px 12px",
+        "margin": "0px",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+      "attributes": {
+        "class": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+        "data-tool-action": "pdf_open",
+        "data-tool-surface": "notes_generator",
+        "type": "button"
+      },
+      "text": "PDF",
+      "value": "",
+      "rect": {
+        "x": 667.5234375,
+        "y": 183,
+        "width": 74.234375,
+        "height": 36
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "gap": "8px",
+        "padding": "0px 12px",
+        "margin": "0px",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.08) 0px 4px 12px 0px",
+        "color": "color(srgb 0.501961 0.717647 1)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+      "attributes": {
+        "class": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+        "data-tool-action": "document_share",
+        "data-tool-surface": "notes_generator",
+        "type": "button"
+      },
+      "text": "Share",
+      "value": "",
+      "rect": {
+        "x": 749.7578125,
+        "y": 183,
+        "width": 85.0625,
+        "height": 36
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "gap": "8px",
+        "padding": "0px 12px",
+        "margin": "0px",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+      "attributes": {
+        "class": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2",
+        "data-tool-action": "document_save_toggle",
+        "data-tool-surface": "notes_generator",
+        "type": "button"
+      },
+      "text": "Save",
+      "value": "",
+      "rect": {
+        "x": 445.203125,
+        "y": 227,
+        "width": 78.8671875,
+        "height": 36
+      },
+      "style": {
+        "display": "flex",
+        "position": "relative",
+        "gap": "8px",
+        "padding": "0px 12px",
+        "margin": "0px",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "transition": "0.001s cubic-bezier(0.4, 0, 0.2, 1)",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Quick Overview",
+      "rect": {
+        "x": 41,
+        "y": 336,
+        "width": 811,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Learning Goals",
+      "rect": {
+        "x": 41,
+        "y": 460,
+        "width": 811,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Intersecting Lines, Linear Pairs, and Vertically Opposite Angles",
+      "rect": {
+        "x": 58,
+        "y": 709,
+        "width": 777,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Key Points",
+      "rect": {
+        "x": 58,
+        "y": 825,
+        "width": 777,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Examples",
+      "rect": {
+        "x": 58,
+        "y": 1073,
+        "width": 777,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Parallel Lines and Perpendicular Lines",
+      "rect": {
+        "x": 58,
+        "y": 1219,
+        "width": 777,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "figure",
+      "id": "",
+      "className": "my-4 overflow-hidden rounded-card border p-3 border-pink-200 bg-white",
+      "attributes": {
+        "class": "my-4 overflow-hidden rounded-card border p-3 border-pink-200 bg-white"
+      },
+      "text": "Fig. 5.4 Two intersecting lines labelled l and m meeting at a right angle, indicating perpendicular lines.",
+      "rect": {
+        "x": 58,
+        "y": 1339,
+        "width": 777,
+        "height": 342
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "16px 0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Key Points",
+      "rect": {
+        "x": 58,
+        "y": 1697,
+        "width": 777,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Examples",
+      "rect": {
+        "x": 58,
+        "y": 1969,
+        "width": 777,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Constructing Parallel Lines Using Geometry Box Tools",
+      "rect": {
+        "x": 58,
+        "y": 2139,
+        "width": 777,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "figure",
+      "id": "",
+      "className": "my-4 overflow-hidden rounded-card border p-3 border-pink-200 bg-white",
+      "attributes": {
+        "class": "my-4 overflow-hidden rounded-card border p-3 border-pink-200 bg-white"
+      },
+      "text": "Fig. 5.15 Geometric diagram showing line l intersected by transversal line t at a single point labeled X.",
+      "rect": {
+        "x": 58,
+        "y": 2211,
+        "width": 777,
+        "height": 238
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "16px 0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Key Points",
+      "rect": {
+        "x": 58,
+        "y": 2465,
+        "width": 777,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Examples",
+      "rect": {
+        "x": 58,
+        "y": 2689,
+        "width": 777,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Key Terms",
+      "rect": {
+        "x": 41,
+        "y": 2794,
+        "width": 811,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "className": "rounded-card border border-pink-200 bg-white p-3",
+      "attributes": {
+        "class": "rounded-card border border-pink-200 bg-white p-3"
+      },
+      "text": "Intersecting Lines\n\nLines that cross each other at exactly one common point.",
+      "rect": {
+        "x": 41,
+        "y": 2826,
+        "width": 401.5,
+        "height": 98
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "className": "rounded-card border border-pink-200 bg-white p-3",
+      "attributes": {
+        "class": "rounded-card border border-pink-200 bg-white p-3"
+      },
+      "text": "Linear Pair\n\nA pair of adjacent angles formed by intersecting lines whose sum is equal to 180°.",
+      "rect": {
+        "x": 450.5,
+        "y": 2826,
+        "width": 401.5,
+        "height": 98
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "className": "rounded-card border border-pink-200 bg-white p-3",
+      "attributes": {
+        "class": "rounded-card border border-pink-200 bg-white p-3"
+      },
+      "text": "Vertically Opposite Angles\n\nThe angles opposite each other when two lines intersect, which are always equal in measure.",
+      "rect": {
+        "x": 41,
+        "y": 2932,
+        "width": 401.5,
+        "height": 98
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "className": "rounded-card border border-pink-200 bg-white p-3",
+      "attributes": {
+        "class": "rounded-card border border-pink-200 bg-white p-3"
+      },
+      "text": "Parallel Lines\n\nLines that lie in the same plane and remain equidistant from each other, never intersecting.",
+      "rect": {
+        "x": 450.5,
+        "y": 2932,
+        "width": 401.5,
+        "height": 98
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "",
+      "className": "rounded-card border border-pink-200 bg-white p-3",
+      "attributes": {
+        "class": "rounded-card border border-pink-200 bg-white p-3"
+      },
+      "text": "Perpendicular Lines\n\nLines that intersect or meet at a right angle (90°).",
+      "rect": {
+        "x": 41,
+        "y": 3038,
+        "width": 401.5,
+        "height": 74
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "12px",
+        "margin": "0px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgb(21, 33, 54)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Blackboard Summary",
+      "rect": {
+        "x": 41,
+        "y": 3132,
+        "width": 811,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-sm font-black text-fg",
+      "attributes": {
+        "class": "text-sm font-black text-fg"
+      },
+      "text": "Revision Questions",
+      "rect": {
+        "x": 41,
+        "y": 3412,
+        "width": 811,
+        "height": 20
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Student Summary",
+      "rect": {
+        "x": 41,
+        "y": 3716,
+        "width": 811,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "h3",
+      "id": "",
+      "className": "text-base font-black text-fg",
+      "attributes": {
+        "class": "text-base font-black text-fg"
+      },
+      "text": "Teacher Notes",
+      "rect": {
+        "x": 41,
+        "y": 3864,
+        "width": 811,
+        "height": 24
+      },
+      "style": {
+        "display": "block",
+        "position": "static",
+        "gap": "normal",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "nav",
+      "id": "",
+      "className": "mobile-bottom-nav fixed bottom-0 left-0 right-0 z-40 lg:hidden",
+      "attributes": {
+        "aria-label": "Primary navigation",
+        "class": "mobile-bottom-nav fixed bottom-0 left-0 right-0 z-40 lg:hidden"
+      },
+      "text": "Home\nWorkshops\nElif\nAI Tools\nMore",
+      "rect": {
+        "x": 0,
+        "y": 575,
+        "width": 893,
+        "height": 73
+      },
+      "style": {
+        "display": "block",
+        "position": "fixed",
+        "gap": "normal",
+        "padding": "8px",
+        "margin": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0.18) 0px -4px 20px 0px",
+        "color": "color(srgb 0.933333 0.952941 0.988235)",
+        "backgroundColor": "rgba(15, 25, 43, 0.97)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "mobile-tab",
+      "attributes": {
+        "data-tool-action": "navigate",
+        "data-tool-surface": "app_shell",
+        "class": "mobile-tab",
+        "href": "/dashboard"
+      },
+      "text": "Home",
+      "rect": {
+        "x": 166.5,
+        "y": 584,
+        "width": 110.3984375,
+        "height": 56
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "3px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "14px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "none 0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "mobile-tab",
+      "attributes": {
+        "data-tool-action": "navigate",
+        "data-tool-surface": "app_shell",
+        "class": "mobile-tab",
+        "href": "/dashboard/workshops"
+      },
+      "text": "Workshops",
+      "rect": {
+        "x": 278.8984375,
+        "y": 584,
+        "width": 110.3984375,
+        "height": 56
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "3px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "14px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "none 0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "mobile-tab mobile-tab-elif",
+      "attributes": {
+        "data-tool-action": "navigate",
+        "data-tool-surface": "app_shell",
+        "class": "mobile-tab mobile-tab-elif",
+        "href": "/elif"
+      },
+      "text": "Elif",
+      "rect": {
+        "x": 391.296875,
+        "y": 584,
+        "width": 110.3984375,
+        "height": 56
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "3px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "14px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "none 0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "a",
+      "id": "",
+      "className": "mobile-tab",
+      "attributes": {
+        "data-tool-action": "navigate",
+        "data-tool-surface": "app_shell",
+        "aria-current": "page",
+        "class": "mobile-tab",
+        "href": "/dashboard/classroom-tools"
+      },
+      "text": "AI Tools",
+      "rect": {
+        "x": 503.6953125,
+        "y": 584,
+        "width": 110.3984375,
+        "height": 56
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "3px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "14px",
+        "boxShadow": "none",
+        "color": "rgb(115, 174, 255)",
+        "backgroundColor": "rgb(27, 51, 84)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "none 0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    },
+    {
+      "tag": "button",
+      "id": "",
+      "className": "mobile-tab mobile-tab-more",
+      "attributes": {
+        "type": "button",
+        "class": "mobile-tab mobile-tab-more",
+        "aria-label": "More",
+        "aria-haspopup": "dialog",
+        "aria-expanded": "false",
+        "data-active": "false",
+        "data-tool-action": "more_open",
+        "data-tool-surface": "mobile_navigation"
+      },
+      "text": "More",
+      "value": "",
+      "rect": {
+        "x": 616.09375,
+        "y": 584,
+        "width": 110.40625,
+        "height": 56
+      },
+      "style": {
+        "display": "flex",
+        "position": "static",
+        "gap": "3px",
+        "padding": "0px",
+        "margin": "0px",
+        "borderRadius": "14px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "fontFamily": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "transition": "none 0.001s",
+        "animation": "0.001s",
+        "transform": "none",
+        "opacity": "1"
+      }
+    }
+  ]
+}

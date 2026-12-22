@@ -45,6 +45,23 @@ function trueFalseAnswerKind(answer: string): "true" | "false" | undefined {
   return undefined;
 }
 
+/** The cited source can group named alternatives even when the stem names only their category. */
+function worksheetOptionsInCitedList(prompt: string, options: string[], refs: string[], catalog: ReturnType<typeof buildEvidenceCatalog>) {
+  if (options.length !== 4 || options.some(option => !/^[\p{L}]+$/u.test(option))) return false;
+  return refs.some(ref => {
+    const entry = catalog.get(ref);
+    if (entry?.kind !== "concept") return false;
+    const category = normalizeKey(entry.text.split(".")[0]);
+    if (!category || !normalizeKey(prompt).includes(category)) return false;
+    const suffix = /(?:^|\s)(?:منها|من أمثلتها)\s+([^.!؟؛\n]+)/u.exec(entry.text)?.[1];
+    if (!suffix) return false;
+    const list = suffix.split(/،\s*(?:كما|بينما|لكن|أما|ثم)\s/u)[0]
+      .split(/\s*[،,]\s*|\s+و(?=\S)/u)
+      .map(value => normalizeKey(value).replace(/^و(?=ال)/u, ""));
+    return options.every(option => list.includes(option));
+  });
+}
+
 export function validateQuestionQuality(options: {
   response: GeneratedAssessmentResponse;
   blueprint: AssessmentBlueprint;
@@ -131,11 +148,13 @@ export function validateQuestionQuality(options: {
           ...node.evidenceRefs.map((ref) => catalog.get(ref)?.text ?? ""),
         ].join(" ");
         const domainTokens = tokenSet(domainText);
+        const citedList = blueprint.documentType === "worksheet" &&
+          worksheetOptionsInCitedList(prompt, normalizedOptions, node.evidenceRefs, catalog);
         for (const [index, option] of options.entries()) {
           if (normalizeKey(option) === normalizedAnswer) continue;
           const optionTokens = tokenSet(option);
           const sharesDomain = [...optionTokens].some((token) => domainTokens.has(token));
-          if (!sharesDomain) {
+          if (!sharesDomain && !citedList) {
             findings.push(finding(
               strictDistractors ? "FAIL" : "WARNING",
               "questionQuality",

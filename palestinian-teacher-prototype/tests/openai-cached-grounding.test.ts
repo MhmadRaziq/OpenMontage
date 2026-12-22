@@ -5,10 +5,11 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { openAIPilotStore } from "../server/local/openai-ledger.ts";
 import { migrateProfileDb } from "../server/local/profile-db.ts";
+import { visualDbPath } from "../server/local/visual-artifacts.ts";
 import { checkOpenAIConnectivity, classifyOpenAIError, defaultOpenAIModels, openAIResponses } from "../server/openai-responses.ts";
 import OpenAI from "openai";
 import { packIdentity } from "../server/curriculum/grounding-pack.ts";
-import type { PageSource } from "../server/curriculum/visual-pilot.ts";
+import { visualPilotSettings, type PageSource } from "../server/curriculum/visual-pilot.ts";
 import { DatabaseSync } from "node:sqlite";
 import { executeGuardedOpenAIRequest } from "../server/local/guarded-openai.ts";
 import { providerAttemptId } from "../server/curriculum/cached-openai.ts";
@@ -68,6 +69,57 @@ test("budget reservations persist, reject duplicate in-flight calls, and recover
   assert.equal(verify.prepare("SELECT status FROM pilot_budget_reservations WHERE request_id='active'").get()?.status, "RELEASED");
   assert.equal(verify.prepare("SELECT COUNT(*) AS n FROM pilot_budget_reservations WHERE request_id='same'").get()?.n, 1);
   verify.close();
+});
+
+test("a retry of a released provider attempt re-adopts its reservation instead of being blocked", async (t) => {
+  const folder = mkdtempSync(join(tmpdir(), "pilot-released-retry-"));
+  t.after(() => rmSync(folder, { recursive: true, force: true }));
+  const path = join(folder, "budget.sqlite3");
+  migrateProfileDb(path);
+  const store = openAIPilotStore(path);
+  t.after(() => store.close());
+  // Provider attempt ids are deterministic, so a client retry of the same
+  // logical request recomputes the same id.
+  const attempt = "logical:generate:8,9:1";
+  const guarded = (execute: (recordUsage: (usage: { inputTokens: number; outputTokens: number }) => void) => Promise<string>) =>
+    executeGuardedOpenAIRequest({
+      store, generationRequestId: attempt, model: defaultOpenAIModels.generation,
+      estimatedMaxCostMicroUsd: 200_000, limitMicroUsd: 1_000_000, execute,
+    });
+  // The first attempt fails before the provider reports usage: nothing is spent.
+  await assert.rejects(() => guarded(async () => { throw Error("provider timeout"); }), /provider timeout/);
+  // The retry must settle, not return REQUEST_ID_REQUIRES_REPLACEMENT.
+  assert.equal(await guarded(async (usage) => { usage({ inputTokens: 10, outputTokens: 10 }); return "ok"; }), "ok");
+  const db = new DatabaseSync(path);
+  const row = db.prepare("SELECT status, actual_microusd FROM pilot_budget_reservations WHERE request_id=?").get(attempt) as
+    | { status: string; actual_microusd: number | null } | undefined;
+  assert.equal(row?.status, "COMPLETED");
+  assert.equal(typeof row?.actual_microusd, "number");
+  db.close();
+});
+
+test("provider adapters settle budget reservations in the configured teacher database", async (t) => {
+  const folder = mkdtempSync(join(tmpdir(), "pilot-ledger-path-"));
+  t.after(() => rmSync(folder, { recursive: true, force: true }));
+  const profileDb = join(folder, "profiles.sqlite3");
+  const settings = visualPilotSettings({
+    AI_PROVIDER: "openai", OPENAI_API_KEY: "test-key", ALLOW_EXTERNAL_TEXTBOOK_AI: "true", LOCAL_TEACHER_DB: profileDb,
+  }, true, false);
+  const adapter = settings?.cachedOpenAI?.adapter;
+  assert.ok(adapter, "the cached OpenAI adapter must be configured");
+  const originalFetch = globalThis.fetch;
+  t.after(() => { globalThis.fetch = originalFetch; });
+  globalThis.fetch = (async () => Response.json(
+    { error: { message: "fixture", type: "server_error", code: "server_error" } }, { status: 503 },
+  )) as typeof fetch;
+  await assert.rejects(() => adapter({
+    model: defaultOpenAIModels.generation, instructions: "test", input: "test", outputLimit: 64,
+    name: "fixture", generationRequestId: "ledger-path-attempt",
+    schema: { type: "object", properties: {}, required: [], additionalProperties: false },
+  }, () => {}));
+  const db = new DatabaseSync(visualDbPath(profileDb));
+  assert.equal(db.prepare("SELECT status FROM pilot_budget_reservations WHERE request_id='ledger-path-attempt'").get()?.status, "RELEASED");
+  db.close();
 });
 
 test("real provider blocks requests above budget and releases a failed request", async (t) => {

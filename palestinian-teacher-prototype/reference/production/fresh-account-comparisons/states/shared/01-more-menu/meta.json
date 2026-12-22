@@ -1,0 +1,21 @@
+{
+  "tool": "shared",
+  "step": "01-more-menu",
+  "route": "http://127.0.0.1:5271/app?view=tools",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 893,
+  "scrollHeight": 974,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": false,
+  "bodyExcerpt": "🔥 نسخة تجريبية — متبقي 2 عمليات إنشاء عرض الخطة اختر أداة الإنشاء التي تحتاجها. ورقة عمل أنشئ تدريبات من الدرس المختار اختبار اختر نوع الاختبار ووزّع العلامات تحضير درس حدّد نتاجات التعلّم وخطوات الحصة ملخص الدرس معاينة الخطوات — راجع أفكار الدرس ومفرداته نشا",
+  "capturedAt": "2026-12-13T08:46:47.404Z",
+  "note": "Mobile More dialog with secondary destinations."
+}

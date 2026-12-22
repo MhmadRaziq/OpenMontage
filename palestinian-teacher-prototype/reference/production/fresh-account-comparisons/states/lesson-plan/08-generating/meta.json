@@ -1,0 +1,21 @@
+{
+  "tool": "lesson-plan",
+  "step": "08-generating",
+  "route": "http://127.0.0.1:5271/app/create/lesson-plan",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 960,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": false,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك جارٍ إعداد خطة الدرس… نرتّب مفاهيم الدرس ونُعدّ خطة جاهزة للمراجعة.",
+  "capturedAt": "2026-12-18T21:03:53.793Z",
+  "note": "Arabic RTL generation card with illustration, status and three pulsing dots."
+}

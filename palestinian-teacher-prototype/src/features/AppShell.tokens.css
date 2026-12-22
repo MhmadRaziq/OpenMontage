@@ -1,0 +1,172 @@
+/* ============================================================
+   AppShell — Design Tokens (TeachPad-fidelity, green-adapted)
+   All values from reconstruction-tokens.json + landing tokens
+   ============================================================ */
+
+:root {
+  /* ---- Brand: Palestinian Green ---- */
+  --app-primary: #0f714b;
+  --app-primary-hover: #0b5c3d;
+  --app-primary-active: #094e33;
+  --app-primary-wash: #eef7f2;
+  --app-primary-edge: #b8d9c9;
+  --app-primary-text: #0b6241;
+  --app-primary-glow: rgba(15, 113, 75, 0.18);
+  --app-primary-glow-strong: rgba(15, 113, 75, 0.35);
+
+  /* ---- Neutral / Ink ---- */
+  --app-ink: #020617;
+  --app-muted: #45556c;
+  --app-text-secondary: #5c6e87;
+  --app-text-muted: #6d6f78;
+
+  /* ---- Surfaces ---- */
+  --app-canvas: #ffffff;
+  --app-surface: #ffffff;
+  --app-surface-subtle: #f5faf7;
+  --app-input-bg: #f0f3f8;
+
+  /* ---- Borders / Lines ---- */
+  --app-line: #e2e8f0;
+  --app-line-strong: #c9d3de;
+  --app-card-border: #e2e8f0;
+
+  /* ---- Status Colors ---- */
+  --app-warning: #8a5a0b;
+  --app-warning-wash: #fbf3df;
+  --app-warning-edge: #e3c98b;
+  --app-danger: #b3364b;
+  --app-danger-wash: #fbeef0;
+  --app-danger-edge: #e8b7bf;
+
+  /* ---- Shadows (TeachPad audited, green hue for brand) ---- */
+  --app-header-shadow: 0 10px 28px rgba(30, 80, 90, 0.08);
+  --app-dropdown-shadow: 0 24px 70px rgba(15, 23, 42, 0.14);
+  --app-header-cta-shadow: 0 18px 36px rgba(15, 113, 75, 0.24);
+  --app-cta-shadow: 0 22px 44px rgba(15, 113, 75, 0.35);
+  --app-card-shadow: 0 14px 30px rgba(15, 23, 42, 0.06);
+  --app-card-hover-shadow: 0 20px 40px rgba(15, 23, 42, 0.1);
+  --app-stat-card-shadow: 0 5px 18px rgba(30, 64, 100, 0.08);
+  --app-stat-card-hover-shadow: 0 12px 32px rgba(15, 23, 42, 0.12);
+  --app-ask-bar-shadow: 0 24px 58px rgba(39, 30, 91, 0.13);
+  --app-books-card-shadow: 0 16px 40px rgba(15, 113, 75, 0.1);
+  --app-mascot-shadow: 0 12px 32px rgba(15, 113, 75, 0.2);
+
+  /* ---- Radius ---- */
+  --app-radius-control: 8px;
+  --app-radius-card: 12px;
+  --app-radius-surface: 16px;
+  --app-radius-pill: 9999px;
+
+  /* ---- Spacing ---- */
+  --app-space-1: 4px;
+  --app-space-2: 8px;
+  --app-space-3: 12px;
+  --app-space-4: 16px;
+  --app-space-5: 20px;
+  --app-space-6: 24px;
+  --app-space-8: 32px;
+
+  /* ---- Content padding (responsive) ---- */
+  --app-content-px: 24px;
+
+  /* ---- Typography ---- */
+  --app-font: "Alexandria", "Noto Sans Arabic", Tahoma, sans-serif;
+  --app-type-body: 14px;
+  --app-leading-normal: 1.5;
+  --app-leading-tight: 1.3;
+
+  /* ---- Motion (TeachPad exact values) ---- */
+  --app-duration-micro: 200ms;
+  --app-duration-fast: 260ms;
+  --app-duration-panel: 380ms;
+  --app-duration-reveal: 650ms;
+  --app-duration-rail: 560ms;
+
+  --app-ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+  --app-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --app-ease-rail: cubic-bezier(0.22, 1, 0.36, 1);
+  --app-ease-rail-in: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* ---- Z-index scale ---- */
+  --app-z-header: 40;
+  --app-z-rail: 40;
+  --app-z-rail-label: 60;
+  --app-z-dropdown: 50;
+  --app-z-modal: 50;
+  --app-z-mobile-nav: 40;
+  --app-z-mobile-backdrop: 45;
+  --app-z-mobile-sheet: 50;
+
+  /* ---- Rail (TeachPad exact) ---- */
+  --rail-peek-w: 72px;
+  --rail-w: 280px;
+}
+
+/* ============================================================
+   Dark theme — TeachPad `html.dark` block, verbatim where the
+   token exists. Brand stays Palestinian green (brighter on dark).
+   Applied via `html.dark` (TeachPad) and `data-theme="dark"`.
+   ============================================================ */
+html.dark,
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Brand: luminous green for dark canvases */
+  --app-primary: #3fbd8c;
+  --app-primary-hover: #58d3a3;
+  --app-primary-active: #73e0b4;
+  --app-primary-wash: #17352a;
+  --app-primary-edge: #2b5c47;
+  --app-primary-text: #8fe3bd;
+  --app-primary-glow: rgba(63, 189, 140, 0.22);
+  --app-primary-glow-strong: rgba(63, 189, 140, 0.38);
+
+  /* Neutral / Ink */
+  --app-ink: #eef3fc;
+  --app-muted: #a5b4cb;
+  --app-text-secondary: #b9c7d9;
+  --app-text-muted: #a5b4cb;
+
+  /* Surfaces */
+  --app-canvas: #0c1424;
+  --app-surface: #152136;
+  --app-surface-subtle: #111c2e;
+  --app-input-bg: #101b2e;
+
+  /* Borders / Lines */
+  --app-line: #2d3d53;
+  --app-line-strong: #3d4d6a;
+  --app-card-border: #2d3d53;
+
+  /* Status Colors */
+  --app-warning: #ffd18a;
+  --app-warning-wash: #3c3420;
+  --app-warning-edge: #5c4a26;
+  --app-danger: #ffa0ae;
+  --app-danger-wash: #3b2430;
+  --app-danger-edge: #6e3a45;
+
+  /* Shadows — TeachPad dark elevation */
+  --app-header-shadow: 0 10px 28px #00000066;
+  --app-dropdown-shadow: 0 24px 70px #00000073;
+  --app-header-cta-shadow: 0 18px 36px rgba(63, 189, 140, 0.24);
+  --app-cta-shadow: 0 22px 44px rgba(63, 189, 140, 0.32);
+  --app-card-shadow: 0 5px 18px #0000004d;
+  --app-card-hover-shadow: 0 12px 32px #00000080;
+  --app-stat-card-shadow: 0 5px 18px #0000004d;
+  --app-stat-card-hover-shadow: 0 12px 32px #00000080;
+  --app-ask-bar-shadow: 0 24px 58px #00000073;
+  --app-books-card-shadow: 0 16px 40px #00000066;
+  --app-mascot-shadow: 0 12px 32px #00000073;
+
+  --app-shadow-e1: 0 1px 2px #00000059;
+  --app-shadow-e2: 0 4px 12px #00000066;
+}
+
+@media (min-width: 640px) {
+  :root { --app-content-px: 20px; }
+}
+@media (min-width: 1024px) {
+  :root { --app-content-px: 24px; }
+}

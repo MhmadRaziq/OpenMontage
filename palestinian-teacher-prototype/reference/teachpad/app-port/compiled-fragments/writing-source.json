@@ -1,0 +1,6 @@
+{
+  "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+  "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+  "url": "https://teachpad.in/dashboard/writing-assistant",
+  "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+}

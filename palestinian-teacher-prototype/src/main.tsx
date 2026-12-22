@@ -1,3 +1,7 @@
+import { toolAccentStyle } from './features/tool-identities';
+import { BookOpen, ClipboardList, ListChecks, PencilLine } from 'lucide-react';
+import {SourceAppearance} from "./features/extracted-app/Appearance";
+import {ExtractedDashboard} from "./features/extracted-app/Dashboard";
 import { readPendingGeneration, rememberPendingGeneration } from "./lib/usage-request";
 import { useTeacherUsage } from "./features/useTeacherUsage";
 import { TeacherPlan } from "./features/TeacherPlan";
@@ -6,8 +10,10 @@ import {canGenerateFromReadiness,canRetryGenerationFailure,readinessPageLabel,ty
 import {schoolAssessmentLabels,assessmentScope,resolveSchoolAssessment,schoolAssessmentConfig,isSchoolAssessment,subjectAssessmentScheme} from './assessment-style/school-assessments';
 import {ContentPicker} from './features/ContentPicker';
 import {DevDocumentReview} from './features/DevDocumentReview';
-import { developmentSourceBadge, developmentSelectionAllowed } from './data/development-generation';
-import {applyQuickEdit,printReadiness,recheckEditedDocument,type QuickCommand,type PrintApproval} from './lib/quick-edit';
+import { developmentSourceBadge, developmentContextAllowed } from './data/development-generation';
+import {applyQuickEdit,printReadiness,recheckEditedDocument} from './lib/quick-edit';
+import {qualityFingerprint} from './lib/generation-quality';
+import type {QuickCommit} from './features/QuickEditPanel';
 import {runGenerationQuality} from "./lib/generation-quality";
 import {TeacherPreferences} from "./features/TeacherPreferences";
 import {applyTeacherPreferences,controlPreference,learnTeacherPreferences,type Preference,type PreferenceAction,type PreferenceScope} from "./lib/teacher-preferences";
@@ -18,7 +24,7 @@ import { appendVersion, createHistory, duplicateHistory, type DocumentHistory as
 import { fetchDocumentHistory, changeDocumentHistory } from "./data/document-history";
 import { queryFor } from "./features/BooksLibrary";
 import { useCurriculumSession } from "./features/auth/CurriculumSession";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import type { Artifact, Config, Selection, State, Task, Theme } from "./types";
 import { cascade, curriculum, initialSelection, lessonPageReferences, resolve } from "./data/curriculum";
@@ -27,7 +33,6 @@ import { readCurriculumQuery, type CurriculumCoordinates } from "./data/teacher-
 import { readGenerationReadiness, generateFromTextbook, listVisualArtifacts, saveVisualArtifact } from "./data/textbook-pilot";
 import { useTeacherCurriculum } from "./data/use-teacher-curriculum";
 import { TeacherCurriculum } from "./features/TeacherCurriculum";
-import { SmartSelector } from "./features/SmartSelector";
 import {
   defaultConfig,
   mixTotal,
@@ -35,8 +40,8 @@ import {
   typeLabels,
 } from "./lib/generation";
 import { commitGeneration, readState, saveState } from "./lib/storage";
-import { Icon, Modal, NumberStepper, Toast, WorkspaceSearch } from "./components";
-import { AccountAvatar, AccountDetails } from "./features/auth/Account";
+import { Icon, Modal, NumberStepper, Toast } from "./components";
+import { AccountDetails } from "./features/auth/Account";
 import { firstResourcePaths, type FirstResource, type TeacherAccount, type TeacherSetup } from "./features/auth/model";
 import { Editor } from "./features/Editor";
 import { GenerationError, type LiveDocumentType } from "./lib/generation-contract";
@@ -50,7 +55,6 @@ import {
   documentTypeFromSearch,
   examCreateHref,
   isExamCreatePath,
-  monthlyExamCreateHref,
   searchWithDocumentType,
 } from "./lib/creation-route";
 import {
@@ -68,18 +72,16 @@ import { logViewportDiagnostics } from "./dev/viewport-diagnostics";
 import {
   cards,
   defaultShortcuts,
+  destinations,
   isFunctional,
-  Navigation,
   QuickAccess,
   ToolCatalog,
 } from "./features/Shell";
 import type { Destination, FutureTool, Shortcut } from "./features/Shell";
 import {
   Assistant,
-  Billing,
   Books,
   FutureToolPage,
-  PageIntro,
 } from "./features/Portal";
 import "./design-system/tokens.css";
 import "./style.css";
@@ -88,7 +90,8 @@ import "./shell.css";
 import "./polish.css";
 import "./premium.css";
 import "./workspace-system.css";
-import { EmptyVisual, LoadingVisual, ToolVisual } from "./features/ProductShowcase";
+import { ToolVisual } from "./features/ProductShowcase";
+import { ToolGenerationState } from "./features/ToolGenerationState";
 import { arabicDigits, latinDigits, marksNoun, marksPhrase, questionCountPhrase } from "./document-engine/marks.ts";
 import { demoAssessmentProfile } from "./document-engine/fixtures.ts";
 import { renderFormalExamHeaderHtml } from "./document-engine/exam-header.ts";
@@ -98,14 +101,13 @@ import "./exam-builder.css";
 import "./shell-polish.css";
 import "./teachpad-dashboard.css";
 import "./creation-tools.css";
-import "./books-fidelity.css";
+
 import "./creation-wizard.css";
 import "./content-picker.css";
 import "./shell-rail-layout.css";
-import { useRailSafeLayout } from "./features/useRailSafeLayout";
-import { WizardProgress } from "./features/WizardProgress";
 
-type Page = Destination | "selector" | "task" | "config" | "editor" | "future" | "monthly_exam";
+
+type Page = Destination | "selector" | "task" | "config" | "setup" | "editor" | "future" | "monthly_exam";
 const descriptions = {
   worksheet: "تدريب منظم قابل للطباعة",
   exam: "اختبار بعلامات وتغطية محددة",
@@ -142,11 +144,23 @@ const provider =
   mode === "real"
     ? new RemoteGenerationProvider()
     : new MockGenerationProvider();
-const themeLabels: Record<Theme, string> = {
-  light: "فاتح",
-  dark: "داكن",
-  system: "حسب الجهاز",
-};
+// Captured source UI is the default in development and production.
+const capturedWizard=true;
+import {ToolFlow} from './features/extracted-app/ToolFlow';
+import {ToolPageShell,toolSectionClass} from './features/extracted-app/ToolFrame';
+import './features/extracted-app/exam-tool.css';
+import {curriculumToolGroups} from './features/extracted-app/tool-curriculum';
+import {ExtractedShell} from "./features/extracted-app/Shell";
+import {SourceSectionProvider} from "./features/extracted-app/Sections";
+import {SourceResources} from "./features/extracted-app/Resources";
+import {SourceWorkshops} from "./features/extracted-app/Workshops";
+import {SourceSettings} from "./features/extracted-app/Settings";
+import {ToolSetup} from "./features/extracted-app/ToolSetup";
+import {SourcePlan} from "./features/extracted-app/Plan";
+import "./features/extracted-app/original-scoped.css";
+import "./features/extracted-app/sections-original.css";
+import "./features/extracted-app/arabic-adapter.css";
+
 const lessonIndex = !curriculumFixtureMode ? [] : curriculum.flatMap((grade) =>
   grade.subjects.flatMap((subject) =>
     subject.semesters.flatMap((semester) =>
@@ -177,7 +191,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   logout: () => Promise<void>;
   initialTool?: Shortcut;
   initialScope: CurriculumCoordinates;
-  initialView?: "home" | "billing";
+  initialView?: Destination;
   initialDocumentType?: LiveDocumentType;
 }) {
   const curriculumSession = useCurriculumSession();
@@ -189,9 +203,15 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   const {usage, error:usageError, refresh:refreshUsage}=useTeacherUsage(!curriculumFixtureMode);
   const remaining=curriculumFixtureMode?state.remaining:usage?.remaining??0;
   const planLabel=curriculumFixtureMode||usage?.plan==='free'?'نسخة تجريبية':'خطة المعلم';
-  const [page, setPage] = useState<Page>(initialTask ? "selector" :
-    initialTool === "books" ? "books" : initialTool ? "future" : initialView);
-  const [selection, setSelection] = useState<Selection>(initialTask ? emptySelection : state.lastLesson);
+  const [page, setPage] = useState<Page>(initialTask
+    ? capturedWizard && curriculumFixtureMode && initialTask!=="exam" ? "setup" : "selector"
+    : initialTool === "books" ? "books" : initialTool ? "future" : initialView);
+  const [setupStep, setSetupStep] = useState<1 | 2>(1);
+  const [selection, setSelection] = useState<Selection>(initialTask
+    ? capturedWizard && curriculumFixtureMode && initialTask!=="exam"
+      ? { ...initialSelection, unitId: "", lessonId: "" }
+      : emptySelection
+    : state.lastLesson);
   const [task, setTask] = useState<Task>(initialTask ?? "worksheet");
   // The create URL is the single durable source of the exam subtype. Reading it
   // on every render means submit, config UI and navigation cannot disagree.
@@ -199,7 +219,11 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   const documentType = documentTypeFromSearch(location.search);
   const requestedDocumentType = documentType;
   const [config, setConfigState] = useState<Config>(() =>
-    defaultConfig("worksheet", selection.lessonId),
+    ({
+      ...defaultConfig(initialTask ?? "worksheet", capturedWizard ? "" : selection.lessonId),
+      ...(initialTask === "worksheet" ? { target: 13 } : {}),
+      ...(initialTask === "lesson_plan" && capturedWizard ? { approach: "تفاعلي" } : {}),
+    }),
   );
   const creationConfigReady=useRef(false);
   const explicitConfig=useRef(new Set<keyof Config>());
@@ -224,7 +248,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   const historyLoadingId=useRef<string|null>(null);
   const savedOnly = page === "saved";
   const [quickOpen, setQuickOpen] = useState(false);
-  const [profileOpen, setProfileOpen] = useState(false);
+
   const [signingOut, setSigningOut] = useState(false);
   const [requestedTask, setRequestedTask] = useState<Task | null>(initialTask);
   const [futureTool, setFutureTool] = useState<FutureTool>(initialTool && initialTool !== "books" && !isFunctional(initialTool) ? initialTool : "presentation");
@@ -277,7 +301,9 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     }
   },[state.artifacts,account.provider]);
   const [busy, setBusy] = useState(false);
-  const [stage, setStage] = useState(0);
+  const [generationRequested,setGenerationRequested]=useState(false);
+  const [worksheetResponseReceived,setWorksheetResponseReceived]=useState(false);
+  const showGenerating = busy && (page === "setup" || page === "config");
   const [toast, setToast] = useState("");
   const [sourceReadiness,setSourceReadiness]=useState<GenerationReadiness|null>(null);
   const [readinessError,setReadinessError]=useState<string|null>(null);
@@ -311,25 +337,15 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   const unresolvedGeneration = useRef<{ intent: string; id: string } | null>(curriculumFixtureMode?null:readPendingGeneration(account.id));
   const homeAt = useRef(performance.now());
   const main = useRef<HTMLElement>(null);
-  useRailSafeLayout(main, page);
-  useEffect(() => {
-    function dismissOutside(event: PointerEvent) {
-      if (!(event.target instanceof Element)) return;
-      const target = event.target;
-      if (!target.closest(".tp-account")) setProfileOpen(false);
-      main.current?.querySelectorAll<HTMLDetailsElement>(".row-menu[open]").forEach((menu) => {
-        if (!menu.contains(target)) menu.open = false;
-      });
-    }
-    document.addEventListener("pointerdown", dismissOutside);
-    return () => document.removeEventListener("pointerdown", dismissOutside);
-  }, []);
+
+
 
   const theme =
     state.theme === "dark" || state.theme === "system" ? state.theme : "light";
   const dark = theme === "dark" || (theme === "system" && systemDark);
   function changeTheme(theme: Theme) {
     setState((current) => ({ ...current, theme }));
+    localStorage.setItem("musanid-app-theme",theme);
   }
   async function performLogout() {
     if (signingOut) return;
@@ -341,9 +357,10 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       setSigningOut(false);
     }
   }
-  useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-  }, [theme]);
+  useLayoutEffect(() => {
+    document.documentElement.dataset.theme = dark?"dark":"light";
+    document.documentElement.classList.toggle("dark",dark);
+  }, [dark]);
   useEffect(() => {
     const preference = window.matchMedia("(prefers-color-scheme: dark)");
     const sync = () => setSystemDark(preference.matches);
@@ -370,12 +387,24 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   const schoolPolicy=isSchoolAssessment(documentType)?resolveSchoolAssessment(documentType,schoolScope):undefined;
   // Highlighted recommendation only — never pre-committed for the teacher.
   const recommendedExamType=schoolScheme.assessments.find(assessment=>assessment.type==='monthly_exam')?.type??schoolScheme.assessments[0]?.type;
-  const developmentAllowed = import.meta.env.DEV && developmentSelectionAllowed(developmentGeneration,officialSelection,account.id);
+  const developmentAllowed = import.meta.env.DEV && developmentContextAllowed(developmentGeneration,officialSelection,account.id);
   const sourceAllowsGeneration=canGenerateFromReadiness(sourceReadiness);
-  const readinessIntent=JSON.stringify({task,documentType,selection:officialSelection,config:{...defaultConfig(task,officialSelection.lessonId??''),lessonIds:config.lessonIds}});
+  // The preflight request serializes exactly like the generate request so the
+  // server sees one contract: Lesson Plan carries no assessment fields
+  // (rows/target), and an unsupported combination never reaches the network.
+  const readinessIntent=(()=>{
+    try{
+      return JSON.stringify((developmentAllowed?buildTeacherGenerationRequest:buildLiveTeacherGenerationRequest)({
+        task,documentType,selection:officialSelection,
+        config:{...defaultConfig(task,officialSelection.lessonId??''),lessonIds:config.lessonIds}}));
+    }catch{return '';}
+  })();
   useEffect(()=>{
     setSourceReadiness(null);setReadinessError(null);
-    if(curriculumFixtureMode||page!=='config'||!curriculumSession||!officialSelection.lessonId||!config.lessonIds.length)return;
+    if(!readinessIntent||curriculumFixtureMode||page!=='config'||!curriculumSession||!officialSelection.lessonId||!config.lessonIds.length)return;
+    // Never preflight a Lesson Plan whose selected lesson is not part of the
+    // current selection; the server rightly rejects that as invalid_request.
+    if(task==='lesson_plan'&&!config.lessonIds.includes(officialSelection.lessonId))return;
     const controller=new AbortController();
     void readGenerationReadiness(JSON.parse(readinessIntent),curriculumSession.request,controller.signal).then(result=>{
       if(!controller.signal.aborted)setSourceReadiness(result);
@@ -387,9 +416,20 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   useEffect(()=>{
     if(curriculumFixtureMode||page!=="selector"||!requestedTask||!repository||!teacherPaths?.length)return;
     const preferred=teacherPaths.find(p=>p.coordinates.subjectId===(officialSelection.subjectId??repository.localDemo?.defaultSubjectId))??teacherPaths.find(p=>account.setup.teachingPairs.some(pair=>repository.teachingPath(pair)?.coordinates.subjectId===p.coordinates.subjectId))??teacherPaths[0];
-    const scope:CurriculumCoordinates=officialSelection.gradeId?officialSelection:preferred.coordinates;
+    let scope:CurriculumCoordinates=officialSelection.gradeId?officialSelection:preferred.coordinates;
+    if(requestedTask==="worksheet"&&!officialSelection.gradeId){
+      const paths=teacherPaths.map(path=>path.coordinates);
+      const tracks=new Set(paths.map(path=>JSON.stringify([path.gradeId,path.branchId,path.specializationId])));
+      const subjects=new Set(paths.map(path=>path.subjectId));
+      if(tracks.size>1)scope={};
+      else if(subjects.size>1){
+        const {gradeId,branchId,specializationId}=preferred.coordinates;
+        scope={gradeId,branchId,specializationId};
+      }
+    }
     const term=repository.resolve(scope).terms[0];
     changeCreationContent({...scope,semester:scope.semester??term?.number},requestedTask,{seedContent:false});
+    setSetupStep(1);
     setPage("config");
   },[page,repository,teacherPaths,requestedTask]);
   /**
@@ -401,7 +441,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   function changeCreationContent(next:CurriculumCoordinates,nextTask:Task=task,options:{seedContent?:boolean}={}){
     if(!repository)return;
     const resolved=repository.resolve(next);
-    const sameContext=next.subjectId===officialSelection.subjectId&&next.gradeId===officialSelection.gradeId&&next.semester===officialSelection.semester;
+    const sameContext=next.subjectId===officialSelection.subjectId&&next.gradeId===officialSelection.gradeId&&next.branchId===officialSelection.branchId&&next.specializationId===officialSelection.specializationId&&next.semester===officialSelection.semester;
     const remembered=state.creationSelections?.[creationSelectionKey(nextTask,next)];
     const ids=options.seedContent===false?(remembered??[]):nextTask!==task?(remembered??(sameContext?config.lessonIds:[])):(next.lessonIds??(next.lessonId?[next.lessonId]:[]));
     const first=resolved.selected?.book.units.flatMap(unit=>unit.lessons.map(lesson=>({...lesson,unitId:unit.id}))).find(lesson=>lesson.id===ids[0]);
@@ -409,7 +449,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     // unless this teacher previously selected content for the same tool/context.
     const normalized={...next,assignmentId:resolved.selected?.id,
       ...(ids.length?{unitId:first?.unitId??next.unitId,lessonId:ids[0],lessonIds:ids}:{unitId:undefined,lessonId:undefined,lessonIds:undefined})};
-    const changed=nextTask!==task||next.subjectId!==officialSelection.subjectId||next.gradeId!==officialSelection.gradeId;
+    const changed=nextTask!==task||!sameContext;
     setOfficialSelection(normalized);setTask(nextTask);setRequestedTask(nextTask);setFailure(null);
     if(changed||!creationConfigReady.current){
       creationConfigReady.current=true;
@@ -554,7 +594,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
   }, [paywall, state.remaining]);
   function go(next: Destination) {
     if (running.current) return;
-    setProfileOpen(false);
+
     if (next === "resources" || next === "saved") {
       setResourceQuery("");
       setResourceType("");
@@ -590,7 +630,8 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     explicitConfig.current.add('lessonIds');
     if(nextTask==='exam'){explicitConfig.current.add('target');explicitConfig.current.add('rows');}
     setFailure(null);
-    setPage("config");
+    setSetupStep(1);
+    setPage(curriculumFixtureMode&&nextTask!=="exam"?"setup":"config");
   }
   /** Dynamic callers go through here so an exam subtype is never omitted. */
   function setupIntent<S extends { lessonId?: string }>(
@@ -616,12 +657,14 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       return;
     }
     if (!isFunctional(id)) {
+      history.replaceState(null,"",`/app/create/${id}`);
       setFutureTool(id);
       setPage("future");
       return;
     }
     setRequestedTask(id);
     if (id === "exam") history.replaceState(null, "", examCreateHref(location.search));
+    else if (id === "worksheet" || id === "lesson_plan") history.replaceState(null, "", `/app/create/${id.replace("_","-")}`);
     if (!curriculumFixtureMode) {
       setPage("selector");
       return;
@@ -635,25 +678,9 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     setSelection({ ...known, unitId: "", lessonId: remembered[0]??"" });
     setTask(id);
     setLessonQuery("");
-    resetConfig({ ...defaultConfig(id, remembered[0]??""), lessonIds: remembered, ...(id === "worksheet" ? { target: 13 } : {}) });
-    setPage("config");
-  }
-  function openMonthlyExam() {
-    setRequestedTask("exam");
-    setFailure(null);
-    track("task_selected", { task: "exam", documentType: "monthly_exam" });
-    history.replaceState(null, "", monthlyExamCreateHref(location.search));
-    if (curriculumFixtureMode) {
-      const known = selection.gradeId && selection.subjectId && selection.semesterId
-        ? { gradeId: selection.gradeId, subjectId: selection.subjectId, semesterId: selection.semesterId }
-        : fixtureContexts[0] ?? { gradeId: initialSelection.gradeId, subjectId: initialSelection.subjectId, semesterId: initialSelection.semesterId };
-      setSelection({ ...known, unitId: "", lessonId: "" });
-      setTask("exam");
-      resetConfig({ ...defaultConfig("exam", ""), lessonIds: [] });
-      setPage("config");
-      return;
-    }
-    setPage("selector");
+    resetConfig({ ...defaultConfig(id, remembered[0]??""), lessonIds: remembered, ...(id === "worksheet" ? { target: 13 } : {}), ...(id === "lesson_plan" ? { approach: "تفاعلي" } : {}) });
+    setSetupStep(1);
+    setPage(capturedWizard&&id!=="exam" ? "setup" : "config");
   }
   function selectLesson() {
     if (!context.lesson) return;
@@ -661,6 +688,75 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     setState((s) => ({ ...s, lastLesson: selection, hasPickedLesson: true }));
     if (requestedTask) setupIntent(requestedTask, selection, requestedDocumentType);
     else setPage("task");
+  }
+  // ---- Captured setup wizard -------------------------------------------------
+  const setupSubject = resolve(selection).subject;
+  const setupSemester =
+    setupSubject?.semesters.find((semester) => semester.id === selection.semesterId) ??
+    setupSubject?.semesters[0];
+  const setupUnits = setupSemester?.units ?? [];
+  const setupLessons =
+    setupUnits.find((unit) => unit.id === selection.unitId)?.lessons ?? [];
+  const setupBook = setupSemester?.books[0];
+  function setupPick(field: keyof Selection, value: string) {
+    if(field==='gradeId'||field==='subjectId'||field==='semesterId')setConfig(c=>({...c,lessonIds:[]}));
+    setSelection((current) => {
+      let next = cascade(current, field, value);
+      if (field === "subjectId") {
+        const subject = resolve({ ...current, subjectId: value }).subject;
+        const semester =
+          subject?.semesters.find((entry) => entry.id === next.semesterId) ??
+          subject?.semesters[0];
+        next = { ...next, semesterId: semester?.id ?? "" };
+      }
+      if (field === "unitId") {
+        const unit = resolve(next).unit;
+        next = { ...next, lessonId: unit?.lessons[0]?.id ?? "" };
+      }
+      return next;
+    });
+  }
+  function setupPickLesson(lessonId: string) {
+    setSelection((current) => {
+      const subject = resolve(current).subject;
+      const unit = subject?.semesters
+        .flatMap((semester) => semester.units)
+        .find((entry) => entry.lessons.some((lesson) => lesson.id === lessonId));
+      return { ...current, unitId: unit?.id ?? current.unitId, lessonId };
+    });
+  }
+  function setupNext() {
+    if (!config.lessonIds.length) return;
+    setSetupStep(2);
+  }
+  function setupGenerate() {
+    if (!selection.lessonId || running.current) return;
+    const next: Config = {
+      ...baseConfig.current,
+      lessonIds: config.lessonIds,
+      duration: config.duration,
+      approach: config.approach,
+      difficulty: config.difficulty,
+      rows: structuredClone(config.rows),
+      language: config.language,
+      components: config.components,
+      objectives: config.objectives,
+    };
+    for (const key of [
+      "lessonIds",
+      "duration",
+      "approach",
+      "difficulty",
+      "rows",
+      "language",
+      "components",
+      "objectives",
+    ] as (keyof Config)[]) {
+      explicitConfig.current.add(key);
+    }
+    baseConfig.current = structuredClone(next);
+    setConfigState(next);
+    void generate();
   }
   async function loadHistory(id: string) {
     const current=state.artifacts.find(a=>a.id===id);
@@ -714,7 +810,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       setHistoryError(message);setToast(message);
     }finally {setHistoryBusy(false);}
   }
-  async function commitQuickEdit(id:string,value:{quick?:QuickCommand;printApproval?:PrintApproval}):Promise<boolean>{
+  async function commitQuickEdit(id:string,{quick,printApproval,approveDocument}:Parameters<QuickCommit>[0]):Promise<boolean>{
     if(historyBusy)return false;
     const current=state.artifacts.find(a=>a.id===id);if(!current)return false;
     setHistoryBusy(true);setHistoryError("");
@@ -724,15 +820,19 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       if(remote){
         await visualSaveQueue.current;
         const record=await fetchDocumentHistory(id,curriculumSession!.request);
-        result=await changeDocumentHistory(id,{action:value.printApproval?'finalize':'save',expectedVersion:record.versions.at(-1)!.number,...value},curriculumSession!.request);
+        const expectedVersion=record.versions.at(-1)!.number;
+        result=await changeDocumentHistory(id,{
+          action:printApproval?'finalize':'save',expectedVersion,quick,printApproval,
+          ...(approveDocument?{approval:{version:expectedVersion,fingerprint:printApproval.baseFingerprint}}:{}),
+        },curriculumSession!.request);
       }else{
         const record=state.documentHistories?.[id]??createHistory(current,'LEGACY');
-        const next=value.quick?applyQuickEdit(current,value.quick):value.printApproval?printReadiness(current,value.printApproval):current;
-        result={artifact:next,history:appendVersion(record,next,value.printApproval?'FINAL':'EDITED')};
+        const next=quick?applyQuickEdit(current,quick):printReadiness(current,printApproval);
+        result={artifact:next,history:appendVersion(record,next,printApproval?'FINAL':'EDITED')};
       }
       const apply=(s:State):State=>({...s,artifacts:s.artifacts.map(a=>a.id===id?result.artifact:a),documentHistories:{...s.documentHistories,[id]:result.history}});
       if(!remote)saveState(apply(state),storageScope);
-      setState(apply);setHistoryData(result.history);setToast(value.printApproval?'اعتمدت نسخة نهائية للطباعة':'حفظ التعديل السريع في السجل');return true;
+      setState(apply);setHistoryData(result.history);setToast(printApproval?'اعتمدت نسخة نهائية للطباعة':'حفظ التعديل السريع في السجل');return true;
     }catch(error){
       const reason=error instanceof Error?error.message:'';
       const message=reason==='quick_edit_conflict'||reason==='history_conflict'?'تغير المستند في نافذة أخرى. أعد فتحه قبل التعديل.':
@@ -788,6 +888,14 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     setPage("editor");
   }
   function updateArtifact(updated: Artifact) {
+    const meta = updated.generationMeta;
+    if ((updated.type === 'worksheet' || updated.type === 'lesson_plan') && meta?.artifactState === 'FINAL' &&
+        meta.finalApproval?.fingerprint !== qualityFingerprint(updated)) {
+      const { finalApproval: _approval, ...draftMeta } = meta;
+      updated = { ...updated, printReadiness: undefined, generationMeta: {
+        ...draftMeta, artifactState: 'DRAFT', reviewStatus: 'HUMAN_REVIEW_REQUIRED',
+      }};
+    }
     setState((current) => ({
       ...current,
       artifacts: current.artifacts.map((currentArtifact) => currentArtifact.id === updated.id ? updated : currentArtifact),
@@ -818,6 +926,8 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       return;
     }
     running.current = true;
+    if(task!=="exam")setGenerationRequested(false);
+    if(task==="worksheet")setWorksheetResponseReceived(false);
     setBusy(true);
     let generationConfig:Config;
     try{
@@ -840,7 +950,6 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
     const generationRequestId = unresolvedGeneration.current.id;
     setBusy(true);
     setFailure(null);
-    setStage(0);
     // Dev-only, secret-free trace emitted before buildLiveTeacherGenerationRequest
     // applies the client guard. It makes the exact state reaching submit visible.
     if (import.meta.env.DEV) {
@@ -857,17 +966,18 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       fromHomeMs: Math.round(performance.now() - homeAt.current),
     });
     const started = performance.now();
-    const timer = setInterval(() => setStage((n) => Math.min(n + 1, 3)), 350);
     try {
       if (simulateFailure) {
         setSimulateFailure(false);
         await new Promise((resolve) => setTimeout(resolve, 850));
         throw new GenerationError("simulated_failure");
       }
+      if(task!=="exam")setGenerationRequested(true);
       const rawGenerated = curriculumFixtureMode
         ? await provider.generate(buildTeacherGenerationRequest({ task, documentType, selection, config:generationConfig }), account.setup.school)
         : await generateFromTextbook((developmentAllowed ? buildTeacherGenerationRequest : buildLiveTeacherGenerationRequest)({ task, documentType, selection: officialSelection, config:generationConfig }),
           account.setup.school, curriculumSession!.request, generationRequestId);
+      if(task==="worksheet")setWorksheetResponseReceived(true);
       const generated=rawGenerated.generationMeta?.quality?rawGenerated:await runGenerationQuality(rawGenerated,
         {config:generationConfig,lessonIds:generationConfig.lessonIds,documentType,
          preferences:state.teacherPreferences,preferenceScope,explicitFields:explicitConfig.current});
@@ -904,7 +1014,6 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
       setFailure(code);
     } finally {
       if (!curriculumFixtureMode) await refreshUsage();
-      clearInterval(timer);
       running.current = false;
       setBusy(false);
     }
@@ -924,33 +1033,8 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
         ))}
     </div>
   );
-  const resourceRows = (limit?: number) =>
-    (inLibrary ? filteredResources : state.artifacts)
-      .slice(0, limit)
-      .map((a) => (
-        <div className="resource-row" key={a.id}>
-          <div className={`resource-icon tone-${cards[a.type].tone}`}>
-            <Icon name={cards[a.type].icon} />
-          </div>
-          <button className="resource-open" onClick={() => inLibrary ? openHistory(a.id) : openArtifact(a.id)}>
-            <strong>{a.title}</strong>
-            <small>
-              {a.scope.lessonLabels.join("، ")} · {a.scope.gradeLabel} · {a.scope.subjectLabel}
-              <span className="resource-extra"> · {a.scope.semesterLabel} · {a.scope.unitLabels.join("، ")}</span>
-            </small>
-          </button>
-          <time className="resource-date" dateTime={a.createdAt}>
-            {new Date(a.createdAt).toLocaleDateString("ar", { day: "numeric", month: "short" })}
-          </time>
-          <button
-            className={"star " + (a.saved ? "is-saved" : "")}
-            aria-label={a.saved ? `إلغاء حفظ ${a.title}` : `حفظ ${a.title}`}
-            aria-pressed={a.saved}
-            onClick={() => toggleSaved(a.id)}
-          >
-            <Icon name="star" />
-          </button>
-          <details className="row-menu" onKeyDown={(event) => {
+  const resourceActions = (a: Artifact) => (
+          <details className="row-menu" onClick={(e)=>{e.stopPropagation();}} onKeyDown={(event) => {
             if (event.key !== "Escape" || !event.currentTarget.open) return;
             event.currentTarget.open = false;
             event.currentTarget.querySelector("summary")?.focus();
@@ -971,8 +1055,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
               </button>
             </div>
           </details>
-        </div>
-      ));
+  );
   return (
     <>
       {historyId&&state.artifacts.find(a=>a.id===historyId)&&<DocumentHistory
@@ -980,112 +1063,34 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
         close={()=>{if(!historyBusy){setHistoryId(null);historyLoadingId.current=null;}}}
         open={()=>{const id=historyId;setHistoryId(null);openArtifact(id);}}
         action={(action,version)=>void historyAction(action,historyId,version)} busy={historyBusy} error={historyError} />}
-      <Navigation
-        page={page === "editor" ? "resources" : page === "future" || page === "selector" || page === "task" || page === "config" || page === "monthly_exam" ? "tools" : page}
-        go={go}
-        busy={busy}
-      />
-      <main ref={main} tabIndex={-1} className={["selector", "task", "config", "monthly_exam"].includes(page) ? "workspace wizard-page" : "workspace"} data-workspace-page={page}>
-<header className="tp-header">
-          <div className="tp-header-start">
-            <button className="tp-wordmark" onClick={() => go("home")}>
-              <span className="tp-wordmark-mark" aria-hidden="true"><Icon name="brand" /></span>
-              منصة المعلم
-            </button>
-            <nav className="tp-header-links" aria-label="روابط سريعة">
-              <button type="button" onClick={() => go("tools")}>
-                <Icon name="grid" /> أدوات المعلم
-              </button>
-              <button type="button" onClick={() => go("books")}>
-                <Icon name="book" /> الكتب
-              </button>
-            </nav>
-          </div>
-          <div className="tp-header-end">
-            <span className="save-status" role="status">
-              {page === "editor" ? artifact && remotelyStored(artifact) ? visualSaveStatus : status : ""}
-            </span>
-            <button
-              className="tp-quota-pill"
-              type="button"
-              aria-label={`${planLabel} — متبقي ${remaining} عمليات إنشاء`}
-              onClick={() => go("billing")}
-            >
-              <Icon name="spark" />
-              <span>
-                <strong>{planLabel}</strong>
-                <span className="tp-quota-muted"> — متبقي {remaining} عمليات</span>
-              </span>
-            </button>
-            <button
-              className="tp-theme-toggle"
-              role="switch"
-              aria-checked={dark}
-              aria-label="الوضع الداكن"
-              onClick={() => changeTheme(dark ? "light" : "dark")}
-            >
-              <span className="tp-toggle-track" aria-hidden="true">
-                <Icon name="sun" className="tp-icon-sun" />
-                <Icon name="moon" className="tp-icon-moon" />
-              </span>
-              <span className="tp-toggle-thumb" aria-hidden="true" />
-            </button>
-            <div className="tp-account" onKeyDown={(event) => {
-              if (event.key !== "Escape" || !profileOpen) return;
-              setProfileOpen(false);
-              event.currentTarget.querySelector("button")?.focus();
-            }}>
-              <button
-                aria-label="قائمة الملف الشخصي"
-                aria-expanded={profileOpen}
-                onClick={() => setProfileOpen((v) => !v)}
-              >
-                <AccountAvatar account={account} className="avatar" />
-              </button>
-              {profileOpen && (
-                <div className="profile-popover">
-                  <button onClick={() => go("account")}><Icon name="account" /> الحساب</button>
-                  <button onClick={() => go("account")}><Icon name="settings" /> الإعدادات</button>
-                  <button
-                    disabled={signingOut}
-                    onClick={() => void performLogout()}
-                  >
-                    <Icon name="logout" /> تسجيل الخروج
-                  </button>
-                </div>
-              )}
-            </div>
-          </div>
-        </header>
-{page === "home" && (
-          <div className="tp-home">
-            {/* 1. plan/quota banner — TeachPad rounded-18 tag gradient bar */}
-            <div className="tp-plan-banner">
-              <div className="tp-plan-copy">
-                <span className="tp-plan-tile" aria-hidden="true"><Icon name="spark" /></span>
-                <p className="tp-plan-text">
-                  <strong>{planLabel}</strong>
-                  <span> — متبقي لديك {remaining} عمليات إنشاء</span>
-                </p>
-              </div>
-              <button className="tp-btn-primary" type="button" onClick={() => go("billing")}>
-                عرض الخطة
-              </button>
-            </div>
-
-            {!curriculumFixtureMode && <p role="status" className="muted" data-testid="teacher-quota-status">
-              {usageError ? "تعذر تحميل رصيدك. أعد تحميل الصفحة للمحاولة مجدداً." : !usage ? "جارٍ تحميل رصيدك…" : usage.status==='active' ? `متبقي ${remaining} عمليات إنشاء · ${planLabel}` : usageMessages[usage.status==='cost_limit'?'TEACHER_COST_LIMIT':usage.status==='expired'?'TEACHER_PLAN_EXPIRED':'TEACHER_QUOTA_EXHAUSTED']}
-            </p>}
-            {/* 2+3. centered greeting + platform-safe mascot substitute */}
-            <section className="tp-greeting" aria-labelledby="tp-greeting-title">
-              <img className="tp-mascot" src="/assets/dashboard/teacher-avatar.png" alt="" width="128" height="128" />
-              <h1 id="tp-greeting-title">
-                {account.name ? `مرحباً ${account.name}` : "مرحبا بك"}
-              </h1>
-              <p className="tp-greeting-sub">ماذا تريد أن تنجز اليوم؟ اختر أداة أو تابع آخر درس.</p>
-            </section>
-
-            {resumeArtifact && <section className="tp-continue tp-daily-resume" aria-labelledby="tp-resume-title">
+      <SourceSectionProvider value={{plan:planLabel,remaining,billing:()=>go("billing")}}>
+      <ExtractedShell account={account} page={page === "editor" ? "resources" : ["future","selector","task","config","setup","monthly_exam"].includes(page)?"tools":page as Destination}
+        onNavigate={go} onLogout={performLogout} busy={busy} theme={dark?"dark":"light"} onThemeChange={changeTheme}>
+      <main ref={main} tabIndex={-1} className={["selector", "task", "config", "setup", "monthly_exam", "future"].includes(page) ? "workspace wizard-page" : "workspace"} data-workspace-page={page} data-generation-active={showGenerating||undefined}>
+        {showGenerating && <ToolGenerationState
+          title={task === "worksheet"
+            ? generationRequested ? "جارٍ إعداد نموذج الإجابة…" : "جارٍ التحقق من الدروس المحددة…"
+            : task === "lesson_plan"
+              ? generationRequested ? "جارٍ إعداد خطة الدرس…" : "جارٍ التحقق من الدرس المحدد…"
+              : "جارٍ إعداد الاختبار…"}
+          variant="card"
+          description={task === "worksheet" ? worksheetResponseReceived
+            ? "نراجع المخرجات ونجهّز ورقة العمل للعرض."
+            : generationRequested ? "نُعدّ ورقة العمل وأسئلتها وإجاباتها من الدروس المحددة." : "نتحقق من جاهزية الدروس لإنشاء ورقة العمل."
+            : task === "lesson_plan" && generationRequested ? "نرتّب مفاهيم الدرس ونُعدّ خطة جاهزة للمراجعة."
+            : task === "exam" ? "نُعدّ أسئلة الاختبار من الدروس المحددة وفق النوع وتوزيع العلامات." : undefined}
+          tool={task}
+          illustration={task === "worksheet"
+            ? <span className="worksheet-generating-art"><ClipboardList/><PencilLine/></span>
+            : task === "lesson_plan"
+              ? <span className="lesson-plan-generating-art"><BookOpen/><ListChecks/></span>
+              : <ToolVisual task={task} size="lg" />}
+        />}
+{page === "editor" && <p className="save-status" role="status">{artifact && remotelyStored(artifact)?visualSaveStatus:status}</p>}
+{page === "home" && <ExtractedDashboard name={account.name} plan={planLabel} remaining={remaining}
+          counts={{lesson_plan:createdCount("lesson_plan"),worksheet:createdCount("worksheet"),exam:createdCount("exam"),books:account.setup.teachingPairs.length}}
+          artifacts={state.artifacts} open={openTool} go={go} billing={()=>go("billing")} openArtifact={openArtifact} customize={()=>setQuickOpen(true)}>
+          {resumeArtifact && <section className="tp-continue tp-daily-resume" aria-labelledby="tp-resume-title">
               <span className="tp-continue-icon" aria-hidden="true"><Icon name="clock" /></span>
               <div>
                 <small>{state.lastOpenedArtifactId === resumeArtifact.id ? "آخر مستند فتحته" : "أحدث مستند"}</small>
@@ -1095,105 +1100,6 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
               <div className="tp-daily-actions">
                 <button className="tp-btn-primary" onClick={() => openArtifact(resumeArtifact.id)}>متابعة المستند</button>
                 <button className="tp-pill-btn" onClick={() => createAgain(resumeArtifact)}>إنشاء بنفس الإعدادات</button>
-              </div>
-            </section>}
-
-            {/* 5. four stat/tool cards — 290×126, pastel wash + real metric */}
-            <section className="tp-stats-wrap" aria-label="الأدوات الرئيسية">
-              <div className="tp-stats">
-                {([
-                  ["worksheet", createdCount("worksheet"), "تم إنشاؤها"],
-                  ["exam", createdCount("exam"), "تم إنشاؤها"],
-                  ["lesson_plan", createdCount("lesson_plan"), "تم إنشاؤها"],
-                  ["books", account.setup.teachingPairs.length, "مواد مسندة"],
-                ] as const).map(([id, value, caption]) => {
-                  const card = cards[id];
-                  if (!card) return null;
-                  return (
-                    <button
-                      key={id}
-                      type="button"
-                      className="tp-stat-card"
-                      onClick={() => {
-                        if (id === "books") {
-                          go("books");
-                          return;
-                        }
-                        openTool(id);
-                      }}
-                    >
-                      <span className={`tp-tile tp-pastel-${card.tone}`} aria-hidden="true"><Icon name={card.icon} /></span>
-                      <span className="tp-stat-copy">
-                        <strong className="tp-stat-title">{card.title}</strong>
-                        <small className="tp-stat-meta">{value} {caption}</small>
-                      </span>
-                    </button>
-                  );
-                })}
-              </div>
-              <div className="tp-stats-more">
-                <button type="button" className="tp-pill-btn" onClick={() => go("tools")}>
-                  كل الأدوات
-                </button>
-                <button type="button" className="tp-pill-btn" onClick={() => setQuickOpen(true)}>تخصيص الاختصارات</button>
-              </div>
-            </section>
-
-            {/* 6. recent rows — 60px TeachPad rows over real artifacts */}
-            <section className="tp-recent" aria-labelledby="tp-recent-title">
-              <div className="tp-section-head">
-                <h2 id="tp-recent-title">آخر الأعمال</h2>
-                <div className="tp-daily-links">
-                  <button className="tp-text-btn" type="button" onClick={() => go("saved")}>المحفوظات ({state.artifacts.filter(a => a.saved).length})</button>
-                  <button className="tp-text-btn" type="button" onClick={() => go("resources")}>عرض الكل <Icon name="arrow" /></button>
-                </div>
-              </div>
-              <div className="tp-recent-list">
-                {state.artifacts.length ? (
-                  resourceRows(3)
-                ) : (
-                  <div className="empty">
-                    <EmptyVisual kind="recent" />
-                    <h3>لا توجد أعمال بعد</h3>
-                    <p>ابدأ باختيار درس وإنشاء أول مورد.</p>
-                  </div>
-                )}
-              </div>
-            </section>
-
-            {/* 7. quick access — 232×89 cards, desktop-only */}
-            {shortcuts.some(id => !["worksheet", "exam", "lesson_plan", "books"].includes(id)) && <section className="tp-quick" aria-labelledby="tp-quick-title">
-              <div className="tp-section-head">
-                <h2 id="tp-quick-title">الوصول السريع</h2>
-                <button className="tp-text-btn" type="button" onClick={() => setQuickOpen(true)}>
-                  تخصيص
-                </button>
-              </div>
-              <div className="tp-quick-grid">
-                {shortcuts.filter(id => !["worksheet", "exam", "lesson_plan", "books"].includes(id)).map((id) => {
-                  const card = cards[id];
-                  if (!card) return null;
-                  return (
-                    <button
-                      key={id}
-                      type="button"
-                      className={`tp-quick-card tone-${card.tone}`}
-                      onClick={() => {
-                        if (id === "books") {
-                          go("books");
-                          return;
-                        }
-                        openTool(id);
-                      }}
-                    >
-                      <span className={`tp-quick-icon tp-pastel-${card.tone}`} aria-hidden="true"><Icon name={card.icon} /></span>
-                      <span className="tp-quick-copy">
-                        <strong>{card.title}</strong>
-                        <small>{card.desc}</small>
-                      </span>
-                    </button>
-                  );
-                })}
               </div>
             </section>}
 
@@ -1307,9 +1213,8 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                   ))}
               </div>
             </section>
-          </div>
-        )}
-        {page === "tools" && <ToolCatalog open={openTool} monthly={openMonthlyExam} remaining={remaining} billing={() => go("billing")} />}
+          </ExtractedDashboard>}
+        {page === "tools" && <ToolCatalog open={openTool} remaining={remaining} billing={() => go("billing")} />}
         {page === "books" && (
           <Books
             selection={officialSelection} settings={() => account.provider === "local" && !account.setup.completed ? location.assign("/onboarding?teaching=1") : go("account")}
@@ -1336,34 +1241,14 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
           />
         )}
         {page === "billing" && (curriculumFixtureMode ?
-          <Billing remaining={remaining} subscribe={() => setPaywall(true)} /> :
+          <SourcePlan plan={planLabel} remaining={remaining} subscribe={() => setPaywall(true)} /> :
           <TeacherPlan usage={usage} refresh={refreshUsage} send={curriculumSession!.request} />
         )}
-        {!curriculumFixtureMode && page === "selector" && <section className="tp-wizard-flow">
-          <button className="back" onClick={() => go("tools")}><Icon name="back" /> رجوع إلى الأدوات</button>
-          <div className="tp-wizard-surface">
-          <div className="tool-heading">
-            {requestedTask && <ToolVisual task={requestedTask} />}
-            <div>
-              <h1>{requestedTask ? `إنشاء ${taskLabels[requestedTask]}` : "اختر الدرس"}</h1>
-              <p className="muted">اختر مسارك الدراسي لعرض الكتاب والدروس المتاحة.</p>
-            </div>
-          </div>
-          <WizardProgress current={1} />
-          <SmartSelector 
-            selection={officialSelection} 
-            change={setOfficialSelection} 
-            onLessonSelect={(lessonId, unitId) => {
-              if (requestedTask) setupIntent(requestedTask, { ...officialSelection, lessonId, unitId }, requestedDocumentType);
-              else setPage("task");
-            }}
-            teachingPairs={account.setup.teachingPairs}
-          />
-          </div>
-        </section>}
+        {!curriculumFixtureMode&&page==='selector'&&<p role="status">جار تحميل سياق التدريس…</p>}
         {curriculumFixtureMode && page === "selector" && (
-          <>
-            <div className="wizard-step">
+          <ToolPageShell tool="exam" enabled={requestedTask==='exam'} title="إنشاء اختبار" subtitle="اختر المادة والفصل الدراسي والدروس المطلوبة للاختبار."
+            step={1} illustration={<ToolVisual task="exam" size="lg" />} onBack={()=>go("tools")} onAssistant={()=>go("assistant")}>
+            {requestedTask!=="exam"&&<><div className="wizard-step">
               <span>الخطوة 1 من 2</span>
               <progress value="1" max="2" aria-label="تقدم الإعداد" />
             </div>
@@ -1374,7 +1259,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                 <p className="muted">اختر ما ستدرسه. سنجهز المصدر تلقائياً.</p>
               </div>
             </div>
-            <label className="lesson-search">
+            </>}<label className="lesson-search">
               البحث في دروس النسخة التجريبية
               <input
                 type="search"
@@ -1555,7 +1440,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                 التالي <Icon name="arrow" />
               </button>
             </div>
-          </>
+          </ToolPageShell>
         )}
         {page === "task" && (
           <section className="tp-wizard-flow tp-wizard-task">
@@ -1571,6 +1456,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
               {(developmentAllowed ? tasks : creationTasks).map((type) => (
                 <button
                   className={`task-card tone-${cards[type].tone}`}
+                  style={toolAccentStyle(type)}
                   key={type}
                   onClick={() => setupIntent(type, curriculumFixtureMode ? selection : officialSelection)}
                 >
@@ -1587,6 +1473,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
               {monthlyPilotAvailable && (
                 <button
                   className="task-card tone-indigo"
+                  style={toolAccentStyle("exam")}
                   onClick={() => setup({ task: "exam", documentType: "monthly_exam", selection: curriculumFixtureMode ? selection : officialSelection })}
                 >
                   <span className="task-icon">
@@ -1634,11 +1521,47 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
           </>
         )}
         {developmentAllowed && ["task","editor"].includes(page) && <p className="notice" role="status" data-testid="development-source-badge">{developmentSourceBadge}</p>}
-        {page === "config" && (
-          <section className="tp-wizard-flow tp-wizard-config">
-            {curriculumFixtureMode ? <><button className="back" onClick={()=>setPage("task")} disabled={busy}><Icon name="back" /> تغيير نوع المورد</button>{breadcrumb}</> :
-              <button className="back" onClick={()=>go("tools")} disabled={busy}><Icon name="back" /> رجوع إلى الأدوات</button>}
-            <div className="tool-heading"><div><h1>إنشاء مستند</h1><p className="muted">اختر المحتوى، وسنجهز مستندك تلقائياً.</p></div></div>
+        {page === "setup" && (
+          <ToolSetup
+            task={task}
+            tone={task === "lesson_plan" ? "blue" : "emerald"}
+            step={setupStep}
+            grades={curriculum}
+            selection={selection}
+            bookLabel={setupBook?.titleAr}
+            bookEdition={setupBook?.editionLabel}
+            units={setupUnits}
+            lessons={setupLessons}
+            pick={setupPick}
+            config={config}
+            setConfig={setConfig}
+            onCancel={() => go("tools")}
+            onNext={setupNext}
+            onBack={() => setSetupStep(1)}
+            onGenerate={setupGenerate}
+            onAssistant={() => go("assistant")}
+            onPickLesson={setupPickLesson}
+            busy={busy}
+            canGenerate={
+              task !== "worksheet" || config.rows.some((row) => row.enabled)
+            }
+          />
+        )}
+        {page==='config'&&task!=='exam'&&capturedWizard&&repository&&teacherPaths&&<ToolFlow retrying={task==='lesson_plan'&&canRetryGenerationFailure(failure)}
+          tool={task} step={setupStep}
+          groups={curriculumToolGroups(repository,teacherPaths,officialSelection,config.lessonIds,task,next=>changeCreationContent(next),developmentAllowed)}
+          config={config} setConfig={setConfig} back={()=>go('tools')} previous={()=>setSetupStep(1)} next={()=>setSetupStep(2)}
+          generate={()=>void generate()} assistant={()=>go('assistant')} busy={busy}
+          clearLessons={()=>changeCreationContent({...officialSelection,unitId:undefined,unitIds:[],lessonId:undefined,lessonIds:[]})}
+          canGenerate={sourceAllowsGeneration&&(task==='lesson_plan'||questionCount>0)}
+          note={busy?null:failure?failureMessage[failure]??'تعذر إنشاء المستند.':!config.lessonIds.length?'اختر درسًا واحدًا على الأقل.':readinessError?'تعذر التحقق من المحتوى.':!sourceReadiness?'جار التحقق من جاهزية المصدر…':sourceReadiness.ready?'المحتوى المحدد جاهز للإنشاء.':sourceReadiness.canPrepare?'سنجهز محتوى الدروس المحددة تلقائيًا عند الإنشاء.':'المصدر يحتاج إلى مراجعة قبل الإنشاء.'}
+        />}
+        {page === "config" && (task==='exam'||!capturedWizard) && (
+          <ToolPageShell tool="exam" enabled={task==='exam'} title="إنشاء اختبار" subtitle="اختر الدروس ونوع الاختبار، ثم خصّص الأسئلة والعلامات."
+            step={config.lessonIds.length?2:1} illustration={<ToolVisual task="exam" size="lg" />} onBack={()=>go("tools")} onAssistant={()=>go("assistant")}><section className={task==='exam'?"tp-wizard-config exam-tool-config":"tp-wizard-flow tp-wizard-config"}>
+            {task!=="exam"&&(curriculumFixtureMode ? <><button className="back" onClick={()=>setPage("task")} disabled={busy}><Icon name="back" /> تغيير نوع المورد</button>{breadcrumb}</> :
+              <button className="back" onClick={()=>go("tools")} disabled={busy}><Icon name="back" /> رجوع إلى الأدوات</button>)}
+            {task!=="exam"&&<div className="tool-heading"><div><h1>إنشاء مستند</h1><p className="muted">اختر المحتوى، وسنجهز مستندك تلقائياً.</p></div></div>}
             {curriculumFixtureMode && fixtureContexts.length > 1 && (() => {
               const key = (c: { gradeId: string; subjectId: string; semesterId: string }) => `${c.gradeId}/${c.subjectId}/${c.semesterId}`;
               const activeKey = key({ gradeId: selection.gradeId, subjectId: selection.subjectId, semesterId: selection.semesterId });
@@ -1654,15 +1577,15 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                 </div>
               </div>;
             })()}
-            {!curriculumFixtureMode&&<fieldset className="creation-context" disabled={busy}>
+            {!curriculumFixtureMode&&task!=="exam"&&<fieldset className="creation-context" disabled={busy}>
               <legend className="sr-only">اختر الأداة</legend>
               <div className="creation-tools" role="group" aria-label="اختر الأداة">{(["worksheet","exam","lesson_plan"] as Task[]).map(t=><button key={t} type="button" aria-pressed={task===t} onClick={()=>changeCreationContent(officialSelection,t)}>{taskLabels[t]}</button>)}</div>
             </fieldset>}
             {/* Content first: the teaching context is already known, so the
                 teacher lands straight on unit/lesson multi-select. */}
-            <section className="panel config-content" aria-label="اختر المحتوى">
+            <section data-source-node={task==='exam'||undefined} className={task==='exam'?toolSectionClass:"panel config-content"} aria-label="اختر المحتوى">
               <div className="config-content-head"><h2>اختر المحتوى</h2><small>{config.lessonIds.length?`${latinDigits(config.lessonIds.length)} دروس محددة`:"اختر درساً واحداً على الأقل"}</small></div>
-              {!curriculumFixtureMode&&<TeacherCurriculum compact multiple selection={officialSelection} change={changeCreationContent}/>}
+              {!curriculumFixtureMode&&<TeacherCurriculum compact multiple showBookContext={task==="exam"} selection={officialSelection} change={changeCreationContent}/>}
               {curriculumFixtureMode&&task!=='lesson_plan'&&<ContentPicker compact units={examUnits.map(u=>({...u,title:u.label,lessons:u.lessons.map(l=>({...l,title:l.label}))}))} selected={config.lessonIds}
                 rememberKey={`creation-open-unit:${account.id}:${selection.subjectId}`}
                 initialUnitId={selection.unitId || (state.lastLesson.subjectId===selection.subjectId?state.lastLesson.unitId:undefined)}
@@ -1674,7 +1597,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                 }}/>}
             </section>
             {task === "exam" && (
-              <fieldset className="panel exam-type-picker" data-testid="document-type-indicator">
+              <fieldset data-source-node className={`exam-type-picker ${toolSectionClass}`} data-testid="document-type-indicator">
                 <legend className="exam-type-legend">
                   <span>نوع الاختبار</span>
                   <small>اختر نوع الاختبار المطلوب إنشاؤه.</small>
@@ -1768,7 +1691,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                       </p>
                     </section>
                   ) : (
-                    <section className="panel">
+                    <section data-source-node={task==='exam'||undefined} className={task==='exam'?toolSectionClass:"panel"}>
                       <h2>توزيع الأسئلة</h2>
                       {config.rows.map((row, index) => (
                         <div
@@ -1821,7 +1744,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                       ))}
                     </section>
                   )}
-                  <details className="panel">
+                  <details data-source-node={task==='exam'||undefined} className={task==='exam'?toolSectionClass:"panel"}>
                     <summary>تخصيص إضافي</summary>
                     <label>
                       تعليمات إضافية
@@ -1833,7 +1756,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                             instructions: e.target.value,
                           }))
                         }
-                        placeholder="مثال: ركز على التطبيقات العملية"
+                        placeholder="مثال: استخدم جدولًا من الدرس"
                       />
                     </label>
                     {curriculumFixtureMode&&<label className="check">
@@ -1846,7 +1769,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                     </label>}
                   </details>
                 </div>
-                <section className="panel summary-panel">
+                <section data-source-node={task==='exam'||undefined} className={`summary-panel ${task==='exam'?toolSectionClass:"panel"}`}>
                   <h2>
                     {task === "lesson_plan"
                       ? "ملخص التحضير"
@@ -1969,7 +1892,7 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                 </section>
               </div>
             </fieldset></details>
-            {!curriculumFixtureMode&&<section className="panel" aria-label="جاهزية الدروس" data-testid="lesson-readiness">
+            {!curriculumFixtureMode&&<section data-source-node={task==='exam'||undefined} className={task==='exam'?toolSectionClass:"panel"} aria-label="جاهزية الدروس" data-testid="lesson-readiness">
               {!config.lessonIds.length?<p>اختر درساً واحداً على الأقل.</p>:!sourceReadiness&&!readinessError?<p role="status">جار التحقق من المحتوى المحدد…</p>:readinessError?<p role="alert">تعذر التحقق من المحتوى. حاول مرة أخرى.</p>:sourceReadiness&&<>
                 <p role="status">{sourceReadiness.ready?"المحتوى المحدد جاهز":sourceReadiness.canPrepare?"سنجهز محتوى الدروس تلقائياً عند الإنشاء.":"بعض الدروس تحتاج إلى مراجعة قبل الإنشاء."}</p>
                 {!sourceReadiness.ready&&!sourceReadiness.canPrepare&&<ul>{sourceReadiness.lessons.filter(l=>l.status!=="READY").map(l=><li key={l.lessonId}><strong>{l.lessonTitle}</strong> — {l.unitTitle} — الصفحات <bdi>{readinessPageLabel(l.pages)}</bdi></li>)}</ul>}
@@ -2019,37 +1942,17 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
                 <Icon name="arrow" />
               </button>
             </div>
-            {busy && (
-              <div className="loading-overlay" role="status" aria-live="polite">
-                <div className="generation-status-card">
-                  <LoadingVisual task={task} />
-                  <div className="generation-dots" aria-hidden="true">
-                    {[0, 1, 2, 3].map((i) => (
-                      <span key={i} className={i <= stage ? "done" : ""} />
-                    ))}
-                  </div>
-                  <h2 className="generation-stage" key={stage}>
-                    {
-                      [
-                        "نتحقق من المحتوى ونجهز الدروس عند الحاجة…",
-                        "نعمل على إعداد مستندك…",
-                        "ما زلنا نجهز المستند، يرجى الانتظار…",
-                        "تجهيز الدروس لأول مرة قد يستغرق وقتاً إضافياً…",
-                      ][stage]
-                    }
-                  </h2>
-                  <p>يمكنك مراجعة المستند وتعديله فور اكتماله. لا حاجة للنقر مرة أخرى.</p>
-                </div>
-              </div>
-            )}
-          </section>
+          </section></ToolPageShell>
         )}
         {page === "editor" && artifact && (<>
-          {import.meta.env.DEV&&account.provider==='local'&&curriculumSession&&remoteArtifactIds.current.has(artifact.id)&&
+          {import.meta.env.DEV&&account.provider==='local'&&curriculumSession&&remoteArtifactIds.current.has(artifact.id)&&artifact.type!=='worksheet'&&
             <DevDocumentReview key={`review-${artifact.id}`} artifact={artifact} send={curriculumSession.request}/>}
           <Editor
             key={artifact.id}
             artifact={artifact}
+            requestWorksheetPdf={artifact.type==='worksheet'&&remotelyStored(artifact)?curriculumSession?.request:undefined}
+            requestLessonPlanPdf={artifact.type==='lesson_plan'&&remotelyStored(artifact)?curriculumSession?.request:undefined}
+            requestExamPdf={artifact.type==='exam'&&remotelyStored(artifact)?curriculumSession?.request:undefined}
             update={updateArtifact}
             quickCommit={value=>commitQuickEdit(artifact.id,value)}
             duplicateDocument={()=>void historyAction('duplicate',artifact.id)}
@@ -2059,155 +1962,17 @@ function App({ account, saveProfile, logout, initialTool, initialView = "home", 
             back={() => createAgain(artifact)}
           />
         </>)}
-        {inLibrary && (
-          <>
-            <PageIntro
-              title={savedOnly ? "المحفوظات" : "آخر الأعمال"}
-              icon={savedOnly ? "star" : "clock"}
-              description={
-                savedOnly
-                  ? "الموارد التي حفظتها لتعود إليها بسرعة."
-                  : "تابع إعداد مواردك أو افتح مستنداً سابقاً."
-              }
-            />
-            <div className="resource-controls">
-              {!savedOnly && (
-                <div
-                  className="choices recent-filters"
-                  role="group"
-                  aria-label="تصفية الأعمال"
-                >
-                  {(
-                    [
-                      "",
-                      "lesson_plan",
-                      "worksheet",
-                      "exam",
-                      "presentation",
-                      "notes",
-                      "activity",
-                    ] as const
-                  ).map((type) => (
-                    <button
-                      key={type}
-                      className={resourceType === type ? "selected" : ""}
-                      aria-pressed={resourceType === type}
-                      onClick={() => setResourceType(type)}
-                    >
-                      {type ? cards[type].title : "الكل"}
-                    </button>
-                  ))}
-                </div>
-              )}
-              <div className={savedOnly ? "library-filters" : "library-filters library-filters-recent"}>
-                <WorkspaceSearch label="ابحث في مواردي" placeholder="عنوان أو درس أو مادة" value={resourceQuery} change={setResourceQuery} showLabel />
-                {savedOnly && (
-                  <label>
-                    نوع المورد
-                    <select
-                      aria-label="نوع المورد"
-                      value={resourceType}
-                      onChange={(e) =>
-                        setResourceType(e.target.value as Shortcut | "")
-                      }
-                    >
-                      <option value="">كل الأنواع</option>
-                      {tasks.map((type) => (
-                        <option key={type} value={type}>
-                          {taskLabels[type]}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                )}
-                <label>
-                  الصف والمادة
-                  <select
-                    aria-label="الصف والمادة"
-                    value={resourcePair}
-                    onChange={(e) => setResourcePair(e.target.value)}
-                  >
-                    <option value="">جميع الصفوف والمواد</option>
-                    {[...new Map(resourceScope.map(({ scope }) => [
-                      scope.gradeId + "/" + scope.subjectId,
-                      scope.gradeLabel + " · " + scope.subjectLabel,
-                    ])).entries()].map(([id, label]) => <option key={id} value={id}>{label}</option>)}
-                  </select>
-                </label>
-              </div>
-              <p className="resource-count muted" role="status">
-                عدد الموارد المعروضة: {filteredResources.length}
-              </p>
-            </div>
-            <div className="resource-list">
-              {resourceRows()}
-              {resourceScope.length > 0 && !filteredResources.length && (
-                <div className="empty">
-                  <EmptyVisual kind="search" />
-                  <h2>لا توجد نتائج مطابقة</h2>
-                  <button
-                    onClick={() => {
-                      setResourceQuery("");
-                      setResourceType("");
-                      setResourcePair("");
-                    }}
-                  >
-                    مسح البحث والتصفية
-                  </button>
-                </div>
-              )}
-              {!resourceScope.length && (
-                <div className="empty">
-                  <EmptyVisual kind={savedOnly ? "saved" : "recent"} />
-                  <h2>
-                    {savedOnly
-                      ? "لا توجد موارد محفوظة بعد"
-                      : "لا توجد أعمال بعد"}
-                  </h2>
-                  <p>
-                    {savedOnly
-                      ? "احفظ الموارد المهمة لتعود إليها بسرعة."
-                      : "ابدأ باختيار درس وإنشاء أول مورد."}
-                  </p>
-                  <button onClick={() => setPage("home")}>
-                    العودة للرئيسية
-                  </button>
-                </div>
-              )}
-            </div>
-          </>
-        )}
-        {page === "account" && (
-          <>
-            <PageIntro
-              title="الإعدادات"
-              description="عدل بياناتك وصفوفك ومظهر مساحة العمل."
-              icon="settings"
-            />
-            <AccountDetails account={account} save={saveProfile} logout={performLogout} />
-            <TeacherPreferences preferences={state.teacherPreferences??[]} action={preferenceControl} error={preferenceError} />
-            <section className="panel appearance-panel">
-              <h2><Icon name="sun" /> مظهر المنصة</h2>
-              <div className="choices" role="group" aria-label="مظهر المنصة">
-                {(Object.keys(themeLabels) as Theme[]).map((mode) => (
-                  <button
-                    key={mode}
-                    aria-pressed={theme === mode}
-                    className={theme === mode ? "selected" : ""}
-                    onClick={() => changeTheme(mode)}
-                  >
-                    {theme === mode && "✓ "}
-                    {themeLabels[mode]}
-                  </button>
-                ))}
-              </div>
-            </section>
-          </>
-        )}
-        <div className="page-footnote">
+        {page === "workshops" && <SourceWorkshops back={()=>go("tools")}/>}
+        {inLibrary && <SourceResources saved={savedOnly} artifacts={filteredResources} total={resourceScope.length}
+          query={resourceQuery} setQuery={setResourceQuery} type={resourceType} setType={setResourceType} pair={resourcePair} setPair={setResourcePair}
+          pairs={[...new Map(resourceScope.map(({scope})=>[scope.gradeId+"/"+scope.subjectId,scope.gradeLabel+" · "+scope.subjectLabel])).entries()]}
+          open={openHistory} save={toggleSaved} home={()=>go("home")} actions={resourceActions}/>}
+        {page === "account" && <SourceSettings billing={()=>go("billing")} profile={<AccountDetails account={account} save={saveProfile} logout={performLogout} />} preferences={<TeacherPreferences preferences={state.teacherPreferences??[]} action={preferenceControl} error={preferenceError} />} appearance={back=><SourceAppearance theme={theme} change={changeTheme} back={back}/>}/>}
+        {!["home","tools","books","resources","saved","account","billing","assistant","workshops"].includes(page) && <div className="page-footnote">
           {curriculumFixtureMode ? "نموذج أولي · المحتوى والمنهاج المعروضان أمثلة تجريبية غير معتمدة" : "فهرس المنهاج الفلسطيني · بيانات الكتب من المصادر الرسمية"}
-        </div>
+        </div>}
       </main>
+      </ExtractedShell></SourceSectionProvider>
       {quickOpen && (
         <QuickAccess
           shortcuts={shortcuts}
@@ -2272,7 +2037,7 @@ if (["/", "/landing"].includes(path)) {
 } else {
   const params = new URLSearchParams(location.search);
   const deepTool = (Object.keys(firstResourcePaths) as FirstResource[]).find((id) => firstResourcePaths[id] === path);
-  const tool = /^(?:\/app)?\/books(?:\/|$)/.test(path) ? "books" : deepTool ?? params.get("tool");
+  const tool = /^(?:\/app)?\/books(?:\/|$)/.test(path) ? "books" : deepTool ?? /^\/app\/create\/(presentation|notes|activity|writing)$/.exec(path)?.[1] ?? params.get("tool");
   const initialDocumentType = tool === "exam" ? documentTypeFromSearch(location.search) : undefined;
   void import("./features/auth/AuthGate").then(({ AuthGate }) =>
     void import("./features/ErrorBoundary").then(({ ErrorBoundary }) => root.render(
@@ -2282,7 +2047,7 @@ if (["/", "/landing"].includes(path)) {
             initialScope={readCurriculumQuery(params)}
             initialDocumentType={initialDocumentType}
             initialTool={tool && Object.hasOwn(cards, tool) ? tool as Shortcut : undefined}
-            initialView={params.get("view") === "billing" ? "billing" : "home"} />}
+            initialView={params.get("view")&&Object.hasOwn(destinations,params.get("view")!)?params.get("view") as Destination:"home"} />}
         </AuthGate>
       </ErrorBoundary>
     )));

@@ -156,49 +156,92 @@
 }
 
 .assessment-exam-grid {
-  display: grid;
-  grid-template-columns: minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr);
+  width: 100%;
   border: 1px solid #222;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.assessment-exam-col--identity {
+  width: 40%;
+}
+
+.assessment-exam-col--crest {
+  width: 20%;
+}
+
+.assessment-exam-col--details {
+  width: 40%;
 }
 
 .assessment-exam-cell {
-  padding: 8px 10px;
-  min-height: 158px;
+  border: 1px solid #222;
+  padding: 4px 7px;
+  min-height: 0;
   font-size: 9.5pt;
+  line-height: 1.45;
+  vertical-align: middle;
 }
 
 .assessment-exam-cell--right {
-  border-inline-start: 1px solid #222;
   text-align: right;
 }
 
-.assessment-exam-cell--center {
+.assessment-exam-cell--center,
+.assessment-exam-cell--crest {
+  padding: 2px;
   text-align: center;
+  vertical-align: middle;
 }
 
 .assessment-exam-cell--left {
-  border-inline-end: 1px solid #222;
-  text-align: left;
+  text-align: right;
 }
 
-.assessment-exam-cell h1 {
-  margin: 3px 0 7px;
-  font-size: 17pt;
+.assessment-exam-state {
+  font-weight: 700;
+  letter-spacing: 0;
 }
 
-.assessment-exam-scope {
+.assessment-exam-title-row {
   display: flex;
   flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
   gap: 4px 18px;
-  border-top: 1px solid #666;
-  padding-block: 5px;
-  margin-block-start: 5px;
+  border-block: 1px solid #444;
+  border-inline: 1px solid #222;
+  padding: 5px 8px;
+}
+
+.assessment-exam-title-row h1 {
+  margin: 0;
+  font-size: 15pt;
+  line-height: 1.35;
+}
+
+.assessment-exam-total {
+  white-space: nowrap;
   font-size: 9.5pt;
 }
 
-.assessment-exam-scope > span {
-  white-space: normal;
-  overflow-wrap: anywhere;
+.assessment-system-exam-type {
+  margin: 0;
+  font-size: 9pt;
+}
+
+.assessment-exam-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 18px;
+  border-inline: 1px solid #222;
+  border-block-end: 1px solid #222;
+  padding: 3px 8px;
+  font-size: 9pt;
+}
+
+.assessment-exam-meta .assessment-field {
+  margin: 0;
 }
 
 .assessment-field {
@@ -481,6 +524,28 @@
 
 .assessment-teacher-answer {
   font-weight: 700;
+}
+
+/* Mixed Arabic/code text: keep Latin identifiers and ranges in one LTR isolate.
+   `0..20 step 5` must not paint as `20..0`, and `arrayOf("أ", "ب")` keeps its
+   brackets and quotes around the Arabic items instead of tearing apart. */
+.inline-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.inline-code {
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: "SFMono-Regular", Menlo, Consolas, "Courier New", monospace;
+  font-size: 0.94em;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.assessment-teacher-answer [data-edit-field="answer"],
+.print-teacher-answer [data-edit-field="answer"] {
+  white-space: pre-wrap;
 }
 
 .assessment-continued {

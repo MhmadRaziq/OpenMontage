@@ -1,0 +1,97 @@
+🔥
+
+Trial: 3 days left
+
+Active until Dec 15, 2026
+
+Manage
+BACK TO INPUTS
+Parallel Lines Gallery Walk and Dot Grid Exploration
+
+Parallel and Intersecting Lines
+
+Copy
+PDF
+Share
+Save
+Overview
+
+A quick 15-minute collaborative gallery walk activity where Class 7 students work in small groups with dot grid sheets and paper folding artifacts to identify, draw, and verify parallel lines by checking that they remain equidistant.
+
+Learning Objectives
+Identify pairs of parallel line segments on dot paper grids.
+Draw lines parallel to given line segments by maintaining an equal distance between them.
+Recognize parallel and perpendicular relationships formed through square paper folding.
+Materials
+Dot grid paper sheets with various line segments
+Pencils and rulers
+Square sheets of paper (or newspaper sheets) for folding
+Setup
+Place 3 to 4 station posters around the classroom featuring dot grids with line segments (similar to Figs. 5.6, 5.11, and 5.13) and paper folding examples.
+Divide students into small groups of 3 to 4.
+3 mins - Introduction and Setup
+
+Teacher: Introduce the gallery walk stations displaying dot grid figures and paper folds. Remind students that parallel lines are lines that always remain the same distance apart.
+
+Students: Assemble in small groups with pencils and dot grid worksheets, listening to the gallery walk instructions.
+
+7 mins - Gallery Walk & Task Completion
+
+Teacher: Facilitate group rotation through the stations. Prompt students to spot parallel lines on dot grids (e.g., segments a, i, h or c, g) and practice drawing parallel segments by keeping endpoints equidistant.
+
+Students: Rotate through stations in small groups, observe figures, identify parallel segments, note arrow notations, and construct parallel lines on their dot sheets.
+
+5 mins - Whole-Class Reflection & Wrap-up
+
+Teacher: Gather the class, ask groups to share how they decided which lines were parallel, and highlight the rule of constant distance.
+
+Students: Share group findings and explain how counting grid spacing ensures drawn lines remain parallel.
+
+Grouping Plan
+
+Small groups of 3 to 4 students rotating through gallery stations around the classroom.
+
+Discussion Prompts
+How do you decide if two lines on a dot grid are parallel?
+Why are the opposite edges of a square sheet of paper parallel while adjacent edges are perpendicular?
+Which line segments on the slanted dot grid were most challenging to draw parallel lines for, and how did you keep them equidistant?
+Assessment
+Observation of students' accuracy in identifying parallel pairs (such as lines a, i, and h from Fig. 5.6).
+Checking student-drawn parallel lines on dot paper to ensure equal spacing between endpoints.
+Verification of correct arrowhead markings for parallel lines on worksheets.
+Differentiation
+
+Support: Guide students to count horizontal and vertical dot units between line endpoints to maintain equal distance.
+
+Challenge: Ask students to fold a square paper sheet horizontally multiple times and verify the pattern 2^n + 1 for the total number of parallel lines formed.
+
+Exit Ticket
+In a square dot grid, if line 'a' and line 'c' always remain the same distance apart, are they parallel? Write 'Yes' or 'No'.
+Teacher Notes
+
+Ensure smooth transitions during the 7-minute rotation phase so all groups visit the dot grid and paper fold stations within the 15-minute timeframe.
+
+Subject: Mathematics
+
+Grade: 7
+
+Chapter: Parallel and Intersecting Lines
+
+Source: Ganita Prakash
+
+Generated on: 12/12/2026
+
+Publish & Share Creation
+
+Parallel Lines Gallery Walk and Dot Grid Exploration
+
+Publish to your public profile
+
+Publishing lets you generate a direct share link so colleagues or students can view this activity. Anyone with the link sees the whole document, including answer keys and teacher notes.
+
+Publish to Profile & Get Link
+Home
+Workshops
+Elif
+AI Tools
+More

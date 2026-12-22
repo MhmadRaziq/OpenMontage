@@ -12,14 +12,27 @@ test('display cleanup removes only matching labels and grading annotations, pres
  assert.equal(displayPrompt('(ب) اكتب الخوارزمية (٣ علامات)','ب)',3),'اكتب الخوارزمية');
  assert.equal(displayPrompt('احسب (3) × 10 (4 علامات)',undefined,3),'احسب (3) × 10 (4 علامات)');
 });
-test('practical renderer has one main marks label and one label per part, with immutable source content',()=>{
+test('Practical Training renders one task statement, actionable steps, and teacher-only source/key content',()=>{
  const before=JSON.stringify(data);const adapted=adaptGeneratedAssessmentToArtifact(data.response,data.packs.map(compilerPackFromLessonPack),{title:'اختبار عملي',instructions:'أجب',lessonId:data.packs[0].lessonId});
- const doc=adaptArtifactToAssessmentDocument({...reviewedWorksheetArtifact,...adapted,type:'exam',target:40},{template:'monthly_exam'});
+ const artifact={...reviewedWorksheetArtifact,...adapted,type:'exam' as const,target:40,scope:{...reviewedWorksheetArtifact.scope,subjectId:'subject-practical-training',subjectLabel:'التدريب العملي'}};
+ const doc=adaptArtifactToAssessmentDocument(artifact,{template:'monthly_exam'});
  const html=renderAssessmentDocument(doc,'STUDENT');
- assert.equal((html.match(/class="assessment-section-title"/g)??[]).length,4);
- assert.equal((html.match(/class="assessment-question-header"/g)??[]).length,0);
- assert.equal((html.match(/class="assessment-problem-statement"/g)??[]).length,4);
- assert.equal((html.match(/class="assessment-part-header"/g)??[]).length,12);
- assert.equal((html.match(/class="assessment-part-prompt">[أبج]\)/g)??[]).length,0);
+ assert.equal((html.match(/class="assessment-question-header unified-question-heading practical-question-heading"/g)??[]).length,4);
+ assert.equal((html.match(/المهمة البرمجية:/g)??[]).length,4);
+ assert.equal((html.match(/<strong>المطلوب:<\/strong>/g)??[]).length,4);
+ assert.equal((html.match(/أنشئ البرنامج في IntelliJ IDEA/g)??[]).length,4);
+ assert.equal((html.match(/class="assessment-problem-statement"/g)??[]).length,0);
+ assert.equal((html.match(/class="unified-question-prompt"/g)??[]).length,0);
+ assert.equal((html.match(/class="unified-answer-space/g)??[]).length,0);
+ assert.equal((html.match(/السؤال (الأول|الثاني|الثالث|الرابع)/g)??[]).length,4);
+ assert.match(html,/يريد مستخدم حساب مساحة مستطيل/);
+ assert.match(html,/نفّذ المهام البرمجية في IntelliJ IDEA/);assert.doesNotMatch(html,/اكتب إجابتك في المساحة المخصصة/);
+ assert.doesNotMatch(html,/أجب عن الأجزاء/);
+ const teacher=renderAssessmentDocument(doc,'TEACHER');
+ assert.match(teacher,/الإجابة المتوقعة:/);assert.match(teacher,/سلم التصحيح:/);assert.match(teacher,/المصدر:/);
+ const detailed=structuredClone(doc);const first=detailed.sections[0]!.questions![0]!;
+ first.prompt='السؤال الأول: بالاستناد إلى تمرين برنامج حساب معدل العلامات، اكتب في IntelliJ IDEA برنامج Kotlin يقرأ اسم طالب وثلاث علامات، ثم يحسب المعدل ويطبع اسم الطالب والمعدل. اختبر البرنامج بمدخلات مناسبة، وتأكد من صحة الناتج. (١٠ علامات)';
+ first.problemStatement='اكتب برنامج Kotlin يقرأ اسم طالب وثلاث علامات، ويحسب المعدل ويطبع الاسم والمعدل. نفّذ البرنامج واختبره في IntelliJ IDEA.';
+ const detailedHtml=renderAssessmentDocument(detailed,'STUDENT');assert.match(detailedHtml,/يقرأ اسم طالب وثلاث علامات، ثم يحسب المعدل/);assert.match(detailedHtml,/تأكد من صحة الناتج/);assert.doesNotMatch(detailedHtml,/بالاستناد إلى تمرين/);assert.equal((detailedHtml.match(/يقرأ اسم طالب وثلاث علامات/g)??[]).length,1);
  assert.equal(JSON.stringify(data),before);
 });

@@ -58,6 +58,8 @@ test('authenticated read-only readiness API inspects every lesson; no store/rese
  const res={writeHead(code:number){status=code;},end(value:string){body=JSON.parse(value);}} as unknown as ServerResponse;
  await booksHttp(req,res,()=>assert.fail('route not handled'),async()=>principal,{profileDb:profile,developmentGeneration:true});
  assert.equal(status,200);assert.equal(body.ready,false);assert.equal(body.lessons.length,2);assert.equal(existsSync(profile+'.artifacts.sqlite3'),false);assert.equal('keys' in body,false);
+ const parsed=await readGenerationReadiness(request,async()=>Response.json(body));
+ assert.equal(parsed.lessons[0].lessonTitle,selected[0].title);assert.deepEqual(parsed.lessons[0].pages,scope.lessons[0].pages);
 });
 test('client rejects omitted, duplicate and contradictory readiness results',async()=>{
  for(const result of [{ready:true,lessons:[]},{ready:true,lessons:[{lessonId:selected[0].id,status:'READY'},{lessonId:selected[0].id,status:'READY'}]},{ready:true,lessons:selected.map(l=>({lessonId:l.id,status:'INVALID_PACK'}))}]){

@@ -30,9 +30,10 @@ const letterLabels = ["أ", "ب", "ج", "د", "هـ", "و", "ز", "ح"] as const
 
 export function questionFormatOf(question: QuestionFormatInput): UnifiedQuestionFormat {
   const kind = (question.kind ?? question.type ?? "").toLowerCase();
-  const type = (kind === "mcq" || kind === "true_false" || kind === "comparison" || kind === "calculation" || kind === "image"
-    ? kind
-    : question.questionType ?? kind ?? question.type ?? "").toLowerCase();
+  const type = (question.questionType === "practical_scenario" ? question.questionType :
+    kind === "mcq" || kind === "true_false" || kind === "comparison" || kind === "calculation" || kind === "image"
+      ? kind
+      : question.questionType ?? kind ?? question.type ?? "").toLowerCase();
   const text = `${type} ${question.prompt ?? ""} ${question.answerSpaceHint ?? ""}`;
   if (type === "mcq") return "mcq";
   if (type === "true_false") return "true_false";
@@ -53,7 +54,9 @@ export function unifiedAnswerSpace(question: QuestionFormatInput): UnifiedAnswer
   }
   if (format === "flowchart") return { format, lines: 0, labelAr: "مخطط سير العمليات:", drawingArea: true };
   if (format === "algorithm") return { format, lines: 5, labelAr: "الخوارزمية:" };
-  if (format === "practical_scenario") return { format, lines: 3, labelAr: "حل المسألة:" };
+  if (format === "practical_scenario") return /Kotlin|كوتلن|برنامج كامل/iu.test(hint)
+    ? { format, lines: 14, labelAr: "اكتب البرنامج واختبره:" }
+    : { format, lines: 3, labelAr: "حل المسألة:" };
   if (/رسم|تسمية|صورة/iu.test(hint) || question.kind === "image") {
     return { format: "flowchart", lines: 0, labelAr: "التسمية:", drawingArea: true };
   }

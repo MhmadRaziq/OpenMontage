@@ -1,0 +1,121 @@
+{
+  "school-excellence": {
+    "source": "output/teachpad.in/school-excellence.html",
+    "sha256": "57dcd82e397b672b929d5a4aae97666f96d35ea0e1fd512be962fc724587a5fa",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css",
+      "/teachpad-public/assets/css/395rergb27r-n-938d466f.css"
+    ]
+  },
+  "ai-tools": {
+    "source": "output/teachpad.in/ai-tools.html",
+    "sha256": "177d99b647cd3e9599913ef798d4343e33598ca3e94b15c22813a47ef3634bc2",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "lesson-plan-generator": {
+    "source": "output/teachpad.in/lesson-plan-generator.html",
+    "sha256": "61687209cf81806cff3f4d51b6d9ec8ca5ef23bfbb4bf2bcaa0bddc7f94f892a",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "worksheet-generator": {
+    "source": "output/teachpad.in/worksheet-generator.html",
+    "sha256": "6d7c096f755921d6dbc5ee5c82fa193b10ff0381c37810c71b9edc01011c3990",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "presentation-generator": {
+    "source": "output/teachpad.in/presentation-generator.html",
+    "sha256": "554e84bc5272fd9ab3612129105b7458118e73c6c39d3e2dedbe9d271d04f96d",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "notes-generator": {
+    "source": "output/teachpad.in/notes-generator.html",
+    "sha256": "0c3b2bee4c55947e27f966a41a65ad32e1677b0072d532373729383538e1737e",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "classroom-activity-generator": {
+    "source": "output/teachpad.in/classroom-activity-generator.html",
+    "sha256": "92914f6c0d9c256ace2b89776c3face6a5961f97e143dfbf300c1ebb068d1c20",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "pricing": {
+    "source": "output/teachpad.in/pricing.html",
+    "sha256": "4f93198089a830b96fd04f7ea10b2a7eb78a8f81b37af339b4f94ade3b49f037",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "academy": {
+    "source": "output/teachpad.in/academy.html",
+    "sha256": "f058ab2777fa70e8a36f4b09d133c47c61dd1f5c649d75a523c582032cefeaed",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css",
+      "/teachpad-public/assets/css/16qu9ah216gs4-9e4ee248.css"
+    ]
+  },
+  "contact": {
+    "source": "output/teachpad.in/contact.html",
+    "sha256": "a111cfa640c336f32b1359e1a358f76a35f1db334f3cb1cca9d30d9c7d62be3d",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "privacy": {
+    "source": "output/teachpad.in/privacy.html",
+    "sha256": "af451d314231a9caa7652fcf4b438b1d6cb1b1e39dd0a6ef57c0f6e4e010c762",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "terms": {
+    "source": "output/teachpad.in/terms.html",
+    "sha256": "d5eb68615975ae3378f2b97a98bb08aea0d41ed6f728af86c57e0f9d1c478dff",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  },
+  "refund": {
+    "source": "output/teachpad.in/refund.html",
+    "sha256": "c36bcc14f3e075660afe951cae6ed4624d808c30d607f747c6e9c097b585015e",
+    "stylesheets": [
+      "/teachpad-public/assets/css/0swk3ywavgofb-95eec820.css",
+      "/teachpad-public/assets/css/1i4vgrx7lo5ff-1449de65.css",
+      "/teachpad-public/assets/css/3n2s9sre8cq_o-29553b9b.css"
+    ]
+  }
+}

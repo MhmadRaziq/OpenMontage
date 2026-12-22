@@ -1,0 +1,32 @@
+[
+  {
+    "file": "src/main.tsx",
+    "initialSha256": "91204a623790464aac6d308f9dc1c62ba563a2dc598d462617c3a19c41c3e07d",
+    "observedSha256": "19455e9a2bef05b0e34a40fe41b2259edbb6aed4800567ddbaf7116306523044",
+    "note": "Existing/shared app work changed outside the public-page edits. Preserved without resetting."
+  },
+  {
+    "file": "src/features/extracted-app/arabic-adapter.css",
+    "initialSha256": "70c78c11aa131c092156f11e860fa7f7ec5311203b8d6f64ec455992fd4dc295",
+    "observedSha256": "9ac6fd32f97081bfe53f9ec2bf3c69bc35b8c8b8e3b62bdf3de9115855cf2f2a",
+    "note": "Existing/shared app work changed outside the public-page edits. Preserved without resetting."
+  },
+  {
+    "file": "src/features/extracted-app/Dashboard.tsx",
+    "initialSha256": "62d6042c45aaaa27956ba240b443972a33f06e88255956b33196f24dded01278",
+    "observedSha256": "c47a4156419c9be671673369dd7e9cac4f7a2aeff31dae88b25a7a2e897b95bb",
+    "note": "Existing/shared app work changed outside the public-page edits. Preserved without resetting."
+  },
+  {
+    "file": "src/features/extracted-app/templates.json",
+    "initialSha256": "3477f9535bfb7630389877dfbeac22dfefe1e198b37493aa247e0f1fbcf5418b",
+    "observedSha256": "d6dd565d7ae9912b7512f8b862496769c4d66385d569c03a55fa79eddca3bed1",
+    "note": "Existing/shared app work changed outside the public-page edits. Preserved without resetting."
+  },
+  {
+    "file": "src/features/extracted-app/original-scoped.css",
+    "initialSha256": "5465aa98ac86ad5cc24bb5e7b80a5e03647913a039cb525b9903e5aaa094306b",
+    "observedSha256": "720df5f74314c7397ef4f8a73bd975ea889ed0fe65ffbbfc66828bc0620d3309",
+    "note": "Existing/shared app work changed outside the public-page edits. Preserved without resetting."
+  }
+]

@@ -1,0 +1,13 @@
+import fs from'node:fs';import vm from'node:vm';import * as React from'react';import * as jsx from'react/jsx-runtime';import * as icons from'lucide-react';import{renderToStaticMarkup}from'react-dom/server';
+import crypto from 'node:crypto';
+// Only the page and its three pure form-control factories execute. All side-effect services are inert.
+const file='reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js';let stateIndex=0,workflow='parent_communication';
+const react={...React,useState(initial){const index=stateIndex++;return React.useState(index===0?'form':index===1?workflow:initial);}};
+const fake=new Proxy({}, {get(_t,key){if(key in icons)return icons[key];if(String(key).startsWith('src'))return value=>value;return (...args)=>{throw Error('Unexpected source import call: '+String(key));};}});
+const deps={843476:jsx,271645:react,475254:{default:icons.createLucideIcon},733209:{cn:(...s)=>s.filter(Boolean).join(' ')},627195:{useToolStage:()=>{}},6799:{useToast:()=>({toast:()=>{}})},889809:{useUpgradeModal:()=>({openUpgrade:()=>{}})},956622:{useBilling:()=>({data:null})}};
+const ctx={TURBOPACK:[]};for(const name of ['0034.js','0036.js','0012.js','0044.js'])vm.runInNewContext(fs.readFileSync(file.replace('0034.js',name),'utf8'),ctx);for(const id of [62870,23750,184762]){const chunk=ctx.TURBOPACK.find(v=>v.includes(id)),selected={};chunk[chunk.indexOf(id)+1]({i:id=>deps[id]??fake,s(entries){for(let i=0;i<entries.length;i+=3)selected[entries[i]]=entries[i+2];}});deps[id]=selected;}
+const chunk=ctx.TURBOPACK.find(v=>v.includes(918766));let Component;chunk[chunk.indexOf(918766)+1]({i:id=>deps[id]??fake,s(entries){const at=entries.indexOf('default');if(at>=0)Component=entries[at+2];}});
+fs.mkdirSync('reference/teachpad/app-port/compiled-fragments',{recursive:true});
+for(workflow of ['parent_communication','report_card_remarks','student_feedback','notice_circular','official_letter_email','rewrite_translate']){stateIndex=0;const html=renderToStaticMarkup(React.createElement(Component));fs.writeFileSync('reference/teachpad/app-port/compiled-fragments/writing-'+workflow+'.html',html);console.log(workflow,html.length);}
+
+fs.writeFileSync('reference/teachpad/app-port/compiled-fragments/writing-source.json',JSON.stringify({file,sha256:crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex'),url:'https://teachpad.in/dashboard/writing-assistant',adaptation:'Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions.'},null,2)+'\n');

@@ -149,6 +149,45 @@ test("Grade 8 Science fixtures use blueprint-specific structure and never the un
   assert.equal(grade8ScienceTokenEfficiencyReport.tokenizerEndpointCalls, 0);
 });
 
+test("multi-lesson compiled prompt records each lesson's own unitId, not the scope's anchor unit", () => {
+  const lesson02GroundingPack = {
+    packKey: "pack-b-key",
+    lessonId: "lesson-02-02",
+    lessonTitle: "الدرس الثاني",
+    unitId: "unit-02",
+    physicalPages: [20, 21, 22],
+    printedPages: [11, 12, 13],
+    concepts: [],
+    facts: [],
+    definitions: [],
+    relationships: [],
+    scientificNotation: [],
+    tables: [],
+    figures: [],
+    learningObjectivesSuggested: [],
+    questionOpportunities: [],
+  };
+  const multiInput = {
+    ...grade8SciencePromptInputs.monthly_exam,
+    groundingPack: lesson01GroundingPack,
+    groundingPacks: [lesson01GroundingPack, lesson02GroundingPack],
+    lessons: [
+      { id: "lesson-01-01", labelAr: "المجاهر" },
+      { id: "lesson-02-02", labelAr: "الدرس الثاني" },
+    ],
+    unit: { id: "unit-01", labelAr: "الخلية والحياة" },
+  };
+  const compiled = compileAssessmentPrompt(multiInput);
+  const grounding = compiled.groundingContext as Record<string, unknown>;
+  assert.equal(grounding.scope, "multi_lesson_grounding_set");
+  const lessons = grounding.lessons as Array<{ id: string; unitId: string | undefined; unitLabelAr: string | undefined }>;
+  assert.deepEqual(lessons.map((l) => l.id), ["lesson-01-01", "lesson-02-02"]);
+  // Each lesson keeps its own unitId; the scope's anchor unit (unit-01) must not leak to lesson-02-02.
+  assert.deepEqual(lessons.map((l) => l.unitId), ["unit-01", "unit-02"]);
+  assert.equal(lessons[0]!.unitLabelAr, "الخلية والحياة");
+  assert.equal(lessons[1]!.unitLabelAr, "الخلية والحياة");
+});
+
 test("compiler varies subject, document and grade profiles", () => {
   const scienceTypes = JSON.stringify(structureOf(grade8ScienceCompiledPrompts.worksheet));
   const mathBlueprint = createAssessmentBlueprint({

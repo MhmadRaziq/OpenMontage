@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Musaned AI Tool Fidelity — 1440px Comparison</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f4f7fb; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px 0; }
+    main { max-width: 1440px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .intro { margin: 0 0 28px; color: #526074; line-height: 1.55; }
+    h2 { margin: 32px 0 12px; font-size: 21px; }
+    .comparison { margin: 0 0 24px; padding: 16px; border: 1px solid #d6deea; border-radius: 14px; background: white; }
+    .comparison h3 { margin: 0 0 12px; font-size: 16px; }
+    .columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; }
+    figure { min-width: 0; margin: 0; }
+    figcaption { margin: 0 0 8px; color: #526074; font-size: 13px; font-weight: 650; }
+    figure img { display: block; width: 100%; height: auto; border: 1px solid #e1e7ef; }
+    .missing { min-height: 160px; display: grid; place-items: center; padding: 24px; border: 1px dashed #a9b5c5; background: #f8fafc; color: #475569; text-align: center; line-height: 1.5; }
+    .note { margin: 10px 0 0; color: #526074; font-size: 13px; line-height: 1.5; }
+    .badge { display: inline-block; margin-left: 8px; padding: 2px 8px; border-radius: 999px; background: #fff3d4; color: #805500; font-size: 11px; vertical-align: 1px; }
+    @media (max-width: 700px) {
+      body { padding: 16px; }
+      .columns { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>AI-tool fidelity — 1440px evidence</h1>
+  <p class="intro">Captured TeachPad screens are paired with Musaned screenshots at 1440px. The source captures are English/LTR; Musaned is localized Arabic/RTL. A paired image is evidence of the difference, not a claim of pixel equivalence. Generated output/editor screenshots are local-only when TeachPad output evidence is absent.</p>
+
+  <h2>Supported flows</h2>
+  <section class="comparison" data-comparison="worksheet-selection">
+    <h3>Worksheet — textbook, grade, subject, unit, and lesson selection</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · worksheet 06-filled</figcaption><img src="../../teachpad/capture-runs/tool-flows-worksheet-2026-12-11/source/worksheet/06-filled/light/full-page.png" alt="TeachPad worksheet selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · worksheet selection</figcaption><img src="musaned/worksheet-selection.png" alt="Musaned worksheet selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="worksheet-configuration">
+    <h3>Worksheet — question types and options</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · worksheet 07-customize</figcaption><img src="../../teachpad/capture-runs/tool-flows-worksheet-2026-12-11/source/worksheet/07-customize/light/full-page.png" alt="TeachPad worksheet question configuration at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · worksheet settings</figcaption><img src="musaned/worksheet-settings.png" alt="Musaned worksheet settings at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+    <p class="note">Output/editor states are shown separately below because no TeachPad output capture was found.</p>
+  </section>
+  <section class="comparison" data-comparison="lesson-plan-selection">
+    <h3>Lesson plan — book, context, and lesson selection</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · lesson_plan 06-filled</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/lesson_plan/06-filled/light/full-page.png" alt="TeachPad lesson-plan selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · lesson-plan selection</figcaption><img src="musaned/lesson-plan-selection.png" alt="Musaned lesson-plan selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="lesson-plan-configuration">
+    <h3>Lesson plan — configuration</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · lesson_plan 07-customize</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/lesson_plan/07-customize/light/full-page.png" alt="TeachPad lesson-plan configuration at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · lesson-plan settings</figcaption><img src="musaned/lesson-plan-settings.png" alt="Musaned lesson-plan settings at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <h2>Preview-only tools</h2>
+  <section class="comparison" data-comparison="presentation-preview">
+    <h3>Presentation — captured selection screen</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · presentation 06-filled</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/presentation/06-filled/light/full-page.png" alt="TeachPad presentation selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · unavailable preview</figcaption><img src="../../teachpad/app-port/presentation-preview-1440-light.png" alt="Musaned presentation unavailable preview at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="presentation-configuration">
+    <h3>Presentation — TeachPad configuration preview needs corresponding evidence</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · presentation 07-customize</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/presentation/07-customize/light/full-page.png" alt="TeachPad presentation configuration at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <div class="missing">Musaned exposes preview configuration controls. State-by-state screenshots are pending and generation is disabled.</div>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="notes-preview">
+    <h3>Notes — captured selection screen</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · notes 06-filled</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/notes/06-filled/light/full-page.png" alt="TeachPad notes selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · unavailable preview</figcaption><img src="../../teachpad/app-port/notes-preview-1440-light.png" alt="Musaned notes unavailable preview at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="notes-configuration">
+    <h3>Notes — TeachPad configuration preview needs corresponding evidence</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · notes 07-customize</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/notes/07-customize/light/full-page.png" alt="TeachPad notes configuration at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <div class="missing">Musaned exposes preview configuration controls. State-by-state screenshots are pending and generation is disabled.</div>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="activity-preview">
+    <h3>Classroom activity — captured selection screen</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · activity 06-filled</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/activity/06-filled/light/full-page.png" alt="TeachPad classroom-activity selection at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · unavailable preview</figcaption><img src="../../teachpad/app-port/activity-preview-1440-light.png" alt="Musaned classroom-activity unavailable preview at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="activity-configuration">
+    <h3>Classroom activity — TeachPad configuration preview needs corresponding evidence</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · activity 07-customize</figcaption><img src="../../teachpad/capture-runs/tool-flows-2026-12-11/source/activity/07-customize/light/full-page.png" alt="TeachPad classroom-activity configuration at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <div class="missing">Musaned exposes preview configuration controls. State-by-state screenshots are pending and generation is disabled.</div>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="writing-preview">
+    <h3>Writing assistant — captured workflow chooser</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · writing assistant home</figcaption><img src="../../teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/full-page.png" alt="TeachPad writing-assistant workflow chooser at 1440 pixels" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · unavailable preview</figcaption><img src="../../teachpad/app-port/writing-preview-1440-light.png" alt="Musaned writing-assistant unavailable preview at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="writing-form">
+    <h3>Writing assistant — workflow form evidence</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · fresh writing form</figcaption><img src="../../teachpad/fresh-account/writing-assistant/03-message-input/viewport.png" alt="Fresh TeachPad writing form" loading="lazy" decoding="async"></figure>
+      <div class="missing">Musaned exposes a preview form. A corresponding screenshot is pending and generation is disabled.</div>
+    </div>
+  </section>
+
+  <h2>Musaned-only output evidence</h2>
+  <section class="comparison" data-comparison="assessment-output">
+    <h3>Assessment — no TeachPad assessment equivalent found <span class="badge">local fixture</span></h3>
+    <div class="columns">
+      <div class="missing">No direct TeachPad assessment flow or result/editor capture was found in the stored references.</div>
+      <figure><figcaption>Musaned · exam settings</figcaption><img src="musaned/exam-settings.png" alt="Musaned assessment settings at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+    <p class="note">The deterministic Grade 11 test fixture is local-only; no live provider call was made.</p>
+  </section>
+  <section class="comparison" data-comparison="worksheet-output">
+    <h3>Worksheet — Fresh result and editor evidence</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · fresh worksheet result</figcaption><img src="../../teachpad/fresh-account/worksheet/10-result/viewport.png" alt="Fresh TeachPad worksheet result" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · student output, answer key, and marking scheme</figcaption><img src="../fresh-account-comparisons/worksheet/result-editor/desktop/worksheet-result.png" alt="Musaned worksheet output at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+  <section class="comparison" data-comparison="lesson-plan-output">
+    <h3>Lesson plan — Fresh result and editor evidence</h3>
+    <div class="columns">
+      <figure><figcaption>TeachPad · fresh lesson-plan result</figcaption><img src="../../teachpad/fresh-account/lesson-plan/09-result/viewport.png" alt="Fresh TeachPad lesson-plan result" loading="lazy" decoding="async"></figure>
+      <figure><figcaption>Musaned · lesson-plan output</figcaption><img src="../fresh-account-comparisons/lesson-plan/result-editor/desktop/09-result.png" alt="Musaned lesson-plan output at 1440 pixels" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

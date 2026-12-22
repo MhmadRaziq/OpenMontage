@@ -9,6 +9,7 @@ import { demoAssessmentProfile, reviewedWorksheetArtifact } from "../src/documen
 import { buildMonthlyExamDocument } from "../src/document-engine/monthly-exam-document.ts";
 import { renderAssessmentDocument } from "../src/document-engine/renderer.ts";
 import { examTypeOptions, isSupportedExamDocumentType, supportedExamDocumentType } from "../src/lib/exam-types.ts";
+import { visibleDocumentTypeCards } from "../src/lib/document-types.ts";
 
 const mainSource = readFileSync("src/main.tsx", "utf8");
 const builderCss = readFileSync("src/exam-builder.css", "utf8");
@@ -60,12 +61,12 @@ function configPageSource(): string {
 
 test("exam type selector renders the school assessment choices", () => {
   assert.deepEqual(examTypeOptions.map((option) => option.value), [
-    "daily_exam", "monthly_exam", "daily_exam_2", "midterm_exam", "final_exam",
+    "daily_exam", "monthly_exam", "daily_exam_2", "final_exam", "midterm_exam",
   ]);
   assert.deepEqual(examTypeOptions.map((option) => option.labelAr), [
-    "يومي 1", "اختبار شهري", "يومي 2", "اختبار نصفي", "اختبار نهائي",
+    "يومي 1", "اختبار شهري", "يومي 2", "اختبار نهائي", "اختبار نصفي",
   ]);
-  assert.deepEqual(examTypeOptions.map((option) => option.enabled), [true, true, true, false, true]);
+  assert.deepEqual(examTypeOptions.map((option) => option.enabled), [true, true, true, true, false]);
 
   for (const text of [
     "اختر نوع الاختبار المطلوب إنشاؤه.",
@@ -88,6 +89,11 @@ test("exam type selector renders the school assessment choices", () => {
   assert.doesNotMatch(mainSource, /[\u{1F300}-\u{1FAFF}]/u);
   assert.match(indexHtml, /<html lang="ar" dir="rtl">/u);
   assert.ok(examHeaderSource.includes('dir="rtl" lang="ar"'));
+});
+
+test("visible document types contain each assessment subtype exactly once", () => {
+  const ids = visibleDocumentTypeCards().map((card) => card.id);
+  assert.equal(new Set(ids).size, ids.length);
 });
 
 test("school assessment subtypes are selectable; unsupported midterm stays blocked", () => {
@@ -134,7 +140,9 @@ test("local authentic emblem asset is transparent, emblem-only and print-safe", 
   assert.equal((monthlyHtml.match(/class="assessment-exam-crest"/gu) ?? []).length, 1);
   assert.ok(monthlyHtml.includes(`src="${PALESTINIAN_EMBLEM_SRC}"`));
   assert.doesNotMatch(monthlyHtml, /https?:\/\//u);
-  assert.doesNotMatch(monthlyHtml, /دولة فلسطين|وزارة التربية والتعليم|المركز الوطني للقياس والتقويم/u);
+  assert.match(monthlyHtml, /دولـــــــــة فلســــــــــــطين/u);
+  assert.match(monthlyHtml, /وزارة التربية و التعليم العالي/u);
+  assert.doesNotMatch(monthlyHtml, /المركز الوطني للقياس والتقويم/u);
 });
 
 test("worksheet stays lighter and never renders the emblem", () => {
@@ -163,16 +171,19 @@ test("builder preview and final exam header share the same formal data", () => {
 
   for (const text of [
     PALESTINIAN_EMBLEM_SRC,
+    "دولـــــــــة فلســــــــــــطين",
+    "وزارة التربية و التعليم العالي",
+    "مديرية التربية والتعليم",
+    "مدرسة",
     "اختبار شهري",
     "العلوم والحياة",
-    "الصف الثامن الأساسي",
+    "الثامن الأساسي",
     "الفصل الدراسي الأول",
     "٢٠٢٦/٢٠٢٧",
     "مدرسة النور الأساسية",
-    "اليوم:</strong> __________",
-    "التاريخ:</strong> __________",
-    "٣٥ دقيقة",
-    "٢٠",
+    "التاريخ:</strong> ____ / ____ / ٢٠٢٦",
+    "المدة الزمنية:</strong> ٣٥ دقيقة",
+    "العلامة الكلية:</strong> ٢٠",
     "اسم الطالب",
     'dir="rtl" lang="ar"',
     'data-exam-origin="school-generated"',
@@ -182,26 +193,26 @@ test("builder preview and final exam header share the same formal data", () => {
   }
 });
 
-test("formal header hierarchy preserves RTL and unit/lesson spacing", () => {
+test("formal header hierarchy preserves RTL and never repeats the unit/lesson scope", () => {
   const crest = monthlyHtml.indexOf("assessment-exam-crest");
   const right = monthlyHtml.indexOf("assessment-exam-cell--right");
   const center = monthlyHtml.indexOf("assessment-exam-cell--center");
   const left = monthlyHtml.indexOf("assessment-exam-cell--left");
   const title = monthlyHtml.indexOf("<h1>اختبار شهري</h1>");
-  const scope = monthlyHtml.indexOf("assessment-exam-scope");
   const student = monthlyHtml.indexOf("اسم الطالب");
   const instructions = monthlyHtml.indexOf("assessment-instructions");
 
-  assert.ok(right >= 0 && right < center && center < crest && crest < title && title < left);
-  assert.ok(left < scope && scope < student && student < instructions);
-  assert.match(monthlyHtml, /assessment-exam-cell--right[\s\S]*اسم المدرسة:[\s\S]*مديرية التربية والتعليم:[\s\S]*الصف:/u);
-  assert.match(monthlyHtml, /assessment-exam-cell--center[\s\S]*المبحث:[\s\S]*الفصل الدراسي:[\s\S]*العام الدراسي:/u);
+  assert.ok(right >= 0 && right < center && center < crest && crest < left && left < title);
+  assert.ok(title < student && student < instructions);
+  assert.match(monthlyHtml, /assessment-exam-cell--right[\s\S]*دولـــــــــة فلســــــــــــطين[\s\S]*وزارة التربية و التعليم العالي[\s\S]*مديرية التربية والتعليم:[\s\S]*مدرسة:/u);
+  assert.match(monthlyHtml, /assessment-exam-cell--center[\s\S]*assessment-exam-crest/u);
+  assert.match(monthlyHtml, /assessment-exam-cell--left[\s\S]*المبحث:[\s\S]*الصف:[\s\S]*التاريخ:[\s\S]*المدة الزمنية:/u);
+  assert.match(monthlyHtml, /assessment-exam-title-row[\s\S]*اختبار شهري[\s\S]*العلامة الكلية:/u);
   assert.match(monthlyHtml, /لواء المركزية/u);
   assert.doesNotMatch(monthlyHtml, /مديرية التربية والتعليم: مديرية التربية والتعليم/u);
-  assert.match(monthlyHtml, /الوحدة: الخلية والحياة/u);
-  assert.match(monthlyHtml, /الدرس: المجاهر/u);
-  assert.doesNotMatch(monthlyHtml, /الخلية والحياة\s*الدرس/u);
-  assert.match(documentCss, /\.assessment-exam-scope\s*\{[^}]*display:\s*flex[^}]*gap:/su);
+  // The unit/lesson scope row was removed from the formal exam header for good.
+  assert.doesNotMatch(monthlyHtml, /assessment-exam-scope|الوحدة:|الدرس:/u);
+  assert.doesNotMatch(documentCss, /assessment-exam-scope/u);
   assert.match(documentCss, /\.assessment-exam-crest\s*\{[^}]*width:\s*auto[^}]*height:\s*76px[^}]*object-fit:\s*contain/su);
   assert.match(documentCss, /@media print\s*\{[\s\S]*\.assessment-exam-crest\s*\{[^}]*height:\s*76px/su);
 });

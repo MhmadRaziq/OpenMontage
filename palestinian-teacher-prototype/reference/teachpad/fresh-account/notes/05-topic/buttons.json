@@ -1,0 +1,248 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1.5 text-sm font-black text-pink-700 transition hover:text-pink-600"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dismiss",
+    "disabled": false,
+    "className": "shrink-0 rounded-full p-1.5 text-fg-muted transition hover:bg-teachpad-input hover:text-fg"
+  },
+  {
+    "text": "1",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "2",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "3",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "4",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "5",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "6",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "7",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base bg-gradient-to-r from-pink-500 to-pink-600 text-white shadow-[0_4px_12px_rgba(244,95,152,0.25)]"
+  },
+  {
+    "text": "8",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "9",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "10",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "11",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "12",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-pink-200 bg-white text-fg hover:border-pink-200 hover:bg-pink-50"
+  },
+  {
+    "text": "English",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Fine Arts",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Hindi",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Mathematics",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card border px-3.5 py-2.5 text-left text-xs transition-all duration-150 sm:text-sm cursor-pointer bg-gradient-to-r from-pink-500 to-pink-600 text-white border-pink-500 shadow-sm font-bold"
+  },
+  {
+    "text": "Sanskrit",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Science",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Social Science",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Vocational Education",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "",
+    "ariaLabel": "View cover for Ganita Prakash",
+    "disabled": false,
+    "className": "absolute bottom-1 right-1 flex h-4 w-4 items-center justify-center rounded bg-white/90 text-slate-600 opacity-0 shadow-xs transition-opacity hover:bg-white hover:text-fg group-hover:opacity-100"
+  },
+  {
+    "text": "",
+    "ariaLabel": "View cover for Ganita Prakash Part II",
+    "disabled": false,
+    "className": "absolute bottom-1 right-1 flex h-4 w-4 items-center justify-center rounded bg-white/90 text-slate-600 opacity-0 shadow-xs transition-opacity hover:bg-white hover:text-fg group-hover:opacity-100"
+  },
+  {
+    "text": "1. Large Numbers Around Us",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "2. Arithmetic Expressions",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "3. A Peek Beyond the Point",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "4. Expressions Using Letter-Numbers",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "5. Parallel and Intersecting Lines",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card border px-3.5 py-2.5 text-left text-xs transition-all duration-150 sm:text-sm cursor-pointer bg-gradient-to-r from-pink-500 to-pink-600 text-white border-pink-500 shadow-sm font-bold"
+  },
+  {
+    "text": "6. Number Play",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "7. A Tale of Three Intersecting Lines",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "8. Working with Fractions",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-2.5 rounded-card px-3.5 py-2.5 text-left text-xs font-semibold transition-all duration-150 sm:text-sm cursor-pointer border border-teachpad-cardBorder bg-white text-fg hover:border-pink-200 hover:bg-pink-50/50"
+  },
+  {
+    "text": "Parallel and Intersecting Lines",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1 rounded-full border border-pink-200 bg-pink-50 px-2.5 py-1 text-xs font-medium text-pink-700 transition-colors hover:bg-pink-100"
+  },
+  {
+    "text": "Cancel",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "text-sm font-semibold text-fg-muted transition-colors hover:text-pink-600"
+  },
+  {
+    "text": "Next",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card bg-gradient-to-r from-pink-500 to-pink-600 px-5 text-sm font-bold text-white shadow-[0_10px_22px_rgba(244,95,152,0.2)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_rgba(244,95,152,0.3)] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0 max-sm:px-4 max-sm:text-xs"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]

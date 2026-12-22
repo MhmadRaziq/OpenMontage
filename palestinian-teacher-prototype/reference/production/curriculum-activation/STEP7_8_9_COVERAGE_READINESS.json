@@ -1,0 +1,517 @@
+{
+  "generatedAt": "2026-12-08T11:20:05.434Z",
+  "step7_archetypeCoverage": {
+    "EARLY_PRIMARY": {
+      "archetypeId": "EARLY_PRIMARY",
+      "catalogHasSource": true,
+      "booksInCohort": 1,
+      "booksWithLessonStructure": 1,
+      "lessonsReviewed": 3,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "WITH_LESSON_STRUCTURE"
+    },
+    "LANGUAGE_ARABIC": {
+      "archetypeId": "LANGUAGE_ARABIC",
+      "catalogHasSource": true,
+      "booksInCohort": 5,
+      "booksWithLessonStructure": 0,
+      "lessonsReviewed": 0,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "CATALOG_ONLY_NO_STRUCTURE"
+    },
+    "LANGUAGE_ENGLISH": {
+      "archetypeId": "LANGUAGE_ENGLISH",
+      "catalogHasSource": true,
+      "booksInCohort": 1,
+      "booksWithLessonStructure": 0,
+      "lessonsReviewed": 0,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "CATALOG_ONLY_NO_STRUCTURE"
+    },
+    "MATHEMATICS": {
+      "archetypeId": "MATHEMATICS",
+      "catalogHasSource": true,
+      "booksInCohort": 2,
+      "booksWithLessonStructure": 0,
+      "lessonsReviewed": 0,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "CATALOG_ONLY_NO_STRUCTURE"
+    },
+    "SCIENCE": {
+      "archetypeId": "SCIENCE",
+      "catalogHasSource": true,
+      "booksInCohort": 1,
+      "booksWithLessonStructure": 1,
+      "lessonsReviewed": 3,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "WITH_LESSON_STRUCTURE"
+    },
+    "HUMANITIES_SOCIAL": {
+      "archetypeId": "HUMANITIES_SOCIAL",
+      "catalogHasSource": true,
+      "booksInCohort": 1,
+      "booksWithLessonStructure": 0,
+      "lessonsReviewed": 0,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "CATALOG_ONLY_NO_STRUCTURE"
+    },
+    "ISLAMIC_STUDIES": {
+      "archetypeId": "ISLAMIC_STUDIES",
+      "catalogHasSource": true,
+      "booksInCohort": 5,
+      "booksWithLessonStructure": 1,
+      "lessonsReviewed": 3,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "WITH_LESSON_STRUCTURE"
+    },
+    "COMPUTER_TECHNOLOGY": {
+      "archetypeId": "COMPUTER_TECHNOLOGY",
+      "catalogHasSource": true,
+      "booksInCohort": 2,
+      "booksWithLessonStructure": 1,
+      "lessonsReviewed": 3,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "WITH_LESSON_STRUCTURE"
+    },
+    "VOCATIONAL_THEORY": {
+      "archetypeId": "VOCATIONAL_THEORY",
+      "catalogHasSource": true,
+      "booksInCohort": 2,
+      "booksWithLessonStructure": 0,
+      "lessonsReviewed": 0,
+      "hasCurrentConfirmedSource": true,
+      "coverageLevel": "CATALOG_ONLY_NO_STRUCTURE"
+    },
+    "PROGRAMMING_PRACTICAL": {
+      "archetypeId": "PROGRAMMING_PRACTICAL",
+      "catalogHasSource": false,
+      "booksInCohort": 0,
+      "booksWithLessonStructure": 0,
+      "lessonsReviewed": 0,
+      "hasCurrentConfirmedSource": false,
+      "coverageLevel": "ABSENT_FROM_CATALOG"
+    }
+  },
+  "step8_assessmentProfileCoverage": {
+    "EARLY_PRIMARY": {
+      "archetypeId": "EARLY_PRIMARY",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": true,
+      "applicableTools": [
+        "worksheet",
+        "lesson_plan"
+      ],
+      "notApplicableReason": null
+    },
+    "LANGUAGE_ARABIC": {
+      "archetypeId": "LANGUAGE_ARABIC",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": "Source exists but no lesson structure - limited to worksheet only"
+    },
+    "LANGUAGE_ENGLISH": {
+      "archetypeId": "LANGUAGE_ENGLISH",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": "Source exists but no lesson structure - limited to worksheet only"
+    },
+    "MATHEMATICS": {
+      "archetypeId": "MATHEMATICS",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": "Source exists but no lesson structure - limited to worksheet only"
+    },
+    "SCIENCE": {
+      "archetypeId": "SCIENCE",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": true,
+      "applicableTools": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "notApplicableReason": null
+    },
+    "HUMANITIES_SOCIAL": {
+      "archetypeId": "HUMANITIES_SOCIAL",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": "Source exists but no lesson structure - limited to worksheet only"
+    },
+    "ISLAMIC_STUDIES": {
+      "archetypeId": "ISLAMIC_STUDIES",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": true,
+      "applicableTools": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "notApplicableReason": null
+    },
+    "COMPUTER_TECHNOLOGY": {
+      "archetypeId": "COMPUTER_TECHNOLOGY",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": true,
+      "applicableTools": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "notApplicableReason": null
+    },
+    "VOCATIONAL_THEORY": {
+      "archetypeId": "VOCATIONAL_THEORY",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": false,
+      "cohortHasBooks": true,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": "Source exists but no lesson structure - limited to worksheet only"
+    },
+    "VOCATIONAL_PRACTICAL": {
+      "archetypeId": "VOCATIONAL_PRACTICAL",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": false,
+      "isProgrammingPractical": false,
+      "isVocationalPractical": true,
+      "cohortHasBooks": false,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": null
+    },
+    "PROGRAMMING_PRACTICAL": {
+      "archetypeId": "PROGRAMMING_PRACTICAL",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "allowsObjectiveQuestions": true,
+      "isProgrammingPractical": true,
+      "isVocationalPractical": false,
+      "cohortHasBooks": false,
+      "cohortHasStructure": false,
+      "applicableTools": [
+        "worksheet"
+      ],
+      "notApplicableReason": "No source book in catalog for this archetype"
+    }
+  },
+  "step9_groundingReadiness": {
+    "summary": {
+      "totalLessons": 12,
+      "readyNoProvider": 0,
+      "readyOnDemand": 0,
+      "needsReview": 12,
+      "blocked": 0,
+      "providerCallsRequired": 0
+    },
+    "lessons": [
+      {
+        "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-1-lesson-1",
+        "bookEditionId": "ps-edition-c7c61c84958a9f0b9570",
+        "gradeNum": 1,
+        "archetypeId": "EARLY_PRIMARY",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-c7c61c84958a9f0b9570-ps-edition-c7c61c84958a9f0b9570-unit-1-lesson-1"
+      },
+      {
+        "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-2-lesson-2",
+        "bookEditionId": "ps-edition-c7c61c84958a9f0b9570",
+        "gradeNum": 1,
+        "archetypeId": "EARLY_PRIMARY",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-c7c61c84958a9f0b9570-ps-edition-c7c61c84958a9f0b9570-unit-2-lesson-2"
+      },
+      {
+        "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-3-lesson-2",
+        "bookEditionId": "ps-edition-c7c61c84958a9f0b9570",
+        "gradeNum": 1,
+        "archetypeId": "EARLY_PRIMARY",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": false,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-c7c61c84958a9f0b9570-ps-edition-c7c61c84958a9f0b9570-unit-3-lesson-2"
+      },
+      {
+        "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-1-lesson-1",
+        "bookEditionId": "ps-edition-ce16a04cb0d45feb1c93",
+        "gradeNum": 7,
+        "archetypeId": "COMPUTER_TECHNOLOGY",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-ce16a04cb0d45feb1c93-ps-edition-ce16a04cb0d45feb1c93-unit-1-lesson-1"
+      },
+      {
+        "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-2-lesson-2",
+        "bookEditionId": "ps-edition-ce16a04cb0d45feb1c93",
+        "gradeNum": 7,
+        "archetypeId": "COMPUTER_TECHNOLOGY",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-ce16a04cb0d45feb1c93-ps-edition-ce16a04cb0d45feb1c93-unit-2-lesson-2"
+      },
+      {
+        "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-3-lesson-3",
+        "bookEditionId": "ps-edition-ce16a04cb0d45feb1c93",
+        "gradeNum": 7,
+        "archetypeId": "COMPUTER_TECHNOLOGY",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": false,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-ce16a04cb0d45feb1c93-ps-edition-ce16a04cb0d45feb1c93-unit-3-lesson-3"
+      },
+      {
+        "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-1-lesson-1",
+        "bookEditionId": "ps-edition-20879716e7aa609dfa5b",
+        "gradeNum": 10,
+        "archetypeId": "ISLAMIC_STUDIES",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": false,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-20879716e7aa609dfa5b-ps-edition-20879716e7aa609dfa5b-unit-1-lesson-1"
+      },
+      {
+        "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-2-lesson-1",
+        "bookEditionId": "ps-edition-20879716e7aa609dfa5b",
+        "gradeNum": 10,
+        "archetypeId": "ISLAMIC_STUDIES",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-20879716e7aa609dfa5b-ps-edition-20879716e7aa609dfa5b-unit-2-lesson-1"
+      },
+      {
+        "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-2-lesson-2",
+        "bookEditionId": "ps-edition-20879716e7aa609dfa5b",
+        "gradeNum": 10,
+        "archetypeId": "ISLAMIC_STUDIES",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-20879716e7aa609dfa5b-ps-edition-20879716e7aa609dfa5b-unit-2-lesson-2"
+      },
+      {
+        "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-1-lesson-1",
+        "bookEditionId": "ps-edition-5bc009103a9edbb96b7a",
+        "gradeNum": 12,
+        "archetypeId": "SCIENCE",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-5bc009103a9edbb96b7a-ps-edition-5bc009103a9edbb96b7a-unit-1-lesson-1"
+      },
+      {
+        "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-3-lesson-1",
+        "bookEditionId": "ps-edition-5bc009103a9edbb96b7a",
+        "gradeNum": 12,
+        "archetypeId": "SCIENCE",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": true,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-5bc009103a9edbb96b7a-ps-edition-5bc009103a9edbb96b7a-unit-3-lesson-1"
+      },
+      {
+        "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-4-lesson-2",
+        "bookEditionId": "ps-edition-5bc009103a9edbb96b7a",
+        "gradeNum": 12,
+        "archetypeId": "SCIENCE",
+        "reviewState": "AUTO_INFERRED_NEEDS_REVIEW",
+        "hasSource": false,
+        "pageBoundsValid": false,
+        "groundingReadiness": "NEEDS_REVIEW",
+        "reason": "No source text extracted; human review required before pack preparation",
+        "providerCallRequired": false,
+        "packIdentity": "pack-ps-edition-5bc009103a9edbb96b7a-ps-edition-5bc009103a9edbb96b7a-unit-4-lesson-2"
+      }
+    ]
+  }
+}

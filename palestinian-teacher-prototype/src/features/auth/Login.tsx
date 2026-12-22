@@ -1,8 +1,7 @@
+import { ExtractedLoginFrame, CapturedAuthHeading, CapturedGoogle, CapturedField, CapturedSubmit } from "../extracted-app/LoginFrame";
 import { CredentialForm } from "./CredentialForm";
 import { useEffect, useState, type FormEvent } from "react";
 import { ArrowLeft, Mail } from "lucide-react";
-import { ProductShowcase } from "../ProductShowcase";
-import { Brand } from "./Brand";
 import type { TeacherAuth } from "./model";
 
 const resendSeconds = 60;
@@ -74,14 +73,8 @@ export function Login({ auth, onGoogle, onLocal, problem }: {
     }
   }
 
-  return <main className="auth-page">
-    <div className="auth-panel login-panel">
-      <div className="auth-content">
-        <Brand />
-        <div className="auth-heading">
-          <h1>مرحبا بك</h1>
-          <p>أنشئ مواردك التعليمية مباشرة من المنهاج.</p>
-        </div>
+  return <ExtractedLoginFrame>
+        <CapturedAuthHeading title="مرحبا بك" subtitle="أنشئ مواردك التعليمية مباشرة من المنهاج." />
         {auth?.passwordSignIn ? <CredentialForm auth={auth} onLocal={onLocal} /> : onLocal ? <>
           <button type="button" className="auth-primary" disabled={busy} onClick={async () => {
             setBusy(true);
@@ -91,21 +84,15 @@ export function Login({ auth, onGoogle, onLocal, problem }: {
           }}>المتابعة بالحساب المحلي</button>
           <p className="auth-note">تجربة محلية على هذا الجهاز.</p>
         </> : <>
-        <button type="button" className="auth-google" disabled={!auth || busy} onClick={() => void google()}>
-          <img src={import.meta.env.BASE_URL + "auth-google.svg"} width={20} height={20} alt="" /> المتابعة باستخدام Google
-        </button>
+        <CapturedGoogle disabled={!auth || busy} onClick={() => void google()} />
         <div className="auth-divider"><span>أو</span></div>
         {sent && <p className="auth-sent" role="status">أرسلنا رمز الدخول إلى بريدك الإلكتروني <bdi dir="ltr">{email}</bdi></p>}
         <form className="auth-form" onSubmit={(event) => void submit(event)}>
-          {sent ? <label key="code">رمز الدخول
-            <input dir="ltr" className="auth-otp" autoFocus type="text" inputMode="numeric" autoComplete="one-time-code" maxLength={6}
-              value={code} onChange={(event) => setCode(westernDigits(event.target.value))} placeholder="000000" required />
-          </label> : <label key="email">البريد الإلكتروني
-            <input dir="ltr" type="email" autoComplete="email" value={email} onChange={(event) => setEmail(event.target.value)} placeholder="teacher@example.com" required />
-          </label>}
-          <button className="auth-primary" disabled={!auth || busy || (sent && code.length !== 6)}>
+          {sent ? <CapturedField key="code" name="code" label="رمز الدخول" value={code} onChange={value=>setCode(westernDigits(value))} autoComplete="one-time-code" maxLength={6} placeholder="000000" />
+            : <CapturedField key="email" name="email" label="البريد الإلكتروني" type="email" value={email} onChange={setEmail} autoComplete="email" placeholder="teacher@example.com" />}
+          <CapturedSubmit disabled={!auth || busy || (sent && code.length !== 6)}>
             {sent ? "تأكيد" : "أرسل رمز الدخول"} {sent ? <ArrowLeft size={17} /> : <Mail size={17} />}
-          </button>
+          </CapturedSubmit>
           {sent && <div className="auth-email-actions">
             <button type="button" className="auth-text" disabled={busy || seconds > 0} onClick={() => void send()}>
               إعادة إرسال الرمز {seconds > 0 && <bdi>({seconds})</bdi>}
@@ -124,8 +111,5 @@ export function Login({ auth, onGoogle, onLocal, problem }: {
         </p>}
         {problem === "profile" && <button type="button" className="auth-secondary" onClick={() => location.reload()}>إعادة المحاولة</button>}
         {!auth?.passwordSignIn && !onLocal && !sent && <p className="auth-note">ليس لديك حساب؟ يتم إنشاء حسابك تلقائيا عند المتابعة.</p>}
-      </div>
-      <aside className="auth-art login-art" aria-hidden="true"><ProductShowcase task="worksheet" format="feature" /></aside>
-    </div>
-  </main>;
+  </ExtractedLoginFrame>;
 }

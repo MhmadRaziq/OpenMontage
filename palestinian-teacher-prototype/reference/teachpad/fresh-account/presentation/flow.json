@@ -1,0 +1,474 @@
+{
+  "tool": "Presentation",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "01-input",
+      "label": "Input",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "entry"
+      },
+      "resultState": "Input",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "01-input/viewport.png",
+        "fullPageScreenshot": "01-input/full-page.png",
+        "htmlSnapshot": "01-input/index.html",
+        "domStructure": "01-input/dom-structure.json",
+        "layout": "01-input/layout.json",
+        "cssDirectory": "01-input/css/",
+        "stylesheetReferences": "01-input/stylesheet-refs.json",
+        "animationEvidence": "01-input/animations.json",
+        "visibleText": "01-input/visible-text.txt",
+        "formValues": "01-input/form-values.json",
+        "buttons": "01-input/buttons.json",
+        "networkEndpoints": "01-input/network-endpoints.json",
+        "stateMetadata": "01-input/state.json"
+      }
+    },
+    {
+      "id": "02-grade-selected",
+      "label": "Grade Selected",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "01-input"
+      },
+      "resultState": "Grade Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "02-grade-selected/viewport.png",
+        "fullPageScreenshot": "02-grade-selected/full-page.png",
+        "htmlSnapshot": "02-grade-selected/index.html",
+        "domStructure": "02-grade-selected/dom-structure.json",
+        "layout": "02-grade-selected/layout.json",
+        "cssDirectory": "02-grade-selected/css/",
+        "stylesheetReferences": "02-grade-selected/stylesheet-refs.json",
+        "animationEvidence": "02-grade-selected/animations.json",
+        "visibleText": "02-grade-selected/visible-text.txt",
+        "formValues": "02-grade-selected/form-values.json",
+        "buttons": "02-grade-selected/buttons.json",
+        "networkEndpoints": "02-grade-selected/network-endpoints.json",
+        "stateMetadata": "02-grade-selected/state.json"
+      }
+    },
+    {
+      "id": "03-subject-selected",
+      "label": "Subject Selected",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "02-grade-selected"
+      },
+      "resultState": "Subject Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "03-subject-selected/viewport.png",
+        "fullPageScreenshot": "03-subject-selected/full-page.png",
+        "htmlSnapshot": "03-subject-selected/index.html",
+        "domStructure": "03-subject-selected/dom-structure.json",
+        "layout": "03-subject-selected/layout.json",
+        "cssDirectory": "03-subject-selected/css/",
+        "stylesheetReferences": "03-subject-selected/stylesheet-refs.json",
+        "animationEvidence": "03-subject-selected/animations.json",
+        "visibleText": "03-subject-selected/visible-text.txt",
+        "formValues": "03-subject-selected/form-values.json",
+        "buttons": "03-subject-selected/buttons.json",
+        "networkEndpoints": "03-subject-selected/network-endpoints.json",
+        "stateMetadata": "03-subject-selected/state.json"
+      }
+    },
+    {
+      "id": "04-chapter-selected",
+      "label": "Chapter Selected",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "03-subject-selected"
+      },
+      "resultState": "Chapter Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "04-chapter-selected/viewport.png",
+        "fullPageScreenshot": "04-chapter-selected/full-page.png",
+        "htmlSnapshot": "04-chapter-selected/index.html",
+        "domStructure": "04-chapter-selected/dom-structure.json",
+        "layout": "04-chapter-selected/layout.json",
+        "cssDirectory": "04-chapter-selected/css/",
+        "stylesheetReferences": "04-chapter-selected/stylesheet-refs.json",
+        "animationEvidence": "04-chapter-selected/animations.json",
+        "visibleText": "04-chapter-selected/visible-text.txt",
+        "formValues": "04-chapter-selected/form-values.json",
+        "buttons": "04-chapter-selected/buttons.json",
+        "networkEndpoints": "04-chapter-selected/network-endpoints.json",
+        "stateMetadata": "04-chapter-selected/state.json"
+      }
+    },
+    {
+      "id": "05-topic",
+      "label": "Topic",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "04-chapter-selected"
+      },
+      "resultState": "Topic",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "05-topic/viewport.png",
+        "fullPageScreenshot": "05-topic/full-page.png",
+        "htmlSnapshot": "05-topic/index.html",
+        "domStructure": "05-topic/dom-structure.json",
+        "layout": "05-topic/layout.json",
+        "cssDirectory": "05-topic/css/",
+        "stylesheetReferences": "05-topic/stylesheet-refs.json",
+        "animationEvidence": "05-topic/animations.json",
+        "visibleText": "05-topic/visible-text.txt",
+        "formValues": "05-topic/form-values.json",
+        "buttons": "05-topic/buttons.json",
+        "networkEndpoints": "05-topic/network-endpoints.json",
+        "stateMetadata": "05-topic/state.json"
+      }
+    },
+    {
+      "id": "06-customize",
+      "label": "Customize",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "05-topic"
+      },
+      "resultState": "Customize",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "06-customize/viewport.png",
+        "fullPageScreenshot": "06-customize/full-page.png",
+        "htmlSnapshot": "06-customize/index.html",
+        "domStructure": "06-customize/dom-structure.json",
+        "layout": "06-customize/layout.json",
+        "cssDirectory": "06-customize/css/",
+        "stylesheetReferences": "06-customize/stylesheet-refs.json",
+        "animationEvidence": "06-customize/animations.json",
+        "visibleText": "06-customize/visible-text.txt",
+        "formValues": "06-customize/form-values.json",
+        "buttons": "06-customize/buttons.json",
+        "networkEndpoints": "06-customize/network-endpoints.json",
+        "stateMetadata": "06-customize/state.json"
+      }
+    },
+    {
+      "id": "07-minimal-settings",
+      "label": "Minimal Settings",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "06-customize"
+      },
+      "resultState": "Minimal Settings",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "07-minimal-settings/viewport.png",
+        "fullPageScreenshot": "07-minimal-settings/full-page.png",
+        "htmlSnapshot": "07-minimal-settings/index.html",
+        "domStructure": "07-minimal-settings/dom-structure.json",
+        "layout": "07-minimal-settings/layout.json",
+        "cssDirectory": "07-minimal-settings/css/",
+        "stylesheetReferences": "07-minimal-settings/stylesheet-refs.json",
+        "animationEvidence": "07-minimal-settings/animations.json",
+        "visibleText": "07-minimal-settings/visible-text.txt",
+        "formValues": "07-minimal-settings/form-values.json",
+        "buttons": "07-minimal-settings/buttons.json",
+        "networkEndpoints": "07-minimal-settings/network-endpoints.json",
+        "stateMetadata": "07-minimal-settings/state.json"
+      }
+    },
+    {
+      "id": "08-content-options",
+      "label": "Content Options",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "07-minimal-settings"
+      },
+      "resultState": "Content Options",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "08-content-options/viewport.png",
+        "fullPageScreenshot": "08-content-options/full-page.png",
+        "htmlSnapshot": "08-content-options/index.html",
+        "domStructure": "08-content-options/dom-structure.json",
+        "layout": "08-content-options/layout.json",
+        "cssDirectory": "08-content-options/css/",
+        "stylesheetReferences": "08-content-options/stylesheet-refs.json",
+        "animationEvidence": "08-content-options/animations.json",
+        "visibleText": "08-content-options/visible-text.txt",
+        "formValues": "08-content-options/form-values.json",
+        "buttons": "08-content-options/buttons.json",
+        "networkEndpoints": "08-content-options/network-endpoints.json",
+        "stateMetadata": "08-content-options/state.json"
+      }
+    },
+    {
+      "id": "09-theme-selected",
+      "label": "Theme Selected",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "08-content-options"
+      },
+      "resultState": "Theme Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "09-theme-selected/viewport.png",
+        "fullPageScreenshot": "09-theme-selected/full-page.png",
+        "htmlSnapshot": "09-theme-selected/index.html",
+        "domStructure": "09-theme-selected/dom-structure.json",
+        "layout": "09-theme-selected/layout.json",
+        "cssDirectory": "09-theme-selected/css/",
+        "stylesheetReferences": "09-theme-selected/stylesheet-refs.json",
+        "animationEvidence": "09-theme-selected/animations.json",
+        "visibleText": "09-theme-selected/visible-text.txt",
+        "formValues": "09-theme-selected/form-values.json",
+        "buttons": "09-theme-selected/buttons.json",
+        "networkEndpoints": "09-theme-selected/network-endpoints.json",
+        "stateMetadata": "09-theme-selected/state.json"
+      }
+    },
+    {
+      "id": "10-generating",
+      "label": "Generating",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "09-theme-selected"
+      },
+      "resultState": "Generating",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "10-generating/viewport.png",
+        "fullPageScreenshot": "10-generating/full-page.png",
+        "htmlSnapshot": "10-generating/index.html",
+        "domStructure": "10-generating/dom-structure.json",
+        "layout": "10-generating/layout.json",
+        "cssDirectory": "10-generating/css/",
+        "stylesheetReferences": "10-generating/stylesheet-refs.json",
+        "animationEvidence": "10-generating/animations.json",
+        "visibleText": "10-generating/visible-text.txt",
+        "formValues": "10-generating/form-values.json",
+        "buttons": "10-generating/buttons.json",
+        "networkEndpoints": "10-generating/network-endpoints.json",
+        "stateMetadata": "10-generating/state.json"
+      }
+    },
+    {
+      "id": "11-writing-slides",
+      "label": "Writing Slides",
+      "route": "https://teachpad.in/dashboard/presentation-generator",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "10-generating"
+      },
+      "resultState": "Writing Slides",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "11-writing-slides/viewport.png",
+        "fullPageScreenshot": "11-writing-slides/full-page.png",
+        "htmlSnapshot": "11-writing-slides/index.html",
+        "domStructure": "11-writing-slides/dom-structure.json",
+        "layout": "11-writing-slides/layout.json",
+        "cssDirectory": "11-writing-slides/css/",
+        "stylesheetReferences": "11-writing-slides/stylesheet-refs.json",
+        "animationEvidence": "11-writing-slides/animations.json",
+        "visibleText": "11-writing-slides/visible-text.txt",
+        "formValues": "11-writing-slides/form-values.json",
+        "buttons": "11-writing-slides/buttons.json",
+        "networkEndpoints": "11-writing-slides/network-endpoints.json",
+        "stateMetadata": "11-writing-slides/state.json"
+      }
+    },
+    {
+      "id": "12-result",
+      "label": "Result",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "route-transition",
+        "from": "11-writing-slides"
+      },
+      "resultState": "Result",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "12-result/viewport.png",
+        "fullPageScreenshot": "12-result/full-page.png",
+        "htmlSnapshot": "12-result/index.html",
+        "domStructure": "12-result/dom-structure.json",
+        "layout": "12-result/layout.json",
+        "cssDirectory": "12-result/css/",
+        "stylesheetReferences": "12-result/stylesheet-refs.json",
+        "animationEvidence": "12-result/animations.json",
+        "visibleText": "12-result/visible-text.txt",
+        "formValues": "12-result/form-values.json",
+        "buttons": "12-result/buttons.json",
+        "networkEndpoints": "12-result/network-endpoints.json",
+        "stateMetadata": "12-result/state.json"
+      }
+    },
+    {
+      "id": "13-slide-2",
+      "label": "Slide 2",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "12-result"
+      },
+      "resultState": "Slide 2",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "13-slide-2/viewport.png",
+        "fullPageScreenshot": "13-slide-2/full-page.png",
+        "htmlSnapshot": "13-slide-2/index.html",
+        "domStructure": "13-slide-2/dom-structure.json",
+        "layout": "13-slide-2/layout.json",
+        "cssDirectory": "13-slide-2/css/",
+        "stylesheetReferences": "13-slide-2/stylesheet-refs.json",
+        "animationEvidence": "13-slide-2/animations.json",
+        "visibleText": "13-slide-2/visible-text.txt",
+        "formValues": "13-slide-2/form-values.json",
+        "buttons": "13-slide-2/buttons.json",
+        "networkEndpoints": "13-slide-2/network-endpoints.json",
+        "stateMetadata": "13-slide-2/state.json"
+      }
+    },
+    {
+      "id": "14-feedback-modal",
+      "label": "Feedback Modal",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "13-slide-2"
+      },
+      "resultState": "Feedback dialog captured; skipped without submitting.",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "14-feedback-modal/viewport.png",
+        "fullPageScreenshot": "14-feedback-modal/full-page.png",
+        "htmlSnapshot": "14-feedback-modal/index.html",
+        "domStructure": "14-feedback-modal/dom-structure.json",
+        "layout": "14-feedback-modal/layout.json",
+        "cssDirectory": "14-feedback-modal/css/",
+        "stylesheetReferences": "14-feedback-modal/stylesheet-refs.json",
+        "animationEvidence": "14-feedback-modal/animations.json",
+        "visibleText": "14-feedback-modal/visible-text.txt",
+        "formValues": "14-feedback-modal/form-values.json",
+        "buttons": "14-feedback-modal/buttons.json",
+        "networkEndpoints": "14-feedback-modal/network-endpoints.json",
+        "stateMetadata": "14-feedback-modal/state.json"
+      }
+    },
+    {
+      "id": "15-editor",
+      "label": "Editor",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "14-feedback-modal"
+      },
+      "resultState": "Editor",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "15-editor/viewport.png",
+        "fullPageScreenshot": "15-editor/full-page.png",
+        "htmlSnapshot": "15-editor/index.html",
+        "domStructure": "15-editor/dom-structure.json",
+        "layout": "15-editor/layout.json",
+        "cssDirectory": "15-editor/css/",
+        "stylesheetReferences": "15-editor/stylesheet-refs.json",
+        "animationEvidence": "15-editor/animations.json",
+        "visibleText": "15-editor/visible-text.txt",
+        "formValues": "15-editor/form-values.json",
+        "buttons": "15-editor/buttons.json",
+        "networkEndpoints": "15-editor/network-endpoints.json",
+        "stateMetadata": "15-editor/state.json"
+      }
+    },
+    {
+      "id": "16-edit-slide-content",
+      "label": "Edit Slide Content",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "15-editor"
+      },
+      "resultState": "Edit Slide Content",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "16-edit-slide-content/viewport.png",
+        "fullPageScreenshot": "16-edit-slide-content/full-page.png",
+        "htmlSnapshot": "16-edit-slide-content/index.html",
+        "domStructure": "16-edit-slide-content/dom-structure.json",
+        "layout": "16-edit-slide-content/layout.json",
+        "cssDirectory": "16-edit-slide-content/css/",
+        "stylesheetReferences": "16-edit-slide-content/stylesheet-refs.json",
+        "animationEvidence": "16-edit-slide-content/animations.json",
+        "visibleText": "16-edit-slide-content/visible-text.txt",
+        "formValues": "16-edit-slide-content/form-values.json",
+        "buttons": "16-edit-slide-content/buttons.json",
+        "networkEndpoints": "16-edit-slide-content/network-endpoints.json",
+        "stateMetadata": "16-edit-slide-content/state.json"
+      }
+    },
+    {
+      "id": "17-share-dialog",
+      "label": "Share Dialog",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "16-edit-slide-content"
+      },
+      "resultState": "Share dialog only; publish action not clicked.",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "17-share-dialog/viewport.png",
+        "fullPageScreenshot": "17-share-dialog/full-page.png",
+        "htmlSnapshot": "17-share-dialog/index.html",
+        "domStructure": "17-share-dialog/dom-structure.json",
+        "layout": "17-share-dialog/layout.json",
+        "cssDirectory": "17-share-dialog/css/",
+        "stylesheetReferences": "17-share-dialog/stylesheet-refs.json",
+        "animationEvidence": "17-share-dialog/animations.json",
+        "visibleText": "17-share-dialog/visible-text.txt",
+        "formValues": "17-share-dialog/form-values.json",
+        "buttons": "17-share-dialog/buttons.json",
+        "networkEndpoints": "17-share-dialog/network-endpoints.json",
+        "stateMetadata": "17-share-dialog/state.json"
+      }
+    },
+    {
+      "id": "18-pdf-export-attempt",
+      "label": "Pdf Export Attempt",
+      "route": "https://teachpad.in/dashboard/presentation-generator/output?id=2265fa68-7314-4c53-9e9e-cadad6ff4437&new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "17-share-dialog"
+      },
+      "resultState": "PDF export attempt; completion unverified; reported CORS and HTTP 415 errors.",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "18-pdf-export-attempt/viewport.png",
+        "fullPageScreenshot": "18-pdf-export-attempt/full-page.png",
+        "htmlSnapshot": "18-pdf-export-attempt/index.html",
+        "domStructure": "18-pdf-export-attempt/dom-structure.json",
+        "layout": "18-pdf-export-attempt/layout.json",
+        "cssDirectory": "18-pdf-export-attempt/css/",
+        "stylesheetReferences": "18-pdf-export-attempt/stylesheet-refs.json",
+        "animationEvidence": "18-pdf-export-attempt/animations.json",
+        "visibleText": "18-pdf-export-attempt/visible-text.txt",
+        "formValues": "18-pdf-export-attempt/form-values.json",
+        "buttons": "18-pdf-export-attempt/buttons.json",
+        "networkEndpoints": "18-pdf-export-attempt/network-endpoints.json",
+        "stateMetadata": "18-pdf-export-attempt/state.json",
+        "exportAttemptNotes": "18-pdf-export-attempt/export-attempt.json"
+      }
+    }
+  ]
+}

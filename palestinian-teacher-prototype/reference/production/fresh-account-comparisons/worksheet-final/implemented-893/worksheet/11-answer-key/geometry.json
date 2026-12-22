@@ -1,0 +1,272 @@
+{
+  "scrollY": 89,
+  "theme": "dark",
+  "elements": [
+    {
+      "selector": ".worksheet-output-heading h1",
+      "rect": {
+        "x": 20,
+        "y": 106.5,
+        "width": 853,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "28px",
+        "gap": "normal",
+        "lineHeight": "36px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".worksheet-secondary-row",
+      "rect": {
+        "x": 20,
+        "y": 334.5,
+        "width": 853,
+        "height": 44
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "4px 12px",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".worksheet-back",
+      "rect": {
+        "x": 735.734375,
+        "y": 79.5,
+        "width": 137.265625,
+        "height": 16
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(110, 231, 183)",
+        "fontSize": "12px",
+        "gap": "4px",
+        "lineHeight": "16px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".worksheet-output",
+      "rect": {
+        "x": 16,
+        "y": 76.5,
+        "width": 861,
+        "height": 1035.28125
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "0px 4px 24px"
+      }
+    },
+    {
+      "selector": ".worksheet-output-head",
+      "rect": {
+        "x": 20,
+        "y": 76.5,
+        "width": 853,
+        "height": 142
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "12px",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".worksheet-output-actions button",
+      "rect": {
+        "x": 796.546875,
+        "y": 182.5,
+        "width": 76.453125,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "8px",
+        "lineHeight": "16px",
+        "padding": "0px 12px"
+      }
+    },
+    {
+      "selector": ".worksheet-output-actions button",
+      "rect": {
+        "x": 713.90625,
+        "y": 182.5,
+        "width": 74.640625,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "8px",
+        "lineHeight": "16px",
+        "padding": "0px 12px"
+      }
+    },
+    {
+      "selector": ".worksheet-output-actions button",
+      "rect": {
+        "x": 610.453125,
+        "y": 182.5,
+        "width": 95.453125,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "8px",
+        "lineHeight": "16px",
+        "padding": "0px 12px"
+      }
+    },
+    {
+      "selector": ".worksheet-output-actions button",
+      "rect": {
+        "x": 524.015625,
+        "y": 182.5,
+        "width": 78.4375,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "color(srgb 0.124235 0.222588 0.272471)",
+        "borderRadius": "8px",
+        "boxShadow": "rgba(16, 24, 40, 0.06) 0px 1px 2px 0px",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "8px",
+        "lineHeight": "16px",
+        "padding": "0px 12px"
+      }
+    },
+    {
+      "selector": ".worksheet-output-sub",
+      "rect": {
+        "x": 20,
+        "y": 230.5,
+        "width": 853,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "8px 16px",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".worksheet-result-tabs .document-view-picker > button",
+      "rect": {
+        "x": 589.671875,
+        "y": 285.5,
+        "width": 278.328125,
+        "height": 40
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "fontSize": "14px",
+        "gap": "8px",
+        "lineHeight": "20px",
+        "padding": "0px 8px"
+      }
+    },
+    {
+      "selector": ".worksheet-result-tabs .document-view-picker > button",
+      "rect": {
+        "x": 307.34375,
+        "y": 285.5,
+        "width": 278.328125,
+        "height": 40
+      },
+      "style": {
+        "backgroundColor": "color(srgb 0.124235 0.222588 0.272471)",
+        "borderRadius": "8px",
+        "boxShadow": "color(srgb 0.252941 0.439216 0.443137) 0px -2px 0px 0px inset",
+        "color": "rgb(110, 231, 183)",
+        "fontSize": "14px",
+        "gap": "8px",
+        "lineHeight": "20px",
+        "padding": "0px 8px"
+      }
+    },
+    {
+      "selector": ".worksheet-result-tabs .document-view-picker > button",
+      "rect": {
+        "x": 25,
+        "y": 285.5,
+        "width": 278.34375,
+        "height": 40
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "fontSize": "14px",
+        "gap": "8px",
+        "lineHeight": "20px",
+        "padding": "0px 8px"
+      }
+    },
+    {
+      "selector": ".worksheet-document-sheet",
+      "rect": {
+        "x": 20,
+        "y": 388.5,
+        "width": 853,
+        "height": 699.28125
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "12px",
+        "boxShadow": "rgba(16, 24, 40, 0.06) 0px 4px 12px 0px",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "21.432px"
+      }
+    }
+  ]
+}

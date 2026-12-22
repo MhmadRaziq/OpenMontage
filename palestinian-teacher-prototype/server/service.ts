@@ -30,14 +30,16 @@ export function validateRequest(value: unknown): GenerationInput {
     throw invalid();
   if (documentType !== undefined && !isLiveDocumentType(documentType))
     throw new GenerationError("unsupported_document_type");
-  if (documentType !== undefined && documentType !== "worksheet" && task !== "exam") throw invalid();
+  // A typed document must agree with its task. Worksheet and Lesson Plan each
+  // have exactly one task; every assessment document type belongs to `exam`.
+  if (documentType !== undefined && !["worksheet", "lesson_plan"].includes(documentType) && task !== "exam") throw invalid();
   if (documentType === "worksheet" && task !== "worksheet") throw invalid();
+  if (documentType === "lesson_plan" && task !== "lesson_plan") throw invalid();
   if (
     !["gradeId", "subjectId", "semesterId", "unitId", "lessonId"].every((key) =>
       string(selection[key], 60),
     )
-  )
-    throw invalid();
+  ) throw invalid();
   if (
     !Array.isArray(config.lessonIds) ||
     !config.lessonIds.length ||
@@ -47,69 +49,77 @@ export function validateRequest(value: unknown): GenerationInput {
     !config.lessonIds.includes(selection.lessonId as string) ||
     (task === "lesson_plan" &&
       (config.lessonIds.length !== 1 || config.lessonIds[0] !== selection.lessonId))
-  )
-    throw invalid();
+  ) throw invalid();
+  if (!integer(
+    config.duration,
+    task === "lesson_plan" ? 20 : 5,
+    task === "lesson_plan" ? 120 : 180,
+  )) throw invalid();
+  if (!["سهل", "متوازن", "متقدم"].includes(String(config.difficulty))) throw invalid();
+  if (!["تلقائي", "تعلم نشط", "تعلم تعاوني"].includes(String(config.approach))) throw invalid();
   if (
-    !integer(
-      config.duration,
-      task === "lesson_plan" ? 20 : 5,
-      task === "lesson_plan" ? 120 : 180,
-    ) ||
-    !integer(config.target, 1, 200) ||
-    !["سهل", "متوازن", "متقدم"].includes(String(config.difficulty)) ||
-    !["تلقائي", "تعلم نشط", "تعلم تعاوني"].includes(String(config.approach)) ||
     typeof config.instructions !== "string" ||
-    config.instructions.length > 2000 ||
-    !Array.isArray(config.rows) ||
-    config.rows.length !== 4
-  )
-    throw invalid();
-  const seen = new Set<unknown>();
-  for (const row of config.rows) {
+      config.instructions.length > 2000
+    ) throw invalid();
+
+  // Lesson Plan does not use assessment fields (rows, target)
+  const isLessonPlan = task === "lesson_plan";
+
+  if (!isLessonPlan) {
+    if (!integer(config.target, 1, 200)) throw invalid();
     if (
-      !object(row) ||
-      !questionTypes.some((type) => type === row.type) ||
-      seen.has(row.type) ||
-      typeof row.enabled !== "boolean" ||
-      !integer(row.count, 1, 20) ||
-      !integer(row.marks, 1, 20)
+      !Array.isArray(config.rows) ||
+      config.rows.length !== 4
+    ) throw invalid();
+    const seen = new Set<unknown>();
+    for (const row of config.rows) {
+      if (
+        !object(row) ||
+        !questionTypes.some((type) => type === row.type) ||
+        seen.has(row.type) ||
+        typeof row.enabled !== "boolean" ||
+        !integer(row.count, 1, 20) ||
+        !integer(row.marks, 1, 20)
+      )
+        throw invalid();
+      seen.add(row.type);
+    }
+  }
+    // Whitelist fields rather than forward arbitrary request data to the model.
+    const input = {
+      task,
+      ...(documentType !== undefined ? { documentType } : {}),
+      selection: {
+        gradeId: selection.gradeId,
+        subjectId: selection.subjectId,
+        semesterId: selection.semesterId,
+        unitId: selection.unitId,
+        lessonId: selection.lessonId,
+      },
+      config: {
+        lessonIds: config.lessonIds,
+        duration: config.duration,
+        difficulty: config.difficulty,
+        approach: config.approach,
+        instructions: config.instructions,
+        ...(!isLessonPlan ? {
+          target: config.target as number,
+          rows: (config.rows as Array<{type: string; enabled: boolean; count: number; marks: number}>).map((row) => ({
+            type: row.type,
+            enabled: row.enabled,
+            count: row.count,
+            marks: row.marks,
+          })),
+        } : {}),
+      },
+    } as GenerationInput;
+    if (
+      task !== "lesson_plan" &&
+      (!mixTotal(input.config) ||
+        (task === "exam" && mixTotal(input.config) !== config.target))
     )
       throw invalid();
-    seen.add(row.type);
-  }
-  // Whitelist fields rather than forward arbitrary request data to the model.
-  const input = {
-    task,
-    ...(documentType !== undefined ? { documentType } : {}),
-    selection: {
-      gradeId: selection.gradeId,
-      subjectId: selection.subjectId,
-      semesterId: selection.semesterId,
-      unitId: selection.unitId,
-      lessonId: selection.lessonId,
-    },
-    config: {
-      lessonIds: config.lessonIds,
-      duration: config.duration,
-      target: config.target,
-      difficulty: config.difficulty,
-      approach: config.approach,
-      instructions: config.instructions,
-      rows: config.rows.map((row) => ({
-        type: row.type,
-        enabled: row.enabled,
-        count: row.count,
-        marks: row.marks,
-      })),
-    },
-  } as GenerationInput;
-  if (
-    task !== "lesson_plan" &&
-    (!mixTotal(input.config) ||
-      (task === "exam" && mixTotal(input.config) !== config.target))
-  )
-    throw invalid();
-  return input;
+    return input;
 }
 export function retrieveSources(input: GenerationInput, sources?: readonly LessonSource[]): LessonSource[] {
   return getLessonSources(input.selection, input.config.lessonIds, { sources }).flatMap((lesson) => lesson.sources);

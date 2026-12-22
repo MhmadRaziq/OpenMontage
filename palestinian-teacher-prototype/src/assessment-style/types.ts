@@ -11,7 +11,40 @@ export type SubjectId =
   | "social_studies"
   | "technology"
   | "vocational"
-  | "practical_training";
+  | "practical_training"
+  | "christian"
+  | "subject-specialization-mobile-applications"
+  | "subject-practical-training"
+  // Science sub-disciplines (Grades 10–12)
+  | "biology"
+  | "physics"
+  | "chemistry"
+  | "general_science"
+  // Vocational theory subjects (Grades 10–12)
+  | "subject-ac224dd8b71338b33ddb"
+  | "subject-d3230df5f7c49acbd323"
+  | "subject-5a205e6d436becd462c8"
+  | "subject-8622120952c7ab73e370"
+  | "subject-715534be58a273da4492"
+  // Islamic studies specializations (Grades 11–12)
+  | "subject-116f8b608fefaa19e65b"
+  | "subject-2a06f2b4bbadd97ab915"
+  | "subject-89e9bbdb02451753e9f4"
+  | "subject-e47d1ee7e1a08300ce63"
+  | "subject-6bf5da66b8ac5e54ac17"
+  // Humanities/social studies specializations (Grades 10–12)
+  | "subject-f0634f190bb7bd1850f3"
+  | "subject-1b1f75b72d02779f4f9c"
+  | "subject-5dd5f9e3508fafea6dfc"
+  // Arabic language specializations (Grades 11–12)
+  | "subject-d36fb72ce916b7ab6b27"
+  | "subject-c1d3278f4d1df2ee8165"
+  // Unmapped catalog subjects resolved by title evidence (Phase D)
+  | "subject-aad37fef17ca931970cd"
+  | "subject-d6da6ead696903188955"
+  | "subject-2210aff562127cf1143b"
+  | "subject-2eef2203b6eac974f526"
+  | "subject-768378d07994a863f544";
 export type DocumentTypeId = "worksheet" | "quiz" | "monthly_exam" | "midterm_exam" | "final_exam";
 export type Difficulty = "easy" | "balanced" | "challenging";
 export type CognitiveLevel = "knowledge" | "understanding" | "application" | "analysis";

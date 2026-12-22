@@ -281,7 +281,6 @@
 @media(max-width:600px){.quick-edit-panel .actions>button{min-height:44px;flex:1 1 130px}.quick-edit-panel{padding:14px}.quick-edit-panel .preview-dialog{max-width:calc(100vw - 16px)}}
 @media print{.quick-answer-page{break-before:page;page-break-before:always;border:0;margin:0;padding:0}.print-document,.assessment-print-document{overflow:visible}.print-document-bundle{width:100%;max-width:100%}}
 .quick-a4-measure .assessment-document,.quick-print-probe .assessment-document,.preview-sheet .assessment-document{width:auto;max-width:100%;box-sizing:border-box;margin-inline:0}
-.quick-a4-measure .assessment-exam-grid,.preview-sheet .assessment-exam-grid,.quick-print-probe .assessment-exam-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr)}
+.quick-a4-measure .assessment-exam-grid,.preview-sheet .assessment-exam-grid,.quick-print-probe .assessment-exam-grid{width:100%;table-layout:fixed}
 .quick-a4-measure .assessment-field,.quick-print-probe .assessment-field,.preview-sheet .assessment-field{white-space:normal;overflow-wrap:anywhere}
-.quick-a4-measure .assessment-exam-scope>span,.quick-print-probe .assessment-exam-scope>span,.preview-sheet .assessment-exam-scope>span{white-space:normal;overflow-wrap:anywhere}
-@media print{.assessment-exam-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr)}.assessment-field,.assessment-exam-scope>span{white-space:normal;overflow-wrap:anywhere}}
+@media print{.assessment-exam-grid{width:100%;table-layout:fixed}.assessment-field{white-space:normal;overflow-wrap:anywhere}}

@@ -1,0 +1,9 @@
+{
+  "action": "PDF export clicked once",
+  "completion": "unverified",
+  "observations": [
+    "The capture session reported image-fetch/CORS errors and an HTTP 415 response.",
+    "No successful download confirmation was established.",
+    "No publish/share action was taken."
+  ]
+}

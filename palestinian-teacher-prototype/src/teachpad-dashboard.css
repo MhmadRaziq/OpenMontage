@@ -83,21 +83,40 @@
    The TeachPad reconstruction is a light design; these overrides keep the
    same structure and rhythm while honouring the product's existing dark
    theme so the dashboard never renders white-on-white. */
-[data-theme="dark"] {
-  --tp-ink: #e6e9f2;
-  --tp-ink-strong: #f4f6fc;
-  --tp-muted: #a3a8b8;
-  --tp-secondary: #99a1b3;
-  --tp-placeholder: #78808f;
-  --tp-border: #242b3a;
-  --tp-canvas: #0b0e14;
-  --tp-panel: #141922;
-  --tp-soft: #171d27;
-  --tp-tag: #1b2130;
-  --tp-blue-soft: #16233d;
-  --tp-scrim: #05080ecc;
-  --tp-glass: #141922e6;
-  --tp-glass-strong: #141922f2;
+html.dark,
+html[data-theme="dark"] {
+  /* TeachPad `html.dark` block — verbatim palette */
+  --tp-ink: #eef3fc;
+  --tp-ink-strong: #f6f9ff;
+  --tp-muted: #a5b4cb;
+  --tp-secondary: #a5b4cb;
+  --tp-placeholder: #91a3bf;
+  --tp-border: #2d3d53;
+  --tp-canvas: #0c1424;
+  --tp-panel: #152136;
+  --tp-soft: #111c2e;
+  --tp-tag: #1d2b42;
+  --tp-blue: #73aeff;
+  --tp-blue-hover: #a2caff;
+  --tp-blue-soft: #1b3354;
+  --tp-blue-glow: #73aeff38;
+  --tp-ring: #73aeff80;
+  --tp-glass: #152136e6;
+  --tp-glass-strong: #152136f2;
+  --tp-scrim: #0009;
+
+  /* pastel washes — TeachPad dark */
+  --tp-pastel-mint: #173c35;
+  --tp-pastel-lavender: #2c2b49;
+  --tp-pastel-lilac: #382845;
+  --tp-pastel-aqua: #16363c;
+  --tp-pastel-sky: #19374b;
+  --tp-pastel-yellow: #3c3420;
+  --tp-pastel-peach: #402f2c;
+  --tp-pastel-pink: #40283d;
+  --tp-pastel-green: #283b28;
+  --tp-pastel-red: #422b35;
+
   --tp-shadow-e1: 0 1px 2px #00000059;
   --tp-shadow-e2: 0 4px 12px #00000066;
   --tp-shadow-card: 0 5px 18px #0000004d;
@@ -106,6 +125,11 @@
   --tp-shadow-hover: 0 24px 58px #00000073;
   --tp-shadow-hover-sm: 0 18px 42px #00000066;
   --tp-shadow-float: 0 16px 34px #00000080;
+}
+
+/* The dashboard shell itself follows the app theme attribute. */
+.app-shell[data-theme="dark"] {
+  color-scheme: dark;
 }
 
 /* ===== 2. Reduced motion (kit §9 — EXACT list behavior) ===== */
@@ -176,9 +200,13 @@ main.workspace:focus-visible {
      132px gutter, so it never consumes content width and the column can't
      collapse into a fixed-size strip pinned to one edge. */
   .tp-home {
-    inline-size: min(1480px, 100% - var(--tp-shell-gutter) * 2);
+    /* Mirror of the reference column: rail on the inline-start edge.
+       1440 viewport → 100px start gutter (rail + clearance), 28px end,
+       giving the same 1312px column the reference capture uses. */
+    inline-size: auto;
+    margin-inline-start: 100px;
+    margin-inline-end: 28px;
     padding-inline: 0;
-    margin-inline: auto;
     transition:
       inline-size 0.56s var(--tp-ease-rail),
       margin-inline-start 0.56s var(--tp-ease-rail);
@@ -622,6 +650,7 @@ main.workspace:focus-visible {
   justify-content: space-between;
   gap: 12px;
   margin-block-end: -12px; /* banner sits 12px above the gap-6 rhythm */
+  min-block-size: 56px;
   padding: 10px 16px;
   border: 1px solid var(--tp-border);
   border-radius: 18px;
@@ -726,8 +755,8 @@ main.workspace:focus-visible {
 }
 @media (min-width: 640px) {
   .tp-mascot {
-    inline-size: 128px;
-    block-size: 128px;
+    inline-size: 88px;
+    block-size: 88px;
   }
 }
 .tp-greeting h1 {
@@ -791,20 +820,41 @@ main.workspace:focus-visible {
 }
 .tp-stat-card {
   display: flex;
-  flex-direction: column;
   align-items: flex-start;
-  gap: 8px; /* inner gap-8 — EXACT */
-  min-block-size: 126px; /* §8 component dim; §4.5 min-h 116 */
-  padding: 12px; /* p-12 — EXACT */
-  border: 1px solid var(--tp-border);
-  border-radius: 12px; /* r12 — EXACT */
-  background: var(--tp-panel);
+  gap: 20px; /* icon → copy — reference 21px */
+  min-block-size: 126px;
+  padding: 18px 22px;
+  border: 1px solid transparent;
+  border-radius: 18px;
+  background: var(--tp-soft);
   box-shadow: var(--tp-shadow-card);
   text-align: start;
   cursor: pointer;
   transition: transform var(--duration-micro) var(--ease-premium),
     box-shadow var(--duration-micro) var(--ease-premium),
     border-color var(--duration-micro) var(--ease-premium);
+}
+/* Per-tone card wash — reference cards are tinted, not white */
+.tp-stat-mint { background: linear-gradient(160deg, #eefaf6, #e6f6ef); }
+.tp-stat-indigo { background: linear-gradient(160deg, #eef2ff, #e9eefe); }
+.tp-stat-violet { background: linear-gradient(160deg, #f6efff, #f0e8ff); }
+.tp-stat-blue { background: linear-gradient(160deg, #eff5ff, #e9f0ff); }
+.tp-stat-rose { background: linear-gradient(160deg, #fff1f6, #ffe9f2); }
+.tp-stat-sand { background: linear-gradient(160deg, #fffaf0, #fff4de); }
+.tp-stat-cyan { background: linear-gradient(160deg, #effafd, #e6f6fa); }
+.tp-stat-green { background: linear-gradient(160deg, #f4fce8, #ecf8d8); }
+.tp-stat-peach { background: linear-gradient(160deg, #fff4ee, #ffebe0); }
+.tp-stat-aqua { background: linear-gradient(160deg, #eefbfc, #e4f7f9); }
+
+.tp-stat-tile {
+  inline-size: 54px;
+  block-size: 54px;
+  border-radius: 16px;
+  box-shadow: 0 10px 22px rgba(16, 24, 40, 0.08), inset 0 1px 0 #ffffffcc;
+}
+.tp-stat-tile svg {
+  inline-size: 26px;
+  block-size: 26px;
 }
 .tp-stat-card:hover {
   transform: translateY(-4px); /* premium-sm — EXACT */
@@ -825,14 +875,21 @@ main.workspace:focus-visible {
   min-inline-size: 0;
 }
 .tp-stat-title {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 15px;
+  line-height: 21px;
   font-weight: 800;
   color: var(--tp-ink);
 }
+.tp-stat-value {
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 800;
+  color: var(--tp-ink-strong);
+  font-variant-numeric: tabular-nums;
+}
 .tp-stat-meta {
-  font-size: 12px;
-  line-height: 16px;
+  font-size: 13px;
+  line-height: 18px;
   color: var(--tp-muted);
 }
 .tp-tile {
@@ -858,10 +915,14 @@ main.workspace:focus-visible {
 .tp-pastel-rose { background: var(--tp-pastel-pink); color: #be185d; }
 .tp-pastel-green { background: var(--tp-pastel-green); color: #3f6212; }
 .tp-pastel-peach { background: var(--tp-pastel-peach); color: #c2410c; }
+/* Tool card block — reference sits ~66px below the ask bar */
+.tp-stats-wrap {
+  margin-block-start: 42px;
+}
 .tp-stats-more {
   display: flex;
   justify-content: center;
-  margin-block-start: 4px;
+  margin-block-start: 24px;
 }
 .tp-pill-btn {
   display: inline-flex;

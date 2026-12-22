@@ -11,6 +11,16 @@ import type { DevelopmentGeneration } from '../../src/data/development-generatio
 import type { Grounding } from '../curriculum/visual-pilot.ts';
 import {inspectGenerationReadiness,requireReadyPackKeys} from '../curriculum/generation-readiness.ts';
 export const digest=(value: string|Uint8Array)=>createHash('sha256').update(value).digest('hex');
+export function developmentProviderRequestId(input: {
+ scopeRequestId: string; evidenceVersion: string; task: Grounding["context"]["task"];
+ teacherId: string; requestToken: string | string[] | undefined;
+}) {
+ const {scopeRequestId,evidenceVersion,task,teacherId,requestToken}=input;
+ const identity = (task === "worksheet" || task === "lesson_plan") && typeof requestToken === "string" && requestToken
+  ? [scopeRequestId,evidenceVersion,teacherId,requestToken]
+  : [scopeRequestId,evidenceVersion];
+ return digest(JSON.stringify(identity));
+}
 export function developmentGenerationCapability(principal: Principal,enabled:boolean):DevelopmentGeneration|undefined {
  if(!enabled||process.env.NODE_ENV==='production'||principal.id!==demoTeacherId||!principal.local||principal.catalog?.localDemo?.ownerId!==principal.id)return;
  const demo=demoTeacherCatalog(readTeacherCatalog());

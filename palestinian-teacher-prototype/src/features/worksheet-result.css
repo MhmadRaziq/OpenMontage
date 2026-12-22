@@ -1,0 +1,573 @@
+.worksheet-output {
+  --ws-line: var(--teachpad-cardBorder, #eceef3);
+  --ws-panel: var(--theme-surface, #fff);
+  --ws-surface: var(--teachpad-inputBg, #f7f8fb);
+  --ws-ink: var(--teachpad-ink, #25262b);
+  --ws-muted: var(--teachpad-muted, #6d6f78);
+  --ws-accent: var(--tool-accent-ink, #047857);
+  box-sizing: border-box;
+  max-inline-size: 1240px;
+  margin-inline: auto;
+  padding: 0 4px 24px;
+  color: var(--ws-ink);
+  font-family: var(--font-workspace, "Alexandria", Tahoma, sans-serif);
+}
+
+main:has([data-worksheet-result], [data-exam-result]) > .save-status {
+  margin-block: 0 4px;
+}
+
+main:has([data-worksheet-result], [data-exam-result]) > [data-testid="development-source-badge"] {
+  margin-block: 4px;
+}
+
+.workspace-scroll:has(> .worksheet-output) {
+  padding: 0 0 40px;
+  /* The extracted workspace container ships `overscroll-behavior: contain`,
+     which is correct while it scrolls internally. In the Musaned shell the
+     document is the scroller and this container is never height-bounded, so
+     containment swallows every wheel and touch gesture over the result and
+     the page appears frozen except over the floating rail. Let the scroll
+     chain reach the document instead. */
+  overscroll-behavior: auto;
+}
+
+/* ---- output header ---- */
+.worksheet-output-head {
+  display: grid;
+  gap: 16px;
+  margin-block-end: 14px;
+  scroll-margin-block-start: 76px;
+}
+
+.worksheet-output-heading {
+  min-inline-size: 0;
+}
+
+.worksheet-output-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0.06em;
+  color: var(--ws-muted);
+}
+
+.worksheet-output-breadcrumb > span[aria-hidden] { opacity: 0.6; }
+
+html[data-teachpad-app] .worksheet-output .worksheet-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ws-accent);
+  font: inherit;
+  cursor: pointer;
+}
+
+.worksheet-back svg { inline-size: 14px; block-size: 14px; scale: none; }
+
+.worksheet-output-heading h1.context-title {
+  margin: 2px 0 0;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 900;
+  letter-spacing: -0.01em;
+  color: var(--ws-ink);
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  overflow-wrap: anywhere;
+}
+
+.worksheet-output-heading h1:focus { outline: none; }
+
+.worksheet-output-head .document-result-context {
+  margin: 8px 0 0;
+  color: var(--ws-muted);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  overflow-wrap: anywhere;
+}
+
+.worksheet-output-head .document-result-state {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  padding: 2px 8px;
+  border: 1px solid var(--ws-line);
+  border-radius: 6px;
+  background: var(--ws-surface);
+  color: var(--ws-muted);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.worksheet-output-head .document-result-state.document-approved {
+  color: var(--ws-accent);
+  border-color: var(--tool-accent-border);
+  background: var(--tool-accent-soft);
+}
+
+.worksheet-output-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  scroll-margin-block-start: 92px;
+}
+
+html[data-teachpad-app] .worksheet-output-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  block-size: 36px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--ws-line);
+  border-radius: 8px;
+  background: var(--ws-panel);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06);
+  color: var(--ws-ink);
+  font: inherit;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+.worksheet-output-actions button svg {
+  inline-size: 16px;
+  block-size: 16px;
+  flex: none;
+}
+
+.worksheet-output-actions button:hover:not(:disabled) {
+  border-color: color-mix(in srgb, var(--ws-accent) 40%, var(--ws-line));
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.1);
+}
+
+.worksheet-output-actions button:active:not(:disabled) { transform: scale(0.97); }
+
+.worksheet-output-actions button:disabled { opacity: 0.5; cursor: default; }
+
+.worksheet-copy-status:empty { display: none; }
+
+.worksheet-copy-status {
+  justify-self: start;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ws-accent);
+}
+
+/* ---- language row + compact document tools ---- */
+.worksheet-output-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin: 0;
+}
+
+.worksheet-output-languages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-inline-size: 0;
+}
+
+.worksheet-language-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ws-muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.worksheet-language-label svg { inline-size: 14px; block-size: 14px; }
+
+html[data-teachpad-app] .worksheet-output .worksheet-language {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  block-size: 36px;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  background: var(--ws-panel);
+  color: var(--ws-muted);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.worksheet-language svg { inline-size: 14px; block-size: 14px; }
+
+html[data-teachpad-app] .worksheet-output .worksheet-language-active {
+  border-color: color-mix(in srgb, var(--ws-accent) 45%, var(--ws-line));
+  background: color-mix(in srgb, var(--ws-accent) 10%, var(--ws-panel));
+  color: var(--ws-accent);
+}
+
+.worksheet-language-locked {
+  border-style: dashed;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.worksheet-output-tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+html[data-teachpad-app] .worksheet-output-tools button {
+  display: inline-grid;
+  place-items: center;
+  inline-size: 32px;
+  block-size: 32px;
+  min-height: 32px;
+  padding: 0;
+  border: 1px solid var(--ws-line);
+  border-radius: 8px;
+  background: var(--ws-panel);
+  color: var(--ws-muted);
+  cursor: pointer;
+}
+
+.worksheet-output-tools button svg { inline-size: 16px; block-size: 16px; }
+
+.worksheet-output-tools button:hover:not(:disabled) { color: var(--ws-accent); }
+
+.worksheet-output-tools button:disabled { opacity: 0.45; cursor: default; }
+
+html[data-teachpad-app] .worksheet-output-tools .worksheet-approval {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  inline-size: auto;
+  padding-inline: 8px;
+  font-size: 12px;
+}
+
+/* ---- views ---- */
+.worksheet-document-canvas {
+  margin-block-start: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.worksheet-result-tabs .document-view-picker {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0;
+  padding: 4px;
+  border: 1px solid var(--ws-line);
+  border-radius: 12px;
+  background: var(--ws-panel);
+}
+
+.worksheet-result-tabs .document-view-picker > button {
+  block-size: 40px;
+  min-block-size: 40px;
+  min-height: 40px;
+  min-inline-size: 0;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ws-muted);
+  box-shadow: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: center;
+  white-space: normal;
+  cursor: pointer;
+}
+
+.worksheet-result-tabs .document-view-picker > button[aria-pressed="true"] {
+  background: var(--tool-accent-soft);
+  color: var(--tool-accent-ink);
+  box-shadow: inset 0 -2px var(--tool-accent-border);
+}
+
+/* The editor uses the document renderer without the A4 viewport. */
+.worksheet-secondary-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 4px 12px;
+  margin-block: 4px 10px;
+}
+
+.worksheet-answer-ready {
+  align-self: center;
+  margin-inline-end: auto;
+  color: var(--ws-muted);
+  font-size: 11px;
+  line-height: 18px;
+}
+
+@media (max-width: 767px) {
+  .worksheet-answer-ready {
+    position: absolute;
+    clip-path: inset(50%);
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+}
+
+.worksheet-secondary-row details { min-inline-size: 0; }
+.worksheet-secondary-row > details:not([open]) { padding-block: 0; }
+.worksheet-secondary-row details[open] { flex: 1 1 100%; }
+.worksheet-secondary-row > details > summary {
+  cursor: pointer;
+  color: var(--ws-muted);
+  font-size: 12px;
+  min-height: 24px;
+  line-height: 18px;
+  padding-block: 3px;
+}
+.worksheet-secondary-row summary svg {
+  inline-size: 14px;
+  block-size: 14px;
+  vertical-align: middle;
+  margin-inline-end: 4px;
+}
+.worksheet-details-body {
+  padding: 12px;
+  border: 1px solid var(--ws-line);
+  border-radius: 10px;
+  background: var(--ws-panel);
+}
+.worksheet-output .inline-question-tools {
+  margin: 0;
+  padding: 10px;
+  gap: 8px;
+  border-color: var(--ws-line);
+  background: var(--ws-panel);
+}
+.worksheet-output .inline-question-tools .document-final-actions {
+  gap: 4px;
+  margin: 0;
+}
+.worksheet-output .inline-question-tools .document-final-actions button {
+  min-block-size: 32px;
+  min-height: 32px;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+.worksheet-output .inline-question-tools > label { flex: 0 1 140px; }
+
+@media screen {
+  html[data-teachpad-app] .worksheet-document-sheet {
+    box-sizing: border-box;
+    min-inline-size: 0;
+    padding: clamp(16px, 3.6vw, 32px) clamp(16px, 4.45vw, 40px);
+    border: 1px solid var(--ws-line);
+    border-radius: 12px;
+    background: var(--ws-panel);
+    box-shadow: 0 4px 12px rgb(16 24 40 / 6%);
+  }
+
+  html[data-teachpad-app] .worksheet-inline-source :is(.print-document,.assessment-document) {
+    inline-size: 100%;
+    max-inline-size: none;
+    min-block-size: 0;
+    block-size: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    columns: auto;
+    color: var(--ws-ink);
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 24px;
+  }
+
+  .worksheet-inline-source :is(.assessment-header,.print-document h1) { text-align: start; }
+
+  html[data-teachpad-app] .worksheet-document-sheet[data-worksheet-teacher] {
+    padding: clamp(16px, 2.4vw, 24px);
+  }
+  .worksheet-document-sheet[data-worksheet-teacher] > h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .worksheet-document-sheet[data-worksheet-teacher] .worksheet-inline-source :is(
+    .assessment-header--worksheet,
+    .assessment-instructions,
+    .print-school-identity,
+    .print-student-row,
+    .print-document > h1,
+    .print-document > p
+  ) { display: none; }
+
+  .worksheet-document-sheet[data-worksheet-teacher] .unified-question {
+    margin-block: 8px;
+    padding: 10px 12px;
+    border: 1px solid var(--ws-line);
+    border-radius: 8px;
+    background: var(--ws-surface);
+  }
+
+  .worksheet-document-sheet[data-worksheet-teacher] .unified-question-prompt {
+    margin-block: 4px 8px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .worksheet-document-sheet[data-worksheet-teacher] .unified-question-heading {
+    margin-block-end: 0;
+  }
+
+  .worksheet-document-sheet[data-worksheet-teacher] .print-teacher-answer {
+    margin: 0;
+    color: var(--ws-ink);
+  }
+
+  .worksheet-inline-source [data-worksheet-selected]:focus-within {
+    outline: 1px solid var(--tool-accent-border);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .worksheet-inline-source [contenteditable]:is(:hover,:focus) {
+    color: var(--ws-ink);
+    background: var(--tool-accent-soft);
+    outline-color: var(--tool-accent-ink);
+  }
+}
+
+html[data-teachpad-app] .workspace-dialog.worksheet-dialog {
+  inline-size: min(448px, calc(100vw - 32px));
+  max-block-size: calc(100dvh - 32px);
+  padding: 24px;
+  border-radius: 16px;
+  border-color: var(--teachpad-cardBorder);
+  background: var(--theme-surface);
+  color: var(--teachpad-ink);
+}
+html[data-teachpad-app] .workspace-dialog.worksheet-dialog::backdrop {
+  background: rgb(6 14 27 / 58%);
+}
+
+html[data-teachpad-app] .workspace-dialog.worksheet-feedback-dialog::backdrop {
+  backdrop-filter: blur(3px);
+}
+
+html[data-teachpad-app] .workspace-dialog.worksheet-share-dialog {
+  padding-block: 32px;
+}
+
+.worksheet-share-dialog .worksheet-dialog-actions {
+  margin-block: 16px 10px;
+}
+
+html[data-teachpad-app] .workspace-dialog.worksheet-feedback-dialog {
+  padding-block: 12px;
+}
+
+.worksheet-feedback-dialog h2 { margin-block-end: 6px; }
+.worksheet-feedback-dialog > p { margin-block: 0 4px; }
+.worksheet-feedback-dialog form { margin-block: 0; }
+
+html[data-teachpad-app] .worksheet-feedback-dialog .worksheet-feedback-rating {
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+html[data-teachpad-app] .worksheet-feedback-rating label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin: 0;
+}
+
+html[data-teachpad-app] .worksheet-feedback-note textarea {
+  min-height: 60px;
+  height: 60px;
+}
+
+.worksheet-dialog h2 { margin-block-start: 0; font-size: 18px; }
+.worksheet-dialog-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.worksheet-dialog-actions button { display: inline-flex; align-items: center; gap: 6px; }
+.worksheet-dialog-actions svg { inline-size: 16px; block-size: 16px; }
+.worksheet-feedback-rating { display: flex; flex-wrap: wrap; gap: 12px; margin-block: 8px; }
+.worksheet-feedback-rating input { inline-size: auto; }
+.worksheet-feedback-note { display: grid; gap: 4px; margin-block: 6px; }
+.worksheet-feedback-note textarea { resize: vertical; }
+.worksheet-dialog form p[role="status"]:empty { display: none; }
+.worksheet-dialog form p[role="status"] { margin: 4px 0; font-size: 12px; }
+
+@media (max-width: 640px) {
+  .worksheet-output-heading h1.context-title { font-size: 23px; line-height: 32px; }
+  html[data-teachpad-app] .worksheet-output-actions button { flex: 1 1 auto; padding-inline: 8px; }
+  html[data-teachpad-app] .worksheet-output .worksheet-language { padding-inline: 8px; font-size: 12px; }
+  .worksheet-result-tabs .document-view-picker > button { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-teachpad-app] .worksheet-output-actions button { transition: none; }
+}
+
+.worksheet-pdf-notice {
+  position: fixed;
+  z-index: 50;
+  right: 16px;
+  bottom: 16px;
+  width: 320px;
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--color-text-primary);
+  box-shadow: 0 12px 32px rgb(16 24 40 / 12%);
+}
+.worksheet-pdf-notice strong { display: block; font-size: 14px; line-height: 24px; }
+.worksheet-pdf-notice p { margin: 0; font-size: 12px; line-height: 20px; }
+.worksheet-pdf-notice button {
+  flex: 0 0 44px;
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.worksheet-pdf-notice button svg { width: 16px; height: 16px; }
+@media (max-width: 639px) {
+  .worksheet-pdf-notice { inset: 16px 16px auto; width: auto; }
+}

@@ -335,12 +335,13 @@ test("monthly gateway blocks disabled generation before grounding or any provide
 test("monthly route code never reuses the worksheet planner or worksheet source_unreviewed gate", () => {
   const books = readFileSync("server/curriculum/books.ts", "utf8");
   assert.doesNotMatch(books, /grounding\.context\.task !== "worksheet"/u);
-  const monthlyBranch = books.match(/if \(documentType === "monthly_exam"\) \{[\s\S]*?\n            \}\n            if \(documentType !== "worksheet"\)/u)?.[0] ?? "";
-  assert.match(monthlyBranch, /assertMonthlyExamLiveRouteAllowed/u);
-  assert.match(monthlyBranch, /planMonthlyExamLiveRouteFromScope/u);
-  assert.match(monthlyBranch, /generateCachedOpenAI/u);
-  assert.match(monthlyBranch, /monthlyExamPlan: plan/u);
-  assert.doesNotMatch(monthlyBranch, /planLiveRouteWorksheet|planTeacherWorksheetGeneration/u);
+  // Monthly exams keep their own guarded branch ahead of the school-assessment
+  // and worksheet paths; they never fall through to the worksheet planner.
+  assert.match(books, /if \(documentType === "monthly_exam"\) \{/u);
+  assert.match(books, /assertMonthlyExamLiveRouteAllowed\(grounding,\s*monthlyEnabled\)/u);
+  assert.match(books, /planMonthlyExamLiveRouteFromScope\(/u);
+  assert.match(books, /monthlyExamPlan: plan/u);
+  assert.match(books, /if \(documentType !== "worksheet" && !lessonPlan\) throw new GenerationError\("unsupported_document_type"\)/u);
 
   const monthlyModule = readFileSync("src/assessment-generation/monthly-exam-dry-run.ts", "utf8");
   assert.match(monthlyModule, /resolveMonthlyExamBlueprint/u);

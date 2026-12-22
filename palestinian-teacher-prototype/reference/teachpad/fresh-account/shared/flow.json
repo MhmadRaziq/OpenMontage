@@ -1,0 +1,57 @@
+{
+  "tool": "Shared catalog and shell",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "00-tools",
+      "label": "Tools",
+      "route": "https://teachpad.in/dashboard/classroom-tools",
+      "transition": {
+        "type": "entry"
+      },
+      "resultState": "Tools",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "00-tools/viewport.png",
+        "fullPageScreenshot": "00-tools/full-page.png",
+        "htmlSnapshot": "00-tools/index.html",
+        "domStructure": "00-tools/dom-structure.json",
+        "layout": "00-tools/layout.json",
+        "cssDirectory": "00-tools/css/",
+        "stylesheetReferences": "00-tools/stylesheet-refs.json",
+        "animationEvidence": "00-tools/animations.json",
+        "visibleText": "00-tools/visible-text.txt",
+        "formValues": "00-tools/form-values.json",
+        "buttons": "00-tools/buttons.json",
+        "networkEndpoints": "00-tools/network-endpoints.json",
+        "stateMetadata": "00-tools/state.json"
+      }
+    },
+    {
+      "id": "01-more-menu",
+      "label": "More Menu",
+      "route": "https://teachpad.in/dashboard/classroom-tools",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "00-tools"
+      },
+      "resultState": "More Menu",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "01-more-menu/viewport.png",
+        "fullPageScreenshot": "01-more-menu/full-page.png",
+        "htmlSnapshot": "01-more-menu/index.html",
+        "domStructure": "01-more-menu/dom-structure.json",
+        "layout": "01-more-menu/layout.json",
+        "cssDirectory": "01-more-menu/css/",
+        "stylesheetReferences": "01-more-menu/stylesheet-refs.json",
+        "animationEvidence": "01-more-menu/animations.json",
+        "visibleText": "01-more-menu/visible-text.txt",
+        "formValues": "01-more-menu/form-values.json",
+        "buttons": "01-more-menu/buttons.json",
+        "networkEndpoints": "01-more-menu/network-endpoints.json",
+        "stateMetadata": "01-more-menu/state.json"
+      }
+    }
+  ]
+}

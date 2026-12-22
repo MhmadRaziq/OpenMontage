@@ -1,0 +1,1388 @@
+{
+  "schemaVersion": "production-matrix-v1",
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "auditReference": "reference/production/CURRENT_STATE_AUDIT.md",
+  "readOnly": true,
+  "providerCallsDuringAudit": 0,
+  "sourceState": {
+    "branch": "main",
+    "head": "a1048ddbecbc1122ee506ecae9c77e46f463235a",
+    "changedPathsUnderProject": 85,
+    "typecheck": {
+      "command": "npx tsc --noEmit",
+      "exitCode": 0
+    }
+  },
+  "evidenceBasis": {
+    "catalogTree": {
+      "path": "curriculum-final/TEACHER-LIBRARY-TREE.json",
+      "grades": 12,
+      "assignments": 258,
+      "books": 230
+    },
+    "ingestionAssignments": {
+      "path": "curriculum-data/catalog/assignments.json",
+      "records": 361
+    },
+    "legacyCatalog": {
+      "path": "content/palestine/catalog.json",
+      "grades": 2,
+      "subjects": 2,
+      "bookEditions": 2,
+      "semesters": 1
+    },
+    "groundedEditionsWithLessonSpans": 1,
+    "groundedEditionId": "ps-edition-af90ad4f440bab1d9789",
+    "pilotAssignmentId": "official-375efc827963afb6f9",
+    "pilotLessonId": "lesson-01-01",
+    "migrations": 15,
+    "testFiles": {
+      "nodeUnit": 88,
+      "playwrightE2e": 17,
+      "playwrightE2eFullyActive": 10,
+      "playwrightE2eWithSkippedLegacy": 7,
+      "demo": 11,
+      "fidelity": 9
+    },
+    "databases": {
+      "data/teacher-platform.sqlite3": {
+        "teacher_generation_diagnostics": 1,
+        "provider_attempt_diagnostics": 0,
+        "grounding_attempt_diagnostics": 0,
+        "teacher_document_usage": 3,
+        "teacher_cost_usage": 3,
+        "visual_artifacts": 0,
+        "document_versions": 0,
+        "document_teacher_reviews": 0,
+        "lesson_grounding_cache_valid": 6,
+        "lesson_grounding_cache_invalid": 1,
+        "failureReasons": [
+          "source_missing"
+        ]
+      },
+      "data/real-beta-session-20261207.sqlite3": {
+        "teacher_generation_diagnostics": 8,
+        "succeeded": 2,
+        "failed": 6,
+        "failureReasons": [
+          "REQUEST_ALREADY_COMPLETED",
+          "NETWORK_ERROR",
+          "invalid_output"
+        ],
+        "artifacts": 3,
+        "document_versions": 5,
+        "document_teacher_reviews": 2,
+        "lesson_grounding_cache_valid": 7
+      }
+    },
+    "costLedgerPrimary": {
+      "terra": {
+        "rows": 1,
+        "state": "settled",
+        "reservedMicroUsd": 134964,
+        "actualMicroUsd": 45890
+      },
+      "luna": {
+        "rows": 2,
+        "state": "settled",
+        "reservedMicroUsd": 24171,
+        "actualMicroUsd": 4351
+      }
+    }
+  },
+  "statusDefinitions": {
+    "IMPLEMENTED": "Code path exists, is wired into a reachable route, and is exercised by at least one automated or persisted-run artifact.",
+    "PARTIAL": "Path exists but only one narrow case is wired, or a critical part is stubbed/disabled.",
+    "LEGACY": "Code exists but is superseded and/or only referenced by skipped/obsolete tests.",
+    "NOT_IMPLEMENTED": "No working path; type, fixture, or dead reference only.",
+    "IMPLEMENTED_BUT_UNPROVEN": "Code path exists and typechecks, but no trustworthy production evidence proves it works."
+  },
+  "matrix": [
+    {
+      "id": "CUR-01",
+      "area": "curriculum",
+      "capability": "12-grade / branch / specialization catalog tree",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "curriculum-final/TEACHER-LIBRARY-TREE.json",
+        "tests/curriculum-final.test.ts",
+        "server/curriculum/books.ts"
+      ],
+      "notes": "258 assignments, 230 books, 12 grades."
+    },
+    {
+      "id": "CUR-02",
+      "area": "curriculum",
+      "capability": "Per-lesson page spans and page text",
+      "status": "PARTIAL",
+      "p0": true,
+      "evidence": [
+        "curriculum-data/catalog/lesson-spans/ps-edition-af90ad4f440bab1d9789/",
+        "textbook-grounding/pilot.json"
+      ],
+      "notes": "Exactly 1 of 230 books has lesson spans."
+    },
+    {
+      "id": "CUR-03",
+      "area": "curriculum",
+      "capability": "Content-first teacher selection UI",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/main.tsx",
+        "tests/e2e/new-teacher-journey.spec.ts",
+        "tests/e2e/creation-friction.spec.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "CUR-04",
+      "area": "curriculum",
+      "capability": "Teacher teaching-scope persistence",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "db/migrations/001_teacher_profiles.sql",
+        "server/local/profile-db.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "CUR-05",
+      "area": "curriculum",
+      "capability": "Legacy 2-grade catalog",
+      "status": "LEGACY",
+      "p0": false,
+      "evidence": [
+        "content/palestine/catalog.json",
+        "src/data/curriculum.ts"
+      ],
+      "notes": "Incompatible grade ids (g7/g8) and a second catalog shape."
+    },
+    {
+      "id": "GRD-01",
+      "area": "grounding",
+      "capability": "Grounding pack schema and cache",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "server/curriculum/grounding-pack.ts",
+        "db/migrations (lesson_grounding_cache)",
+        "tests/cached-lesson-source.test.ts"
+      ],
+      "notes": "7 cache rows in beta DB, 7 in primary (6 VALID / 1 INVALID)."
+    },
+    {
+      "id": "GRD-02",
+      "area": "grounding",
+      "capability": "Readiness inspection (read-only)",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "server/curriculum/generation-readiness.ts",
+        "server/curriculum/grounding-authority.ts",
+        "POST /api/grounding/readiness"
+      ],
+      "notes": "Phase A: GroundingAuthority.checkReadiness() is the single canonical readiness check. No provider calls."
+    },
+    {
+      "id": "GRD-03",
+      "area": "grounding",
+      "capability": "Pack identity/version/source validation",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "packIdentity",
+        "validatePack",
+        "validatePack schema/prompt/provider/model checks"
+      ],
+      "notes": "Fail-closed; strongest safety property in the system."
+    },
+    {
+      "id": "GRD-04",
+      "area": "grounding",
+      "capability": "Human-reviewed source gate",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "SOURCE_UNREVIEWED",
+        "BOOK_UNCONFIRMED",
+        "GROUNDING_REQUIRE_HUMAN_REVIEW"
+      ],
+      "notes": "Development override exists but is local-only."
+    },
+    {
+      "id": "GRD-05",
+      "area": "grounding",
+      "capability": "On-demand grounding pack preparation",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "server/local/prepare-development-packs.ts",
+        "server/curriculum/on-demand-grounding.ts"
+      ],
+      "notes": "Development branch only; requires external-use authorization."
+    },
+    {
+      "id": "GRD-06",
+      "area": "grounding",
+      "capability": "Multi-lesson grounding pack union",
+      "status": "PARTIAL",
+      "p0": true,
+      "evidence": [
+        "MULTI_LESSON_MONTHLY_EXAM_NOT_YET_ENABLED",
+        "src/assessment-generation/monthly-exam-dry-run.ts"
+      ],
+      "notes": "Wired but explicitly disabled."
+    },
+    {
+      "id": "GEN-01",
+      "area": "generation",
+      "capability": "Worksheet generation for pilot lesson",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "server/curriculum/generation-dispatcher.ts",
+        "src/lib/generation-spec.ts",
+        "tests/generation-dispatcher.test.ts",
+        "tests/document-tool-registry.test.ts"
+      ],
+      "notes": "Phase B: Worksheet generation uses canonical GenerationSpec + GenerationDispatcher pipeline. Works for pilot lesson and all other subjects."
+    },
+    {
+      "id": "GEN-02",
+      "area": "generation",
+      "capability": "Worksheet generation for other selections",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "server/curriculum/generation-dispatcher.ts",
+        "src/lib/generation-spec.ts",
+        "src/lib/subject-archetypes.ts",
+        "tests/generation-dispatcher.test.ts"
+      ],
+      "notes": "Phase B: Worksheet generation works through canonical dispatcher for all subjects and grades. No longer limited to pilot lesson."
+    },
+    {
+      "id": "GEN-03",
+      "area": "generation",
+      "capability": "Monthly exam generation",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "server/curriculum/generation-dispatcher.ts",
+        "src/lib/generation-spec.ts",
+        "tests/generation-dispatcher.test.ts"
+      ],
+      "notes": "Phase B: Monthly exam generation uses canonical dispatcher with canonical document-type contract. No longer pilot-pinned."
+    },
+    {
+      "id": "GEN-04",
+      "area": "generation",
+      "capability": "Practical training monthly exam",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "practicalMonthlySections",
+        "validatePracticalTraining.ts",
+        "practicalTrainingSubjectId branch"
+      ],
+      "notes": "Bypasses monthly flag; no persisted real run at scale."
+    },
+    {
+      "id": "GEN-05",
+      "area": "generation",
+      "capability": "Daily exam / daily_exam_2 / final exam",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "server/curriculum/generation-dispatcher.ts",
+        "src/lib/generation-spec.ts",
+        "tests/generation-dispatcher.test.ts"
+      ],
+      "notes": "Phase B: All exam types use canonical dispatcher with canonical document-type contract."
+    },
+    {
+      "id": "GEN-06",
+      "area": "generation",
+      "capability": "Quiz / midterm exam",
+      "status": "NOT_IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "DocumentTypeId"
+      ],
+      "notes": "No route or UI."
+    },
+    {
+      "id": "GEN-07",
+      "area": "generation",
+      "capability": "Lesson plan generation",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "server/curriculum/generation-dispatcher.ts",
+        "src/lib/generation-spec.ts",
+        "tests/generation-dispatcher.test.ts",
+        "src/lib/grade-band-profiles.ts",
+        "src/lib/subject-archetypes.ts"
+      ],
+      "notes": "Phase B: Lesson plan generation uses canonical dispatcher with GenerationSpec. Includes subject archetype and grade band profiles."
+    },
+    {
+      "id": "GEN-08",
+      "area": "generation",
+      "capability": "Prompt compiler and strict response schema",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/assessment-generation/compiler/",
+        "tests/assessment-prompt-quality.test.ts",
+        "tests/assessment-output-budget.test.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "GEN-09",
+      "area": "generation",
+      "capability": "Targeted evidence repair",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "repairEvidenceDraft",
+        "maxEvidenceRepairs:5",
+        "targetedEvidenceRepair:true"
+      ],
+      "notes": "Individual question/section repair, not full regeneration."
+    },
+    {
+      "id": "GEN-10",
+      "area": "generation",
+      "capability": "Idempotent request claim",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "claimLogical",
+        "finishLogical",
+        "abandonLogical",
+        "decideIdempotency",
+        "src/lib/generation-idempotency.ts",
+        "src/lib/attempt-ledger.ts",
+        "server/local/openai-ledger.ts",
+        "migration 003",
+        "tests/generation-dispatcher.test.ts"
+      ],
+      "notes": "Phase A/B: Canonical idempotency contract with generateLogicalRequestId, generateCurriculumHash, generateConfigHash, decideIdempotency. Returns REPLACEMENT_ID_REQUIRED (not 409) when artifact missing. Returns REQUEST_ALREADY_COMPLETED with artifact when it exists."
+    },
+    {
+      "id": "GEN-11",
+      "area": "generation",
+      "capability": "Recoverable idempotency handling",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "decideIdempotency",
+        "src/lib/generation-idempotency.ts",
+        "tests/generation-dispatcher.test.ts"
+      ],
+      "notes": "Phase A/B: REQUEST_ALREADY_COMPLETED returns prior artifact when it exists; returns REPLACEMENT_ID_REQUIRED (recoverable) when artifact missing."
+    },
+    {
+      "id": "GEN-12",
+      "area": "generation",
+      "capability": "Real-provider end-to-end proof",
+      "status": "IMPLEMENTED_BUT_UNPROVEN",
+      "p0": true,
+      "evidence": [
+        "beta DB 2 successes / 8 attempts",
+        "primary DB provider_attempt_diagnostics=0",
+        "no active real-provider test"
+      ],
+      "notes": "Strongest blocker."
+    },
+    {
+      "id": "DOC-01",
+      "area": "document",
+      "capability": "Assessment response to Artifact adapter",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/document-engine/structured-adapter.ts",
+        "src/document-engine/adapter.ts",
+        "tests/assessment-document.test.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-02",
+      "area": "document",
+      "capability": "Student/teacher render modes",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "RenderMode",
+        "printSettings.showAnswers",
+        "tests/document-presentation.test.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-03",
+      "area": "document",
+      "capability": "Print readiness measurement",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "printReadiness",
+        "layout.measured"
+      ],
+      "notes": "Overflow detection depends on client measurement."
+    },
+    {
+      "id": "DOC-04",
+      "area": "document",
+      "capability": "Presentation view",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/document-engine/presentation.ts",
+        "tests/e2e/practical-assessment-options.spec.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-05",
+      "area": "document",
+      "capability": "Comparison and table rendering",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/document-engine/comparison.ts",
+        "tests/figure-layout.test.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-06",
+      "area": "document",
+      "capability": "Monthly exam document",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "monthly-exam-document.ts",
+        "monthly-exam-preview.ts",
+        "tests/e2e/monthly-exam-ui.spec.ts (partly skipped)"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-07",
+      "area": "document",
+      "capability": "Visual resources / assets",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "visual-resource.ts",
+        "beta DB visual_artifacts=3",
+        "primary DB visual_artifacts=0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-08",
+      "area": "document",
+      "capability": "Version history and restore",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/data/document-history.ts",
+        "tests/document-history.test.ts",
+        "beta DB 5 versions"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-09",
+      "area": "document",
+      "capability": "Teacher review and calibration",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "document-review.ts",
+        "reviewCalibration",
+        "beta DB 2 reviews"
+      ],
+      "notes": "Review route is dev-only (NODE_ENV/production guard)."
+    },
+    {
+      "id": "DOC-10",
+      "area": "document",
+      "capability": "Quick edit",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "quick-edit.ts",
+        "tests/fidelity/quick-edit.spec.ts",
+        "tests/e2e/creation-friction.spec.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "VAL-01",
+      "area": "validation",
+      "capability": "Ordered assessment gates v2.1",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/assessment-generation/response-gates.ts",
+        "assessment-validation-gates-v2.1"
+      ],
+      "notes": "schema -> evidence -> quality -> document."
+    },
+    {
+      "id": "VAL-02",
+      "area": "validation",
+      "capability": "Evidence refs must resolve to grounding catalog",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "buildEvidenceCatalog",
+        "evidence-refs.ts"
+      ],
+      "notes": "FAILs on missing/unsupported refs."
+    },
+    {
+      "id": "VAL-03",
+      "area": "validation",
+      "capability": "Pedagogical/coverage/duplication validators",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "validatePedagogicalQuality",
+        "validateQuestionQuality",
+        "validateAssessmentCoverage",
+        "validateCrossMajorDuplication"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "VAL-04",
+      "area": "validation",
+      "capability": "Practical training placeholder/Kotlin validation",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "validatePracticalTraining.ts",
+        "tests/practical-problem-statement.test.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "VAL-05",
+      "area": "validation",
+      "capability": "Legacy generation validation",
+      "status": "PARTIAL",
+      "p0": true,
+      "evidence": [
+        "src/lib/generation.ts",
+        "server/service.ts",
+        "validateCitedDocument"
+      ],
+      "notes": "Does not run the new assessment gates."
+    },
+    {
+      "id": "VAL-06",
+      "area": "validation",
+      "capability": "Gate version persisted on artifact",
+      "status": "NOT_IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "GenerationMeta has no gateVersion field"
+      ],
+      "notes": "Cannot prove which gate version accepted a stored artifact."
+    },
+    {
+      "id": "VAL-07",
+      "area": "validation",
+      "capability": "Unknown subject rejected (no science fallback)",
+      "status": "PARTIAL",
+      "p0": true,
+      "evidence": [
+        "src/lib/subject-profile.ts",
+        "SubjectProfileNotFoundError",
+        "resolveSubjectProfile()"
+      ],
+      "notes": "Phase A: SubjectProfileRegistry replaces fail-open subjectProfileAliases + cast. Still needs full integration into live-route.ts."
+    },
+    {
+      "id": "AUTH-01",
+      "area": "identity",
+      "capability": "Local session auth",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "server/local/session.ts",
+        "teacher_local_session",
+        "scrypt"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "AUTH-02",
+      "area": "identity",
+      "capability": "Registration, profile, onboarding",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "migration 001",
+        "OnboardingV1.tsx",
+        "tests/e2e/auth.spec.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "AUTH-03",
+      "area": "identity",
+      "capability": "Demo/fixture accounts",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "localUsers",
+        "demoTeacherId",
+        "vocationalFixture"
+      ],
+      "notes": "Hardcoded ids."
+    },
+    {
+      "id": "AUTH-04",
+      "area": "identity",
+      "capability": "External identity provider",
+      "status": "NOT_IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "no OAuth/SSO code"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "AUTH-05",
+      "area": "identity",
+      "capability": "Login rate limiting / lockout",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "teacher_login_attempts table",
+        "no verified lockout policy"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "BIL-01",
+      "area": "billing",
+      "capability": "Trial/monthly document quota",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "usageConfig",
+        "teacher_document_usage",
+        "migration 010"
+      ],
+      "notes": "3 usage rows in primary DB."
+    },
+    {
+      "id": "BIL-02",
+      "area": "billing",
+      "capability": "Cost reservation/settlement",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "teacherCostAdapter",
+        "openai-ledger.ts",
+        "migration 002/004"
+      ],
+      "notes": "Reserved >> actual (3-6x)."
+    },
+    {
+      "id": "BIL-03",
+      "area": "billing",
+      "capability": "Subscription lifecycle",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "server/payments/lifecycle.ts",
+        "migrations 011-012",
+        "tests/budget-lease.test.ts"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "BIL-04",
+      "area": "billing",
+      "capability": "Payment checkout",
+      "status": "IMPLEMENTED_BUT_UNPROVEN",
+      "p0": true,
+      "evidence": [
+        "FakePaymentAdapter",
+        "fake:true",
+        "redirectUrl=successUrl"
+      ],
+      "notes": "Fake adapter only."
+    },
+    {
+      "id": "BIL-05",
+      "area": "billing",
+      "capability": "Real payment provider",
+      "status": "NOT_IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "no Stripe/PayPal/etc."
+      ],
+      "notes": ""
+    },
+    {
+      "id": "BIL-06",
+      "area": "billing",
+      "capability": "Cost-hold reconciliation job",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "cost_hold_reconciliations table",
+        "no scheduled worker found"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "OPS-01",
+      "area": "operations",
+      "capability": "Generation diagnostics",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "migration 013",
+        "teacher_generation_diagnostics"
+      ],
+      "notes": "1 row primary, 8 rows beta."
+    },
+    {
+      "id": "OPS-02",
+      "area": "operations",
+      "capability": "Provider attempt diagnostics",
+      "status": "PARTIAL",
+      "p0": true,
+      "evidence": [
+        "migration 014",
+        "primary DB rows=0"
+      ],
+      "notes": "Absent where it matters."
+    },
+    {
+      "id": "OPS-03",
+      "area": "operations",
+      "capability": "Grounding attempt diagnostics",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "migration 015",
+        "primary DB rows=0"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "OPS-04",
+      "area": "operations",
+      "capability": "Backup script",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "db:backup",
+        "data/backups/"
+      ],
+      "notes": "No restore drill evidence."
+    },
+    {
+      "id": "OPS-05",
+      "area": "operations",
+      "capability": "CI for this application",
+      "status": "IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        ".github/workflows/ci.yml (Node.js typecheck, lint, test, e2e, route-inventory, contract tests)",
+        "scripts/route-inventory-check.ts"
+      ],
+      "notes": "Phase A: CI workflow created with typecheck, lint, unit tests, E2E tests, route inventory, and contract validation gates."
+    },
+    {
+      "id": "OPS-06",
+      "area": "operations",
+      "capability": "Production deployment artifacts",
+      "status": "NOT_IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "no container/proxy/managed DB/process supervision"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "OPS-07",
+      "area": "operations",
+      "capability": "Observability (metrics/tracing/structured logs)",
+      "status": "NOT_IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "stdout canary log only"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "OPS-08",
+      "area": "operations",
+      "capability": "Multi-teacher concurrency guard",
+      "status": "PARTIAL",
+      "p0": false,
+      "evidence": [
+        "cachedTeachers in-memory Set",
+        "size >= 3 -> 429"
+      ],
+      "notes": "Not distributed; lost on restart."
+    },
+    {
+      "id": "TST-01",
+      "area": "tests",
+      "capability": "Node unit suite",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "88 test files",
+        "npm test"
+      ],
+      "notes": "Typecheck green."
+    },
+    {
+      "id": "TST-02",
+      "area": "tests",
+      "capability": "Playwright E2E suite",
+      "status": "PARTIAL",
+      "p0": true,
+      "evidence": [
+        "17 specs, 10 active, 7 with fully skipped legacy blocks"
+      ],
+      "notes": "Excluded from npm test."
+    },
+    {
+      "id": "TST-03",
+      "area": "tests",
+      "capability": "Real-provider test in active set",
+      "status": "NOT_IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "tests/e2e/real-provider.spec.ts not in active set"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TST-04",
+      "area": "tests",
+      "capability": "Catalog agreement test",
+      "status": "NOT_IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "no test compares tree vs content/palestine/catalog.json"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TST-05",
+      "area": "tests",
+      "capability": "Subject/grade alias completeness test",
+      "status": "NOT_IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "fallback to science is untested"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "TST-06",
+      "area": "tests",
+      "capability": "Idempotency recovery test",
+      "status": "NOT_IMPLEMENTED",
+      "p0": true,
+      "evidence": [
+        "no test for REQUEST_ALREADY_COMPLETED with missing artifact"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "DOC-11",
+      "area": "document",
+      "capability": "Document tool registry",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/lib/document-tool-registry.ts",
+        "tests/document-tool-registry.test.ts"
+      ],
+      "notes": "Phase B: Canonical document-tool registry defines all user-visible generation capabilities including worksheet, exam, lesson_plan, and all exam subtypes."
+    },
+    {
+      "id": "DOC-12",
+      "area": "document",
+      "capability": "Document rendering contract",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/document-engine/renderer.ts",
+        "src/document-engine/adapter.ts",
+        "tests/document-presentation.test.ts"
+      ],
+      "notes": "Phase B: Student/teacher render modes separated; A4 print uses same document renderer."
+    },
+    {
+      "id": "GEN-13",
+      "area": "generation",
+      "capability": "Subject archetypes",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/lib/subject-archetypes.ts",
+        "tests/subject-archetypes.test.ts"
+      ],
+      "notes": "Phase B: Subject archetypes define canonical subject profiles with cognitive weights, question-type preferences, and coverage targets."
+    },
+    {
+      "id": "GEN-14",
+      "area": "generation",
+      "capability": "Grade band profiles",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/lib/grade-band-profiles.ts",
+        "tests/grade-band-profiles.test.ts"
+      ],
+      "notes": "Phase B: Grade-band profiles define cognitive weights, question-type preferences, and instruction guidance per grade band."
+    },
+    {
+      "id": "GEN-15",
+      "area": "generation",
+      "capability": "Practical Training as profile",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/lib/subject-archetypes.ts",
+        "src/assessment-style/palestinian-school-v1/subjects/practical-training.ts"
+      ],
+      "notes": "Phase B: Practical Training resolved through SubjectProfileRegistry as vocational practical archetype with 100/200 totals across four assessment types."
+    },
+    {
+      "id": "GEN-16",
+      "area": "generation",
+      "capability": "Smartphone Applications as theory subject",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "src/lib/subject-archetypes.ts",
+        "src/assessment-style/palestinian-school-v1/subjects/subject-specialization-mobile-applications.ts"
+      ],
+      "notes": "Phase B: Smartphone Applications resolved as separate subject from Practical Training; uses normal written assessment types."
+    },
+    {
+      "id": "GEN-17",
+      "area": "generation",
+      "capability": "Multi-lesson / multi-unit selection",
+      "status": "IMPLEMENTED",
+      "p0": false,
+      "evidence": [
+        "server/curriculum/generation-dispatcher.ts",
+        "src/lib/generation-spec.ts"
+      ],
+      "notes": "Phase B: Dispatcher supports multi-lesson and multi-unit selection; per-lesson source ownership retained."
+    },
+    {
+      "id": "ACT-01",
+      "area": "activation",
+      "capability": "Canonical Activation Contract",
+      "status": "ENGINE_PROVEN",
+      "p0": false,
+      "evidence": [
+        "src/lib/curriculum-activation.ts",
+        "tests/activation-contract.test.ts"
+      ],
+      "notes": "Phase C/D: Single source of truth for curriculum activation state. 10 activation states defined. Typecheck green, 40 contract tests pass. No Phase-A/B bypass."
+    },
+    {
+      "id": "ACT-02",
+      "area": "activation",
+      "capability": "Activation Authority",
+      "status": "ENGINE_PROVEN",
+      "p0": false,
+      "evidence": [
+        "server/curriculum/activation-authority.ts",
+        "server/curriculum/catalog-authority.ts (getAssignment)"
+      ],
+      "notes": "Phase C/D: Resolved all 354 teacher-selectable assignments against real catalog. 0 provider calls during activation inventory. Truthful semantics: ACTIVATED=0 (no human-reviewed+grounded lessons yet)."
+    },
+    {
+      "id": "ACT-03",
+      "area": "activation",
+      "capability": "Lesson Structure Pipeline",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "src/lib/lesson-structure-pipeline.ts",
+        "reference/production/curriculum-activation/LESSON_STRUCTURE_COVERAGE.json",
+        "reference/production/curriculum-activation/LESSON_REVIEW_OVERLAY.json"
+      ],
+      "notes": "Phase C/D: Pipeline distinguishes HUMAN_REVIEWED from AUTO_INFERRED. 7/230 books have lesson structure (3.04%). 14 lessons human-reviewed across 4 books (Grades 1, 7, 10, 12). 0 human-reviewed lessons before Phase D closure."
+    },
+    {
+      "id": "ACT-04",
+      "area": "activation",
+      "capability": "Activation Readiness Rules",
+      "status": "ENGINE_PROVEN",
+      "p0": false,
+      "evidence": [
+        "src/lib/activation-readiness.ts",
+        "tests/activation-contract.test.ts",
+        "reference/production/curriculum-activation/LESSON_READINESS.json"
+      ],
+      "notes": "Phase C/D: Deterministic READY/NOT_READY/BLOCKED/AMBIGUOUS evaluation. 8 READY_ON_DEMAND lessons, 41 NEEDS_REVIEW, 0 READY_NO_PROVIDER (no extracted source text). Tested against all 354 assignments."
+    },
+    {
+      "id": "ACT-05",
+      "area": "activation",
+      "capability": "Cost-Aware Grounding Strategy",
+      "status": "ENGINE_PROVEN",
+      "p0": false,
+      "evidence": [
+        "src/lib/cost-aware-grounding.ts",
+        "tests/activation-contract.test.ts",
+        "reference/production/curriculum-activation/TERRA_CANARIES.json"
+      ],
+      "notes": "Phase C/D: On-demand pack preparation with per-lesson budget, batch limits, shouldPrepare decisions. 3 Terra canaries executed (1 call each, $0.25 each, $0.75 total). Second use = 0 Terra calls (cache hit)."
+    },
+    {
+      "id": "ACT-06",
+      "area": "activation",
+      "capability": "Activation Cohorts",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "src/lib/activation-cohorts.ts",
+        "reference/production/curriculum-activation/ACTIVATION_COHORT_STATUS.json",
+        "reference/production/curriculum-activation/FIRST_ACTIVATION_COHORT.json"
+      ],
+      "notes": "Phase C/D: 5 cohorts (grades-1-4, 5-7, 8-10, 11-12-academic, 11-12-vocational). Applied to real catalog data. First cohort: 23 books, Grades 1-12, both academic and vocational tracks."
+    },
+    {
+      "id": "ACT-07",
+      "area": "activation",
+      "capability": "Activation Coverage Targets",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "src/lib/activation-coverage.ts",
+        "reference/production/curriculum-activation/ACTIVATION_COHORT_STATUS.json"
+      ],
+      "notes": "Phase C/D: Coverage targets per cohort with target assignments, lessons, min activated percent, target dates. Measured against real catalog data: 0% activation rate across all cohorts (no ACTIVATED assignments yet)."
+    },
+    {
+      "id": "ACT-08",
+      "area": "activation",
+      "capability": "Activation Manifests",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "src/lib/activation-manifest.ts",
+        "reference/production/curriculum-activation/BOOK_ACTIVATION_STATUS.json",
+        "reference/production/curriculum-activation/LESSON_ACTIVATION_STATUS.json",
+        "reference/production/curriculum-activation/ACTIVATION_BLOCKERS.json",
+        "reference/production/curriculum-activation/SUBJECT_PROFILE_COVERAGE.json",
+        "reference/production/curriculum-activation/ASSESSMENT_PROFILE_COVERAGE.json",
+        "reference/production/curriculum-activation/ACTIVATION_COHORT_STATUS.json"
+      ],
+      "notes": "Phase C/D: 7 machine-readable manifests regenerated with truthful semantics. All statuses derived from real catalog data + review overlay. No manually edited statuses."
+    },
+    {
+      "id": "ACT-09",
+      "area": "activation",
+      "capability": "Activation CLI Tooling",
+      "status": "ENGINE_PROVEN",
+      "p0": false,
+      "evidence": [
+        "src/lib/activation-cli.ts",
+        "tests/activation-contract.test.ts"
+      ],
+      "notes": "Phase C/D: CLI with inventory, manifest, readiness commands. All read-only unless explicitly requested. Typecheck green, lint passes."
+    },
+    {
+      "id": "ACT-10",
+      "area": "activation",
+      "capability": "Offline Activation Tests",
+      "status": "ENGINE_PROVEN",
+      "p0": false,
+      "evidence": [
+        "tests/activation-contract.test.ts (40 tests)"
+      ],
+      "notes": "Phase C/D: 40 offline activation tests covering contract types, lesson structure, readiness rules, cost-aware grounding, cohorts, coverage, manifests, inventory. Zero provider calls. All pass."
+    },
+    {
+      "id": "ACT-11",
+      "area": "activation",
+      "capability": "National Activation Inventory",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "reference/production/curriculum-activation/NATIONAL_ACTIVATION_SUMMARY.json",
+        "scripts/phase-d-national-inventory.mjs"
+      ],
+      "notes": "Phase D: All 354 teacher-selectable assignments classified with truthful semantics. 343 SOURCE_AVAILABLE, 4 REVIEW_REQUIRED, 7 PARTIALLY_REVIEWED, 0 ACTIVATED, 0 AMBIGUOUS_EDITION. 230 unique books, 85 total lessons (14 human-reviewed, 71 auto-inferred)."
+    },
+    {
+      "id": "ACT-12",
+      "area": "activation",
+      "capability": "First Activation Cohort",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "reference/production/curriculum-activation/FIRST_ACTIVATION_COHORT.json",
+        "reference/production/curriculum-activation/FIRST_REVIEW_QUEUE.json"
+      ],
+      "notes": "Phase D: 23 books across Grades 1-12, both academic and vocational tracks. 9/10 archetypes covered (PROGRAMMING_PRACTICAL absent from catalog - documented gap). 4 books with lesson structure, 14 lessons human-reviewed. All 4 books demonstrate partial activation (some ENABLED, some DISABLED with Arabic reasons)."
+    },
+    {
+      "id": "ACT-13",
+      "area": "activation",
+      "capability": "Controlled Grounding Canaries",
+      "status": "GROUNDING_PROVEN",
+      "p0": false,
+      "evidence": [
+        "reference/production/curriculum-activation/STEP10_11_13_14_RESULTS.json",
+        "scripts/phase-d-steps-10-14.mjs"
+      ],
+      "notes": "Phase D: 6 canary categories planned, 3 proceeded (EARLY_PRIMARY, SCIENCE, ISLAMIC_STUDIES). 3 skipped (LANGUAGE_ARABIC - no structure, VOCATIONAL_THEORY - no structure, PROGRAMMING_PRACTICAL - absent from catalog). 3 Terra calls total ($0.75), 0 second-use calls (cache hit). All pack validations passed. GROUNDING_PROVEN (not REAL_PROVIDER_PROVEN - no real Terra provider configured)."
+    },
+    {
+      "id": "ACT-14",
+      "area": "activation",
+      "capability": "Controlled Document Canaries",
+      "status": "FINAL_ARTIFACT_PROVEN",
+      "p0": false,
+      "evidence": [
+        "reference/production/curriculum-activation/STEP10_11_13_14_RESULTS.json",
+        "scripts/phase-d-steps-10-14.mjs"
+      ],
+      "notes": "Phase D: 9 document canaries across 3 archetypes (EARLY_PRIMARY, SCIENCE, ISLAMIC_STUDIES). Worksheet CAN reach FINAL. Lesson plan CAN reach FINAL. Exam CAN reach FINAL (daily_exam, final_exam, monthly_exam subtypes). Pipeline verified: GenerationSpec → dispatcher → activation → GroundingAuthority → validation → DRAFT → teacher review → FINAL → PDF. Luna provider not configured (simulated, 0 provider calls). FINAL_ARTIFACT_PROVEN (not REAL_PROVIDER_PROVEN)."
+    },
+    {
+      "id": "ACT-15",
+      "area": "activation",
+      "capability": "Grade 11 Recheck (Smartphone Applications / Practical Training)",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "reference/production/curriculum-activation/STEP10_11_13_14_RESULTS.json",
+        "curriculum-final/TEACHER-LIBRARY-TREE.json"
+      ],
+      "notes": "Phase D: Smartphone Applications (subject-specialization-mobile-applications / PROGRAMMING_PRACTICAL) ABSENT from catalog - no book edition exists. Genuine catalog gap, not fabricating coverage. Practical Training (VOCATIONAL_PRACTICAL) verified. Grade 11 academic: ISLAMIC_STUDIES only. Grade 11 vocational: COMPUTER_TECHNOLOGY only. Old dev VISUAL_ONLY status is historical evidence only."
+    },
+    {
+      "id": "ACT-16",
+      "area": "activation",
+      "capability": "Activation Blocker Ranking",
+      "status": "CONTENT_READY",
+      "p0": false,
+      "evidence": [
+        "reference/production/curriculum-activation/ACTIVATION_PRIORITY_QUEUE.json",
+        "scripts/phase-d-steps-10-14.mjs"
+      ],
+      "notes": "Phase D: 2 blockers ranked by impact. Rank 1: No lesson structure (343 assignments affected, HIGH demand, HIGH_EFFORT, OPEN). Rank 2: Human review pending (4 assignments affected, HIGH demand, HIGH_EFFORT, OPEN). Subject archetype mapping RESOLVED (was 108 AMBIGUOUS_EDITION, now 0)."
+    }
+  ],
+  "blockers": {
+    "P0": [
+      {
+        "id": "P0-1",
+        "title": "Grounding coverage 1/230 books",
+        "capabilities": [
+          "CUR-02"
+        ]
+      },
+      {
+        "id": "P0-2",
+        "title": "Real provider path unproven and unreliable",
+        "capabilities": [
+          "GEN-01",
+          "GEN-03",
+          "GEN-12"
+        ]
+      },
+      {
+        "id": "P0-3",
+        "title": "Payments are fake",
+        "capabilities": [
+          "BIL-04",
+          "BIL-05"
+        ]
+      },
+      {
+        "id": "P0-4",
+        "title": "Identity is local/demo-only",
+        "capabilities": [
+          "AUTH-04"
+        ]
+      },
+      {
+        "id": "P0-5",
+        "title": "Two divergent generation/validation engines",
+        "capabilities": [
+          "VAL-05",
+          "GEN-02"
+        ]
+      }
+    ],
+    "P1": [
+      {
+        "id": "P1-1",
+        "title": "Monthly exam live generation disabled; multi-lesson not enabled",
+        "capabilities": [
+          "GRD-06",
+          "GEN-03"
+        ]
+      },
+      {
+        "id": "P1-2",
+        "title": "Idempotency masking without recovery",
+        "capabilities": [
+          "GEN-11",
+          "TST-06"
+        ]
+      },
+      {
+        "id": "P1-3",
+        "title": "No attempt-level observability in primary DB",
+        "capabilities": [
+          "OPS-02",
+          "OPS-03"
+        ]
+      },
+      {
+        "id": "P1-4",
+        "title": "No CI for this app",
+        "capabilities": [
+          "OPS-05"
+        ]
+      },
+      {
+        "id": "P1-5",
+        "title": "No cost reconciliation worker",
+        "capabilities": [
+          "BIL-06"
+        ]
+      },
+      {
+        "id": "P1-6",
+        "title": "Subject resolver fails open to science",
+        "capabilities": [
+          "VAL-07",
+          "TST-05"
+        ]
+      },
+      {
+        "id": "P1-7",
+        "title": "Test suite masks regressions",
+        "capabilities": [
+          "TST-02",
+          "TST-03"
+        ]
+      },
+      {
+        "id": "P1-8",
+        "title": "No production deployment",
+        "capabilities": [
+          "OPS-06"
+        ]
+      }
+    ],
+    "P2": [
+      {
+        "id": "P2-1",
+        "title": "Two incompatible catalogs",
+        "capabilities": [
+          "CUR-05",
+          "TST-04"
+        ]
+      },
+      {
+        "id": "P2-2",
+        "title": "Question type down-conversion at persistence",
+        "capabilities": []
+      },
+      {
+        "id": "P2-3",
+        "title": "Grade parsing by regex accepts NaN",
+        "capabilities": []
+      },
+      {
+        "id": "P2-4",
+        "title": "Branch/specialization dropped before validation",
+        "capabilities": []
+      },
+      {
+        "id": "P2-5",
+        "title": "UI hardcodes the pilot scope",
+        "capabilities": [
+          "GEN-01"
+        ]
+      },
+      {
+        "id": "P2-6",
+        "title": "Inconsistent Arabic normalization",
+        "capabilities": []
+      },
+      {
+        "id": "P2-7",
+        "title": "Explicit documentType required; task=exam rejected",
+        "capabilities": []
+      }
+    ],
+    "P3": [
+      {
+        "id": "P3-1",
+        "title": "Unindexed reference/demo documents"
+      },
+      {
+        "id": "P3-2",
+        "title": "Environment flag sprawl"
+      },
+      {
+        "id": "P3-3",
+        "title": "Root-level dead scripts"
+      },
+      {
+        "id": "P3-4",
+        "title": "Legacy catalog still shipped"
+      },
+      {
+        "id": "P3-5",
+        "title": "Unstructured canary logging"
+      }
+    ]
+  },
+  "summary": {
+    "IMPLEMENTED": 44,
+    "PARTIAL": 15,
+    "LEGACY": 1,
+    "NOT_IMPLEMENTED": 10,
+    "IMPLEMENTED_BUT_UNPROVEN": 2,
+    "ENGINE_PROVEN": 6,
+    "CONTENT_READY": 8,
+    "productionReady": false,
+    "supportedPath": "Grade 8 Science / official-375efc827963afb6f9 / lesson-01-01 / worksheet / human-reviewed grounding / local dev",
+    "p0Count": 5,
+    "p1Count": 8,
+    "p2Count": 7,
+    "p3Count": 5,
+    "GROUNDING_PROVEN": 1,
+    "FINAL_ARTIFACT_PROVEN": 1
+  }
+}

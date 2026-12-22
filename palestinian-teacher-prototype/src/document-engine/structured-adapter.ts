@@ -12,6 +12,7 @@ const legacyTypeByQuestionType = new Map<string, QuestionType>([
   ["fill_blank", "short"], ["definition", "short"], ["explanation", "short"], ["calculation", "problem"],
   ["word_problem", "problem"], ["multi_step_calculation", "problem"], ["comparison", "short"],
   ["diagram", "short"], ["image", "short"], ["labeling", "short"],
+  ["practical_scenario", "problem"],
 ]);
 
 type AdaptedNode = {
@@ -31,6 +32,7 @@ type AdaptedNode = {
   comparisonSubjects?: string[] | null;
   comparisonDimensions?: string[] | null;
   items?: Question["items"];
+  practicalReference?:GeneratedQuestion["practicalReference"];
 };
 
 function rubricText(rubric: GeneratedRubric | null | undefined): string {
@@ -68,7 +70,16 @@ function toNode(
     visualRef,
     comparisonSubjects: comparison?.comparisonSubjects ?? null,
     comparisonDimensions: comparison?.comparisonDimensions ?? null,
+    practicalReference:"practicalReference" in item?item.practicalReference:undefined,
   };
+}
+
+function practicalAnswer(reference:AdaptedNode["practicalReference"],fallback?:string,rubric?:GeneratedItem["rubric"]|null){
+ if(!reference)return fallback?.trim()??"";
+ const rubricText=Array.isArray(rubric)?rubric.map(point=>`• ${point.point} (${point.marks} علامات)`).join("\n"):typeof rubric==="string"?rubric:"";
+ return [`حل نموذجي مقترح — Kotlin:\n${reference.code}`,reference.explanation?`شرح الحل المقترح: ${reference.explanation}`:"",
+   `حالات اختبار مقترحة — نواتج متوقعة:\n${reference.testCases.map((test,i)=>`حالة ${i+1} — المدخل: ${test.input||'دون إدخال'} — الناتج المتوقع: ${test.expectedOutput}`).join("\n")}`,
+   rubricText?`سلم التصحيح والائتمان الجزئي:\n${rubricText}`:""].filter(Boolean).join("\n\n");
 }
 
 function itemToQuestionItem(item: GeneratedItem, index: number): NonNullable<Question["items"]>[number] {
@@ -84,7 +95,7 @@ function itemToQuestionItem(item: GeneratedItem, index: number): NonNullable<Que
   };
 }
 
-function nodesForQuestion(question: GeneratedQuestion): AdaptedNode[] {
+function nodesForQuestion(question: GeneratedQuestion, worksheet: boolean): AdaptedNode[] {
   const inherited = {
     questionType: question.questionType ?? question.kind,
     cognitiveLevel: question.cognitiveLevel,
@@ -95,6 +106,18 @@ function nodesForQuestion(question: GeneratedQuestion): AdaptedNode[] {
     return [{...toNode(question,inherited),parts:(question.parts??[]).map((part,index)=>({id:part.id,label:['أ','ب','ج'][index]??String(index+1),prompt:part.prompt??'',marks:part.marks,answer:part.expectedAnswer??'',rubric:rubricText(part.rubric),sourceEvidence:part.evidenceRefs??[],sources:[]}))}];
   }
   if (inherited.questionType === "diagram" || inherited.visualRef) {
+    if (worksheet && question.items?.length) {
+      const id = question.items.length === 1 ? question.items[0].id || question.id : question.id;
+      return [{
+        ...toNode(question, { ...inherited, questionType: "diagram" }),
+        id,
+        evidenceRefs: [...new Set([...(question.evidenceRefs ?? []), ...question.items.flatMap(item => item.evidenceRefs ?? [])])],
+        items: question.items.map((item, index) => ({
+          ...itemToQuestionItem(item, index),
+          id: item.id && item.id !== id ? item.id : `${id}-part-${index + 1}`,
+        })),
+      }];
+    }
     const items = question.items?.length ? question.items : [question];
     return items.map((item, index) => ({
       ...toNode(item, { ...inherited, questionType: "diagram", visualRef: inherited.visualRef }),
@@ -115,10 +138,10 @@ function nodesForQuestion(question: GeneratedQuestion): AdaptedNode[] {
   return [toNode(question, inherited)];
 }
 
-function nodesForSection(section: GeneratedSection): AdaptedNode[] {
+function nodesForSection(section: GeneratedSection, worksheet: boolean): AdaptedNode[] {
   const nodes: AdaptedNode[] = [];
-  for (const child of section.sections ?? []) nodes.push(...nodesForSection(child));
-  for (const question of section.questions ?? []) nodes.push(...nodesForQuestion(question));
+  for (const child of section.sections ?? []) nodes.push(...nodesForSection(child, worksheet));
+  for (const question of section.questions ?? []) nodes.push(...nodesForQuestion(question, worksheet));
   return nodes;
 }
 
@@ -148,9 +171,10 @@ export function adaptGeneratedAssessmentToArtifact(response: GeneratedAssessment
   const printed = new Map<number, number | undefined>(
     packsOf(set).flatMap((pack) => pack.physicalPages.map((page, index) => [page, pack.printedPages?.[index] ?? undefined] as const)),
   );
+  const worksheet = response.metadata?.documentType === "worksheet";
   const questions: Question[] = [];
   const sections: Section[] = response.sections.map((section, sectionIndex) => {
-    const nodes = nodesForSection(section);
+    const nodes = nodesForSection(section, worksheet);
     const questionIds: string[] = [];
     for (const node of nodes) {
       const refs = [...new Set(node.evidenceRefs)];
@@ -171,7 +195,8 @@ export function adaptGeneratedAssessmentToArtifact(response: GeneratedAssessment
         sourceExercise:node.questionType==='practical_scenario'?packsOf(set).flatMap(p=>extractExerciseItems(p)).filter(e=>refs.includes(e.conceptRef)).map(e=>({id:e.id,lessonId:e.lessonId,conceptRef:e.conceptRef,sourcePages:e.sourcePages}))[0]:undefined,
         expression: undefined,
         options: legacyTypeByQuestionType.get(node.questionType ?? "") === "mcq" ? node.options.slice(0, 4) : [],
-        answer: node.expectedAnswer?.trim() ?? "",
+        answer: practicalAnswer(node.practicalReference,node.expectedAnswer,node.rubric),
+        ...(node.practicalReference?{practicalReference:node.practicalReference,answerSpaceHint:"مساحة كافية لكتابة برنامج Kotlin كاملاً واختباره."}:{}),
         marks: node.marks,
         rubric: rubricText(node.rubric),
         sources,
@@ -199,7 +224,7 @@ export function adaptGeneratedAssessmentToArtifact(response: GeneratedAssessment
     };
   });
   for (const question of response.questions ?? []) {
-    for (const node of nodesForQuestion(question)) {
+    for (const node of nodesForQuestion(question, worksheet)) {
       const refs = [...new Set(node.evidenceRefs)];
       const comparison = structuredComparisonOf(node);
       questions.push({
@@ -211,7 +236,8 @@ export function adaptGeneratedAssessmentToArtifact(response: GeneratedAssessment
         parts:node.parts?.map(part=>({...part,sources:pagesForRefs(part.sourceEvidence,catalog)})),
         sourceExercise:node.questionType==='practical_scenario'?packsOf(set).flatMap(p=>extractExerciseItems(p)).filter(e=>refs.includes(e.conceptRef)).map(e=>({id:e.id,lessonId:e.lessonId,conceptRef:e.conceptRef,sourcePages:e.sourcePages}))[0]:undefined,
         options: legacyTypeByQuestionType.get(node.questionType ?? "") === "mcq" ? node.options.slice(0, 4) : [],
-        answer: node.expectedAnswer?.trim() ?? "",
+        answer: practicalAnswer(node.practicalReference,node.expectedAnswer,node.rubric),
+        ...(node.practicalReference?{practicalReference:node.practicalReference,answerSpaceHint:"مساحة كافية لكتابة برنامج Kotlin كاملاً واختباره."}:{}),
         marks: node.marks,
         rubric: rubricText(node.rubric),
         sources: pagesForRefs(refs, catalog).map((source) => ({ ...source, printedPage: printed.get(source.page) })),

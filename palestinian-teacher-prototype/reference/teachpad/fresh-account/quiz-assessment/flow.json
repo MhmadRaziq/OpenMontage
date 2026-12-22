@@ -1,0 +1,10 @@
+{
+  "tool": "Quiz / Assessment",
+  "status": "unavailable-not-listed",
+  "steps": [],
+  "discovery": {
+    "route": "https://teachpad.in/dashboard/classroom-tools",
+    "evidence": "../shared/00-tools/",
+    "finding": "The captured tool catalog lists six tools and has no standalone Quiz / Assessment entry. No quiz route or generation was attempted."
+  }
+}

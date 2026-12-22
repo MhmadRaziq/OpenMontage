@@ -1,0 +1,13 @@
+[
+  {
+    "file": "src/features/extracted-app/Billing.tsx",
+    "beforeSha256": "9800f155d3947ae639c89d25d37f8148b23e6577938e56bd2630bf112058893e",
+    "afterSha256": "313ccfeb39bef064943a75191ad6c0f435cbac4679a5b44b4f6e3d371477a667",
+    "authorization": "User reported broken /app billing benefits in screenshots during the public-page task. Only text-node binding and unique plan IDs were corrected; no CSS, plan pricing, entitlement or payment logic changed."
+  },
+  {
+    "scope": "Books listing, book details, source reader, and its existing API page-span response",
+    "authorization": "User explicitly requested cloning the full Books flow and reported broken book previews. Home remains untouched.",
+    "evidence": "reference/teachpad/app-port/BOOKS_PORT_STATUS.md"
+  }
+]

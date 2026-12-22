@@ -1,0 +1,80 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1.5 text-sm font-black text-brand transition hover:text-blue-600 self-start"
+  },
+  {
+    "text": "Parent Communication\n\nWhatsApp, SMS, diary notes and parent emails.",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "group/card relative overflow-hidden flex items-center gap-3 sm:gap-4 p-4 sm:p-5 min-h-[116px] sm:min-h-[126px] rounded-[18px] border border-white/70 bg-gradient-to-br shadow-[0_14px_34px_rgba(15,23,42,0.07)] transition-all duration-300 ease-in-out hover:shadow-[0_18px_40px_rgba(15,23,42,0.1)] hover:-translate-y-0.5 text-left outline-none focus:outline-none focus:ring-0 focus:border-white/70 focus-visible:outline-none focus-visible:ring-0 active:outline-none active:ring-0 active:border-white/70 from-blue-50 via-blue-50 to-white"
+  },
+  {
+    "text": "Report-Card Remarks\n\nGrounded remarks from teacher-provided details only.",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "group/card relative overflow-hidden flex items-center gap-3 sm:gap-4 p-4 sm:p-5 min-h-[116px] sm:min-h-[126px] rounded-[18px] border border-white/70 bg-gradient-to-br shadow-[0_14px_34px_rgba(15,23,42,0.07)] transition-all duration-300 ease-in-out hover:shadow-[0_18px_40px_rgba(15,23,42,0.1)] hover:-translate-y-0.5 text-left outline-none focus:outline-none focus:ring-0 focus:border-white/70 focus-visible:outline-none focus-visible:ring-0 active:outline-none active:ring-0 active:border-white/70 from-white via-emerald-50/70 to-white"
+  },
+  {
+    "text": "Student Feedback\n\nFeedback for notebooks, assignments and classroom work.",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "group/card relative overflow-hidden flex items-center gap-3 sm:gap-4 p-4 sm:p-5 min-h-[116px] sm:min-h-[126px] rounded-[18px] border border-white/70 bg-gradient-to-br shadow-[0_14px_34px_rgba(15,23,42,0.07)] transition-all duration-300 ease-in-out hover:shadow-[0_18px_40px_rgba(15,23,42,0.1)] hover:-translate-y-0.5 text-left outline-none focus:outline-none focus:ring-0 focus:border-white/70 focus-visible:outline-none focus-visible:ring-0 active:outline-none active:ring-0 active:border-white/70 from-white via-pink-50/70 to-white"
+  },
+  {
+    "text": "Notice & Circular\n\nPTM notices, circulars and school announcements.",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "group/card relative overflow-hidden flex items-center gap-3 sm:gap-4 p-4 sm:p-5 min-h-[116px] sm:min-h-[126px] rounded-[18px] border border-white/70 bg-gradient-to-br shadow-[0_14px_34px_rgba(15,23,42,0.07)] transition-all duration-300 ease-in-out hover:shadow-[0_18px_40px_rgba(15,23,42,0.1)] hover:-translate-y-0.5 text-left outline-none focus:outline-none focus:ring-0 focus:border-white/70 focus-visible:outline-none focus-visible:ring-0 active:outline-none active:ring-0 active:border-white/70 from-amber-50 via-amber-50/80 to-white"
+  },
+  {
+    "text": "Official Letter & Email\n\nApplications, school letters and professional emails.",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "group/card relative overflow-hidden flex items-center gap-3 sm:gap-4 p-4 sm:p-5 min-h-[116px] sm:min-h-[126px] rounded-[18px] border border-white/70 bg-gradient-to-br shadow-[0_14px_34px_rgba(15,23,42,0.07)] transition-all duration-300 ease-in-out hover:shadow-[0_18px_40px_rgba(15,23,42,0.1)] hover:-translate-y-0.5 text-left outline-none focus:outline-none focus:ring-0 focus:border-white/70 focus-visible:outline-none focus-visible:ring-0 active:outline-none active:ring-0 active:border-white/70 from-cyan-50 via-cyan-50/70 to-white"
+  },
+  {
+    "text": "Rewrite, Simplify & Translate\n\nImprove existing text in English, Hindi and more.",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "group/card relative overflow-hidden flex items-center gap-3 sm:gap-4 p-4 sm:p-5 min-h-[116px] sm:min-h-[126px] rounded-[18px] border border-white/70 bg-gradient-to-br shadow-[0_14px_34px_rgba(15,23,42,0.07)] transition-all duration-300 ease-in-out hover:shadow-[0_18px_40px_rgba(15,23,42,0.1)] hover:-translate-y-0.5 text-left outline-none focus:outline-none focus:ring-0 focus:border-white/70 focus-visible:outline-none focus-visible:ring-0 active:outline-none active:ring-0 active:border-white/70 from-white via-violet-50/70 to-white"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "tool": "writing-assistant",
+  "step": "03-message-input",
+  "route": "http://127.0.0.1:5271/app/create/writing",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 1167,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك معاينة نماذج الكتابة؛ الإنشاء غير متاح حاليًا. يمكنك فتح المحرر للكتابة يدويًا. العودة إلى مساعد الكتابة التواصل مع الأهالي تذكير بنشاط أو",
+  "capturedAt": "2026-12-18T21:04:13.396Z",
+  "note": "Required teacher-provided details entered."
+}

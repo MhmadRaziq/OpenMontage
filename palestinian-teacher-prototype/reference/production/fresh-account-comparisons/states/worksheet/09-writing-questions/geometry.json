@@ -1,0 +1,120 @@
+{
+  "scrollY": 0,
+  "theme": "light",
+  "elements": [
+    {
+      "selector": ".tool-generation-state",
+      "rect": {
+        "x": 64,
+        "y": 84,
+        "width": 1240,
+        "height": 640
+      },
+      "style": {
+        "backgroundColor": "rgb(255, 255, 255)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(37, 38, 43)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "24px 20px"
+      }
+    },
+    {
+      "selector": ".tool-generation-art",
+      "rect": {
+        "x": 504,
+        "y": 250,
+        "width": 360,
+        "height": 236
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(37, 38, 43)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".worksheet-generating-art",
+      "rect": {
+        "x": 607,
+        "y": 284,
+        "width": 154,
+        "height": 110
+      },
+      "style": {
+        "backgroundColor": "color(srgb 0.881882 0.936471 0.920941)",
+        "borderRadius": "28px",
+        "boxShadow": "none",
+        "color": "rgb(4, 120, 87)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".tool-generation-state h2",
+      "rect": {
+        "x": 547.40625,
+        "y": 510,
+        "width": 273.203125,
+        "height": 31.984375
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(37, 38, 43)",
+        "fontSize": "24px",
+        "gap": "normal",
+        "lineHeight": "31.992px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".tool-generation-state p",
+      "rect": {
+        "x": 486.578125,
+        "y": 553.984375,
+        "width": 394.84375,
+        "height": 24
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(109, 111, 120)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".tool-generation-pulse",
+      "rect": {
+        "x": 660,
+        "y": 609.984375,
+        "width": 48,
+        "height": 8
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(37, 38, 43)",
+        "fontSize": "16px",
+        "gap": "12px",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    }
+  ]
+}

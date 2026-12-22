@@ -144,6 +144,7 @@ export type AssessmentDocument = {
   template: AssessmentTemplate;
   metadata: {
     title: string;
+    subjectId?: string;
     totalMarks?: number;
     generatedFromArtifactId?: string;
     sourceLessonIds?: string[];

@@ -1,0 +1,21 @@
+{
+  "tool": "classroom-activity",
+  "step": "01-input",
+  "route": "http://127.0.0.1:5271/app/create/activity",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 1315,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك معاينة خطوات الأداة؛ إنشاء هذا النوع غير متاح حاليًا. رجوع مساند يساعدك في إعداد مواد من درسك عبر المحادثة. افتح مساند منشئ الأنشطة جهّز أ",
+  "capturedAt": "2026-12-18T21:04:09.134Z",
+  "note": "Preview-only classroom-activity flow with the unavailable status banner."
+}

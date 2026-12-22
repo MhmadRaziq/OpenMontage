@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-08T11:21:12.444Z",
+  "totalBlockers": 2,
+  "totalAssignmentsAffected": 347,
+  "queue": [
+    {
+      "rank": 1,
+      "category": "missing_source",
+      "title": "No lesson structure available (books without unit/lesson spans)",
+      "assignmentsAffected": 343,
+      "lessonsAffected": 0,
+      "teacherDemand": "HIGH",
+      "easeOfResolution": "HIGH_EFFORT",
+      "resolutionSteps": [
+        "Extract lesson spans from source PDFs",
+        "Human review of extracted structure",
+        "Validate page boundaries"
+      ],
+      "status": "OPEN"
+    },
+    {
+      "rank": 2,
+      "category": "human_review_pending",
+      "title": "Human review pending for auto-extracted lesson structure",
+      "assignmentsAffected": 4,
+      "lessonsAffected": 85,
+      "teacherDemand": "HIGH",
+      "easeOfResolution": "HIGH_EFFORT",
+      "resolutionSteps": [
+        "Assign human reviewers per subject",
+        "Review page boundaries and unit ownership",
+        "Validate source fingerprints"
+      ],
+      "status": "OPEN"
+    }
+  ],
+  "notes": [
+    "Ranked by number of assignments affected (descending)",
+    "Teacher demand and ease of resolution are qualitative assessments",
+    "OPEN items require action before production activation",
+    "RESOLVED items have been addressed in Phase D"
+  ]
+}

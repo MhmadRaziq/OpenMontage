@@ -16,7 +16,18 @@ export function isLocal(req: RequestIdentity) {
   return /^(localhost|127\.0\.0\.1|\[::1\])(:\d+)?$/.test(req.headers.host ?? "") &&
     ["127.0.0.1", "::ffff:127.0.0.1", "::1"].includes(req.socket.remoteAddress ?? "");
 }
-type Options = { dbPath?: string; allowSwitch?: boolean; allowDemo?: boolean; allowLocalLogin?:boolean; usage?:UsageConfig; publicOrigin?:string };
+function isPrivateNetworkAddress(address = "") {
+  const mappedIpv4 = address.startsWith("::ffff:") ? address.slice(7) : address;
+  const octets = mappedIpv4.split(".").map(Number);
+  if (octets.length === 4 && octets.every((octet) => Number.isInteger(octet) && octet >= 0 && octet <= 255)) {
+    return octets[0] === 10 || octets[0] === 192 && octets[1] === 168 ||
+      octets[0] === 172 && octets[1] >= 16 && octets[1] <= 31 ||
+      octets[0] === 169 && octets[1] === 254;
+  }
+  const ipv6 = address.toLowerCase().split("%")[0];
+  return ipv6.startsWith("fc") || ipv6.startsWith("fd") || /^fe[89ab]/.test(ipv6);
+}
+type Options = { dbPath?: string; allowSwitch?: boolean; allowDemo?: boolean; allowLocalLogin?:boolean; allowLanLogin?:boolean; usage?:UsageConfig; publicOrigin?:string };
 /** An explicit HTTPS origin permits a TLS terminator on this machine; forwarded headers alone are never trusted. */
 export function secureAccountRequest(req:Pick<IncomingMessage,"headers"|"socket">,publicOrigin=process.env.TEACHER_PUBLIC_ORIGIN) {
   if((req.socket as {encrypted?:boolean}).encrypted)return true;
@@ -42,7 +53,7 @@ async function readBody(req: IncomingMessage) {
   return JSON.parse(body) as unknown;
 }
 
-export function localIdentity({ dbPath = defaultProfileDb, allowSwitch, allowDemo, allowLocalLogin=process.env.NODE_ENV!=="production", usage=usageConfig(), publicOrigin=process.env.TEACHER_PUBLIC_ORIGIN }: Options = {}) {
+export function localIdentity({ dbPath = defaultProfileDb, allowSwitch, allowDemo, allowLocalLogin=process.env.NODE_ENV!=="production", allowLanLogin=false, usage=usageConfig(), publicOrigin=process.env.TEACHER_PUBLIC_ORIGIN }: Options = {}) {
   if(publicOrigin){const origin=new URL(publicOrigin);if(origin.protocol!=='https:'||origin.origin!==publicOrigin)throw Error('TEACHER_PUBLIC_ORIGIN must be a canonical HTTPS origin');}
   if(existsSync(dbPath))migrateProfileDb(dbPath);
   allowDemo = allowDemo && process.env.NODE_ENV !== "production";
@@ -93,7 +104,8 @@ export function localIdentity({ dbPath = defaultProfileDb, allowSwitch, allowDem
         }
         if (post && action === "session" && user) return send(200, { ok: true });
         if (post && (action === "session" || action === "switch")) {
-          if(!isLocal(req)||!allowLocalLogin||process.env.NODE_ENV==='production')return send(403,{error:"sign_in_required"});
+          const localLoginRequest = isLocal(req) || allowLanLogin && isPrivateNetworkAddress(req.socket.remoteAddress);
+          if(!localLoginRequest||!allowLocalLogin||process.env.NODE_ENV==='production')return send(403,{error:"sign_in_required"});
           const id = action === "session" ? "local-teacher-1" : (body as { id?: unknown } | null)?.id;
           if (typeof id !== "string" || !Object.hasOwn(localUsers, id)) return send(400, { error: "invalid_profile" });
           const issued = db.signIn(id as LocalUserId, token);

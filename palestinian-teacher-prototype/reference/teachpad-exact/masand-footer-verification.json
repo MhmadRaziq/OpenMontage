@@ -1,0 +1,34 @@
+{
+  "widths": [
+    390,
+    412,
+    768,
+    1440
+  ],
+  "comparison": "Before-task Arabic landing vs updated Arabic landing, same browser and original CSS",
+  "header_sections_footer_wrapper_legal_links_copyright_box_deltas_px": 0,
+  "horizontal_overflow_px": 0,
+  "footer_fully_visible": true,
+  "root_cause": {
+    "svg_viewbox": [
+      0,
+      0,
+      1261,
+      252
+    ],
+    "old_text_bbox": {
+      "x": 20,
+      "y": -19.74000358581543,
+      "width": 1220.9998779296875,
+      "height": 280.9759216308594
+    },
+    "explanation": "Arabic glyph bounds exceed SVG viewBox; page/footer containers are natural height and fully scrollable."
+  },
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "landing_tests": {
+    "passed": 7,
+    "failed": 1,
+    "failure": "Existing English-versus-Arabic text-reflow geometry assertion remains; no new before/after section or footer geometry delta."
+  }
+}

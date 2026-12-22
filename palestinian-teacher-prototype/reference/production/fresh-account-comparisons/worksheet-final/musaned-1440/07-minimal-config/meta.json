@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "07-minimal-config",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 1228,
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك رجوع مساند يساعدك في إعداد مواد من درسك عبر المحادثة. افتح مساند تخصيص ورقة العمل اختر أنواع الأسئلة ومستوى الصعوبة والأقسام المطلوبة. 2 1",
+  "capturedAt": "2026-12-13T13:58:32.002Z",
+  "note": "All optional question types switched off, leaving the minimum worksheet configuration."
+}

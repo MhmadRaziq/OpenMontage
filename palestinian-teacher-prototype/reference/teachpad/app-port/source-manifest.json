@@ -1,0 +1,18 @@
+{
+  "dashboard": {
+    "source": "reference/teachpad/live/dashboard/page.html",
+    "sha256": "c09c3482db0d0e46a099c255e69a5e0b372cbf545414657a668eac21d138b1db"
+  },
+  "ai-tools": {
+    "source": "reference/teachpad/live/ai-tools/page.html",
+    "sha256": "7d118268cf3a6d0612078530f929ee0ce16de97dd3ac663a302ab811e0c75359"
+  },
+  "login-page": {
+    "source": "reference/teachpad/live/login-page/page.html",
+    "sha256": "5564dc2e8d38698dbf6864c3119bfb5a048e450914215cf3ba55ab30cb53a088"
+  },
+  "elif": {
+    "source": "reference/teachpad/live/elif/page.html",
+    "sha256": "e0331d6af1a45000f209239a87825bc93759d656550e8f81bd8e18d703ef18b9"
+  }
+}

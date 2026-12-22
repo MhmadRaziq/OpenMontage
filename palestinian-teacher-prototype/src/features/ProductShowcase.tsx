@@ -5,19 +5,30 @@ import { iconGlyphs } from "../icons";
 import type { Task } from "../types";
 import { marksPhrase } from "../document-engine/marks.ts";
 import { DocumentVersions, PaperMetadata } from "./DocumentChrome";
-import { cards } from "./tool-identities";
+import { cards, toolAccentStyle, type Tool } from "./tool-identities";
 import type { ToolAccent } from "./tool-identities";
 
 type FloatingToolIconProps = {
   icon: LucideIcon;
   accent: ToolAccent;
+  tool?: Tool;
   size?: "sm" | "md" | "lg";
   rotation?: number;
   depth?: number;
 };
 
-export function FloatingToolIcon({ icon: Glyph, accent, size = "md", rotation = 0, depth = 3 }: FloatingToolIconProps) {
-  const style = { "--tile-angle": `${rotation}deg`, "--tile-depth": `${depth}px` } as CSSProperties;
+export function FloatingToolIcon({ icon: Glyph, accent, tool, size = "md", rotation = 0, depth = 3 }: FloatingToolIconProps) {
+  const style = {
+    "--tile-angle": `${rotation}deg`,
+    "--tile-depth": `${depth}px`,
+    ...(tool && {
+      ...toolAccentStyle(tool),
+      "--tile-ink": "var(--tool-accent-ink)",
+      "--tile-tint": "var(--tool-accent-soft)",
+      "--tile-edge": "var(--tool-accent-border)",
+      "--tile-start": "var(--theme-surface, var(--surface))",
+    }),
+  } as CSSProperties;
   return (
     <span aria-hidden="true" className={`dimensional-tile accent-${accent} tile-${size}`} style={style}>
       <Glyph strokeWidth={1.65} focusable="false" />
@@ -27,7 +38,7 @@ export function FloatingToolIcon({ icon: Glyph, accent, size = "md", rotation = 
 
 export function ToolVisual({ task, size = "md" }: { task: Task; size?: FloatingToolIconProps["size"] }) {
   const { icon, accent } = cards[task];
-  return <FloatingToolIcon icon={iconGlyphs[icon]} accent={accent} size={size} />;
+  return <FloatingToolIcon icon={iconGlyphs[icon]} accent={accent} tool={task} size={size} />;
 }
 
 export function SoftBackgroundBlob({ accent, className = "" }: { accent: ToolAccent; className?: string }) {
@@ -56,22 +67,22 @@ export function ProductMockupFrame({ title, children, tilt = false }: {
 
 const previewContent = {
   worksheet: {
-    title: "جمع الأعداد النسبية",
-    note: "أوجد الناتج، ثم وضح طريقتك.",
+    title: "كسور من سلة الزيتون",
+    note: "في مثال تدريبي، ما ربع ١٢ ثمرة زيتون؟",
     badge: "نموذج الإجابة",
     support: "توزيع الأسئلة",
     rows: [["اختيار من متعدد", "٤"], ["صح أو خطأ", "٣"], ["أسئلة قصيرة", "٣"]],
   },
   exam: {
-    title: "العمليات على الأعداد النسبية",
-    note: "اقرأ كل سؤال قبل الإجابة.",
+    title: "جمع بيانات من الصف",
+    note: "جمع ثلاثة طلبة ٨ و٧ و٥ أوراق. احسب المجموع.",
     badge: marksPhrase(20),
     support: "توزيع العلامات",
     rows: [["اختيار من متعدد", "٥"], ["صح أو خطأ", "٥"], ["أسئلة قصيرة", "٤"], ["مسائل", "٦"]],
   },
   lesson_plan: {
-    title: "ضرب الأعداد النسبية",
-    note: "أن يحدد الطالب إشارة حاصل الضرب ويفسرها.",
+    title: "الظل في ساحة المدرسة",
+    note: "أن يسجّل الطالب موضع الظل ويصفه.",
     badge: "٤٥ دقيقة",
     support: "سير الحصة",
     rows: [["تمهيد", "٥ د"], ["نشاط رئيسي", "٢٠ د"], ["تطبيق ومراجعة", "٢٠ د"]],
@@ -88,15 +99,15 @@ function MiniDocument({ task }: { task: Task }) {
         <article className="mockup-paper">
           <PaperMetadata />
           <strong className="mockup-title">{preview.title}</strong>
-          <span className="mockup-meta">الصف السابع · الرياضيات</span>
+          <span className="mockup-meta">الصف السابع · {plan ? "العلوم والحياة" : "الرياضيات"}</span>
           <div className="mockup-question">
             <strong>{plan ? "الأهداف التعليمية" : "السؤال الأول"}</strong>
             <p>{preview.note}</p>
-            {!plan && <bdi dir="ltr">{task === "exam" ? "5 - (-2)" : "-3 + 7"}</bdi>}
+            {!plan && <bdi dir="ltr">{task === "exam" ? "8 + 7 + 5" : "12 ÷ 4"}</bdi>}
           </div>
           <div className="mockup-question">
             <strong>{plan ? "نشاط الحصة" : "السؤال الثاني"}</strong>
-            <p>{plan ? "ناقش الأمثلة في أزواج ثم قارن طرق الحل." : "بين كيف تحققت من إجابتك."}</p>
+            <p>{plan ? "قارن ملاحظات الظل مع زميلك." : "بيّن طريقة الحل."}</p>
             <span className="mockup-rule" />
           </div>
         </article>
@@ -119,7 +130,7 @@ export function ProductShowcase({ task, format = "compact" }: { task: Task; form
       <SoftBackgroundBlob accent={task === "worksheet" ? "blue" : "violet"} className="blob-side" />
       <span className="showcase-orbit" />
       <div className="showcase-object"><MiniDocument task={task} /></div>
-      <div className="float-main"><FloatingToolIcon icon={iconGlyphs[cards[task].icon]} accent={accent} size="lg" rotation={-11} depth={6} /></div>
+      <div className="float-main"><FloatingToolIcon icon={iconGlyphs[cards[task].icon]} accent={accent} tool={task} size="lg" rotation={-11} depth={6} /></div>
       <div className="float-side"><FloatingToolIcon icon={Companion} accent={task === "lesson_plan" ? "blue" : "violet"} size="md" rotation={12} /></div>
       <div className="float-back"><FloatingToolIcon icon={Counterpoint} accent={task === "exam" ? "mint" : "blue"} size="sm" rotation={9} depth={3} /></div>
       <FloatingBadge>{previewContent[task].badge}</FloatingBadge>
@@ -131,9 +142,9 @@ export function ToolCluster() {
   return <div className="tool-cluster" aria-hidden="true">
     <SoftBackgroundBlob accent="violet" className="blob-main" />
     <span className="cluster-orbit" />
-    <FloatingToolIcon icon={iconGlyphs.plan} accent="violet" rotation={-15} />
-    <FloatingToolIcon icon={iconGlyphs.worksheet} accent="mint" size="lg" rotation={-5} depth={5} />
-    <FloatingToolIcon icon={iconGlyphs.checklist} accent="indigo" rotation={12} />
+    <FloatingToolIcon icon={iconGlyphs.plan} accent="violet" tool="lesson_plan" rotation={-15} />
+    <FloatingToolIcon icon={iconGlyphs.worksheet} accent="mint" tool="worksheet" size="lg" rotation={-5} depth={5} />
+    <FloatingToolIcon icon={iconGlyphs.checklist} accent="indigo" tool="exam" rotation={12} />
   </div>;
 }
 

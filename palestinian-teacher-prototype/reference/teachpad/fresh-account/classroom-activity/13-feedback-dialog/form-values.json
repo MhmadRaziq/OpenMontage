@@ -1,0 +1,57 @@
+[
+  {
+    "tag": "select",
+    "name": "",
+    "id": "",
+    "value": "WhatsApp Message",
+    "selectedOptions": [
+      "WhatsApp Message"
+    ]
+  },
+  {
+    "tag": "select",
+    "name": "",
+    "id": "",
+    "value": "English",
+    "selectedOptions": [
+      "English"
+    ]
+  },
+  {
+    "tag": "select",
+    "name": "",
+    "id": "",
+    "value": "Polite",
+    "selectedOptions": [
+      "Polite"
+    ]
+  },
+  {
+    "tag": "input",
+    "name": "",
+    "id": "",
+    "value": "",
+    "placeholder": "Class 7B parents, Ayaan's parent"
+  },
+  {
+    "tag": "input",
+    "name": "",
+    "id": "",
+    "value": "",
+    "placeholder": "Homework reminder, absence note, fee reminder"
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "",
+    "placeholder": "Enter details here..."
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "",
+    "placeholder": "Tell us what worked or what didn't…"
+  }
+]

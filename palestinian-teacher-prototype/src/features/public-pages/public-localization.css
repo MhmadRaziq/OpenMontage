@@ -1,0 +1,13 @@
+/* Public-page Arabic typography and directional corrections; original CSS remains byte-exact. */
+@font-face{font-family:Alexandria;src:url('/fonts/alexandria-arabic.woff2') format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF;}
+@font-face{font-family:Alexandria;src:url('/fonts/alexandria-latin.woff2') format('woff2');font-weight:100 900;font-display:swap;}
+html[data-public-ar] body,html[data-public-ar] .se3,html[data-public-ar] .se-display{font-family:Alexandria,sans-serif;}
+html[data-public-ar] .text-left{text-align:start;}
+html[data-public-ar] :is(.lucide-arrow-right,.lucide-arrow-left,.lucide-chevron-right){scale:-1 1;}
+html[data-public-ar] [class~='border-l-2']{border-left:0;border-inline-start-width:2px;}
+html[data-public-ar] [class~='pl-5']{padding-left:0;padding-inline-start:1.25rem;}
+html[data-public-ar] [class~='pl-6']{padding-left:0;padding-inline-start:1.5rem;}
+html[data-public-ar] [class~='left-3']{left:auto;inset-inline-start:.75rem;}
+html[data-public-ar] [class~='left-4']{left:auto;inset-inline-start:1rem;}
+html[data-public-ar] .se3-shift-row>i{scale:-1 1;}
+[data-public-host]{display:contents;}

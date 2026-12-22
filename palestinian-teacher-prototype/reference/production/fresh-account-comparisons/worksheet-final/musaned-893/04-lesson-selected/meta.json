@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "04-lesson-selected",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 893,
+  "scrollHeight": 2244,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "🔥 رجوع مساند يساعدك في إعداد مواد من درسك عبر المحادثة. افتح مساند إنشاء ورقة عمل أنشئ أوراق عمل A4 من الدروس المحددة وبأنواع الأسئلة التي تختارها. 1 2 1 ماذا تدرّس؟ الصف والمسار * الصف الحادي عشر · صناعي · تطبيقات الهواتف الذكية المادة * تطبيقات الهواتف الذك",
+  "capturedAt": "2026-12-13T13:13:40.820Z",
+  "note": "The book card and every unit heading are permanently visible; there is no chapter/unit selection or expansion state."
+}

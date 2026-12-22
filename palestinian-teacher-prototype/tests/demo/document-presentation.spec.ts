@@ -46,7 +46,7 @@ test('practical WYSIWYG preserves print hierarchy and allows text edits on deskt
  },practical);
  const paper=page.locator('#presentation-editor .a4-preview-source');await expect(paper.locator('.assessment-problem-statement')).toHaveCount(4);
  await expect(paper.locator('.assessment-part')).toHaveCount(12);await expect(paper.locator('[data-edit-field="problemStatement"]').first()).toHaveAttribute('contenteditable','plaintext-only');
- const problem=paper.locator('[data-edit-field="problemStatement"]').first();await problem.fill('المسألة المعدلة من المعلم مع حفظ مراجع المصدر.');await page.getByRole('heading',{name:'المستند — مساحة التحرير والطباعة'}).click();await expect(problem).toHaveText('المسألة المعدلة من المعلم مع حفظ مراجع المصدر.');
+ const problem=paper.locator('[data-edit-field="problemStatement"]').first();await problem.fill('المسألة المعدلة من المعلم مع حفظ مراجع المصدر.');await page.locator('.source-document-workspace .context-title').click();await expect(problem).toHaveText('المسألة المعدلة من المعلم مع حفظ مراجع المصدر.');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await expect(page.getByLabel('علامة السؤال المحدد')).toBeDisabled();await expect(page.getByRole('button',{name:'إضافة سؤال يدوي'})).toBeVisible();
  await page.screenshot({path:info.outputPath('practical-editor.png'),fullPage:true});expect(JSON.stringify(practical)).toBe(before);

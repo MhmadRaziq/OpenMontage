@@ -1,0 +1,568 @@
+{
+  "scrollY": 539,
+  "theme": "light",
+  "elements": [
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "🔥",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 893,
+        "height": 64,
+        "top": 0,
+        "right": 893,
+        "bottom": 64,
+        "left": 0
+      },
+      "style": {
+        "position": "fixed",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "0px 16px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(30, 80, 90, 0.08) 0px 10px 28px 0px",
+        "backgroundColor": "rgba(255, 255, 255, 0.8)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "ورقة عملكتاب المنهاجورقة عمل الخوارزميات — اختبار آليحفظ كمسودةتنزيل PDF",
+      "rect": {
+        "x": 16,
+        "y": -373.5,
+        "width": 861,
+        "height": 119,
+        "top": -373.5,
+        "right": 877,
+        "bottom": -254.5,
+        "left": 16
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(15, 23, 42, 0.04) 0px 1px 3px 0px",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "مسودةالصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية اعتماد نهائي طباعة / حفظ PDF طباعة ",
+      "rect": {
+        "x": 61.859375,
+        "y": -212.640625,
+        "width": 769.28125,
+        "height": 190.296875,
+        "top": -212.640625,
+        "right": 831.140625,
+        "bottom": -22.34375,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "12px",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "main",
+      "tag": "MAIN",
+      "text": "تم الحفظاختبار تجريبي — المصدر غير معتمد نهائياًورقة عملكتاب المنهاجورقة عمل الخوارزميات — اختبار آليحفظ كمسودةتنزيل PDF",
+      "rect": {
+        "x": 0,
+        "y": -539,
+        "width": 893,
+        "height": 2060.796875,
+        "top": -539,
+        "right": 893,
+        "bottom": 1521.796875,
+        "left": 0
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "80px 16px 96px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".source-document-workspace",
+      "tag": "DIV",
+      "text": "ورقة عملكتاب المنهاجورقة عمل الخوارزميات — اختبار آليحفظ كمسودةتنزيل PDFمسودةالصف الحادي عشر · تطبيقات الهواتف الذكية · ",
+      "rect": {
+        "x": 16,
+        "y": -373.5,
+        "width": 861,
+        "height": 1724.296875,
+        "top": -373.5,
+        "right": 877,
+        "bottom": 1350.796875,
+        "left": 16
+      },
+      "style": {
+        "position": "relative",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".context-title",
+      "tag": "H2",
+      "text": "ورقة عمل الخوارزميات — اختبار آلي",
+      "rect": {
+        "x": 265.609375,
+        "y": -295.296875,
+        "width": 595.390625,
+        "height": 21.59375,
+        "top": -295.296875,
+        "right": 861,
+        "bottom": -273.703125,
+        "left": 265.609375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "21.6px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-toolbar",
+      "tag": "HEADER",
+      "text": "مسودةالصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية اعتماد نهائي طباعة / حفظ PDF طباعة ",
+      "rect": {
+        "x": 61.859375,
+        "y": -212.640625,
+        "width": 769.28125,
+        "height": 190.296875,
+        "top": -212.640625,
+        "right": 831.140625,
+        "bottom": -22.34375,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "12px",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-summary",
+      "tag": "DIV",
+      "text": "مسودةالصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية",
+      "rect": {
+        "x": 333.03125,
+        "y": -199.640625,
+        "width": 485.109375,
+        "height": 56.296875,
+        "top": -199.640625,
+        "right": 818.140625,
+        "bottom": -143.34375,
+        "left": 333.03125
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "6px",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-state",
+      "tag": "P",
+      "text": "مسودة",
+      "rect": {
+        "x": 748.109375,
+        "y": -199.640625,
+        "width": 70.03125,
+        "height": 29.5,
+        "top": -199.640625,
+        "right": 818.140625,
+        "bottom": -170.140625,
+        "left": 748.109375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "13px",
+        "lineHeight": "19.5px",
+        "gap": "6px",
+        "padding": "4px 10px",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-canvas",
+      "tag": "SECTION",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيحالأسئلة ثم الإجابات منفصلةصفحة 1اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اخت",
+      "rect": {
+        "x": 61.859375,
+        "y": 282.65625,
+        "width": 769.28125,
+        "height": 628.78125,
+        "top": 282.65625,
+        "right": 831.140625,
+        "bottom": 911.4375,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "13.395px",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-view-picker",
+      "tag": "DIV",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيحالأسئلة ثم الإجابات منفصلة",
+      "rect": {
+        "x": 76.25,
+        "y": 297.046875,
+        "width": 740.5,
+        "height": 102,
+        "top": 297.046875,
+        "right": 816.75,
+        "bottom": 399.046875,
+        "left": 76.25
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "4px",
+        "padding": "4px",
+        "borderRadius": "10px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-viewport",
+      "tag": "DIV",
+      "text": "صفحة 1اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفص",
+      "rect": {
+        "x": 76.25,
+        "y": 411.046875,
+        "width": 740.5,
+        "height": 486,
+        "top": 411.046875,
+        "right": 816.75,
+        "bottom": 897.046875,
+        "left": 76.25
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "16px",
+        "borderRadius": "10px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-source .print-document",
+      "tag": "ARTICLE",
+      "text": "اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفصلانالو",
+      "rect": {
+        "x": 58.984375,
+        "y": 480.953125,
+        "width": 687.859375,
+        "height": 1016.6875,
+        "top": 480.953125,
+        "right": 746.84375,
+        "bottom": 1497.640625,
+        "left": 58.984375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Tahoma, Arial, \"Noto Sans Arabic\", sans-serif",
+        "fontSize": "14.6667px",
+        "lineHeight": "22px",
+        "gap": "normal 105.827px",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".workspace-more-tools",
+      "tag": "DETAILS",
+      "text": "أدوات تعديل إضافيةتعديلات سريعةالعنصر المحددالسؤال 1السؤال 2السؤال 3السؤال 4أسهلأصعباختصرأضف سؤالاحذف سؤالبدل هذا السؤال",
+      "rect": {
+        "x": 61.859375,
+        "y": 1211.9375,
+        "width": 769.28125,
+        "height": 57,
+        "top": 1211.9375,
+        "right": 831.140625,
+        "bottom": 1268.9375,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 260,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    }
+  ]
+}

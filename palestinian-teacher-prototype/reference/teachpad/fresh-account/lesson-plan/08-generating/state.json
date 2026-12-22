@@ -1,0 +1,2106 @@
+{
+  "url": "https://teachpad.in/dashboard/lesson-plans/generating",
+  "title": "TeachPad | AI Lesson Plans & Worksheets for Teachers",
+  "capturedAt": "2026-12-12T12:55:46.010Z",
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2,
+    "scrollWidth": 893,
+    "scrollHeight": 810
+  },
+  "breakpoints": [
+    {
+      "width": 390,
+      "matches": true
+    },
+    {
+      "width": 412,
+      "matches": true
+    },
+    {
+      "width": 640,
+      "matches": true
+    },
+    {
+      "width": 768,
+      "matches": true
+    },
+    {
+      "width": 1024,
+      "matches": false
+    },
+    {
+      "width": 1280,
+      "matches": false
+    },
+    {
+      "width": 1440,
+      "matches": false
+    }
+  ],
+  "stylesheetRefs": [
+    {
+      "href": "https://teachpad.in/_next/static/chunks/2z73yks7zdtuo.css",
+      "file": "css/01.css",
+      "bytes": 304343
+    },
+    {
+      "href": "https://teachpad.in/_next/static/chunks/1i4vgrx7lo5ff.css",
+      "file": "css/02.css",
+      "bytes": 64587
+    },
+    {
+      "href": "https://teachpad.in/_next/static/chunks/2r_02fnxfp3-6.css",
+      "file": "css/03.css",
+      "bytes": 23937
+    },
+    {
+      "href": "https://teachpad.in/_next/static/chunks/3n2s9sre8cq_o.css",
+      "file": "css/04.css",
+      "bytes": 2818
+    }
+  ],
+  "cssErrors": [],
+  "links": [
+    {
+      "text": "",
+      "href": "https://teachpad.in/dashboard"
+    },
+    {
+      "text": "",
+      "href": "https://teachpad.in/dashboard/profile"
+    },
+    {
+      "text": "Home",
+      "href": "https://teachpad.in/dashboard"
+    },
+    {
+      "text": "Elif",
+      "href": "https://teachpad.in/elif"
+    },
+    {
+      "text": "AI Tools",
+      "href": "https://teachpad.in/dashboard/classroom-tools"
+    },
+    {
+      "text": "Books",
+      "href": "https://teachpad.in/dashboard/textbooks"
+    },
+    {
+      "text": "Workshops",
+      "href": "https://teachpad.in/dashboard/workshops"
+    },
+    {
+      "text": "Recent",
+      "href": "https://teachpad.in/dashboard/recent-generations"
+    },
+    {
+      "text": "Saved",
+      "href": "https://teachpad.in/dashboard/resources"
+    },
+    {
+      "text": "Billing",
+      "href": "https://teachpad.in/dashboard/billing"
+    },
+    {
+      "text": "Settings",
+      "href": "https://teachpad.in/dashboard/settings"
+    },
+    {
+      "text": "Manage",
+      "href": "https://teachpad.in/dashboard/billing"
+    },
+    {
+      "text": "Home",
+      "href": "https://teachpad.in/dashboard"
+    },
+    {
+      "text": "Workshops",
+      "href": "https://teachpad.in/dashboard/workshops"
+    },
+    {
+      "text": "Elif",
+      "href": "https://teachpad.in/elif"
+    },
+    {
+      "text": "AI Tools",
+      "href": "https://teachpad.in/dashboard/classroom-tools"
+    }
+  ],
+  "formValues": [],
+  "buttons": [
+    {
+      "text": "",
+      "ariaLabel": "Open navigation",
+      "disabled": false,
+      "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+    },
+    {
+      "text": "",
+      "ariaLabel": "Dark mode",
+      "disabled": false,
+      "className": "theme-toggle-module__f4CsAa__toggle"
+    },
+    {
+      "text": "🔥",
+      "ariaLabel": "🔥 Start streak",
+      "disabled": false,
+      "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+    },
+    {
+      "text": "",
+      "ariaLabel": "Dark mode",
+      "disabled": false,
+      "className": "theme-toggle-module__f4CsAa__toggle"
+    },
+    {
+      "text": "",
+      "ariaLabel": "Hide this for now",
+      "disabled": false,
+      "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+    },
+    {
+      "text": "More",
+      "ariaLabel": "More",
+      "disabled": false,
+      "className": "mobile-tab mobile-tab-more"
+    }
+  ],
+  "animations": [
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1367.39, 1636)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1368.17, 1636)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.957963, -0.286893, 0.286893, 0.957963, 1506.38, 1805.32)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.95914, -0.282933, 0.282933, 0.95914, 1507.29, 1803.45)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.869795, 0.493413, -0.493413, 0.869795, 1661.74, 1706.92)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.869014, 0.494787, -0.494787, 0.869014, 1663.35, 1705.81)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.994036, -0.109056, 0.109056, 0.994036, 1303.51, 1606.79)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.993326, -0.115341, 0.115341, 0.993326, 1300.5, 1605.31)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.963011, -0.269463, 0.269463, 0.963011, 1501.23, 1799.79)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.963817, -0.266566, 0.266566, 0.963817, 1502.47, 1798.23)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.957963, -0.286893, 0.286893, 0.957963, 1506.38, 1805.32)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.95914, -0.282933, 0.282933, 0.95914, 1507.29, 1803.45)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.957963, -0.286893, 0.286893, 0.957963, 1506.38, 1805.32)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.95914, -0.282933, 0.282933, 0.95914, 1507.29, 1803.45)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.957963, -0.286893, 0.286893, 0.957963, 1472.07, 1856.54)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.95914, -0.282933, 0.282933, 0.95914, 1471.12, 1854.97)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, -8.63368e-06, 8.63368e-06, 1, 1481.62, 1644.01)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(1, 0, 0, 1, 1480.69, 1644)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.872643, -0.488358, 0.488358, 0.872643, 1227.27, 1728.78)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.866402, -0.499348, 0.499348, 0.866402, 1220.74, 1732.47)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.872643, -0.488358, 0.488358, 0.872643, 1227.27, 1728.78)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.866402, -0.499348, 0.499348, 0.866402, 1220.74, 1732.47)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.98512, 0.171868, -0.171868, 0.98512, 1577.7, 1642.35)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.966199, 0.257798, -0.257798, 0.966199, 1625.47, 1647.88)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.98512, 0.171868, -0.171868, 0.98512, 1577.7, 1642.35)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.966199, 0.257798, -0.257798, 0.966199, 1625.47, 1647.88)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.999364, -0.0356486, 0.0356486, 0.999364, 1460.69, 1647.18)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.996176, -0.0873677, 0.0873677, 0.996176, 1429.58, 1653.11)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.999364, -0.0356486, 0.0356486, 0.999364, 1460.69, 1647.18)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.996176, -0.0873677, 0.0873677, 0.996176, 1429.58, 1653.11)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.993305, -0.115522, 0.115522, 0.993305, 1410.71, 1659.22)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.990519, -0.137379, 0.137379, 0.990519, 1396.51, 1663.03)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.994987, -0.100007, 0.100007, 0.994987, 1420.28, 1657.56)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.968469, -0.249134, 0.249134, 0.968469, 1327.93, 1681.18)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.999447, -0.0332656, 0.0332656, 0.999447, 1462.26, 1601.51)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.999588, -0.0287147, 0.0287147, 0.999588, 1464.01, 1598.54)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "CSSTransition",
+      "playState": "running",
+      "currentTime": 0,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.992424, -0.122856, 0.122856, 0.992424, 1414.15, 1681.43)",
+          "computedOffset": 0
+        },
+        {
+          "offset": 1,
+          "easing": "linear",
+          "composite": "auto",
+          "transform": "matrix(0.992629, -0.12119, 0.12119, 0.992629, 1414.11, 1680.86)",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "pulse",
+      "playState": "running",
+      "currentTime": 11532.518000002681,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "replace",
+          "opacity": "1",
+          "computedOffset": 0
+        },
+        {
+          "offset": 0.5,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "auto",
+          "opacity": "0.5",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": 1,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "replace",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "pulse",
+      "playState": "running",
+      "currentTime": 11532.518000002681,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "replace",
+          "opacity": "1",
+          "computedOffset": 0
+        },
+        {
+          "offset": 0.5,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "auto",
+          "opacity": "0.5",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": 1,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "replace",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    },
+    {
+      "name": "pulse",
+      "playState": "running",
+      "currentTime": 11532.518000002681,
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 1,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      },
+      "keyframes": [
+        {
+          "offset": 0,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "replace",
+          "opacity": "1",
+          "computedOffset": 0
+        },
+        {
+          "offset": 0.5,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "auto",
+          "opacity": "0.5",
+          "computedOffset": 0.5
+        },
+        {
+          "offset": 1,
+          "easing": "cubic-bezier(0.4, 0, 0.6, 1)",
+          "composite": "replace",
+          "opacity": "1",
+          "computedOffset": 1
+        }
+      ]
+    }
+  ],
+  "networkEndpoints": [
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2z73yks7zdtuo.css",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1i4vgrx7lo5ff.css",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2r_02fnxfp3-6.css",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/3n2s9sre8cq_o.css",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/26g4tn5b226u5.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1ih9z_l56apxx.js",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2zx3q7e7c69qs.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1m85anjs7i4nh.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/turbopack-27vtsc8aysbsj.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2k73lu00lg0aw.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/0x-c8k8bv_5_o.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/0sl1qkgj3-pyc.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2qcxqcqdf5oib.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/40ie4fel4yfli.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/30owgh7u6uyac.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1v-pdp7nopseb.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/3jmeswv8637hs.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1i9rermi9xa33.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/34d89-wafls8z.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/24gbv0g9o-xc-.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/0a8plliwp4hyy.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/0obfmjgu8jmni.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/0lmarxh6dnjsj.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2up1pbyi16jy-.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/0781w9foom_w_.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1-spls19df4r3.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/25y5i6zfafmnb.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1ae86pmw4twnw.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://static.cloudflareinsights.com",
+      "path": "/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "type": "script"
+    },
+    {
+      "origin": "https://www.googletagmanager.com",
+      "path": "/gtag/js",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/cdn-cgi/rum",
+      "type": "xmlhttprequest"
+    },
+    {
+      "origin": "https://connect.facebook.net",
+      "path": "/en_US/fbevents.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/auth/me",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://connect.facebook.net",
+      "path": "/signals/config/1439549654766929",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/streak/summary",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/billing/me",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/boards",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/assets/teachpad-logo.webp",
+      "type": "img"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/assets/avatars/animal-giraffe.webp",
+      "type": "img"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/assets/illustrations/create-lesson-plan-header.webp",
+      "type": "img"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/assets/avatars/elif-chatbot-avatar.webp",
+      "type": "img"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/dashboard",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/dashboard/profile",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/dashboard/workshops",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/elif",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/16qu9ah216gs4.css",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/dashboard/classroom-tools",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/02yofhynlx2-u.css",
+      "type": "link"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/streak/events",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/dashboard/billing",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2h3ylq35jeh-m.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2oh5_s70rbilh.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1y_6tir42wggj.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2isx337iwu0hd.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/classes/board/d93e10cb-91c2-45c4-8462-f59c90387de9",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2h06b25kqbf1h.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1eahsk5-l6wrr.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/30tw9e-e-jls8.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/06carjfa-bz-3.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1nrswf4i_7l5a.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/11nxuolt7df6z.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2-mg2ws6gy98k.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://www.google-analytics.com",
+      "path": "/g/collect",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/health",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2z73yks7zdtuo.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/1i4vgrx7lo5ff.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2r_02fnxfp3-6.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/3n2s9sre8cq_o.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/01-input/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/books/class/dc603f39-7b4a-48ba-b88e-f1417e3c5a8e",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/02-grade-selected/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad-backend-678500566627.asia-south1.run.app",
+      "path": "/api/v1/chapters/book/96cc0f7c-df17-46ac-8742-2db80b299a7f",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://ywqjzsupauknkitpdgda.supabase.co",
+      "path": "/storage/v1/object/public/teachpad-public-media/books/e92c14ef-77f2-4074-84b3-b5f8088314cb.jpg",
+      "type": "img"
+    },
+    {
+      "origin": "https://ywqjzsupauknkitpdgda.supabase.co",
+      "path": "/storage/v1/object/public/teachpad-public-media/books/1b29a432-5cba-41e1-befb-7d14e4031f30.png",
+      "type": "img"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/03-subject-selected/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/04-chapter-selected/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/05-configured/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/06-customize/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/07-ready-to-generate/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/dashboard/lesson-plans/generating",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/css/01.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/css/02.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/css/03.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/css/04.css",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/index.html",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/visible-text.txt",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/dom-structure.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/layout.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/form-values.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/buttons.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/animations.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/network-endpoints.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/stylesheet-refs.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/state.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "http://127.0.0.1:19376",
+      "path": "/lesson-plan/08-generating/network-transition.json",
+      "type": "fetch"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/2by81-yzq9tjd.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/cdn-cgi/rum",
+      "type": "beacon"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/_next/static/chunks/28ar0zrtrcg1g.js",
+      "type": "script"
+    },
+    {
+      "origin": "https://teachpad.in",
+      "path": "/assets/illustrations/robot-working-blue.json",
+      "type": "xmlhttprequest"
+    }
+  ]
+}

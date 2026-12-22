@@ -205,10 +205,8 @@ test("instruction counts are derived from the document tree for a flat persisted
   assert.equal(computeAssessmentMarks(document), 20);
   const html = renderAssessmentDocument(document, "STUDENT", demoAssessmentProfile);
   assert.match(html, /يتكون الاختبار من \(٣\) أسئلة رئيسية تضم \(١٤\) فقرة\./u);
-  assert.match(html, /الوحدة: الخلية والحياة/u);
-  assert.match(html, /الدرس: المجاهر/u);
-  assert.doesNotMatch(html, /الوحدة: الوحدة/u);
-  assert.doesNotMatch(html, /الخلية والحياة\s*الدرس/u);
+  // The formal exam header no longer carries the unit/lesson scope row.
+  assert.doesNotMatch(html, /assessment-exam-scope|الوحدة:|الدرس:/u);
   assert.doesNotMatch(html, /localhost|127\.0\.0\.1|http:\/\/|https:\/\//iu);
   assert.equal((html.match(/assessment-table--two-sided/gu) ?? []).length, 2);
 });

@@ -1,4 +1,4 @@
-.library, .library-home, .shelf-empty, .shelf-heading, .library-details {
+.library:not([data-source-node]), .library-home, .shelf-empty, .shelf-heading, .library-details {
   --shelf-accent: var(--workspace-accent);
   --shelf-accent-strong: var(--workspace-accent);
   --shelf-edge: var(--border);
@@ -11,7 +11,7 @@
   font-family: var(--font-workspace);
   font-synthesis: none;
 }
-.library, .library-outline { display: grid; gap: var(--space-4); min-inline-size: 0; }
+.library:not([data-source-node]), .library-outline { display: grid; gap: var(--space-4); min-inline-size: 0; }
 .library-home { margin-block: var(--space-4); }
 
 .shelf-heading, .library-details {
@@ -76,6 +76,12 @@
   border-radius: var(--radius-control); background: color-mix(in srgb, var(--blue) 7%, var(--surface)); overflow: hidden;
 }
 .library-cover img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
+/* Keep loading/error content within the source cover box, clear of its badges. */
+.library-book-preview { position:absolute;inset:0;display:grid;place-items:center;overflow:hidden; }
+.library-book-preview>img { display:block;inline-size:100%;block-size:100%;object-fit:contain; }
+.library-book-preview-state { display:flex;flex-direction:column;align-items:center;gap:8px;max-inline-size:100%;padding:48px 16px 56px;text-align:center;color:var(--teachpad-muted);font-size:12px;line-height:1.6; }
+.library-book-preview-state>svg { inline-size:32px;block-size:32px;flex:none; }
+.library-book-preview-state>button { font:inherit; }
 .shelf-card-caption { display: grid; align-content: start; gap: 3px; position: relative; flex: 1; padding: 8px 3px 3px; padding-inline-end: 24px; }
 .shelf-card-caption strong, .shelf-card-caption small { line-height: 1.45; overflow-wrap: anywhere; }
 .shelf-card-caption strong { font-size: 14px; font-weight: 600; }

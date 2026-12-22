@@ -3,11 +3,15 @@ import type {Artifact,QuestionType} from '../types';
 import {Modal,PrintDocument} from '../components';
 import {qualityFingerprint} from '../lib/generation-quality';
 import {quickEditLabel,measurePrintLayout,isPrintReady,type QuickOperation,type QuickCommand,type PrintApproval} from '../lib/quick-edit';
-export type QuickCommit=(value:{quick?:QuickCommand;printApproval?:PrintApproval})=>Promise<boolean>;
+export type QuickCommit=(value:
+ {quick:QuickCommand;printApproval?:never;approveDocument?:never} |
+ {quick?:never;printApproval:PrintApproval;approveDocument?:true}
+)=>Promise<boolean>;
 export const qualityLabels:Record<string,string>={marks_total_mismatch:'مجموع العلامات غير متطابق',invalid_marks:'علامة غير صالحة',item_marks_mismatch:'علامات الفقرات لا تطابق السؤال',
  assessment_rule_marks_mismatch:'العلامات لا تطابق قواعد هذا التقييم',practical_assessment_structure:'التدريب العملي يتطلب أربعة أسئلة مع المسألة وثلاث فقرات بعلامات 3 و3 و4',answer_key_incomplete:'أكمل الإجابة ومعيار التصحيح',item_answer_key_incomplete:'أكمل إجابة الفقرة ومعيارها',answer_not_in_options:'الإجابة لا تطابق الخيارات',invalid_mcq_options:'راجع خيارات الاختيار المتعدد',invalid_true_false_answer:'راجع إجابة صح أو خطأ',
  duplicate_question:'يوجد سؤال مكرر',near_duplicate_question:'يوجد تشابه كبير بين سؤالين',unsupported_evidence:'مرجع المصدر غير صالح',source_page_not_allowed:'الصفحة خارج نطاق الدرس',evidence_page_mismatch:'المرجع لا يدعم الصفحة',
  missing_evidence:'مرجع المحتوى غير مكتمل',missing_page_citations:'صفحة المصدر غير محددة',broken_or_empty_text:'نص غير مكتمل أو أحرف تالفة',print_overflow_risk:'راجع اتساع النص في الطباعة',print_font_risk:'راجع حجم الخط',
+ absurd_distractor:'راجع ملاءمة أحد البدائل',concept_coverage_low:'تغطية المفاهيم أقل من المستهدف',concept_overconcentration:'تكرر التركيز على مفهوم واحد',cognitive_coverage_low:'راجع تنوع مستويات التفكير',cognitive_level_missing:'بعض مستويات التفكير غير ممثلة',cognitive_imbalance:'راجع توزيع مستويات التفكير',cognitive_drift:'راجع توزيع مستويات التفكير',difficulty_unbalanced:'راجع توازن الصعوبة',limited_type_diversity:'راجع تنوع أنماط الأسئلة',conceptual_redundancy:'راجع تكرار الفكرة بين سؤالين',practical_duplicate_task:'توجد مهمة برمجية مكررة',practical_near_duplicate_task:'توجد مهمتان متقاربتان',
  answer_semantics_requires_review:'راجع صحة الإجابة من المصدر',item_answer_semantics_requires_review:'راجع صحة إجابة الفقرة',grade_difficulty_requires_review:'راجع ملاءمة الصعوبة للصف',semantic_grounding_requires_review:'يلزم التحقق من المحتوى الأصلي',unsupported_claims_require_source_review:'راجع صحة المعلومات من المصدر',
  repeated_concept_demand:'راجع تكرار الفكرة التعليمية',grade_readability_review:'راجع طول العبارة للصف',lesson_plan_duration:'راجع مجموع دقائق التحضير'};
 const labels:Record<QuestionType,string>={mcq:'اختيار من متعدد',true_false:'صح أو خطأ',short:'إجابة قصيرة',problem:'مسألة'};
@@ -17,6 +21,7 @@ export function QuickEditPanel({artifact:a,commit,busy,onPreview}:{artifact:Arti
  const [type,setType]=useState<QuestionType>('short'),[options,setOptions]=useState<string[]>([]),[marks,setMarks]=useState(1),[reviewed,setReviewed]=useState(false);
  const [error,setError]=useState(''),[ready,setReady]=useState(false),[answersOK,setAnswersOK]=useState(false),[sourceOK,setSourceOK]=useState(false),[warningsOK,setWarningsOK]=useState(false);
  const [working,setWorking]=useState(false);const printRoot=useRef<HTMLDivElement>(null);
+ const pendingApprovalChecks=[!answersOK?'مراجعة الإجابات ومعايير التصحيح':null,!sourceOK?'مراجعة المحتوى وصفحات المصدر':null,!warningsOK?'مراجعة ملاحظات الجودة':null].filter((value):value is string=>!!value);
  const validTargets=a.type==='lesson_plan'?a.sections.map(s=>s.id):a.questions.flatMap(q=>[q.id,...(q.items??[]).map(i=>q.id+'::'+i.id)]);
  const actualTarget=validTargets.includes(target)?target:validTargets[0]??'';
  const [id,itemId]=actualTarget.split('::');const question=a.questions.find(q=>q.id===id),item=question?.items?.find(i=>i.id===itemId),section=a.sections.find(s=>s.id===id);
@@ -95,6 +100,7 @@ export function QuickEditPanel({artifact:a,commit,busy,onPreview}:{artifact:Arti
    <label><input type="checkbox" checked={sourceOK} onChange={e=>setSourceOK(e.target.checked)}/>راجعت المحتوى وصفحات المصدر</label>
    <label><input type="checkbox" checked={warningsOK} onChange={e=>setWarningsOK(e.target.checked)}/>راجعت ملاحظات الجودة والمعلومات التي تتطلب تأكيدا</label>
    <div ref={printRoot} className="quick-print-probe"><PrintDocument artifact={a} view={a.printSettings?.answerMode==='separate'?3:0} draft/></div>
+   {pendingApprovalChecks.length>0?<p className="approval-checklist-hint" role="status">لتفعيل الاعتماد، أكمل: {pendingApprovalChecks.join('، ')}.</p>:<p className="approval-checklist-hint" role="status">اكتملت الفحوص؛ سيُعتمد الإصدار الحالي ببصمته نفسها.</p>}
    {error&&<p role="alert">{error}</p>}
    <button className="primary" disabled={disabled||!answersOK||!sourceOK||!warningsOK} onClick={()=>void finalize()}>تحقق واعتمد نسخة نهائية للطباعة</button>
   </Modal>}

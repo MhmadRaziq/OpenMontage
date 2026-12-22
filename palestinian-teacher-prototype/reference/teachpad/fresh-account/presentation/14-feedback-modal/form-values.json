@@ -1,0 +1,23 @@
+[
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "Intersecting Lines & Angle Relationships",
+    "placeholder": "Slide heading"
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "When two lines cross, they form four angles. Notice how opposite angles are always equal, and adjacent angles on a line always add up to 180 degrees.",
+    "placeholder": "Add a teaching prompt, explanation, or reminder for this slide."
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "",
+    "placeholder": "Tell us what worked or what didn't…"
+  }
+]

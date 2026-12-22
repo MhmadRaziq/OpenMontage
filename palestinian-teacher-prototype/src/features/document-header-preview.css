@@ -13,9 +13,8 @@
  .a4-preview-source .assessment-document,.a4-preview-source>.print-document:not(.assessment-print-document){width:182mm;max-width:none;min-height:0;height:269mm;padding:0;margin:0;column-width:182mm;column-count:1;column-gap:28mm;column-fill:auto;overflow:visible;box-sizing:border-box;font-size:11pt;box-shadow:none;background:transparent}
  .a4-preview-source .assessment-document--monthly_exam,.a4-preview-source .assessment-document--formal_exam{border:1px solid #000}
  .a4-preview-source .assessment-instructions{background:#fff}
- .a4-preview-source .assessment-section{break-inside:auto}.a4-preview-source :is(.assessment-header,.assessment-question,.assessment-part,.assessment-item,.assessment-table tr){break-inside:avoid}.a4-preview-source .assessment-exam-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) minmax(0,1fr)}
+ .a4-preview-source .assessment-section{break-inside:auto}.a4-preview-source :is(.assessment-header,.assessment-question,.assessment-part,.assessment-item,.assessment-table tr){break-inside:avoid}.a4-preview-source .assessment-exam-grid{width:100%;table-layout:fixed}
  .a4-preview-source .assessment-exam-crest{width:56px;height:76px;object-fit:contain}.a4-preview-source .assessment-field{white-space:normal;overflow-wrap:anywhere}
- .a4-preview-source .assessment-exam-scope>span{white-space:normal;overflow-wrap:anywhere}
 }
 @media print{.a4-preview-viewport,.document-header-editor,.a4-preview-note{display:none!important}}
 /* Application-only status and account tools never belong on a printed document. */

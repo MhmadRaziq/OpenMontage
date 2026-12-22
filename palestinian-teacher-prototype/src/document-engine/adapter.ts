@@ -99,6 +99,7 @@ function questionToDocument(question: Question, index: number): AssessmentQuesti
     sourceReferenceIds: [`source-${question.id}`],
     questionType,
     cognitiveLevel,
+    ...(question.answerSpaceHint?{answerSpaceHint:question.answerSpaceHint}:{}),
     ...(question.visualRef ? { visualRef: question.visualRef } : {}),
     ...(question.visualCaption ? { visualCaption: question.visualCaption } : {}),
     ...(visualResource ? { visualResource } : {}),
@@ -218,8 +219,14 @@ export function adaptArtifactToAssessmentDocument(
   const template = options.template ?? "worksheet";
   const profile = options.profile ?? {};
   const scope = artifact.scope as Scope;
-  const lesson = scope.lessonLabels[0] ?? "الدرس";
+  const lesson = template === "worksheet"
+    ? scope.lessonLabels[0] ?? "الدرس"
+    : (scope.lessonLabels.length ? scope.lessonLabels.join("، ") : "الدرس");
+  const unit = template === "worksheet"
+    ? scope.unitLabels[0]
+    : (scope.unitLabels.length ? scope.unitLabels.join("، ") : undefined);
   const subject = scope.subjectLabel || "المبحث";
+  const practicalTraining=scope.subjectId==="subject-practical-training";
   const grade = scope.gradeLabel || "الصف";
   const semester = scope.semesterLabel || "الفصل الدراسي";
   const academicYear = (artifact.curriculumSnapshot as { academicYear?: string } | undefined)?.academicYear ??
@@ -230,6 +237,7 @@ export function adaptArtifactToAssessmentDocument(
     template,
     metadata: {
       title: template === "worksheet" ? artifact.title : `${template === "monthly_exam" ? "اختبار شهري" : "امتحان رسمي"}: ${lesson}`,
+      subjectId: scope.subjectId,
       generatedFromArtifactId: artifact.id,
       sourceLessonIds: scope.lessonIds,
       totalMarks: artifact.target ?? 0,
@@ -240,15 +248,17 @@ export function adaptArtifactToAssessmentDocument(
       subject,
       grade,
       section: profile.defaultClassSection,
-      unit: scope.unitLabels[0],
+      unit,
       lesson,
       semester,
       academicYear,
       duration: artifact.duration ? `${arabicDigits(artifact.duration)} دقيقة` : undefined,
     },
-    instructions: template === "worksheet"
-      ? [artifact.instructions]
-      : ["أجب عن الأسئلة الآتية بخط واضح.", "اقرأ السؤال جيدًا قبل الإجابة، واكتب إجابتك في المساحة المخصصة."],
+    instructions: practicalTraining
+      ? ["نفّذ المهام البرمجية في IntelliJ IDEA واختبرها بمدخلات مناسبة."]
+      : template === "worksheet"
+        ? [artifact.instructions]
+        : ["أجب عن الأسئلة الآتية بخط واضح.", "اقرأ السؤال جيدًا قبل الإجابة، واكتب إجابتك في المساحة المخصصة."],
     sections: groupedSections(artifact.questions, template, scope, artifact, options.blueprint),
     answerKey: artifact.questions.map((question) => ({ questionId: question.id, answer: question.answer, marks: question.marks })),
     rubric: artifact.questions.map((question) => ({ questionId: question.id, text: question.rubric, marks: question.marks })),
@@ -257,7 +267,7 @@ export function adaptArtifactToAssessmentDocument(
   const h=artifact.documentHeader;
   if(h){
     document.header={...document.header,title:h.title,showEmblem:h.showEmblem,day:h.day,date:h.date,grade:h.grade??document.header.grade,section:h.section??document.header.section,semester:h.semester??document.header.semester,academicYear:h.academicYear??document.header.academicYear,duration:h.durationMinutes!==undefined?`${arabicDigits(h.durationMinutes)} دقيقة`:document.header.duration};
-    if(h.instructions!==undefined)document.instructions=h.instructions.split('\n').filter(line=>line.trim());
+    if(h.instructions!==undefined)document.instructions=h.instructions.split('\n').filter(line=>line.trim()&&!(practicalTraining&&/اكتب إجابتك في المساحة المخصصة/u.test(line)));
   }
   if (artifact.target === undefined) document.metadata.totalMarks = computeAssessmentMarks(document);
   return document;

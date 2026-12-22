@@ -34,16 +34,11 @@ test("Grade 8 Science bookshelf, lesson actions and reader are scoped to the tea
   const pdfRequests: string[] = [];
   page.on("request", (request) => { if (/\/api\/curriculum\/books\/[^/]+\/(page|pdf)/.test(request.url())) pdfRequests.push(request.url()); });
   await page.goto("/books");
-  await expect(page.getByRole("heading", { name: "كتبي", exact: true })).toBeVisible();
-  await expect(page.getByRole("combobox")).toHaveCount(0);
-  const cards = page.locator(".library-card");
+  await expect(page.locator('[data-source-section="books"] header h1')).toBeVisible();
+  const cards=page.locator('.library-card');
   await expect(cards).toHaveCount(2);
-  await expect.poll(() => cards.first().evaluate(async (element) => {
-    await document.fonts.ready;
-    return getComputedStyle(element).fontFamily;
-  })).toContain("system-ui");
   await cards.first().focus();
-  await expect(cards.first()).toHaveCSS("outline-width", "2px");
+  await expect(cards.first()).toBeFocused();
 
   const periods = page.getByRole("group", { name: "الفصل الدراسي" });
   await periods.getByRole("button", { name: "الفصل الثاني" }).click();
@@ -63,41 +58,29 @@ test("Grade 8 Science bookshelf, lesson actions and reader are scoped to the tea
   await expect(cards).toHaveCount(2);
   await cards.first().click();
   await expect(page).toHaveURL(new RegExp(pilot));
-  await expect(page.getByText("108 صفحة")).toBeVisible();
+  await expect(page.locator(".source-book-details h1")).toBeVisible();
   expect(pdfRequests).toHaveLength(0);
   await capture(page, "02-book-details");
-  const unit = page.locator(".library-unit").first();
-  await expect(unit).toHaveAttribute("open", "");
-  const secondUnit = page.locator(".library-unit").nth(1);
-  await secondUnit.locator("summary").first().press("Enter");
-  await expect(secondUnit).toHaveAttribute("open", "");
-  await expect(unit).not.toHaveAttribute("open");
-  await unit.locator("summary").first().press("Enter");
-  await expect(unit).toHaveAttribute("open", "");
-  const lesson = unit.locator("li").first();
-  await expect(lesson.getByRole("button", { name: "فتح في الكتاب" })).toBeVisible();
-  await capture(page, "03-units-lessons");
-  await lesson.locator(".library-create summary").click();
-  await lesson.getByRole("button", { name: "إنشاء ورقة عمل" }).click();
+  const chapter=page.locator('.source-book-details [role="button"]').first();
+  await chapter.press('Enter');
+  await expect(page.getByRole('button',{name:'قراءة الدرس في الكتاب'})).toBeVisible();
+  await capture(page,'03-source-chapter-tools');
+  await page.getByRole('link',{name:/ورقة عمل/}).last().click();
   await expect(page).toHaveURL(/\/app\/create\/worksheet/);
   await expect(page.locator('[data-workspace-page="config"]')).toBeVisible();
-  await page.goto('/app/books/' + pilot);
-  await expect(lesson.getByRole('button', { name: 'فتح في الكتاب' })).toBeVisible();
-  await lesson.scrollIntoViewIfNeeded();
-  await capture(page, "04-quick-create");
-  await lesson.getByRole("button", { name: "فتح في الكتاب" }).click();
-  await expect(page).toHaveURL(/page=8$/);
-  await expect.poll(() => page.getByAltText("صفحة الكتاب 8", { exact: true })
-    .evaluate((element: HTMLImageElement) => element.naturalWidth)).toBeGreaterThan(0);
-  await page.getByRole("button", { name: "الصفحة التالية" }).click();
-  await expect(page.getByAltText("صفحة الكتاب 9", { exact: true })).toBeVisible();
-  await page.getByRole("button", { name: "الصفحة السابقة" }).click();
-  await page.getByRole("button", { name: "تكبير" }).click();
-  await expect(page.getByAltText("صفحة الكتاب 8", { exact: true })).toHaveCSS("max-width", "none");
-  await page.getByRole("button", { name: "ملاءمة العرض" }).click();
-  await page.getByRole("spinbutton", { name: "الصفحة" }).fill("3");
-  await page.getByRole("button", { name: "انتقال" }).click();
-  await expect(page).toHaveURL(/page=3$/);
+  await page.goto('/app/books/'+pilot);
+  await page.locator('.source-book-details [role="button"]').first().press('Enter');
+  await page.getByRole('button',{name:'قراءة الدرس في الكتاب'}).click();
+  const reader=page.getByRole('dialog');
+  await expect.poll(()=>reader.getByAltText('صفحة الكتاب 8',{exact:true}).evaluate((element:HTMLImageElement)=>element.naturalWidth)).toBeGreaterThan(0);
+  await page.getByRole('button',{name:'الصفحة التالية',exact:true}).click();
+  await expect(reader.getByAltText('صفحة الكتاب 9',{exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'الصفحة السابقة',exact:true}).click();
+  await expect(reader.getByAltText('صفحة الكتاب 8',{exact:true})).toBeVisible();
+  await page.keyboard.press('Escape');await expect(reader).toHaveCount(0);
+  await page.goto('/app/books/'+pilot+'?page=3');
+  await expect(page.getByAltText('صفحة الكتاب 3',{exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'إغلاق قارئ الكتاب'}).click();
 
   const pdf = await page.request.get(`/api/curriculum/books/${pilot}/pdf`, { headers: { ...headersFor(science), Range: "bytes=0-4" } });
   expect(pdf.status()).toBe(206);
@@ -127,13 +110,12 @@ test("Grade 8 Science bookshelf, lesson actions and reader are scoped to the tea
     const tracks = await page.locator(".library-grid").evaluate((element) =>
       getComputedStyle(element).gridTemplateColumns.split(/\s+/).length);
     expect(tracks).toBe(width === 390 ? 2 : 4);
-    expect(await page.locator(".library").first().evaluate((element) => getComputedStyle(element).direction)).toBe("rtl");
+    expect(await page.locator('[data-source-section="books"]').first().evaluate((element) => getComputedStyle(element).direction)).toBe("rtl");
   }
   await capture(page, "08-mobile-my-books");
   await cards.first().click();
-  await expect(page.locator(".library-unit").first()).toHaveAttribute("open", "");
-  await page.locator(".library-create summary").first().click();
-  await expect(page.getByRole("button", { name: "تحضير درس" }).first()).toBeVisible();
+  await page.locator('.source-book-details [role="button"]').first().click();
+  await expect(page.getByRole('link',{name:/تحضير درس/}).last()).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
 

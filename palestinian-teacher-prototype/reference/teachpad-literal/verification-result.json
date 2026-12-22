@@ -1,0 +1,70 @@
+{
+  "result": "SUPERSEDED — original WebP asset verification required",
+  "source": "downloaded-source.html",
+  "backups": "backup-before-literal-port/",
+  "originalCss": "All four downloaded CSS files copied byte-for-byte, verified against SHA-256 manifest",
+  "originalDom": "Main layout element hierarchy/order/classes match the download, verified by Playwright",
+  "recreatedLandingCss": false,
+  "localizationOverride": {
+    "lines": 38,
+    "bytes": 2435
+  },
+  "reactAdaptations": [
+    "HTML attributes and style objects converted mechanically to JSX",
+    "Landing bootstrap isolates the original CSS cascade from application CSS",
+    "Saved local images replace Next image-optimizer URLs",
+    "Original Framer Motion/GSAP modules retain animation algorithms and values through host bindings",
+    "SVG hosts explicitly use the original SVG renderer; native links, menus, theme and tab events rebound"
+  ],
+  "desktop1440": {
+    "viewport": "1440x1000",
+    "navbarHeightMatches": true,
+    "heroGeometryMatches": true,
+    "imageDimensionsMatch": true,
+    "footerOffsetDeltaPx": 0
+  },
+  "responsive": [
+    {
+      "width": 390,
+      "horizontalOverflow": false,
+      "imageDimensionsMatch": true,
+      "footerOffsetFromArabicReflowPx": -92.5
+    },
+    {
+      "width": 412,
+      "horizontalOverflow": false,
+      "imageDimensionsMatch": true,
+      "footerOffsetFromArabicReflowPx": -88.5
+    },
+    {
+      "width": 768,
+      "horizontalOverflow": false,
+      "imageDimensionsMatch": true,
+      "footerOffsetFromArabicReflowPx": -32
+    },
+    {
+      "width": 1024,
+      "horizontalOverflow": false,
+      "imageDimensionsMatch": true,
+      "footerOffsetFromArabicReflowPx": -182
+    },
+    {
+      "width": 1440,
+      "horizontalOverflow": false,
+      "imageDimensionsMatch": true,
+      "footerOffsetFromArabicReflowPx": 0
+    }
+  ],
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "playwright": {
+    "command": "npx playwright test --config playwright.landing.config.ts",
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "visualComparison": "comparison.html",
+  "providerCalls": 0,
+  "supersededBy": "../teachpad-exact/english-clone-result.json",
+  "correction": "The previous comparison reused JPEG derivatives whose alpha channel had already been flattened. Current landing uses the exact WebP URLs referenced by the saved HTML."
+}

@@ -1,0 +1,178 @@
+{
+  "scrollY": 299,
+  "theme": "light",
+  "elements": [
+    {
+      "selector": "main",
+      "tag": "MAIN",
+      "text": "رجوعمساند يساعدك في إعداد مواد من درسك عبر المحادثة.افتح مساند تخصيص ورقة العملاختر أنواع الأسئلة ومستوى الصعوبة والأقسا",
+      "rect": {
+        "x": 0,
+        "y": -239,
+        "width": 1440,
+        "height": 1168,
+        "top": -239,
+        "right": 1440,
+        "bottom": 929,
+        "left": 0
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "24px 96px 32px 24px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 47.42766412494072,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 47.42766412494072,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 47.42766412494072,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 47.42766412494072,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 47.42766412494072,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "slide-in-right",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 500,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "both",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    }
+  ]
+}

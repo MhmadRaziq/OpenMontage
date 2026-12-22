@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-08T13:41:18.363Z",
+  "sourceFile": "reference/production/curriculum-structure/INFERRED_STRUCTURE.json",
+  "distribution": {
+    "HUMAN_REVIEWED": 5,
+    "AUTO_INFERRED_HIGH_CONFIDENCE": 0,
+    "AUTO_INFERRED_MEDIUM_CONFIDENCE": 36,
+    "AUTO_INFERRED_LOW_CONFIDENCE": 0,
+    "INVALID": 8,
+    "MISSING": 0
+  }
+}

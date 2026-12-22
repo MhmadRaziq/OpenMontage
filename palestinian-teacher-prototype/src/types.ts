@@ -50,6 +50,12 @@ export type Config = {
   instructions: string;
   approach: string;
   lessonIds: string[];
+  /** Free-text learning outcomes entered on the captured customize step. */
+  objectives?: string;
+  /** Enabled lesson-plan components (warm-up, direct instruction, ...). */
+  components?: string[];
+  /** Document language selected on the captured setup screen. */
+  language?: string;
 };
 export type GroundingMode = "REVIEWED_TEXT_PLUS_VISUAL" | "RECONSTRUCTED_TEXT_PLUS_VISUAL" | "VISUAL_ONLY";
 export type VisualGroundingProvenance = {
@@ -109,6 +115,8 @@ export type Question = {
   problemStatement?: string | null;
   parts?: {id:string;label:string;prompt:string;marks:number;answer:string;rubric:string;sourceEvidence:string[];sources:TextbookCitation[]}[];
   sourceExercise?: {id:string;lessonId:string;conceptRef:string;sourcePages:number[]};
+  practicalReference?: {language:"kotlin";code:string;testCases:{input:string;expectedOutput:string}[];explanation?:string};
+  answerSpaceHint?:string;
   expression?: string;
   options: string[];
   answer: string;
@@ -135,14 +143,31 @@ export type WorksheetCoverageDiagnostic = {
   coverageRatio: string;
 };
 export type GenerationMeta = {
+  /** Canonical provenance persisted on every artifact (Phase A dispatcher). */
+  generationSpecId?: string;
+  generationSpecFingerprint?: string;
+  route?: "WORKSHEET_GROUNDED" | "ASSESSMENT_GROUNDED" | "LESSON_PLAN_GROUNDED" | "DISABLED";
+  engineVersion?: string;
+  gateVersion?: string;
+  groundingMode?: GroundingMode;
+  sourceReviewStatus?: "REVIEWED" | "UNREVIEWED" | "DEVELOPMENT_UNREVIEWED";
+  devOverride?: boolean;
+  documentType?: string;
+  assessmentType?: string;
+  subjectProfileId?: string;
+  subjectProfileVersion?: string;
+  assessmentProfileId?: string;
+  assessmentProfileVersion?: string;
+  validationPolicyVersion?: string;
   schoolAssessment?: import("./assessment-style/school-assessments.ts").SchoolAssessmentMetadata;
   evidencePageFixes?: {itemIndex:number;collection:"questions"|"sections";originalPages:number[];removedPages:number[];sourceEvidenceRemoved:string[];answerEvidenceRemoved:string[]}[];
   quality?: import("./lib/generation-quality.ts").QualityReport;
   mode: "mock" | "real";
   provider?: string;
   model?: string;
-  artifactState?: "DRAFT";
-  reviewStatus?: "HUMAN_REVIEW_REQUIRED";
+  artifactState?: "DRAFT" | "FINAL";
+  reviewStatus?: "HUMAN_REVIEW_REQUIRED" | "APPROVED";
+  finalApproval?: { reviewerId: string; approvedAt: string; version: number; fingerprint: string };
   generatedAt: string;
   sourceLessonIds: string[];
   sourceEditionIds: string[];
@@ -169,6 +194,7 @@ export type GenerationMeta = {
     validationStatus: "PASS" | "WARNING";
     validationStage: string;
     warnings: string[];
+    findings?: {code:string;path?:string;category:string}[];
   };
 };
 export type Artifact = {

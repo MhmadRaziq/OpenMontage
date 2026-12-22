@@ -7,7 +7,7 @@ export async function fetchDocumentHistory(id: string, send: typeof fetch): Prom
   return response.json();
 }
 export async function changeDocumentHistory(id: string, input: {
-  action:'save'|'finalize'|'restore'|'duplicate';expectedVersion:number;artifact?:Artifact;version?:number;quick?:QuickCommand;printApproval?:PrintApproval;
+  action:'save'|'finalize'|'restore'|'duplicate';expectedVersion:number;artifact?:Artifact;version?:number;quick?:QuickCommand;printApproval?:PrintApproval;approval?:{version:number;fingerprint:string};
 }, send: typeof fetch): Promise<{artifact:Artifact;history:DocumentHistory}> {
   const response=await send(`/api/grounding/artifacts/${encodeURIComponent(id)}/history`,{
     method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(input),

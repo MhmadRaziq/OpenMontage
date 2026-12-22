@@ -1,7 +1,9 @@
 import { defaultConfig } from "../lib/generation.ts";
 import { defaultGenerationModel } from "../lib/generation-model.ts";
 import { palestinianSchoolV1, type AssessmentBlueprint, type DocumentTypeId, type SubjectId } from "../assessment-style/index.ts";
+import { isUsableTeacherQuestionMix, reconcileBlueprintWithTeacherQuestionMix } from "../assessment-style/teacher-question-mix.ts";
 import { monthlyExamBlueprintVersion, resolveMonthlyExamBlueprint } from "../assessment-style/monthly-exam.ts";
+import { isSchoolAssessment, type SchoolAssessmentType } from "../assessment-style/school-assessments.ts";
 import { resolveSubjectProfileId, subjectProfileAliases } from "../assessment-style/subject-aliases.ts";
 import { buildMonthlyExamDocument, monthlyExamDocumentVersion, reconcileMonthlyExamResponse } from "../document-engine/monthly-exam-document.ts";
 import { demoAssessmentProfile } from "../document-engine/fixtures.ts";
@@ -46,10 +48,19 @@ export const multiLessonMonthlyExamDiagnostic = "MULTI_LESSON_MONTHLY_EXAM_NOT_Y
 export const monthlyExamSubjectAliases: Readonly<Record<string, SubjectId>> = subjectProfileAliases;
 
 /** Explicit documentType is the contract; `monthly_exam` as a task is accepted only as a legacy alias. */
-export type TeacherMonthlyExamRequest = Omit<TeacherWorksheetRequest, "task"> & {
+export type TeacherMonthlyExamRequest = Omit<TeacherWorksheetRequest, "task" | "documentType"> & {
   task: "exam" | "monthly_exam";
-  documentType: "monthly_exam";
+  /** Concrete school-assessment type (daily, daily_2, midterm, final, monthly). */
+  documentType: SchoolAssessmentType;
 };
+
+/**
+ * Daily assessments reuse the monthly document profile (the same mapping the
+ * legacy `resolveAssessmentProfile` applies); midterm/final use their own.
+ */
+function blueprintDocumentTypeOf(documentType: SchoolAssessmentType): DocumentTypeId {
+  return documentType === "daily_exam" || documentType === "daily_exam_2" ? "monthly_exam" : documentType;
+}
 
 export type MonthlyExamLessonReadiness = {
   lessonGroundingReady: boolean;
@@ -77,9 +88,11 @@ export type MonthlyExamLiveRouteDryRun = {
   kind: "MONTHLY EXAM LIVE ROUTE DRY RUN";
   version: typeof monthlyExamLiveRouteDryRunVersion;
   status: "READY" | "BLOCKED";
-  documentType: "monthly_exam";
+  documentType: SchoolAssessmentType;
   monthlyIdentityAr: typeof monthlyExamIdentityAr;
   canaryFlag: boolean;
+  /** True when the compiled structure is the teacher's selected question mix. */
+  exactQuestionMix: boolean;
   requestedTask: TeacherMonthlyExamRequest["task"];
   normalizedTask: "exam";
   teacherRequest: TeacherMonthlyExamRequest;
@@ -329,11 +342,18 @@ export function planMonthlyExamLiveRoute(options: {
   enabled?: boolean;
   model?: string;
   unitLabelAr?: string;
+  /**
+   * Honor the teacher's selected question mix as the exam structure. Live
+   * requests always do; the frozen Grade 8 Science pilot evidence opts out so
+   * its published blueprint and fixture response stay comparable.
+   */
+  exactQuestionMix?: boolean;
 } = {}): MonthlyExamLiveRouteDryRun {
   const request = options.request ?? grade8ScienceMonthlyExamRequest;
   const lookup = options.lookup ?? grade8ScienceMonthlyPackLookup;
   const readinessLookup = options.readiness ?? grade8ScienceMonthlyReadiness;
   const enabled = options.enabled ?? false;
+  const exactMixRequested = options.exactQuestionMix ?? true;
   const model = options.model ?? defaultGenerationModel;
   const difficulty = normalizeTeacherDifficulty(request.config.difficulty);
   const selection = teacherSelectionDiagnostics(request as TeacherAssessmentRequest, difficulty);
@@ -344,9 +364,10 @@ export function planMonthlyExamLiveRoute(options: {
     kind: "MONTHLY EXAM LIVE ROUTE DRY RUN",
     version: monthlyExamLiveRouteDryRunVersion,
     status: "BLOCKED",
-    documentType: "monthly_exam",
+    documentType: isSchoolAssessment(request.documentType) ? request.documentType : "monthly_exam",
     monthlyIdentityAr: monthlyExamIdentityAr,
     canaryFlag: enabled,
+    exactQuestionMix: false,
     requestedTask: request.task,
     normalizedTask: "exam",
     teacherRequest: request,
@@ -377,9 +398,9 @@ export function planMonthlyExamLiveRoute(options: {
     devDiagnostics,
   };
 
-  if (request.documentType !== "monthly_exam") {
+  if (!isSchoolAssessment(request.documentType)) {
     blockers.push("unsupported_document_type");
-    devDiagnostics.push("EXPLICIT_MONTHLY_EXAM_DOCUMENT_TYPE_REQUIRED");
+    devDiagnostics.push("EXPLICIT_SCHOOL_ASSESSMENT_DOCUMENT_TYPE_REQUIRED");
     return base;
   }
   if (request.task !== "exam" && request.task !== "monthly_exam") {
@@ -501,9 +522,9 @@ export function planMonthlyExamLiveRoute(options: {
     devDiagnostics.push(String(error instanceof Error ? error.message : error));
     return base;
   }
-  const documentType: DocumentTypeId = "monthly_exam";
+  const documentType: DocumentTypeId = blueprintDocumentTypeOf(request.documentType);
   const groundingSignals = [...new Set(packs.flatMap((pack) => groundingSignalsFromPack(pack)))];
-  const blueprint = resolveMonthlyExamBlueprint({
+  const resolvedBlueprint = resolveMonthlyExamBlueprint({
     grade,
     subject,
     documentType,
@@ -513,6 +534,19 @@ export function planMonthlyExamLiveRoute(options: {
     groundingSignals,
     sourceLessonIds: selectedLessonIds,
   });
+  // The teacher's selected mix is the structure authority for every live school
+  // assessment: one section per enabled family, with the family's own count,
+  // per-question marks and section total. Practical Training keeps its
+  // source-grounded task blueprint because its marks follow the staged task
+  // progression rather than a uniform per-question value.
+  const mixRows = exactMixRequested && subject !== "practical_training" ? selection.enabledRows : [];
+  const exactQuestionMix = isUsableTeacherQuestionMix(mixRows, selection.requestedMarks);
+  if (mixRows.length && !exactQuestionMix) devDiagnostics.push("TEACHER_QUESTION_MIX_TOTAL_MISMATCH");
+  if (exactQuestionMix) devDiagnostics.push("TEACHER_QUESTION_MIX_APPLIED");
+  base.exactQuestionMix = exactQuestionMix;
+  const blueprint = exactQuestionMix
+    ? reconcileBlueprintWithTeacherQuestionMix(resolvedBlueprint, mixRows)
+    : resolvedBlueprint;
   const compiled = compileAssessmentPrompt(buildPromptInput({
     request: request as TeacherAssessmentRequest,
     pack: primaryPack,
@@ -522,6 +556,7 @@ export function planMonthlyExamLiveRoute(options: {
     grade,
     subject,
     difficulty,
+    ...(exactQuestionMix ? { exactQuestionMix: true } : {}),
     ...(options.unitLabelAr ? { unitLabelAr: options.unitLabelAr } : {}),
     selectionDiagnostics: selection,
   }));
@@ -529,9 +564,10 @@ export function planMonthlyExamLiveRoute(options: {
   const resourceErrors = validateMonthlyExamResourceContract(compiled.responseSchema);
   // The frozen Grade 8 Science response is the only offline fixture; it only
   // exercises the compiled schema when the request actually is that fixture's
-  // grade/subject. Other grades/subjects are validated live by the response
-  // gates after the single provider call, so the fixture check is skipped.
-  const fixtureApplies = grade === 8 && subject === "science";
+  // grade/subject and still uses the published blueprint. A teacher-selected
+  // mix compiles a different structure, so it is validated live by the response
+  // gates after the single provider call instead.
+  const fixtureApplies = !exactQuestionMix && request.documentType === "monthly_exam" && grade === 8 && subject === "science";
   const responseSchema = fixtureApplies
     ? validateResponseSchema(grade8ScienceMonthlyExamResponse, compiled.responseSchema)
     : { ok: true as const, errors: [] as string[] };
@@ -582,10 +618,15 @@ export function planMonthlyExamLiveRoute(options: {
   return base;
 }
 
-/** Frozen live-route evidence with the canary explicitly forced ON in-memory only. */
+/**
+ * Frozen live-route evidence with the canary explicitly forced ON in-memory
+ * only. It keeps the published Grade 8 Science blueprint instead of a
+ * teacher-selected mix so the pilot evidence stays byte-comparable.
+ */
 export const grade8ScienceMonthlyExamLiveRouteDryRun = planMonthlyExamLiveRoute({
   enabled: true,
   unitLabelAr: "الخلية والحياة",
+  exactQuestionMix: false,
 });
 export const monthlyExamLiveRouteDryRun = grade8ScienceMonthlyExamLiveRouteDryRun;
 
@@ -751,7 +792,7 @@ export function verifyMonthlyExamOffline(options: {
         teacherShowsFriendlySources: /المصدر: الكتاب المدرسي/u.test(teacher),
         noWorksheetGrouping: !/نشاط\s*[（(]/u.test(student) && !/نشاط\s*[（(]/u.test(teacher),
         formalInstructionWording: /يتكون الاختبار من/u.test(student) && /أجب عن جميع الأسئلة\./u.test(student),
-        formalHeaderFields: ["اسم المدرسة", "مديرية التربية والتعليم", "اختبار شهري", "المبحث", "الصف", "الفصل الدراسي", "العام الدراسي", "اليوم", "التاريخ", "الزمن", "العلامة", "اسم الطالب", "الشعبة"]
+        formalHeaderFields: ["دولـــــــــة فلســــــــــــطين", "وزارة التربية و التعليم العالي", "مديرية التربية والتعليم", "مدرسة", "اختبار شهري", "المبحث", "الصف", "الفصل الدراسي", "العام الدراسي", "اليوم", "التاريخ", "المدة الزمنية", "العلامة الكلية", "اسم الطالب", "الشعبة"]
           .every((label) => student.includes(label)),
         nestedParts: (student.match(/class="assessment-item-label"/gu) ?? []).length >= 6,
         formalExamCrest: (student.match(/class="assessment-exam-crest"/gu) ?? []).length === 1,

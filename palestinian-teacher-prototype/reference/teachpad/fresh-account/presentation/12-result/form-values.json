@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "Parallel and Intersecting Lines",
+    "placeholder": "Slide heading"
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "Welcome class! Today we will explore how straight lines interact with each other, whether they cross at a point or stay equidistant forever.",
+    "placeholder": "Add a teaching prompt, explanation, or reminder for this slide."
+  }
+]

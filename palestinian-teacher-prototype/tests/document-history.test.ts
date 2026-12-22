@@ -9,6 +9,7 @@ import {migrateProfileDb} from '../server/local/profile-db.ts';
 import {initialState,commitGeneration,readState,saveState} from '../src/lib/storage.ts';
 import {appendVersion,canonical,documentDiff,duplicateHistory} from '../src/lib/document-history.ts';
 import type {Artifact} from '../src/types.ts';
+import {qualityFingerprint} from '../src/lib/generation-quality.ts';
 
 function fixture(t:TestContext) {
  const dir=mkdtempSync(join(tmpdir(),'smart-history-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));
@@ -37,8 +38,13 @@ for(const type of ['worksheet','exam','lesson_plan'] as const) test(`${type}: ge
  assert.ok(v3.history.versions[2].fromOriginal.some(s=>s.kind==='marks_changed'));
  const repeated=store.historyAction('teacher-a',original.id,{action:'save',expectedVersion:3,artifact:second})!;
  assert.equal(repeated.history.versions.length,3);
- const finalized=store.historyAction('teacher-a',original.id,{action:'finalize',expectedVersion:3,artifact:second})!;
+ const finalized=store.historyAction('teacher-a',original.id,{action:'finalize',expectedVersion:3,artifact:second,approval:{version:3,fingerprint:qualityFingerprint(second)}})!;
  assert.equal(finalized.history.versions[3].kind,'FINAL');
+ assert.equal(finalized.history.versions[0].kind,'GENERATED');
+ assert.equal(finalized.artifact.generationMeta?.artifactState,'FINAL');
+ assert.equal(finalized.artifact.generationMeta?.reviewStatus,'APPROVED');
+ assert.equal(finalized.history.reviews?.at(-1)?.version,3);
+ assert.equal(finalized.history.reviews?.at(-1)?.fingerprint,qualityFingerprint(second));
  const restored=store.historyAction('teacher-a',original.id,{action:'restore',expectedVersion:4,version:1})!;
  assert.equal(restored.artifact.title,original.title);
  assert.equal(restored.history.versions.length,5);
@@ -53,6 +59,22 @@ for(const type of ['worksheet','exam','lesson_plan'] as const) test(`${type}: ge
  assert.equal(store.history('teacher-b',original.id),undefined);
  assert.equal(store.historyAction('teacher-b',original.id,{action:'restore',expectedVersion:5,version:1}),undefined);
  assert.throws(()=>store.historyAction('teacher-a',original.id,{action:'save',expectedVersion:1,artifact:edited}),/document_history_conflict/);
+});
+
+test('editing finalized content appends a new draft version and keeps approval history',t=>{
+ const path=fixture(t),original=initialState().artifacts.find(a=>a.type==='worksheet')!,store=record(path,original);
+ const approved=store.historyAction('teacher-a',original.id,{action:'finalize',expectedVersion:1,artifact:original,approval:{version:1,fingerprint:qualityFingerprint(original)}})!;
+ assert.equal(approved.history.versions.length,2);
+ const edited={...approved.artifact,title:'تعديل بعد الاعتماد'};
+ const updated=store.update('teacher-a',original.id,edited)!;
+ assert.equal(updated.generationMeta?.artifactState,'DRAFT');
+ assert.equal(updated.generationMeta?.reviewStatus,'HUMAN_REVIEW_REQUIRED');
+ assert.equal(updated.generationMeta?.finalApproval,undefined);
+ const history=store.history('teacher-a',original.id)!;
+ assert.equal(history.versions.length,3);
+ assert.equal(history.versions[1].kind,'FINAL');
+ assert.equal(history.versions[2].kind,'EDITED');
+ assert.equal(history.reviews?.length,1);
 });
 
 test('structured edit signals retain question, answer, marks, section order and formatting changes',()=>{

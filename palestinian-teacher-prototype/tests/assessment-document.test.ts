@@ -42,23 +42,33 @@ test("monthly exam renders as a formal school exam document", () => {
 
 test("formal exam renders a Palestinian-style header and student information", () => {
   const html = renderAssessmentDocument(assessmentFixtures.formal_exam, "STUDENT", demoAssessmentProfile);
+  assert.match(html, /دولـــــــــة فلســــــــــــطين/);
+  assert.match(html, /وزارة التربية و التعليم العالي/);
   assert.match(html, /مديرية التربية والتعليم/);
+  assert.match(html, /مدرسة:/);
   assert.match(html, /الفصل الدراسي/);
   assert.match(html, /العام الدراسي/);
   assert.match(html, /اليوم/);
-  assert.match(html, /مدة الامتحان/);
+  assert.match(html, /المدة الزمنية/);
   assert.match(html, /العلامة الكلية/);
   assert.match(html, /اسم الطالب: ______________________/);
-  assert.ok(html.includes(`الرقم / الشعبة: ${assessmentFixtures.formal_exam.header.section || "___________________"}`));
+  assert.ok(html.includes(`<strong>الشعبة:</strong> ${assessmentFixtures.formal_exam.header.section || "________"}`));
   assert.match(html, /ملاحظة:/);
   assert.match(html, /يتكون الامتحان من/);
   assert.match(html, /يتبع\.\.\./);
 });
 
-test("documents do not claim official ministry or national-center authority", () => {
+test("exam letterhead uses the supplied 2026 header without national-center attribution", () => {
   for (const document of Object.values(assessmentFixtures)) {
     const html = renderAssessmentDocument(document, "TEACHER", demoAssessmentProfile);
-    assert.doesNotMatch(html, /دولة فلسطين|وزارة التربية والتعليم|المركز الوطني للقياس والتقويم/);
+    assert.doesNotMatch(html, /المركز الوطني للقياس والتقويم/);
+    if (document.template === "worksheet") {
+      assert.doesNotMatch(html, /دولـــــــــة فلســــــــــــطين|وزارة التربية و التعليم العالي|assessment-exam-crest/);
+    } else {
+      assert.match(html, /دولـــــــــة فلســــــــــــطين/);
+      assert.match(html, /وزارة التربية و التعليم العالي/);
+      assert.match(html, /data-exam-letterhead="2026"/);
+    }
   }
 });
 
@@ -115,7 +125,7 @@ test("missing school logo does not break the exam header", () => {
   const examImages = html.match(/<img[^>]*>/gu) ?? [];
   assert.equal(examImages.length, 1, "only the static exam crest may be an image");
   assert.match(examImages[0]!, /class="assessment-exam-crest"/u);
-  assert.match(html, /اسم المدرسة:/);
+  assert.match(html, /مدرسة:/);
   assert.match(html, /العلامة الكلية/);
 });
 

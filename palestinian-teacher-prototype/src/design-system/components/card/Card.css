@@ -10,14 +10,18 @@
   border: 1px solid var(--color-border);
   border-radius: var(--radius-card);
   overflow: hidden;
+  transition:
+    transform var(--motion-fast),
+    border-color var(--motion-fast),
+    box-shadow var(--motion-fast);
 }
 
 /* Size variation is handled by container, not card base */
 
 /* Variant colors */
-.card-standard .card { background: var(--color-surface); border-color: var(--color-border); }
-.card-warning .card { background: var(--color-primary-wash); border-color: var(--color-primary-edge); color: var(--color-primary-text); }
-.card-empty .card { background: var(--color-surface-subtle); border-color: var(--color-border-subtle); }
+.card-standard .card { background: var(--color-surface); border-color: var(--color-border); box-shadow: var(--shadow-card); }
+.card-warning .card { background: var(--color-primary-wash); border-color: var(--color-primary-edge); color: var(--color-primary-text); box-shadow: var(--shadow-card); }
+.card-empty .card { background: var(--color-surface-subtle); border-color: var(--color-border-subtle); box-shadow: none; }
 
 /* State: selected */
 .card-selected .card {
@@ -25,16 +29,17 @@
   box-shadow: var(--shadow-1);
 }
 
-/* State: interactive hover (max 1px lift, no shadow+scale) */
+/* State: interactive hover — cards should feel clickable only when interactive */
 .card-interactive .card:hover:not(:disabled) {
   transform: translateY(-1px);
   border-color: var(--color-primary-edge);
+  box-shadow: var(--shadow-float);
 }
 
 /* State: disabled */
-.card-disabled .card { pointer-events: none; opacity: var(--disabled-opacity); }
+.card-disabled .card { pointer-events: none; opacity: var(--disabled-opacity); transform: none; box-shadow: none; }
 
 /* Summary variant — compact */
-.card-summary .card { padding: var(--space-3); }
+.card-summary .card { padding: var(--space-3); box-shadow: none; }
 .card-summary .card > *:first-child { margin-top: 0; }
 .card-summary .card > *:last-child { margin-bottom: 0; }

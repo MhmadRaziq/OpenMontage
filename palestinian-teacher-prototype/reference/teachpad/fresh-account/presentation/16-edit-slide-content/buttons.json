@@ -1,0 +1,122 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "Save",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative justify-center overflow-hidden max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:border-blue-200 hover:text-brand-text hover:shadow-e2 h-10 border border-slate-200 bg-white hover:bg-slate-50 rounded-xl px-4 text-xs font-bold text-slate-700 shadow-sm active:scale-95 transition-all duration-200 flex items-center gap-2"
+  },
+  {
+    "text": "Share / Publish",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative justify-center overflow-hidden max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:border-blue-200 hover:text-brand-text hover:shadow-e2 h-10 border border-slate-200 bg-white hover:bg-slate-50 rounded-xl px-4 text-xs font-bold text-slate-700 shadow-sm active:scale-95 transition-all duration-200 flex items-center gap-2"
+  },
+  {
+    "text": "Present",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative justify-center overflow-hidden max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:shadow-e2 h-10 bg-slate-900 hover:bg-slate-800 rounded-xl px-4 text-xs font-bold text-white shadow-lg shadow-slate-900/10 hover:shadow-slate-900/20 active:scale-95 transition-all duration-200 flex items-center gap-2"
+  },
+  {
+    "text": "PPT",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative justify-center overflow-hidden max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:border-blue-200 hover:text-brand-text hover:shadow-e2 h-10 border border-slate-200 bg-white hover:bg-slate-50 rounded-xl px-4 text-xs font-bold text-slate-700 shadow-sm active:scale-95 transition-all duration-200 flex items-center gap-2"
+  },
+  {
+    "text": "PDF",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative justify-center overflow-hidden max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 hover:border-blue-200 hover:text-brand-text hover:shadow-e2 h-10 border border-slate-200 bg-white hover:bg-slate-50 rounded-xl px-4 text-xs font-bold text-slate-700 shadow-sm active:scale-95 transition-all duration-200 flex items-center gap-2"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Use image 1",
+    "disabled": false,
+    "className": "aspect-video w-20 sm:w-28 overflow-hidden rounded-xl bg-white p-0.5 shadow-sm outline-none transition-all duration-300 ring-2 ring-slate-800 scale-105"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Use image 2",
+    "disabled": false,
+    "className": "aspect-video w-20 sm:w-28 overflow-hidden rounded-xl bg-white p-0.5 shadow-sm outline-none transition-all duration-300 opacity-60 hover:opacity-100 hover:scale-[1.02]"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Use image 3",
+    "disabled": false,
+    "className": "aspect-video w-20 sm:w-28 overflow-hidden rounded-xl bg-white p-0.5 shadow-sm outline-none transition-all duration-300 opacity-60 hover:opacity-100 hover:scale-[1.02]"
+  },
+  {
+    "text": "Parallel and Intersecting Lines\n\nUnderstanding intersecting lines and angle relations",
+    "ariaLabel": "Open slide 1",
+    "disabled": false,
+    "className": "grid w-[160px] shrink-0 grid-cols-[48px_minmax(0,1fr)] gap-2.5 rounded-[16px] border p-2.5 text-left transition-all duration-300 sm:w-[200px] sm:grid-cols-[56px_minmax(0,1fr)] sm:gap-3.5 sm:rounded-[20px] sm:p-3 md:w-full border-slate-100 bg-white/70 shadow-[0_4px_12px_rgba(0,0,0,0.015)] hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-[0_12px_24px_rgba(59,86,128,0.08)]"
+  },
+  {
+    "text": "Intersecting Lines & Angle Relationships\n\nTwo distinct straight lines intersect at exactly one point.",
+    "ariaLabel": "Open slide 2",
+    "disabled": false,
+    "className": "grid w-[160px] shrink-0 grid-cols-[48px_minmax(0,1fr)] gap-2.5 rounded-[16px] border p-2.5 text-left transition-all duration-300 sm:w-[200px] sm:grid-cols-[56px_minmax(0,1fr)] sm:gap-3.5 sm:rounded-[20px] sm:p-3 md:w-full border-blue-300 bg-blue-50/70 shadow-[0_12px_32px_rgba(37,99,235,0.12),inset_0_1px_1px_rgba(255,255,255,0.6)]"
+  },
+  {
+    "text": "Parallel Lines and Transversals\n\nParallel lines always maintain the same distance apart and never meet.",
+    "ariaLabel": "Open slide 3",
+    "disabled": false,
+    "className": "grid w-[160px] shrink-0 grid-cols-[48px_minmax(0,1fr)] gap-2.5 rounded-[16px] border p-2.5 text-left transition-all duration-300 sm:w-[200px] sm:grid-cols-[56px_minmax(0,1fr)] sm:gap-3.5 sm:rounded-[20px] sm:p-3 md:w-full border-slate-100 bg-white/70 shadow-[0_4px_12px_rgba(0,0,0,0.015)] hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-[0_12px_24px_rgba(59,86,128,0.08)]"
+  },
+  {
+    "text": "Hands-On Activity: Paper Folding & Construction\n\nFold a square paper horizontally: opposite edges and creases are parallel.",
+    "ariaLabel": "Open slide 4",
+    "disabled": false,
+    "className": "grid w-[160px] shrink-0 grid-cols-[48px_minmax(0,1fr)] gap-2.5 rounded-[16px] border p-2.5 text-left transition-all duration-300 sm:w-[200px] sm:grid-cols-[56px_minmax(0,1fr)] sm:gap-3.5 sm:rounded-[20px] sm:p-3 md:w-full border-slate-100 bg-white/70 shadow-[0_4px_12px_rgba(0,0,0,0.015)] hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-[0_12px_24px_rgba(59,86,128,0.08)]"
+  },
+  {
+    "text": "Check Your Understanding\n\nApply angle rules for intersecting and parallel lines.",
+    "ariaLabel": "Open slide 5",
+    "disabled": false,
+    "className": "grid w-[160px] shrink-0 grid-cols-[48px_minmax(0,1fr)] gap-2.5 rounded-[16px] border p-2.5 text-left transition-all duration-300 sm:w-[200px] sm:grid-cols-[56px_minmax(0,1fr)] sm:gap-3.5 sm:rounded-[20px] sm:p-3 md:w-full border-slate-100 bg-white/70 shadow-[0_4px_12px_rgba(0,0,0,0.015)] hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-[0_12px_24px_rgba(59,86,128,0.08)]"
+  },
+  {
+    "text": "Summary & Key Takeaways\n\nIntersecting lines meet at a single point, forming equal vertically opposite angles.",
+    "ariaLabel": "Open slide 6",
+    "disabled": false,
+    "className": "grid w-[160px] shrink-0 grid-cols-[48px_minmax(0,1fr)] gap-2.5 rounded-[16px] border p-2.5 text-left transition-all duration-300 sm:w-[200px] sm:grid-cols-[56px_minmax(0,1fr)] sm:gap-3.5 sm:rounded-[20px] sm:p-3 md:w-full border-slate-100 bg-white/70 shadow-[0_4px_12px_rgba(0,0,0,0.015)] hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-[0_12px_24px_rgba(59,86,128,0.08)]"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]

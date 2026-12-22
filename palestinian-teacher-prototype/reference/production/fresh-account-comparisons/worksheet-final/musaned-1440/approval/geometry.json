@@ -1,0 +1,451 @@
+{
+  "scrollY": 0,
+  "theme": "light",
+  "elements": [
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "العودة إلى الإعدادات/مخرجات ورقة العملمسودةورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · ت",
+      "rect": {
+        "x": 88,
+        "y": 193.5,
+        "width": 1192,
+        "height": 121.390625,
+        "top": 193.5,
+        "right": 1280,
+        "bottom": 314.890625,
+        "left": 88
+      },
+      "style": {
+        "position": "relative",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "16px",
+        "padding": "0px 0px 8px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "main",
+      "tag": "MAIN",
+      "text": "جارٍ الحفظ...اختبار تجريبي — المصدر غير معتمد نهائياً العودة إلى الإعدادات/مخرجات ورقة العملمسودةورقة عمل الخوارزميات — ",
+      "rect": {
+        "x": 0,
+        "y": 60,
+        "width": 1440,
+        "height": 2447.703125,
+        "top": 60,
+        "right": 1440,
+        "bottom": 2507.703125,
+        "left": 0
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "24px 96px 32px 24px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".source-document-workspace",
+      "tag": "DIV",
+      "text": "العودة إلى الإعدادات/مخرجات ورقة العملمسودةورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · ت",
+      "rect": {
+        "x": 24,
+        "y": 169.5,
+        "width": 1320,
+        "height": 2231.203125,
+        "top": 169.5,
+        "right": 1344,
+        "bottom": 2400.703125,
+        "left": 24
+      },
+      "style": {
+        "position": "relative",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".context-title",
+      "tag": "H1",
+      "text": "ورقة عمل الخوارزميات — اختبار آلي",
+      "rect": {
+        "x": 481.046875,
+        "y": 241.5,
+        "width": 798.953125,
+        "height": 36.390625,
+        "top": 241.5,
+        "right": 1280,
+        "bottom": 277.890625,
+        "left": 481.046875
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "28px",
+        "lineHeight": "36.4px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-toolbar",
+      "tag": "HEADER",
+      "text": "العودة إلى الإعدادات/مخرجات ورقة العملمسودةورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · ت",
+      "rect": {
+        "x": 88,
+        "y": 193.5,
+        "width": 1192,
+        "height": 121.390625,
+        "top": 193.5,
+        "right": 1280,
+        "bottom": 314.890625,
+        "left": 88
+      },
+      "style": {
+        "position": "relative",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "16px",
+        "padding": "0px 0px 8px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-state",
+      "tag": "SPAN",
+      "text": "مسودة",
+      "rect": {
+        "x": 911.75,
+        "y": 202.5,
+        "width": 58.640625,
+        "height": 22,
+        "top": 202.5,
+        "right": 970.390625,
+        "bottom": 224.5,
+        "left": 911.75
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "11px",
+        "lineHeight": "16px",
+        "gap": "6px",
+        "padding": "2px 8px",
+        "borderRadius": "6px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-canvas",
+      "tag": "SECTION",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيحصفحة 1صفحة 2اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي ع",
+      "rect": {
+        "x": 88,
+        "y": 374.890625,
+        "width": 1192,
+        "height": 1144.3125,
+        "top": 374.890625,
+        "right": 1280,
+        "bottom": 1519.203125,
+        "left": 88
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-view-picker",
+      "tag": "DIV",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيح",
+      "rect": {
+        "x": 88,
+        "y": 374.890625,
+        "width": 1192,
+        "height": 54,
+        "top": 374.890625,
+        "right": 1280,
+        "bottom": 428.890625,
+        "left": 88
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "4px",
+        "padding": "4px",
+        "borderRadius": "12px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-viewport",
+      "tag": "DIV",
+      "text": "صفحة 1صفحة 2اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي ",
+      "rect": {
+        "x": 88,
+        "y": 493.890625,
+        "width": 1192,
+        "height": 1025.3125,
+        "top": 493.890625,
+        "right": 1280,
+        "bottom": 1519.203125,
+        "left": 88
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-source .print-document",
+      "tag": "ARTICLE",
+      "text": "اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفصلانالو",
+      "rect": {
+        "x": 128,
+        "y": 493.890625,
+        "width": 1112,
+        "height": 1025.3125,
+        "top": 493.890625,
+        "right": 1240,
+        "bottom": 1519.203125,
+        "left": 128
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Tahoma, Arial, \"Noto Sans Arabic\", sans-serif",
+        "fontSize": "14px",
+        "lineHeight": "24px",
+        "gap": "normal 105.827px",
+        "padding": "44px 48px",
+        "borderRadius": "2px",
+        "boxShadow": "rgba(39, 30, 91, 0.06) 0px 18px 48px 0px",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".workspace-more-tools",
+      "tag": "DETAILS",
+      "text": "أدوات تعديل إضافيةتعديلات سريعةالعنصر المحددالسؤال 1السؤال 2السؤال 3السؤال 4أسهلأصعباختصرأضف سؤالاحذف سؤالبدل هذا السؤال",
+      "rect": {
+        "x": 88,
+        "y": 2263.703125,
+        "width": 1192,
+        "height": 57,
+        "top": 2263.703125,
+        "right": 1280,
+        "bottom": 2320.703125,
+        "left": 88
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "dialog[open]",
+      "tag": "DIALOG",
+      "text": "اعتماد النسخة النهائيةفحص الجودة الآلي (بنيوي): 100/100اكتملت الفحوص الآلية مع ملاحظات. ما زالت صحة المعنى والصياغة والت",
+      "rect": {
+        "x": 260,
+        "y": 45,
+        "width": 920,
+        "height": 810,
+        "top": 45,
+        "right": 1180,
+        "bottom": 855,
+        "left": 260
+      },
+      "style": {
+        "position": "fixed",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "32px",
+        "borderRadius": "16px",
+        "boxShadow": "rgba(20, 36, 61, 0.14) 0px 16px 40px 0px",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-dialog button",
+      "tag": "BUTTON",
+      "text": "تحقق واعتمد نسخة نهائية للطباعة",
+      "rect": {
+        "x": 861.171875,
+        "y": 1602.5625,
+        "width": 281.828125,
+        "height": 42,
+        "top": 1602.5625,
+        "right": 1143,
+        "bottom": 1644.5625,
+        "left": 861.171875
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "8px",
+        "padding": "8px 16px",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-dialog button",
+      "tag": "BUTTON",
+      "text": "العودة إلى عملي",
+      "rect": {
+        "x": 696.40625,
+        "y": 1602.5625,
+        "width": 156.765625,
+        "height": 42,
+        "top": 1602.5625,
+        "right": 853.171875,
+        "bottom": 1644.5625,
+        "left": 696.40625
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "8px",
+        "padding": "8px 16px",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "ease",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    }
+  ]
+}

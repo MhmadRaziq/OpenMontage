@@ -1,0 +1,16 @@
+[
+  {
+    "tag": "input",
+    "name": "",
+    "id": "",
+    "value": "Upcoming Maths Classroom Activity - Reminder",
+    "placeholder": "Document Subject"
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "Dear Parents,\n\nThis is a gentle reminder to please ensure that your ward brings a ruler and squared paper for tomorrow's Maths classroom activity on parallel lines.\n\nThank you for your support and cooperation.\n\nWarm regards,\nMohammad\nMaths Teacher, Class 7",
+    "placeholder": "Write your document content here..."
+  }
+]

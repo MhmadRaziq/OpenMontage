@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-12-08T13:41:18.368Z",
+  "sourceFile": "curriculum-final/TEACHER-LIBRARY-TREE.json",
+  "totals": {
+    "booksClassified": 230,
+    "AUTO_READY_FOR_REVIEW": 0,
+    "PARTIAL_REVIEW_NEEDED": 1,
+    "MANUAL_STRUCTURE_REQUIRED": 6,
+    "BLOCKED_SOURCE": 0
+  },
+  "batchCategories": {
+    "AUTO_READY_FOR_REVIEW": {
+      "books": 0
+    },
+    "PARTIAL_REVIEW_NEEDED": {
+      "books": 1
+    },
+    "MANUAL_STRUCTURE_REQUIRED": {
+      "books": 6
+    },
+    "BLOCKED_SOURCE": {
+      "books": 0
+    }
+  },
+  "priorityDistribution": {
+    "high": 1,
+    "medium": 6,
+    "low": 223
+  },
+  "gradeCounts": {
+    "1": 12,
+    "2": 12,
+    "3": 14,
+    "4": 14,
+    "5": 20,
+    "6": 20,
+    "7": 20,
+    "8": 20,
+    "9": 20,
+    "10": 44,
+    "11": 106,
+    "12": 52
+  }
+}

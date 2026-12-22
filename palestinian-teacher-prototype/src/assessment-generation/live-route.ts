@@ -68,14 +68,14 @@ export function teacherSelectionDiagnostics(request: TeacherAssessmentRequest, d
   const counts = new Map(enabledRows.map((row) => [row.type, row.count]));
   const detected = enabledRows.length === 3 && counts.get("mcq") === 4 &&
     counts.get("true_false") === 3 && counts.get("short") === 3;
-  const isPracticalTraining = resolveSubjectProfileId(request.selection.subjectId) === "practical_training"&&request.documentType==="monthly_exam";
+  const isPracticalTraining = resolveSubjectProfileId(request.selection.subjectId) === "practical_training"&&["daily_exam","monthly_exam","daily_exam_2","final_exam"].includes(request.documentType??"");
   return {
     selectedLessonIds,
     selectedUnitId: request.selection.unitId,
     requestedMarks: validatePositiveInteger(request.config.target, "target marks"),
     requestedDuration: validatePositiveInteger(request.config.duration, "duration"),
     ...(isPracticalTraining
-      ? { requestedQuestionCount: 4 }
+      ? { requestedQuestionCount: counts.get("problem") ?? enabledRows.reduce((sum,row)=>sum+row.count,0) }
       : { requestedQuestionCount: validatePositiveInteger(enabledRows.reduce((sum, row) => sum + row.count, 0), "question count") }),
     difficulty,
     enabledRows,
@@ -96,6 +96,7 @@ export function buildPromptInput(options: {
   difficulty: Difficulty;
   unitLabelAr?: string;
   selectionDiagnostics: TeacherSelectionDiagnostics;
+  exactQuestionMix?: boolean;
   /** Full multi-lesson grounding set; when more than one pack is supplied the compiler emits a multi-lesson exam grounding context. */
   packs?: readonly GroundingPack[];
 }): AssessmentPromptInput {
@@ -123,6 +124,8 @@ export function buildPromptInput(options: {
       includeStudentInfo: true,
       includeTeacherAnswerKey: true,
       visualActivitiesEnabled: request.visualActivitiesEnabled !== false,
+      ...(request.config.instructions?.trim() ? { instructions: request.config.instructions.trim() } : {}),
+      ...(request.config.approach?.trim() ? { approach: request.config.approach.trim() } : {}),
     },
     documentType,
     grade,
@@ -139,6 +142,7 @@ export function buildPromptInput(options: {
     subjectProfileVersion: blueprint.subjectProfileVersion,
     documentProfileVersion: blueprint.documentProfileVersion,
     requestedQuestionCount: selectionDiagnostics.requestedQuestionCount,
+    ...(options.exactQuestionMix ? { worksheetQuestionRows: selectionDiagnostics.enabledRows } : {}),
   };
 }
 
@@ -263,6 +267,7 @@ export function planTeacherWorksheetGeneration(options: {
   lookup: GroundingPackLookup;
   model?: string;
   unitLabelAr?: string;
+  exactQuestionMix?: boolean;
 }): LiveRouteDryRun {
   const request = options.request;
   const lookup = options.lookup;
@@ -306,10 +311,18 @@ export function planTeacherWorksheetGeneration(options: {
     groundingSignals: groundingSignalsFromPack(pack),
     sourceLessonIds: selectedLessonIds,
   });
+  if (options.exactQuestionMix) {
+    selectionDiagnostics.legacyStructureConflict = { detected: false };
+    blueprint.sections = selectionDiagnostics.enabledRows.map((row, index) => {
+      const section = blueprint.sections[Math.min(index, blueprint.sections.length - 1)]!;
+      return { ...section, id: `worksheet-activity-${index + 1}`, marks: row.count * row.marks };
+    });
+  }
   const promptInput = buildPromptInput({
     request,
     pack,
     blueprint,
+    exactQuestionMix: options.exactQuestionMix,
     documentType,
     grade,
     subject,

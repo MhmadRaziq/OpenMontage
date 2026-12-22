@@ -1,0 +1,83 @@
+/* Only Arabic direction, source-to-product token aliases, and existing outlet boundaries.
+   Original declarations and keyframes live in original-scoped.css. */
+html[data-teachpad-app] {
+ font-size:16px;
+ --app-font:Alexandria,sans-serif;
+ --app-primary:var(--theme-action-bg);--app-primary-hover:var(--teachpad-hoverBlue);--app-primary-active:var(--theme-action-bg);
+ --app-primary-wash:var(--elif-accent-soft);--app-primary-text:var(--teachpad-blue);--app-primary-edge:var(--teachpad-cardBorder);
+ --app-ink:var(--teachpad-ink);--app-muted:var(--teachpad-muted);--app-canvas:var(--theme-canvas);--app-surface:var(--theme-surface);
+ --app-card-border:var(--teachpad-cardBorder);--app-line:var(--teachpad-cardBorder);
+ --color-primary:var(--theme-action-bg);--color-primary-hover:var(--teachpad-hoverBlue);--color-primary-wash:var(--elif-accent-soft);--color-primary-edge:var(--teachpad-cardBorder);
+ --blue:var(--teachpad-blue);--primary-strong:var(--theme-action-bg);
+ --color-text-primary:var(--teachpad-ink);--color-text-secondary:var(--teachpad-muted);--color-surface:var(--theme-surface);--color-canvas:var(--theme-canvas);
+}
+html[data-teachpad-app] body {font-family:Alexandria,sans-serif;background:var(--theme-canvas);color:var(--teachpad-ink);}
+html[data-teachpad-app] [data-extracted-app] {font-family:Alexandria,sans-serif;}
+html[data-teachpad-app] .workspace {max-inline-size:none!important;inline-size:100%!important;margin:0!important;padding:0!important;outline:0;}
+html[data-teachpad-app] [data-extracted-rail] {left:auto;inset-inline-start:12px;}
+html[data-teachpad-app] .rail-label-floating {left:auto;inset-inline-start:56px;transform:translate(8px,-50%);}
+html[data-teachpad-app] .rail-label-floating.rail-label-visible {transform:translateY(-50%);}
+html[data-teachpad-app] .text-left {text-align:start;}
+html[data-teachpad-app] .lucide-arrow-right {scale:-1 1;}
+@media(min-width:1024px){
+ html[data-teachpad-app] .app-content.app-content {padding-left:24px;padding-right:calc(var(--app-rail-w,var(--rail-peek-w)) + var(--rail-gutter)*2);transition:padding-left .56s cubic-bezier(.22,1,.36,1),padding-right .56s cubic-bezier(.22,1,.36,1);}
+}
+html[data-teachpad-app] .source-menu-backdrop {position:fixed;inset:0;z-index:60;background:var(--theme-scrim);}
+html[data-teachpad-app] .source-menu {position:absolute;inset-block-start:76px;inset-inline-end:24px;display:grid;gap:4px;min-width:238px;padding:12px;color:var(--teachpad-ink);}
+html[data-teachpad-app] .source-menu button {text-align:start;background:transparent;color:inherit;border:0;border-radius:12px;padding:12px;}
+html[data-teachpad-app] .source-menu button:hover {background:var(--teachpad-tagBg);}
+@media(max-width:1023px){html[data-teachpad-app] .source-menu{inset-block-start:auto;inset-block-end:84px;inset-inline:12px;}}
+@media(prefers-reduced-motion:reduce){html[data-teachpad-app] [data-extracted-app] *,html[data-teachpad-app] [data-extracted-app] *:before,html[data-teachpad-app] [data-extracted-app] *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important;}}
+/* Existing authentication state machine inside the captured login frame. */
+html[data-teachpad-app] [data-extracted-login] .auth-form {display:grid;gap:16px;}
+html[data-teachpad-app] [data-extracted-login] .auth-form label {display:grid;gap:8px;color:var(--teachpad-ink);font-size:14px;font-weight:700;}
+html[data-teachpad-app] [data-extracted-login] .auth-form input[data-source-node] {border:0;height:auto;min-height:0;max-width:none;padding:0;box-shadow:none;}
+html[data-teachpad-app] [data-extracted-login] :is(.auth-primary,.auth-google) {display:flex;width:100%;height:52px;min-height:52px;align-items:center;justify-content:center;gap:12px;border:0;border-radius:8px;padding:0 20px;background:rgb(var(--tone-bg-blue-600,9 105 232));color:white;font-size:16px;font-weight:900;box-shadow:0 16px 34px #2563eb47;transition:transform 200ms,background-color 200ms,box-shadow 200ms;}
+html[data-teachpad-app] [data-extracted-login] :is(.auth-primary,.auth-google):hover {transform:translateY(-2px);background:var(--theme-action-bg);box-shadow:0 20px 42px #2563eb52;}
+html[data-teachpad-app] [data-extracted-login] .auth-divider {display:flex;align-items:center;gap:12px;margin:20px 0;color:var(--teachpad-muted);font-size:14px;}
+html[data-teachpad-app] [data-extracted-login] .auth-note {margin-top:24px;text-align:center;color:var(--teachpad-muted);font-size:14px;}
+
+html[data-teachpad-app] main.workspace:focus-visible {outline:0!important;}
+html[data-teachpad-app] :is(.library,.tp-wizard-flow,.wizard-page,.tp-tools,.fixture-form,.account-details) {font-family:Alexandria,sans-serif;}
+html[data-teachpad-app] [data-extracted-assistant] {direction:rtl;}
+
+/* Legacy controls have a 40px minimum; captured controls keep their own h-* contract. */
+:where(html[data-teachpad-app]) button[data-source-control] {min-height:0;}
+
+/* Keep the existing canonical print renderer free of workspace navigation. */
+@media print {html[data-teachpad-app] :is([data-extracted-app],main.workspace){min-height:0!important;overflow:visible!important;}}
+
+/* The shell reserves collapsed-rail clearance; workspaces keep a fixed inner gutter. */
+@media screen {
+ html[data-teachpad-app] main.workspace:not([data-workspace-page="tools"],[data-workspace-page="assistant"]) {box-sizing:border-box;padding:80px 16px 96px!important;min-inline-size:0;}
+ @media(min-width:1024px){
+  html[data-teachpad-app] main.workspace.wizard-page:not([data-workspace-page="tools"],[data-workspace-page="assistant"]) {padding:24px 24px 32px!important;padding-inline-start:calc(var(--app-rail-w,var(--rail-peek-w)) + var(--rail-gutter)*2)!important;transition:padding-inline-start .56s cubic-bezier(.22,1,.36,1);}
+  html[data-teachpad-app] main.workspace:not(.wizard-page,[data-workspace-page="tools"],[data-workspace-page="assistant"]) {padding:24px 24px 32px!important;padding-inline-start:calc(var(--app-rail-w,var(--rail-peek-w)) + var(--rail-gutter)*2)!important;}
+ }
+}
+/* Mirror the source assistant's physical anchors; retain its grid, sizes and surfaces. */
+html[data-teachpad-app] [data-extracted-assistant] .pane .rail[hidden] {display:none;}
+html[data-teachpad-app] [data-extracted-assistant] .pane:has(.thread-welcome) .bar {position:relative;inset:auto;}
+html[data-teachpad-app] [data-extracted-assistant] .pane:has(.thread-welcome) .rail {position:relative;inset:auto;height:calc(100% - 12px);margin:6px 0;}
+html[data-teachpad-app] [data-extracted-assistant] .pane:has(.thread-welcome) .toggle {position:absolute;right:auto;left:4px;}
+html[data-teachpad-app] [data-extracted-assistant] .bar {padding-right:4px;padding-left:calc(var(--elif-rail-w,var(--rail-w)) + var(--rail-gutter) + 4px);}
+html[data-teachpad-app] [data-extracted-assistant] .pane[data-rail="closed"] .bar {padding-left:4px;}
+html[data-teachpad-app] [data-extracted-assistant] .col {padding:0;}
+html[data-teachpad-app] [data-extracted-assistant] .slot {margin-left:0;margin-right:auto;}
+html[data-teachpad-app] [data-extracted-assistant] .prompt-card {text-align:start;}
+@media(max-width:1023px){html[data-teachpad-app] [data-extracted-assistant] .bar{padding-left:4px;}html[data-teachpad-app] [data-extracted-assistant]{height:calc(100dvh - 80px);}}
+@media(min-width:1024px){html[data-teachpad-app] [data-extracted-assistant]{height:100dvh;}html[data-teachpad-app] main.workspace[data-workspace-page="assistant"]{min-height:0;}}
+/* The captured single-row composer must not inherit the legacy 88px textarea minimum. */
+html[data-teachpad-app] .workspace [data-extracted-assistant] textarea.gemini-search-input {min-height:auto;min-block-size:0;width:auto;border:0;border-radius:0;background:transparent;}
+@media(max-width:1023px){
+ html[data-teachpad-app] [data-extracted-assistant][data-history-drawer="true"] .pane .rail {display:block;position:fixed;inset:0 auto 0 0;width:var(--rail-w);height:100dvh;margin:0;z-index:46;}
+ html[data-teachpad-app] [data-extracted-assistant][data-history-drawer="true"] .rail>.fold {position:absolute;inset-block-start:8px;inset-inline-end:8px;z-index:1;}
+}
+/* Captured section frames own their original app-content gutters. */
+html[data-teachpad-app] main.workspace:not(.wizard-page,[data-workspace-page="future"]):has(> [data-source-section]) {padding:0!important;}
+html[data-teachpad-app] [data-source-section] .lucide-chevron-right {scale:-1 1;}
+html[data-teachpad-app] [data-source-section] .tat-select-trigger {padding-inline-start:14px;padding-inline-end:40px;}
+html[data-teachpad-app] [data-source-section] .tool-page-header > .absolute.right-0 {right:auto;left:0;}
+html[data-teachpad-app] [data-source-section] .lucide-arrow-left {scale:-1 1;}
+@media print {html[data-teachpad-app] [data-shell-chrome]{display:none!important;}}
+@media(max-width:1023px){html[data-teachpad-app] main.workspace:is([data-workspace-page="tools"]){padding:64px 0 80px!important;}}

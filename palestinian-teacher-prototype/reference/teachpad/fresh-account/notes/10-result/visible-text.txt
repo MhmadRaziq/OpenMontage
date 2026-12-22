@@ -1,0 +1,119 @@
+🔥
+
+Trial: 3 days left
+
+Active until Dec 15, 2026
+
+Manage
+BACK TO INPUTS
+Parallel and Intersecting Lines - Revision Notes
+
+Parallel and Intersecting Lines
+
+Handwritten
+Copy
+PDF
+Share
+Save
+Quick Overview
+
+This chapter explores the relationships between lines and angles. It covers the intersections of straight lines, vertically opposite angles, linear pairs, properties of parallel lines remaining equidistant, perpendicular lines forming 90-degree angles, and methods to construct parallel lines using tools and paper-folding activities.
+
+Learning Goals
+Understand the properties of intersecting lines, linear pairs, and vertically opposite angles
+Identify parallel lines and perpendicular lines using grids and geometric properties
+Construct parallel lines using a ruler and set-square
+Determine angle relationships formed when lines intersect or when parallel lines are cut by a transversal
+Intersecting Lines, Linear Pairs, and Vertically Opposite Angles
+
+Two straight lines intersect at exactly one point. The angles formed around the intersection point show clear relationships: opposite angles are vertically opposite and equal, while adjacent angles forming a straight line add up to 180° (linear pairs).
+
+Key Points
+Two straight lines cannot intersect at more than one point.
+Vertically opposite angles are equal (e.g., ∠a = ∠c and ∠b = ∠d).
+Adjacent angles on a line form a linear pair and add up to 180° (e.g., ∠a + ∠b = 180°, ∠b + ∠c = 180°).
+When parallel lines are intersected by a transversal, vertically opposite angle pairs remain equal, preventing all eight angles from having different measures.
+Examples
+In Fig. 5.3: Linear pairs are (∠a, ∠b), (∠b, ∠c), (∠c, ∠d), and (∠d, ∠a). Vertically opposite angles are (∠b, ∠d) and (∠a, ∠c).
+Parallel Lines and Perpendicular Lines
+
+Parallel lines are lines that always remain at the same distance apart and do not meet. Perpendicular lines meet at a 90-degree angle (a right angle). Paper-folding activities demonstrate how successive folds can create parallel lines following specific mathematical patterns.
+
+Fig. 5.4 Two intersecting lines labelled l and m meeting at a right angle, indicating perpendicular lines.
+Key Points
+Opposite edges of a square sheet are parallel to each other, while adjacent edges are perpendicular.
+Folding a square sheet horizontally produces parallel lines following the formula 2^n + 1, where n is the number of folds.
+A vertical fold is perpendicular to horizontal lines.
+Two lines perpendicular to the same transversal line are parallel to each other because their corresponding angles are equal (90°).
+Examples
+With 1 horizontal fold, 3 parallel lines are visible; with 2 folds, 5 parallel lines; with 3 folds, 9 parallel lines.
+In Fig. 5.13, line c is parallel to line a because they remain at the same distance apart.
+Constructing Parallel Lines Using Geometry Box Tools
+
+A line parallel to a given line passing through a given external point can be constructed using a ruler and a set-square.
+
+Fig. 5.15 Geometric diagram showing line l intersected by transversal line t at a single point labeled X.
+Key Points
+Place one side of the set-square along the given line l.
+Hold a ruler firmly against the other side of the set-square.
+Slide the set-square along the ruler until its edge reaches the given point A.
+Draw a line along the edge of the set-square through point A to get the parallel line.
+Examples
+Drawing a line parallel to line l passing through an external point A using a set-square and ruler.
+Key Terms
+
+Intersecting Lines
+
+Lines that cross each other at exactly one common point.
+
+Linear Pair
+
+A pair of adjacent angles formed by intersecting lines whose sum is equal to 180°.
+
+Vertically Opposite Angles
+
+The angles opposite each other when two lines intersect, which are always equal in measure.
+
+Parallel Lines
+
+Lines that lie in the same plane and remain equidistant from each other, never intersecting.
+
+Perpendicular Lines
+
+Lines that intersect or meet at a right angle (90°).
+
+Blackboard Summary
+• Intersection: Two straight lines intersect at only ONE point.
+• Angle Rules: Vertically opposite angles are equal (∠a = ∠c). Linear pair angles add to 180° (∠a + ∠b = 180°).
+• Parallel Lines: Always equidistant; lines perpendicular to the same line are parallel.
+• Paper Folding Pattern: Number of parallel lines formed by horizontal folds = 2^n + 1 (where n = number of folds).
+• Construction: Use a set-square sliding along a fixed ruler to draw parallel lines through an external point.
+Revision Questions
+Can two straight lines intersect at more than one point?
+If two lines intersect and one angle is 48°, find the measure of its vertically opposite angle and its linear pair angle.
+How many parallel lines are formed after 3 successive horizontal folds on a square sheet of paper?
+Describe the steps to draw a line parallel to a given line passing through a point outside it using a ruler and a set-square.
+Why are two lines that are perpendicular to the same line parallel to each other?
+Student Summary
+
+In this chapter, we learned that two straight lines intersect at a single point, creating pairs of equal vertically opposite angles and supplementary linear pairs (adding up to 180°). Parallel lines never meet and maintain a constant distance apart, while perpendicular lines form 90° angles. We can identify parallel lines through grids, paper folding (following the pattern 2^n + 1), and construct them accurately using a set-square and a ruler.
+
+Teacher Notes
+
+Ensure students practice using physical set-squares and rulers to understand the sliding motion for parallel line construction. Emphasize the geometric reasoning that two lines perpendicular to the same transversal are parallel due to equal corresponding angles.
+
+Subject: Mathematics
+
+Grade: 7
+
+Chapter: Parallel and Intersecting Lines
+
+Source: Ganita Prakash
+
+Generated on: 12/12/2026
+
+Home
+Workshops
+Elif
+AI Tools
+More

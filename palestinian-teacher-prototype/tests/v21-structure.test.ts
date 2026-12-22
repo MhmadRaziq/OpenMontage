@@ -90,6 +90,22 @@ test("V2.1 sections, purposes and visual refs survive schema and adapter without
   assert.equal(visual.items?.length, 1);
 });
 
+test("Worksheet diagram subquestions are adapted once under one marked question", () => {
+  const response = structuredClone(v21Grade8WorksheetResponse);
+  const visual = response.sections.flatMap(section => section.questions ?? []).find(question => question.items?.length)!;
+  const original = visual.items![0];
+  visual.items!.push({ ...original, id: "visual-method", prompt: "صف طريقة فحص العينة." });
+  visual.marks += original.marks;
+  const adapted = adaptGeneratedAssessmentToArtifact(response, lesson01GroundingPack, {
+    title: "ورقة عمل علوم: المجاهر", instructions: "أجب عن الأسئلة الآتية.", lessonId: "lesson-01-01",
+  });
+  const diagram = adapted.questions.filter(question => question.visualRef);
+  assert.equal(diagram.length, 1);
+  assert.deepEqual(diagram[0].items?.map(item => item.id), [original.id, "visual-method"]);
+  assert.equal(diagram[0].marks, diagram[0].items?.reduce((sum, item) => sum + item.marks, 0));
+  assert.ok(!diagram[0].items?.some(item => item.id === diagram[0].id));
+});
+
 test("rendered activities use the generic نشاط label and follow question metadata", () => {
   const document = adaptArtifactToAssessmentDocument(v21Grade8WorksheetArtifact, { template: "worksheet", blueprint });
   assert.equal(document.sections.length, 3);

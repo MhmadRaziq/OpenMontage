@@ -396,4 +396,4 @@ function allocateSectionMarks(total: number, weights: number[]): number[] {
   return allocateByWeights(total, weights);
 }
 
-export { cognitiveLevels, cognitiveLabelsAr, resolveGradeBandId };
+export { cognitiveLevels, cognitiveLabelsAr, questionTypeLabelsAr, resolveGradeBandId };

@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-08T14:15:00.000Z",
+  "cohortName": "Phase F Private Beta Cohort",
+  "cohortDescription": "First production beta cohort for Palestinian Teacher Prototype. Limited to Grade 1 teachers with genuinely activated (human-reviewed) lesson content. Only lessons with HUMAN_REVIEWED status are available for beta generation.",
+  "maxTeachers": 10,
+  "currentTeachers": 1,
+  "acceptingNewTeachers": false,
+  "cohortMembers": [
+    {
+      "teacherId": "beta-teacher-1",
+      "email": "beta@test.com",
+      "grade": "grade-01",
+      "branchId": "path-a833885365632ac9",
+      "subjectId": "subject-aad37fef17ca931970cd",
+      "subjectLabel": "التربية الوطنية والحياتية",
+      "archetype": "EARLY_PRIMARY",
+      "bookEditionId": "ps-edition-c7c61c84958a9f0b9570",
+      "bookTitle": "التربية الوطنية والحياتية",
+      "assignmentId": "official-256248a80fb60abf45",
+      "lessonsAvailable": 5,
+      "lessonIds": [
+        "ps-edition-c7c61c84958a9f0b9570-unit-1-lesson-1",
+        "ps-edition-c7c61c84958a9f0b9570-unit-1-lesson-2",
+        "ps-edition-c7c61c84958a9f0b9570-unit-2-lesson-1",
+        "ps-edition-c7c61c84958a9f0b9570-unit-2-lesson-2",
+        "ps-edition-c7c61c84958a9f0b9570-unit-3-lesson-1"
+      ],
+      "maxLessonsPerDay": 5,
+      "maxCostPerDayUsd": 5.00
+    }
+  ],
+  "supportedContent": {
+    "description": "Only lessons with HUMAN_REVIEWED status are available for beta teachers. Auto-inferred (AUTO_INFERRED_*) lessons are NOT available for generation.",
+    "availableGrades": [1],
+    "availableSubjects": {
+      "grade-1": ["EARLY_PRIMARY (التربية الوطنية والحياتية)"]
+    },
+    "availableDocumentTypes": ["worksheet", "lesson_plan"],
+    "examSupport": {
+      "EARLY_PRIMARY": false,
+      "reason": "EARLY_PRIMARY archetype does not support exam document types per canonical subject-archetypes registry"
+    },
+    "notes": "Grades 7, 10, and 12 are NOT in the beta cohort. No HUMAN_REVIEWED lessons exist for those grades in the current source catalog. Smartphone Applications (PROGRAMMING_PRACTICAL) is absent from the catalog and not available for beta. Visual generation pipeline currently supports only the pilot book (Grade 8 Science). Grade 1 document generation is blocked until the visual pipeline is extended to support the Grade 1 book edition."
+  },
+  "teacherCriteria": {
+    "mustHaveConfirmedBook": true,
+    "mustHaveHumanReviewedLesson": true,
+    "mustAcceptBetaTerms": true,
+    "maxLessonsPerDay": 5,
+    "maxCostPerDayUsd": 5.00
+  },
+  "feedbackRequired": true,
+  "feedbackQuestions": [
+    "هل كانت ورقة العمل مفيدة؟ (Was the worksheet useful?)",
+    "هل كانت الصفحة والمحتوى دقيقين؟ (Were page and content accurate?)",
+    "ماهي التحسينات المطلوبة؟ (What improvements are needed?)"
+  ],
+  "feedbackOptions": ["مفيد", "يحتاج تعديل بسيط", "يحتاج تعديل كبير"]
+}

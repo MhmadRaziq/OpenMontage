@@ -1,0 +1,21 @@
+{
+  "tool": "shared",
+  "step": "00-tools",
+  "route": "http://127.0.0.1:5271/app?view=tools",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 900,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": false,
+  "bodyExcerpt": "جارٍ تجهيز حسابك...",
+  "capturedAt": "2026-12-18T21:04:15.845Z",
+  "note": "Musaned tool catalogue."
+}

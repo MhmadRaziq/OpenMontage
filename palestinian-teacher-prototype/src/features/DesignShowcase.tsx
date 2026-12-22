@@ -42,7 +42,7 @@ export function DesignShowcase() {
               <h2>أيقونات الأدوات</h2>
               <div className="sample-tiles">
                 {(Object.keys(cards) as Shortcut[]).filter((tool) => tool !== "books").map((tool) => (
-                  <FloatingToolIcon key={tool} icon={iconGlyphs[cards[tool].icon]} accent={cards[tool].accent} size="lg" />
+                  <FloatingToolIcon key={tool} icon={iconGlyphs[cards[tool].icon]} accent={cards[tool].accent} tool={tool} size="lg" />
                 ))}
               </div>
               <h2>الأزرار والاختيارات</h2>

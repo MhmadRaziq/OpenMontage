@@ -1,0 +1,336 @@
+/* Keep the form mounted so its local state survives a failed request. */
+main.workspace[data-generation-active] > :not(.tool-generation-state) {
+  display: none !important;
+}
+
+.tool-generation-state {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-block-size: calc(100svh - 120px);
+  padding: 24px 16px;
+  text-align: center;
+  color: var(--teachpad-ink);
+}
+
+.tool-generation-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+  inline-size: min(100%, 800px);
+  min-inline-size: 0;
+  padding: 32px 20px;
+}
+
+.tool-generation-art {
+  display: grid;
+  place-items: center;
+  inline-size: min(100%, 340px);
+  block-size: 220px;
+}
+
+.tool-generation-illustration {
+  display: grid;
+  place-items: center;
+  inline-size: 160px;
+  aspect-ratio: 1;
+  border: 1px solid var(--tool-accent-border);
+  border-radius: 28px;
+  background: var(--tool-accent-soft);
+  animation: tool-generation-float 3s ease-in-out infinite;
+}
+
+.tool-generation-illustration .tile-lg { --tile-size: 88px; }
+
+.tool-generation-content > h2 {
+  margin: 32px 0 0;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.tool-generation-content > h2:focus { outline: none; }
+
+.tool-generation-content > p {
+  margin: 12px 0 0;
+  color: var(--teachpad-muted);
+  font-size: 14px;
+}
+
+.tool-generation-pulse {
+  display: flex;
+  gap: 12px;
+  margin-block-start: 32px;
+}
+
+.tool-generation-pulse > span {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--tool-accent-ink);
+  animation: tool-generation-pulse 2s ease-in-out infinite;
+}
+
+.tool-generation-pulse > span:nth-child(2) { animation-delay: 0.2s; }
+.tool-generation-pulse > span:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes tool-generation-float {
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes tool-generation-pulse {
+  50% { opacity: 0.35; }
+}
+
+@media (min-width: 640px) {
+  .tool-generation-content { padding: 40px 32px; }
+  .tool-generation-art { inline-size: min(100%, 420px); block-size: 280px; }
+  .tool-generation-illustration { inline-size: 208px; }
+  .tool-generation-content > h2 { font-size: 24px; }
+  .tool-generation-content > p { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tool-generation-illustration,
+  .tool-generation-pulse > span { animation: none; }
+}
+
+/* The tool card keeps the illustration, status, and pulse together. */
+html[data-teachpad-app] .tool-generation-state[data-generation-variant="card"] {
+  min-block-size: min(600px, calc(100svh - 120px));
+  max-inline-size: 1240px;
+  margin-inline: auto;
+  padding: 0;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 18px;
+  background: var(--theme-surface);
+}
+
+.tool-generation-state[data-generation-variant="card"] .tool-generation-content {
+  padding-block: 24px;
+}
+
+@media (min-width: 640px) {
+  .tool-generation-state[data-generation-variant="card"] .tool-generation-content {
+    padding-block: 40px;
+  }
+}
+
+@media (max-width: 639px) {
+  html[data-teachpad-app] .tool-generation-state[data-generation-variant="card"] {
+    min-block-size: 0;
+  }
+
+  .tool-generation-state[data-generation-variant="card"] .tool-generation-art {
+    block-size: min(220px, 32svh);
+  }
+}
+
+/* Give the Worksheet its own uncluttered progress surface within the tool shell. */
+html[data-teachpad-app] .tool-generation-state[data-tool="worksheet"] {
+  inline-size: calc(100% - 8px);
+  min-block-size: clamp(400px, calc(100svh - 100px), 640px);
+  padding: 24px 20px;
+  border-radius: 0;
+  background: var(--theme-surface);
+}
+.tool-generation-state[data-tool="worksheet"] .tool-generation-content {
+  padding: 60px 0 0;
+}
+.tool-generation-state[data-tool="worksheet"] .tool-generation-art {
+  inline-size: min(100%, 360px);
+  block-size: clamp(154px, 35svh, 236px);
+}
+.tool-generation-state[data-tool="worksheet"] .tool-generation-illustration {
+  inline-size: auto;
+  aspect-ratio: auto;
+  border: 0;
+  background: transparent;
+  align-self: start;
+  margin-block-start: 34px;
+}
+.worksheet-generating-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: 154px;
+  block-size: 110px;
+  border: 1px solid var(--tool-accent-border);
+  border-radius: 28px;
+  background: var(--tool-accent-soft);
+  color: var(--tool-accent-ink);
+}
+.worksheet-generating-art svg:first-child { inline-size: 70px; block-size: 70px; stroke-width: 1.4; }
+.worksheet-generating-art svg:last-child {
+  position: absolute;
+  inset-inline-end: -10px;
+  inset-block-end: 12px;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 8px;
+  border: 1px solid var(--tool-accent-border);
+  border-radius: 14px;
+  background: var(--theme-surface);
+}
+.tool-generation-state[data-tool="worksheet"] h2 { margin-block-start: 24px; line-height: 1.333; }
+.tool-generation-state[data-tool="worksheet"] p { margin-block-start: 12px; line-height: 24px; }
+.tool-generation-state[data-tool="worksheet"] .tool-generation-pulse { margin-block-start: 32px; gap: 12px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .worksheet-generation-label {
+    display: inline-block;
+    animation: worksheet-status-reveal 160ms ease-out;
+  }
+}
+@keyframes worksheet-status-reveal {
+  from { opacity: 0.65; }
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tool-generation-state[data-tool="worksheet"] {
+    scroll-margin-block-start: -12px;
+  }
+
+  /* Allow the panel to scroll past the fixed header without changing its size. */
+  main[data-generation-active]:has(> .tool-generation-state[data-tool="worksheet"])::after {
+    content: "";
+    display: block;
+    block-size: 16px;
+  }
+}
+
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] {
+  min-block-size: clamp(390px, calc(100svh - 100px), 640px);
+  border-radius: 4px;
+}
+.tool-generation-state[data-tool="lesson_plan"] .tool-generation-art {
+  block-size: clamp(168px, 34svh, 235px);
+}
+.tool-generation-state[data-tool="lesson_plan"] .tool-generation-illustration {
+  inline-size: clamp(152px, 30vw, 190px);
+  aspect-ratio: 1.2;
+}
+.lesson-plan-generating-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: var(--tool-accent-ink);
+}
+.lesson-plan-generating-art svg:first-child { inline-size: 74px; block-size: 74px; stroke-width: 1.45; }
+.lesson-plan-generating-art svg:last-child {
+  position: absolute;
+  inset-inline-end: -15px;
+  inset-block-end: -6px;
+  inline-size: 37px;
+  block-size: 37px;
+  padding: 6px;
+  border: 1px solid var(--tool-accent-border);
+  border-radius: 9px;
+  background: var(--theme-surface);
+}
+/* ─────────────────────────────────────────────────────────────────
+   Lesson Plan generating state — TeachPad fidelity (893×648, DPR 2)
+   Target geometry from TeachPad 08-generating viewport:
+   - Panel:       X=20  Y=150  W=853  H=548
+   - Illustration: X=236.5 Y=214  W=420  H=280
+   - Title:       Y=526  (font-size: 24px, weight 700)
+   - Subtitle:    Y=570
+   - Dots:        Y=626
+   ───────────────────────────────────────────────────────────────── */
+
+/* Base lesson_plan state: position panel at Y=150 (86px below 64px header),
+   height 548px, illustration reserve 420×280, text positions matched. */
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] {
+  /* Top-align in viewport (after header), horizontally centered */
+  place-items: start center;
+  /* Full viewport height minus fixed header (64px) */
+  min-block-size: calc(100svh - 64px);
+  /* Panel top at Y=150 = header(64) + padding-top(86) */
+  padding: 86px 16px 24px;
+  /* TeachPad panel height */
+  min-block-size: 548px;
+  /* Remove card border/radius from base variant */
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* Illustration reserve: 420×280, center Musaned artwork inside */
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-art {
+  inline-size: 420px;
+  block-size: 280px;
+}
+
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-illustration {
+  inline-size: 420px;
+  block-size: 280px;
+  aspect-ratio: auto;
+  /* Remove decorative 28px frame */
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  /* Disable vertical float — reference has no equivalent movement */
+  animation: none;
+}
+
+/* Title: 24px, weight 700, position to hit Y=526 */
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-content > h2 {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.333;
+  /* Adjusted to hit TeachPad Y=526 (from panel top 150 + art 280 + gap ~96) */
+  margin-block-start: 96px;
+}
+
+/* Subtitle: position to hit Y=570 (44px below title) */
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-content > p {
+  margin-block-start: 16px;
+  font-size: 16px;
+  color: var(--teachpad-muted);
+}
+
+/* Dots: position to hit Y=626 (56px below subtitle), match reference three-dot treatment */
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-pulse {
+  margin-block-start: 40px;
+  gap: 12px;
+}
+
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-pulse > span {
+  inline-size: 8px;
+  block-size: 8px;
+  border-radius: 50%;
+  background: var(--tool-accent-ink);
+  animation: tool-generation-pulse 2s ease-in-out infinite;
+}
+
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-pulse > span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] .tool-generation-pulse > span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Tablet (768-1023px): ensure same geometry, prevent base tablet overrides */
+@media (min-width: 768px) and (max-width: 1023px) {
+  html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] {
+    inline-size: calc(100% - 8px);
+    margin-block-start: 0;
+    padding: 86px 20px 24px;
+  }
+  .tool-generation-state[data-tool="lesson_plan"] .tool-generation-content {
+    padding-block-start: 0;
+  }
+}
+
+/* Desktop (≥1024px): same geometry, wider content max-width */
+@media (min-width: 1024px) {
+  html[data-teachpad-app] .tool-generation-state[data-tool="lesson_plan"] {
+    min-block-size: calc(100svh - 64px);
+    padding: 86px 32px 24px;
+  }
+  .tool-generation-state[data-tool="lesson_plan"] .tool-generation-content {
+    padding-block-start: 0;
+  }
+}

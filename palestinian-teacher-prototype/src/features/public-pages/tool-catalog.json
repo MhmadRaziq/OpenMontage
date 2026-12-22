@@ -1,0 +1,212 @@
+[
+  {
+    "id": "lesson-plan",
+    "name": "Lesson Plan Generator",
+    "shortName": "Lesson Plan",
+    "description": "Create structured lesson plans with objectives, flow, assessment, homework, and teacher notes from the chapter you select.",
+    "publicHref": "/lesson-plan-generator",
+    "dashboardHref": "/dashboard/lesson-plans/new",
+    "cta": "Create Lesson Plan",
+    "status": "ready",
+    "tone": "blue",
+    "Icon": "FileText",
+    "image": "/ai-tools/showcase-lesson-plan.webp",
+    "imageAlt": "TeachPad lesson plan output preview with objectives, classroom flow, and assessment details.",
+    "bullets": [
+      "Chapter-based objectives",
+      "Teacher-friendly lesson flow",
+      "Assessment and homework included"
+    ],
+    "analyticsId": "tool_lesson_plan",
+    "planAvailability": {
+      "starter": "Limited trial access",
+      "pro": "Included",
+      "school": "Included with school templates"
+    },
+    "ar": {
+      "title": "تحضير الدرس",
+      "description": "حضّر درسك بأهداف وخطوات وأنشطة وتقويم من الدرس الذي تختاره.",
+      "bullets": [
+        "أهداف من الدرس",
+        "خطوات واضحة للحصة",
+        "تقويم وواجبات مقترحة"
+      ],
+      "cta": "حضّر الدرس"
+    }
+  },
+  {
+    "id": "worksheet",
+    "name": "Worksheet Generator",
+    "shortName": "Worksheet",
+    "description": "Generate printable worksheets, answer keys, and marking schemes from your selected textbook chapter.",
+    "publicHref": "/worksheet-generator",
+    "dashboardHref": "/dashboard/worksheets/new",
+    "cta": "Create Worksheet",
+    "status": "ready",
+    "tone": "green",
+    "Icon": "ClipboardList",
+    "image": "/ai-tools/showcase-worksheet.webp",
+    "imageAlt": "TeachPad worksheet output preview with textbook-based practice questions.",
+    "bullets": [
+      "Mixed question formats",
+      "Answer key support",
+      "Ready for revision or homework"
+    ],
+    "analyticsId": "tool_worksheet",
+    "planAvailability": {
+      "starter": "Limited trial access",
+      "pro": "Included",
+      "school": "Included with school formats"
+    },
+    "ar": {
+      "title": "ورقة العمل",
+      "description": "أنشئ أوراق عمل قابلة للطباعة مع الإجابات وتوزيع العلامات من كتابك.",
+      "bullets": [
+        "أسئلة متنوعة",
+        "إجابات للمعلم",
+        "للمراجعة والواجبات"
+      ],
+      "cta": "أنشئ ورقة العمل"
+    }
+  },
+  {
+    "id": "presentation",
+    "name": "Presentation Generator",
+    "shortName": "Presentation",
+    "description": "Turn textbook concepts into classroom slides with examples, speaker notes, and teachable structure.",
+    "publicHref": "/presentation-generator",
+    "dashboardHref": "/dashboard/presentation-generator",
+    "cta": "Create Presentation",
+    "status": "ready",
+    "tone": "orange",
+    "Icon": "Presentation",
+    "image": "/ai-tools/showcase-presentation.webp",
+    "imageAlt": "TeachPad presentation output preview with classroom slide content.",
+    "bullets": [
+      "Slide-by-slide outline",
+      "Visual concept explanation",
+      "Download-ready classroom deck"
+    ],
+    "analyticsId": "tool_presentation",
+    "planAvailability": {
+      "starter": "Preview only",
+      "pro": "Included",
+      "school": "Included with branding support"
+    },
+    "ar": {
+      "title": "العرض التعليمي",
+      "description": "تصور لعروض تعليمية من الكتاب، مع أمثلة وملاحظات للمعلم. الأداة قيد الإعداد.",
+      "bullets": [
+        "تصور لشرائح من الكتاب",
+        "الأداة قيد الإعداد",
+        "الإنشاء غير متاح حاليًا"
+      ],
+      "cta": "استكشف الأداة"
+    }
+  },
+  {
+    "id": "notes",
+    "name": "Notes Generator",
+    "shortName": "Notes",
+    "description": "Create chapter notes with summaries, key terms, definitions, and revision-friendly structure.",
+    "publicHref": "/notes-generator",
+    "dashboardHref": "/dashboard/notes-generator",
+    "cta": "Create Notes",
+    "status": "ready",
+    "tone": "purple",
+    "Icon": "NotebookPen",
+    "image": "/ai-tools/showcase-notes.webp",
+    "imageAlt": "TeachPad notes output preview with chapter summaries and key terms.",
+    "bullets": [
+      "Clear headings and key concepts",
+      "Definitions and summaries",
+      "Useful for blackboard and revision"
+    ],
+    "analyticsId": "tool_notes",
+    "planAvailability": {
+      "starter": "Preview only",
+      "pro": "Included",
+      "school": "Included"
+    },
+    "ar": {
+      "title": "ملخص الدرس",
+      "description": "تصور لملخصات منظمة ومفاهيم وتعريفات للمراجعة. الأداة قيد الإعداد.",
+      "bullets": [
+        "ملخصات ومفاهيم مقترحة",
+        "الأداة قيد الإعداد",
+        "الإنشاء غير متاح حاليًا"
+      ],
+      "cta": "استكشف الأداة"
+    }
+  },
+  {
+    "id": "activity",
+    "name": "Classroom Activity Generator",
+    "shortName": "Activity",
+    "description": "Build classroom activities with materials, steps, timing, grouping ideas, and reflection prompts.",
+    "publicHref": "/classroom-activity-generator",
+    "dashboardHref": "/dashboard/activity-generator",
+    "cta": "Create Activity",
+    "status": "ready",
+    "tone": "aqua",
+    "Icon": "Activity",
+    "image": "/ai-tools/showcase-activity.webp",
+    "imageAlt": "TeachPad classroom activity output preview with steps, timings, and reflection prompts.",
+    "bullets": [
+      "Objective-led activity plans",
+      "Materials and timings included",
+      "Built for active classrooms"
+    ],
+    "analyticsId": "tool_activity",
+    "planAvailability": {
+      "starter": "Preview only",
+      "pro": "Included",
+      "school": "Included"
+    },
+    "ar": {
+      "title": "النشاط الصفي",
+      "description": "تصور لأنشطة صفية بخطوات ومواد وتوقيت واضح. الأداة قيد الإعداد.",
+      "bullets": [
+        "خطوات وأنشطة مقترحة",
+        "الأداة قيد الإعداد",
+        "الإنشاء غير متاح حاليًا"
+      ],
+      "cta": "استكشف الأداة"
+    }
+  },
+  {
+    "id": "teacher-writing-assistant",
+    "name": "Writing Assistant",
+    "shortName": "Writing Assistant",
+    "description": "Draft parent messages, remarks, feedback, circulars, letters, emails, and bilingual rewrites for Indian school communication.",
+    "publicHref": "/ai-tools#teacher-writing-assistant",
+    "dashboardHref": "/dashboard/writing-assistant",
+    "cta": "Open Writing Assistant",
+    "status": "ready",
+    "tone": "yellow",
+    "Icon": "PenLine",
+    "image": "/ai-tools/showcase-notes.webp",
+    "imageAlt": "TeachPad writing assistant document editor preview.",
+    "bullets": [
+      "Indian school formats",
+      "Editable shared document",
+      "PDF and Word export"
+    ],
+    "analyticsId": "tool_teacher_writing_assistant",
+    "planAvailability": {
+      "starter": "Limited trial access",
+      "pro": "Included",
+      "school": "Included"
+    },
+    "ar": {
+      "title": "مساعد الكتابة",
+      "description": "مساعد مقترح للرسائل والملاحظات والتواصل المدرسي باللغة العربية.",
+      "bullets": [
+        "رسائل مدرسية مقترحة",
+        "الأداة قيد الإعداد",
+        "الإنشاء غير متاح حاليًا"
+      ],
+      "cta": "استكشف الأداة"
+    }
+  }
+]

@@ -33,7 +33,7 @@ for(const journey of ['worksheet','theory-monthly','practical-monthly'] as const
  const body=await page.locator('main').innerText();expect(body).not.toMatch(/GroundingPack|MISSING_GROUNDING_PACK|INVALID_PACK|Terra|Luna|OCR/);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await page.screenshot({path:info.outputPath(phase+'-creation.png'),fullPage:true});
- const start=Date.now();await act('create',create);await expect(page.getByRole('heading',{name:'المستند — مساحة التحرير والطباعة'})).toBeVisible();
+ const start=Date.now();await act('create',create);await expect(page.locator('.source-document-workspace .context-title')).toBeVisible();
  const docs=await (await page.request.get('/api/grounding/artifacts')).json();expect(docs).toHaveLength(1);const doc=docs[0];expect(doc.scope.subjectId).toBe(journey==='practical-monthly'?catalog.practical.subjectId:catalog.row.subjectId);
  expect(doc.questions.length).toBeGreaterThan(0);expect(doc.generationMeta.quality.status).not.toBe('BLOCKED');expect(doc.target).toBe(journey==='worksheet'?13:journey==='theory-monthly'?20:40);
  const history=await (await page.request.get('/api/grounding/artifacts/'+doc.id+'/history')).json();expect(history.versions.length).toBeGreaterThan(0);expect(history.versions[0].snapshot.id).toBe(doc.id);

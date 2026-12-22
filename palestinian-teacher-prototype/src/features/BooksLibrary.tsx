@@ -1,6 +1,12 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import {Source} from "./extracted-app/Source";
+import {SourceBooks,sourceBookCard,sourceBookGrid} from "./extracted-app/Books";
+import {SectionFrame,SectionHeader,nodes} from "./extracted-app/Sections";
+import { createElement, useEffect, useRef, useState, type CSSProperties } from "react";
 import { Search } from "lucide-react";
-import { WorkspaceSearch } from "../components";
+import {BookSourceProvider,SourceReaderModal} from "./extracted-app/BookSourceRuntime";
+import {bookChapters,bookTool,type BookDetailsData} from "./extracted-app/book-flow";
+import {OriginalBookDetails,OriginalBookReader} from "./extracted-app/original-books.js";
+import "./extracted-app/books-localization.css";
 import { Icon } from "../components";
 import { encodeTeachingPath, type CurriculumCoordinates, type CurriculumRepository } from "../data/teacher-curriculum";
 import { useTeacherCurriculum } from "../data/use-teacher-curriculum";
@@ -24,11 +30,11 @@ export function queryFor(scope: CurriculumCoordinates) {
   return query ? "?" + query : "";
 }
 
-function AuthorizedImage({ url, alt, style, cover = false }: { url: string; alt: string; style?: CSSProperties; cover?: boolean }) {
+function AuthorizedImage({ url, alt, style, className, cover = false, thumbnail = false }: { url: string; alt: string; style?: CSSProperties; className?:string; cover?: boolean; thumbnail?:boolean }) {
   const session = useCurriculumSession();
-  const [image, setImage] = useState<{ url: string; source?: string; failed?: boolean }>();
+  const [image, setImage] = useState<{ url: string; source?: string; failed?: boolean; missing?:boolean }>();
   const [retry, setRetry] = useState(0);
-  const [near, setNear] = useState(!cover);
+  const [near, setNear] = useState(!cover&&!thumbnail);
   const target = useRef<HTMLSpanElement>(null);
   useEffect(() => {
     if (near || !target.current) return;
@@ -42,8 +48,12 @@ function AuthorizedImage({ url, alt, style, cover = false }: { url: string; alt:
     let source: string | undefined;
     setImage(undefined);
     void session.request(url, { signal: controller.signal }).then(async (response) => {
-      if (!response.ok) throw Error("Image unavailable");
+      if (!response.ok) {
+        if(!controller.signal.aborted)setImage({url,failed:true,missing:response.status===404||response.status===403});
+        return;
+      }
       const blob = await response.blob();
+      if(!blob.type.startsWith('image/'))throw Error('Invalid image response');
       if (!controller.signal.aborted) {
         source = URL.createObjectURL(blob);
         setImage({ url, source });
@@ -52,56 +62,18 @@ function AuthorizedImage({ url, alt, style, cover = false }: { url: string; alt:
     return () => { controller.abort(); if (source) URL.revokeObjectURL(source); };
   }, [session, url, retry, near]);
   const current = image?.url === url ? image : undefined;
+  if(thumbnail)return <span ref={target} className="library-book-preview" data-preview-state={current?.failed?'unavailable':current?.source?'ready':'loading'}>
+    {current?.source&&!current.failed?<img alt={alt} src={current.source} className={className} onError={()=>setImage(value=>value?.url===url?{...value,failed:true}:value)}/>:<span className="library-book-preview-state" role="status"><Icon name="book"/><span>{current?.failed?'الغلاف غير متوفر':'جار تحميل الغلاف…'}</span>{current?.failed&&!current.missing&&<button type="button" onClick={event=>{event.stopPropagation();setRetry(value=>value+1);}} onKeyDown={event=>event.stopPropagation()}>إعادة المحاولة</button>}</span>}
+  </span>;
   if (cover) return <span ref={target} className="library-cover">
     {current?.source ? <img alt="" src={current.source} /> : <Icon name="book" />}
   </span>;
   if (current?.failed) return <p dir="rtl" role="alert">تعذر عرض الصفحة. <button onClick={() => setRetry((value) => value + 1)}>حاول مرة أخرى</button></p>;
-  return current?.source ? <img alt={alt} src={current.source} style={style} /> : <p role="status">جار تحميل الصفحة...</p>;
+  return current?.source ? <img alt={alt} src={current.source} style={style} className={className} onError={()=>setImage(value=>value?.url===url?{...value,failed:true}:value)}/> : <p role="status">جار تحميل الصفحة...</p>;
 }
 
-const Cover = ({ id }: { id: string }) => <AuthorizedImage url={api(id, "cover")} alt="" cover />;
-type Details = {
-  pageCount: number;
-  units: { id: string; title: string; lessons: { id: string; title: string; page?: number; groundingReady: boolean }[] }[];
-};
+type Details=BookDetailsData;
 type Start = (scope: TeachingContext, task: Task) => void;
-const createActions = [
-  ["worksheet", "إنشاء ورقة عمل", "worksheet"],
-  ["exam", "إنشاء اختبار", "checklist"],
-  ["lesson_plan", "تحضير درس", "plan"],
-] as const;
-
-function Reader({ id, pageCount, number, change }: {
-  id: string; pageCount: number; number: number; change: (page: number) => void;
-}) {
-  const [zoom, setZoom] = useState(100);
-  const [pageInput, setPageInput] = useState(String(number));
-  useEffect(() => { setPageInput(String(number)); }, [number]);
-  return <section className="panel library-reader" aria-label="قارئ الكتاب">
-    <div className="library-reader-toolbar">
-      <button type="button" disabled={number <= 1} onClick={() => change(number - 1)}>الصفحة السابقة</button>
-      <form onSubmit={(event) => {
-        event.preventDefault();
-        const value = Number(pageInput);
-        if (Number.isInteger(value) && value >= 1 && value <= pageCount) change(value);
-        else setPageInput(String(number));
-      }}>
-        <label>الصفحة <input type="number" min="1" max={pageCount} value={pageInput} dir="ltr"
-          onChange={(event) => setPageInput(event.target.value)} /></label>
-        <span> / {pageCount} </span><button type="submit">انتقال</button>
-      </form>
-      <button type="button" disabled={number >= pageCount} onClick={() => change(number + 1)}>الصفحة التالية</button>
-      <button type="button" aria-label="تصغير" disabled={zoom <= 60} onClick={() => setZoom(zoom - 20)}>−</button>
-      <button type="button" onClick={() => setZoom(100)}>ملاءمة العرض</button>
-      <button type="button" aria-label="تكبير" disabled={zoom >= 200} onClick={() => setZoom(zoom + 20)}>+</button>
-    </div>
-    <div className="library-document" dir="ltr">
-      <AuthorizedImage key={number} url={api(id, `page?number=${number}`)} alt={`صفحة الكتاب ${number}`}
-        style={{ width: `${zoom}%` }} />
-    </div>
-  </section>;
-}
-
 function BookDetails({ id, scope, start }: {
   id: string; scope: CurriculumCoordinates; start: Start;
 }) {
@@ -111,7 +83,7 @@ function BookDetails({ id, scope, start }: {
   const [metadata, setMetadata] = useState<Details | null>();
   const [number, setNumber] = useState(() => Number(new URLSearchParams(location.search).get("page")) || 0);
   const [message, setMessage] = useState("");
-  const reader = useRef<HTMLDivElement>(null);
+  const [expanded,setExpanded]=useState<string|null>(null);
   useEffect(() => {
     if (!book || !session) return;
     const controller = new AbortController();
@@ -129,58 +101,46 @@ function BookDetails({ id, scope, start }: {
     if (page) url.searchParams.set("page", String(page));
     else url.searchParams.delete("page");
     history.replaceState(null, "", url.pathname + url.search);
-    if (page) requestAnimationFrame(() => reader.current?.scrollIntoView({ block: "start" }));
+
   }
 
   if (!repository && !error) return <ShelfLoading />;
   if (!book) return <section className="shelf-empty panel"><h1>{unavailable}</h1><a href="/app/books">العودة إلى الكتب</a></section>;
-  const page = metadata && Number.isInteger(number) && number > 0 ? Math.min(number, metadata.pageCount) : 0;
-  return <div className="library library-book-page">
-    {repository?.localDemo && <p className="muted">{repository.localDemo.notice}</p>}
-    <nav className="shelf-breadcrumb" aria-label="مسار الكتاب">
-      <a href="/app/books">{title}</a><Icon name="arrow" /><span aria-current="page">{book.book.title}</span>
-    </nav>
-    <section className="library-details">
-      <Cover id={id} />
-      <div className="shelf-book-summary">
-        <span className="shelf-period">{periodLabel(book)}</span>
-        <h1>{book.book.title}</h1>
-        <p className="muted">{caption(book)}{metadata && <> · {metadata.pageCount} صفحة</>}</p>
-        {metadata === undefined && <p role="status">جار تحميل بيانات الكتاب...</p>}
-        {metadata === null && <p role="status">{unavailable}</p>}
-        {metadata && <button type="button" className="shelf-action shelf-action-reading" onClick={() => open(page ? 0 : 1)}>
-          <Icon name="book" />{page ? "إغلاق القارئ" : "فتح الكتاب"}
-        </button>}
-      </div>
-      <ShelfArtwork />
-    </section>
-    {page > 0 && metadata && <div ref={reader}><Reader id={id} pageCount={metadata.pageCount} number={page} change={open} /></div>}
-    {!!metadata?.units.length && <section className="library-outline" aria-labelledby="shelf-outline-title">
-      <header className="shelf-outline-heading"><h2 id="shelf-outline-title">الوحدات والدروس</h2><span>{metadata.units.length} وحدات</span></header>
-      {metadata.units.map((unit, index) => <details className="library-unit" name="book-units" key={unit.id} open={index === 0 ? true : undefined}>
-        <summary><span className="shelf-unit-number" aria-hidden="true">{index + 1}</span><strong>{unit.title}</strong>
-          <small>{unit.lessons.length} دروس</small><Icon name="chevron" /></summary>
-        <ol>{unit.lessons.map((lesson, lessonIndex) => <li key={lesson.id}>
-          <div className="library-lesson">
-            <span className="shelf-lesson-title"><span aria-hidden="true">{lessonIndex + 1}</span>{lesson.title}</span>
-            {lesson.page && <button type="button" className="shelf-action shelf-action-outline shelf-read-lesson" onClick={() => open(lesson.page!)}>
-              <Icon name="book" /> فتح في الكتاب
-            </button>}
-          </div>
-          <details className="library-create" name="lesson-actions">
-            <summary><Icon name="spark" /> إنشاء <Icon name="chevron" /></summary>
-            <div className="shelf-create-actions">{createActions.map(([task, label, icon]) => <button type="button" key={task}
-              className="shelf-action shelf-action-tool" data-task={task} onClick={() => {
-              if (!lesson.groundingReady) { setMessage(lesson.id); return; }
-              start({ ...book.coordinates, teacherScopeId: encodeTeachingPath(book.coordinates), assignmentId: id,
-                bookEditionId: book.book.id, unitId: unit.id, lessonId: lesson.id }, task);
-            }}><span className="shelf-tool-icon"><Icon name={icon} /></span>{label}</button>)}</div>
-            {message === lesson.id && <p role="status">{pendingGrounding}</p>}
-          </details>
-        </li>)}</ol>
-      </details>)}
-    </section>}
-  </div>;
+  const chapters=bookChapters(metadata);
+  function tool(path:string,lessonId:string|null){
+    const chapter=chapters.find(item=>item.id===lessonId);
+    const task=bookTool(path);
+    if(!task){setMessage('هذه الأداة غير متاحة حاليًا.');return;}
+    if(!chapter){setMessage('اختر الدرس أولًا لإنشاء المورد.');return;}
+    if(!chapter.groundingReady){setMessage(pendingGrounding);return;}
+    start({...book!.coordinates,teacherScopeId:encodeTeachingPath(book!.coordinates),assignmentId:id,bookEditionId:book!.book.id,unitId:chapter.unitId,lessonId:chapter.id},task);
+  }
+  function BookReader({sourceId,onClose}:{sourceId:string;onClose:()=>void}){
+    return <OriginalBookReader sourceId={sourceId} initialPage={sourceId==='__book__'?number:0} bookTitle={book!.book.title} onClose={()=>{open(0);onClose();}} isExpanded/>;
+  }
+  return <SectionFrame name="books"><div className="source-book-details" dir="rtl">
+    <BookSourceProvider value={{bookId:id,title:book.book.title,subject:book.subject.label,grade:caption(book),chapters,pageCount:metadata?.pageCount??0,image:AuthorizedImage,tool,reader:BookReader}}>
+      <OriginalBookDetails book={{title:book.book.title,subject:book.subject.label,cover_image_url:api(id,'cover')}} board={{name:'المنهاج الفلسطيني'}} classItem={{name:caption(book)}} chapters={chapters} loadingChapters={metadata===undefined} expandedChapterId={expanded} onToggleChapter={next=>{setExpanded(current=>current===next?null:next);setMessage('');}} onBack={()=>location.assign('/app/books')}/>
+      {number>0&&metadata&&<SourceReaderModal sourceId="__book__" onClose={()=>open(0)}/>}
+    </BookSourceProvider>
+    {metadata===null&&<p role="status">{unavailable}</p>}
+    {message&&<p role="status">{message}</p>}
+  </div></SectionFrame>;
+}
+
+/** Authenticated PDF outlet for the source workspace's textbook tab. */
+export function BookPreviewPane({id,lessonId,expanded,toggleExpand,close}:{id:string;lessonId?:string;expanded:boolean;toggleExpand:()=>void;close:()=>void}){
+ const session=useCurriculumSession(),{repository,error}=useTeacherCurriculum();
+ const [details,setDetails]=useState<Details|null>();
+ useEffect(()=>{if(!session)return;const controller=new AbortController();setDetails(undefined);void session.request(api(id,'details'),{signal:controller.signal}).then(async response=>{const value=response.ok?await response.json() as Details:null;if(!controller.signal.aborted)setDetails(value);}).catch(()=>{if(!controller.signal.aborted)setDetails(null);});return()=>controller.abort();},[id,session]);
+ const book=repository?.getTeacherBook(id),chapters=bookChapters(details);
+ if(error||details===null||repository&&!book)return <p role="status">معاينة الكتاب غير متوفرة لهذا المستند.</p>;
+ if(!book||!details)return <p role="status">جار تحميل الكتاب…</p>;
+ const sourceId=chapters.some(c=>c.id===lessonId)?lessonId!:'__book__';
+ function ExpandedReader({sourceId}:{sourceId:string}){return <OriginalBookReader sourceId={sourceId} isExpanded onClose={toggleExpand} onToggleExpand={toggleExpand}/>;}
+ return <BookSourceProvider value={{bookId:id,title:book.book.title,subject:book.subject.label,grade:caption(book),chapters,pageCount:details.pageCount,image:AuthorizedImage,tool:()=>{},reader:ExpandedReader}}>
+ {expanded?<SourceReaderModal sourceId={sourceId} onClose={toggleExpand}/>:<div className="source-book-reader"><OriginalBookReader sourceId={sourceId} inWorkspace onClose={close}/></div>}
+ </BookSourceProvider>;
 }
 
 type Book = ReturnType<CurriculumRepository["listTeacherBooks"]>[number];
@@ -195,39 +155,25 @@ function caption(book: Book) {
   return book.path.slice(0, -2).join(" · ");
 }
 function termKey(book: Book) { return book.annual ? "annual" : String(book.coordinates.semester); }
-function ShelfArtwork() {
-  return <span className="shelf-illustration" aria-hidden="true">
-    <span className="shelf-folio-paper" />
-    <span className="shelf-folio-notebook"><Icon name="book" /></span>
-    <span className="shelf-folio-pencil" />
-  </span>;
-}
-function ShelfHeading() {
-  return <header className="shelf-heading">
-    <h1 aria-label={title}>الكتب<span>والمناهج</span></h1>
-    <ShelfArtwork />
-  </header>;
-}
+function ShelfHeading(){return <SectionHeader name="books"/>;}
 function ShelfLoading() {
-  return <section className="library" aria-busy="true"><ShelfHeading /><p role="status" className="muted">جار تحميل كتبي...</p>
-    <div className="library-grid" aria-hidden="true"><div className="shelf-placeholder" /><div className="shelf-placeholder" /></div>
-  </section>;
+  return <SectionFrame name="books"><ShelfHeading/><p role="status">جار تحميل كتبي...</p></SectionFrame>;
 }
 function booksFor(repository: CurriculumRepository, paths: Path[]) {
   return [...new Map(paths.flatMap(({ coordinates }) => repository.listTeacherBooks(coordinates)).map((book) => [book.id, book])).values()];
 }
 function BookCards({ books }: { books: Book[] }) {
-  return <ul className="library-grid">{books.map((item) => <li key={item.id}>
-    <a className="library-card" href={"/app/books/" + encodeURIComponent(item.id) + queryFor(item.coordinates)}>
-      <Cover id={item.id} />
-      <div className="shelf-card-caption">
-        <span className="shelf-period">{periodLabel(item)}</span>
-        <strong>{item.book.title}</strong>
-        <small>{caption(item)}</small>
-        <span className="library-card-action" aria-hidden="true"><Icon name="arrow" /></span>
-      </div>
-    </a>
-  </li>)}</ul>;
+ const card=sourceBookCard,cover=nodes(card)[0],captionNode=nodes(card)[1],top=nodes(cover)[1],bottom=nodes(cover)[2];
+ return <Source node={sourceBookGrid} render={(n,children,p)=>n===sourceBookGrid?createElement(n.tag,{...p,className:p.className+" library-grid"},...books.map(item=><Source key={item.id} node={card} render={(node,parts,r)=>{
+  if(node===card){r.role="link";r.tabIndex=0;r.className+=" library-card";r["aria-label"]=item.book.title;r.onClick=()=>location.assign("/app/books/"+encodeURIComponent(item.id)+queryFor(item.coordinates));r.onKeyDown=(e:React.KeyboardEvent)=>{if(e.target===e.currentTarget&&(e.key==="Enter"||e.key===' ')){e.preventDefault();r.onClick();}};}
+  if(node.tag==="img")return <AuthorizedImage url={api(item.id,"cover")} alt={`غلاف ${item.book.title}`} className={r.className} thumbnail/>;
+  if(node===nodes(top)[0])return createElement(node.tag,r,periodLabel(item));
+  if(node===nodes(top)[1])return createElement(node.tag,r,"كتاب المنهاج");
+  if(node.tag==="span"&&node===nodes(bottom)[0])return createElement(node.tag,r,item.subject.label);
+  if(node===nodes(captionNode)[0])return createElement(node.tag,r,item.book.title);
+  if(node===nodes(captionNode)[1])return createElement(node.tag,r,caption(item));
+  return createElement(node.tag,r,...parts());
+ }}/>)):createElement(n.tag,p,...children())}/>;
 }
 
 export function MyBooksHome({ open }: { open: () => void }) {
@@ -277,49 +223,10 @@ export function BooksLibrary({ selection, start, settings }: {
   const visiblePeriod = periods.some(([key]) => key === period) ? period : "";
   const matches = availableBooks.filter((book) => !visiblePeriod || termKey(book) === visiblePeriod)
     .sort((first, second) => termKey(first).localeCompare(termKey(second)));
-  return <section className="library" aria-label={title}>
-    <ShelfHeading />
-    {paths.length === 0 ? <div className="shelf-empty panel">
-      <span className="shelf-empty-icon"><Icon name="book" /></span><h2>لنجهز كتبك أولا</h2>
-      <p>حدد الصفوف والمواد التي تدرسها لعرض كتبك مباشرة.</p>
-      <button className="shelf-action shelf-action-reading" onClick={settings}>إعداد موادي</button>
-    </div> : <>
-      <div className="shelf-controls">
-        <WorkspaceSearch label="البحث في كتبي" placeholder="ابحث بعنوان الكتاب أو المادة" value={query}
-          change={(value) => { setQuery(value); setPeriod(""); }} />
-        <div className="shelf-filter-row">
-          {groups.length > 1 && <label className="shelf-scope"><span className="sr-only">صفوفي</span>
-            <select value={active} disabled={savingScope} onChange={async (event) => {
-              const next = event.target.value;
-              setScopeError(false);
-              chooseScope(next); chooseSubject(""); setQuery(""); setPeriod("");
-              if (!session?.saveActiveScope) localStorage.setItem(storageKey, next);
-              else {
-                setSavingScope(true);
-                try { await session.saveActiveScope(next); }
-                catch { chooseScope(remembered ?? ""); setScopeError(true); }
-                finally { setSavingScope(false); }
-              }
-            }}>{groups.map(([key, label]) => <option value={key} key={key}>{label}</option>)}</select>
-          </label>}
-          {!search && subjects.length > 1 && <div className="shelf-chips" role="group" aria-label="موادي">
-            {[{ id: "", label: "كل المواد" }, ...subjects].map((item) =>
-              <button type="button" key={item.id} aria-pressed={subject === item.id} onClick={() => {
-                chooseSubject(item.id); setPeriod("");
-              }}>{item.label}</button>)}
-          </div>}
-          {periods.length > 1 && <div className="shelf-chips" role="group" aria-label="الفصل الدراسي">
-            {[["", "كل الفصول"], ...periods].map(([key, label]) =>
-              <button type="button" key={key} aria-pressed={visiblePeriod === key} onClick={() => setPeriod(key)}>{label}</button>)}
-          </div>}
-          <span className="shelf-count" aria-live="polite">{matches.length} {matches.length === 1 ? "كتاب" : "كتب"}</span>
-        </div>
-        {scopeError && <p role="alert">تعذر حفظ الصف النشط.</p>}
-      </div>
-      {matches.length ? <BookCards books={matches} /> : <div className="shelf-empty panel" role="status">
-        <span className="shelf-empty-icon"><Search aria-hidden="true" size={23} /></span>
-        <h2>{search ? "لا توجد نتائج مطابقة." : "لا توجد كتب متاحة لموادك حاليا."}</h2>
-      </div>}
-    </>}
-  </section>;
+  return <SourceBooks query={query} setQuery={value=>{setQuery(value);setPeriod("");}} groups={groups} active={active}
+    setScope={async next=>{setScopeError(false);chooseScope(next);chooseSubject("");setQuery("");setPeriod("");if(!session?.saveActiveScope)localStorage.setItem(storageKey,next);else{setSavingScope(true);try{await session.saveActiveScope(next);}catch{chooseScope(remembered??"");setScopeError(true);}finally{setSavingScope(false);}}}}
+    subjects={subjects} subject={subject} setSubject={value=>{chooseSubject(value);setPeriod("");}} periods={periods} period={visiblePeriod} setPeriod={setPeriod} count={matches.length} busy={savingScope}>
+    {scopeError&&<p role="alert">تعذر حفظ الصف النشط.</p>}
+    {!paths.length?<div className="text-center text-teachpad-muted"><h2>اختر الصفوف والمواد التي تدرسها</h2><button onClick={settings}>إعداد موادي</button></div>:matches.length?<BookCards books={matches}/>:<div role="status" className="text-center text-teachpad-muted"><Search aria-hidden="true" size={23}/><h2>{search?"لا توجد نتائج مطابقة.":"لا توجد كتب متاحة لموادك حاليا."}</h2></div>}
+  </SourceBooks>;
 }

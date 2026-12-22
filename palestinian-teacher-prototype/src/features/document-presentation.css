@@ -1,6 +1,8 @@
 /* Generated document canvas only. Platform navigation/toolbars keep UI fonts. */
 .workspace article.paper,.print-document,.assessment-root{font-family:Tahoma,Arial,"Noto Sans Arabic",sans-serif}
 .workspace .paper :is(input,textarea){font-family:inherit}
+.print-document--answer-key .assessment-teacher-rubric{display:none!important}
+.print-document--marking-scheme .assessment-teacher-answer{display:none!important}
 .paper .question--practical{height:auto;min-height:0;padding-block:24px;border-block-start:1px solid #dce2ea;text-align:start;overflow-wrap:anywhere;min-width:0}
 .paper .question--practical .question-head{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:0 0 16px}
 .paper .question--practical .question-head strong{font-size:19px;line-height:1.6}
@@ -18,3 +20,9 @@
 .question-source p{font-size:13px!important}
 @media screen{.preview-sheet .assessment-document{min-height:0}.preview-sheet .assessment-part{margin-block:12px}.preview-sheet .assessment-answer-space{display:none}.preview-sheet .assessment-part-header{align-items:baseline;gap:10px}.preview-sheet .assessment-problem-statement{background:#f5f8fc;border-inline-start:3px solid #5980a8;padding:12px;line-height:1.9}.preview-sheet .assessment-source-note{font-size:10px;color:#6b7280}}
 @media(max-width:600px){.paper .question--practical{padding-block:18px}.paper .question--practical .question-head strong{font-size:17px}.paper .question--practical p{font-size:15px}.editor-problem-statement{padding:12px}.editor-practical-part h3{font-size:16px}.paper .question--practical .question-editor{width:100%;box-sizing:border-box}}
+
+.print-document--lesson-plan .print-plan-section-number {
+  color: #1456a0;
+  font-variant-numeric: tabular-nums;
+  margin-inline-end: 0.35em;
+}

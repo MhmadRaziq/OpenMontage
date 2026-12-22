@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "08-generating",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 893,
+  "scrollHeight": 704,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": false,
+  "bodyExcerpt": "🔥 جارٍ التحقق من الدروس المحددة... نجمع المفاهيم الأساسية ونُعدّ محتوى جاهزاً للمعلم الرئيسية ورش العمل مساند أدوات الإنشاء المزيد",
+  "capturedAt": "2026-12-13T17:46:43.592Z",
+  "note": "Single Arabic status card held open by intercepting /api/grounding/generate."
+}

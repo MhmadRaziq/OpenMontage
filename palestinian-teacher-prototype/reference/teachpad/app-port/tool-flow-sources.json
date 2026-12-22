@@ -1,0 +1,99 @@
+{
+  "lesson_plan:1": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/lesson_plan/06-filled/light/page.html",
+    "sha256": "76a755e5a5953f1f90977964586110c9d6ddf3f41827a2df8de78fbbe6414a8d",
+    "url": "https://teachpad.in/dashboard/lesson-plans/new"
+  },
+  "lesson_plan:2": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/lesson_plan/07-customize/light/page.html",
+    "sha256": "90941f4efdf366501f0a8c761891f1dc4a477a10a345f2401f65fdbeedd599c6",
+    "url": "https://teachpad.in/dashboard/lesson-plans/new"
+  },
+  "worksheet:1": {
+    "file": "reference/teachpad/capture-runs/tool-flows-worksheet-2026-12-11/source/worksheet/06-filled/light/page.html",
+    "sha256": "8ba75931be12db054e5cbf9e46b23f604cee9469f9b160d4db0f67b8597c3825",
+    "url": "https://teachpad.in/dashboard/worksheets/new"
+  },
+  "worksheet:2": {
+    "file": "reference/teachpad/capture-runs/tool-flows-worksheet-2026-12-11/source/worksheet/07-customize/light/page.html",
+    "sha256": "e4bf036136489deb27b32e8c82a6b864be68ae392eff9a4ca8042a6db4e0cdb1",
+    "url": "https://teachpad.in/dashboard/worksheets/new"
+  },
+  "presentation:1": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/presentation/06-filled/light/page.html",
+    "sha256": "e6c2988239dc9be1c86253a4db665eab17cb9e9bc0ddcfb192b37206a0ba39c0",
+    "url": "https://teachpad.in/dashboard/presentation-generator"
+  },
+  "presentation:2": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/presentation/07-customize/light/page.html",
+    "sha256": "c2d936063daa74de4c624ce22ed08824fb4730ed8f69027e8c5adc06a25d487f",
+    "url": "https://teachpad.in/dashboard/presentation-generator"
+  },
+  "notes:1": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/notes/06-filled/light/page.html",
+    "sha256": "dae49d716094d961c693b6e5757cec73476419bc92d3a6ebdad883ff97229d00",
+    "url": "https://teachpad.in/dashboard/notes-generator"
+  },
+  "notes:2": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/notes/07-customize/light/page.html",
+    "sha256": "771eab102c543c15f986549e2997c4d9b5b4ae66a6d5b0f25ed7f92ebbe1eba0",
+    "url": "https://teachpad.in/dashboard/notes-generator"
+  },
+  "activity:1": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/activity/06-filled/light/page.html",
+    "sha256": "5ebea04773f7364925fde12d6a96fdf5bd9b24e297ef8d28a04b937439b7a03d",
+    "url": "https://teachpad.in/dashboard/activity-generator"
+  },
+  "activity:2": {
+    "file": "reference/teachpad/capture-runs/tool-flows-2026-12-11/source/activity/07-customize/light/page.html",
+    "sha256": "db69c095beb89e745bdfe9ddbeb02a2aea00e6b5b2a74fa4a03be5e9831b488f",
+    "url": "https://teachpad.in/dashboard/activity-generator"
+  },
+  "presentation:3": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-10/source/presentation/1440/light/assets/0018.js",
+    "sha256": "c0172393793ef33451ede889aa560aadf790e5f485ae0648dc374909a049b868",
+    "url": "https://teachpad.in/dashboard/presentation-generator",
+    "adaptation": "Pure third-step JSX expression and theme registry rendered offline with original icon equivalents. No hooks, queries, backend, tracking or provider functions executed."
+  },
+  "writing:home": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/page.html",
+    "sha256": "e8a5393bddd44d9df2a7343fdc18d0a2570418b9851df7787625c25b1177316b",
+    "url": "https://teachpad.in/dashboard/writing-assistant"
+  },
+  "writing:rewrite_translate": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+    "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+    "url": "https://teachpad.in/dashboard/writing-assistant",
+    "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+  },
+  "writing:parent_communication": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+    "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+    "url": "https://teachpad.in/dashboard/writing-assistant",
+    "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+  },
+  "writing:notice_circular": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+    "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+    "url": "https://teachpad.in/dashboard/writing-assistant",
+    "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+  },
+  "writing:official_letter_email": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+    "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+    "url": "https://teachpad.in/dashboard/writing-assistant",
+    "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+  },
+  "writing:report_card_remarks": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+    "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+    "url": "https://teachpad.in/dashboard/writing-assistant",
+    "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+  },
+  "writing:student_feedback": {
+    "file": "reference/teachpad/capture-runs/source-full-2026-12-11/source/writing/1440/light/assets/0034.js",
+    "sha256": "e586744a9284c31d90f1755cbef9733aa6ae5b8d07211570dcc79e1fd174a933",
+    "url": "https://teachpad.in/dashboard/writing-assistant",
+    "adaptation": "Offline source form render with explicit workflow/view hook state, original Select/Input/Textarea factories, inert billing/toast/stage adapters and no backend functions."
+  }
+}

@@ -58,7 +58,10 @@
   background: transparent;
   border: none;
   cursor: pointer;
-  transition: background 0.15s ease, color 0.15s ease;
+  transition:
+    background var(--motion-fast),
+    color var(--motion-fast),
+    transform var(--motion-fast);
 }
 .sidebar-nav-item:hover:not(:disabled) { background: var(--color-surface-subtle); color: var(--color-primary); }
 .sidebar-nav-item:focus-visible {
@@ -73,7 +76,7 @@
   font-weight: var(--weight-semibold);
 }
 
-/* Active marker — 3px logical-inline-start green bar */
+/* Active marker — 3px logical-inline-start green bar, slides smoothly */
 .sidebar-nav-item[aria-current="page"]::before {
   content: "";
   position: absolute;
@@ -84,6 +87,7 @@
   background: var(--color-primary);
   transform: translateY(-50%);
   border-radius: 0 var(--radius-control) var(--radius-control) 0;
+  transition: background var(--motion-fast);
 }
 
 /* --- Compact ( < 1200px) --- */

@@ -11,6 +11,7 @@ import {sectionTypes,timedSections} from '../src/lib/generation-contract.ts';
 import {packIdentity,type LessonGroundingPack} from '../server/curriculum/grounding-pack.ts';
 import {buildCachedGenerationSpec,checkedDraft,normalizeEvidencePageAssociations,repairEvidenceDraft,generationEvidenceRegistry,generateCachedOpenAI} from '../server/curriculum/cached-openai.ts';
 import {defaultOpenAIModels} from '../server/openai-responses.ts';
+import {nvidiaGenerationModel} from '../server/nvidia-model.ts';
 import {openAIPilotStore} from '../server/local/openai-ledger.ts';
 function fixture(plan=false){
  const d=demoTeacherCatalog(readTeacherCatalog()),u=d.outline.find(u=>u.pageStart===63)!,l=u.lessons.find(l=>l.pageStart===67)!;
@@ -55,7 +56,7 @@ test('already-valid response makes no repair call; structural errors are not evi
  const bad={...raw,questions:[]};await assert.rejects(()=>repairEvidenceDraft(bad,scope,[pack],defaultOpenAIModels.generation,invoke),/invalid_output/);
 });
 test('section evidence repair returns only that section and preserves timing/siblings',async()=>{
- const {scope,pack,raw,ids}=fixture(true);const sections=sectionTypes.map(type=>({type,title:'عنوان المقطع',text:'نص مدعوم للاختبار.',minutes:timedSections.includes(type)?scope.context.config.duration/4:null,sourcePages:[67],sourceEvidence:[ids[0]],requiresVisualContext:false}));
+ const {scope,pack,raw,ids}=fixture(true);const sections=sectionTypes.map(type=>({type,title:'عنوان المقطع',text:type==='materials'?'سبورة، أوراق.':'نص مدعوم للاختبار.',minutes:timedSections.includes(type)?scope.context.config.duration/4:null,sourcePages:[67],sourceEvidence:[ids[0]],requiresVisualContext:false}));
  const original={...raw,questions:[],sections};original.sections[1].sourceEvidence=['invented'];let calls=0;
  const result=await repairEvidenceDraft(original,scope,[pack],defaultOpenAIModels.generation,async(spec,index)=>{calls++;assert.equal(index,1);assert.equal((spec.schema as any).properties.sections.maxItems,1);return {...raw,sections:[{...sections[1],sourceEvidence:[ids[0]]}]};});
  assert.equal(calls,1);assert.deepEqual(result.repairedItems,[2]);assert.equal(result.document.sections[0].text,sections[0].text);
@@ -107,4 +108,70 @@ test('cached pipeline trims only citation metadata, reaches quality PASS and mak
  const dir=mkdtempSync(join(tmpdir(),'evidence-pages-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));const store=openAIPilotStore(join(dir,'test.sqlite3'));t.after(()=>store.close());assert.ok(store.claim(pack.key,'lease'));assert.ok(store.store(pack.key,'lease',JSON.stringify(pack)));let calls=0;
  const artifact=await generateCachedOpenAI(scope,'',{pages:36,images:36,chars:24000},defaultOpenAIModels,async()=>{calls++;return raw;},store,'local-teacher-1',{cachedPackKeys:{[pack.lessonId]:pack.key},singleGenerationAttempt:true,legacyWorksheetPilotQuality:false,normalizeEvidencePages:true,targetedEvidenceRepair:true});
  assert.equal(calls,1);assert.equal(artifact.generationMeta?.quality?.status,'PASS');assert.equal(artifact.generationMeta?.evidencePageFixes?.length,1);assert.deepEqual(artifact.questions[1].sources?.map(p=>p.page),[68]);assert.equal(artifact.questions[1].prompt,raw.questions[1].prompt);
+});
+
+test('a page from another selected lesson triggers item repair alongside invented evidence',async()=>{
+ const {scope,pack,raw,question}=fixture();
+ const second='other-selected-lesson';
+ const secondPage={...scope.pages[0],physicalPage:110};
+ scope.pages.push(secondPage);
+ scope.provenance.physicalPages.push(110);
+ scope.lessons.push({id:second,title:'درس آخر',pages:[110]});
+ scope.context.input.config.lessonIds.push(second);
+ const secondPack={...pack,lessonId:second,physicalPages:[110],
+  concepts:[{...pack.concepts[0],sourcePages:[110]}]};
+ const secondEvidence=second+':concept:'+pack.concepts[0].id;
+ const validSecond={...question(1),lessonId:second,sourcePages:[110],sourceEvidence:[secondEvidence],answerEvidence:[secondEvidence]};
+ raw.questions=[{...question(0),sourceEvidence:['invented']},{...validSecond,sourcePages:[67]}];
+ assert.throws(()=>checkedDraft(raw,scope,[pack,secondPack]),/unsupported_evidence/);
+ const repaired=await repairEvidenceDraft(raw,scope,[pack,secondPack],defaultOpenAIModels.generation,async(spec,index,validate)=>{
+  const schema=spec.schema as {properties:{questions:{items:{properties:{sourcePages:{items:{enum:number[]}}}}}}};
+  assert.deepEqual(schema.properties.questions.items.properties.sourcePages.items.enum,index===0?scope.lessons[0].pages:[110]);
+  const response={...raw,questions:[index===0?question(0):validSecond]};
+  validate(response);
+  return response;
+ });
+ assert.deepEqual(repaired.repairedItems,[1,2]);
+ assert.deepEqual(repaired.document.questions.map(q=>q.sources.map(s=>s.page)),[[67],[110]]);
+});
+
+test('NVIDIA worksheet retries a wrong mix, then repairs only the unsupported reference and non-Arabic rubric',async t=>{
+ const {scope,pack,raw,question}=fixture();
+ const dir=mkdtempSync(join(tmpdir(),'worksheet-text-repair-'));
+ t.after(()=>rmSync(dir,{recursive:true,force:true}));
+ const store=openAIPilotStore(join(dir,'test.sqlite3'));
+ t.after(()=>store.close());
+ assert.ok(store.claim(pack.key,'lease'));
+ assert.ok(store.store(pack.key,'lease',JSON.stringify(pack)));
+ raw.questions[0].rubric='Award one mark for the correct answer.';
+ raw.questions[1].answerEvidence=['invented'];
+ const repaired:number[]=[];
+ const attempts:string[]=[];
+ const models={...defaultOpenAIModels,generation:nvidiaGenerationModel};
+ const artifact=await generateCachedOpenAI(scope,'',{pages:36,images:36,chars:24000},models,async spec=>{
+  attempts.push(spec.generationRequestId!);
+  if(!spec.generationRequestId!.includes(':repair:')){
+   const schema=spec.schema as any;
+   assert.equal(schema.properties.questions.minItems,2);
+   assert.equal(schema.properties.questions.maxItems,2);
+   assert.deepEqual(schema.properties.questions.items.properties.type.enum,['mcq']);
+   if(attempts.length===1)return {...raw,questions:[question(0)]};
+   assert.match(spec.instructions,/previous draft failed/);
+   return raw;
+  }
+  const index=repaired.length;
+  repaired.push(index+1);
+  assert.match(spec.instructions,/rubric in Arabic/);
+  return {...raw,questions:[question(index)]};
+ },store,'local-teacher-1',{
+  cachedPackKeys:{[pack.lessonId]:pack.key},singleGenerationAttempt:true,
+  legacyWorksheetPilotQuality:false,targetedEvidenceRepair:true,
+ });
+ assert.deepEqual(repaired,[1,2]);
+ assert.equal(attempts.length,4);
+ assert.equal(new Set(attempts).size,4);
+ assert.deepEqual(artifact.questions.map(q=>[q.type,q.marks,q.rubric]),[
+  ['mcq',1,question(0).rubric],['mcq',1,question(1).rubric],
+ ]);
+ assert.equal(artifact.generationMeta?.provider,'nvidia');
 });

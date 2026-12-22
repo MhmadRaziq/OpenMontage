@@ -1,0 +1,167 @@
+[
+  {
+    "name": "slide-appear",
+    "playState": "finished",
+    "currentTime": 1,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "both",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(0.99) translateY(3px)",
+        "opacity": "0",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(1) translateY(0px)",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "slide-appear",
+    "playState": "finished",
+    "currentTime": 1,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "both",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(0.99) translateY(3px)",
+        "opacity": "0",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(1) translateY(0px)",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "slide-appear",
+    "playState": "finished",
+    "currentTime": 1,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "both",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(0.99) translateY(3px)",
+        "opacity": "0",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(1) translateY(0px)",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "slide-appear",
+    "playState": "finished",
+    "currentTime": 1,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "both",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(0.99) translateY(3px)",
+        "opacity": "0",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(1) translateY(0px)",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  },
+  {
+    "name": "slide-appear",
+    "playState": "finished",
+    "currentTime": 1,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "both",
+      "iterationStart": 0,
+      "iterations": 1
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(0.99) translateY(3px)",
+        "opacity": "0",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "composite": "auto",
+        "transform": "scale(1) translateY(0px)",
+        "opacity": "1",
+        "computedOffset": 1
+      }
+    ]
+  }
+]

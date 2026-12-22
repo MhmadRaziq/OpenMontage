@@ -22,7 +22,7 @@ export default defineConfig(({ mode }) => {
   const localDevelopment = mode !== "production" && process.env.NODE_ENV !== "production";
   logAssessmentCanaryStartup(serverConfig, localDevelopment);
   const dbPath = env.LOCAL_TEACHER_DB || undefined;
-  const local = localIdentity({ dbPath, usage: usageConfig(env), publicOrigin: env.TEACHER_PUBLIC_ORIGIN, allowLocalLogin: localDevelopment, allowDemo: localDevelopment, allowSwitch: localDevelopment && env.VITE_LOCAL_ACCOUNT_SWITCHER === "1" });
+  const local = localIdentity({ dbPath, usage: usageConfig(env), publicOrigin: env.TEACHER_PUBLIC_ORIGIN, allowLocalLogin: localDevelopment, allowLanLogin: localDevelopment && env.VITE_ALLOW_LAN_LOCAL_LOGIN === "1", allowDemo: localDevelopment, allowSwitch: localDevelopment && env.VITE_LOCAL_ACCOUNT_SWITCHER === "1" });
   const authenticate = teacherPrincipal({ local, fixture: localDevelopment && env.VITE_AUTH_TEST_MODE === "1" });
   const visual = visualPilotSettings(env, localDevelopment, env.VITE_AUTH_TEST_MODE === "1");
   return {

@@ -1,6 +1,7 @@
 import { closeSync, mkdirSync, openSync, readFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { DatabaseSync } from "node:sqlite";
+import { nvidiaGenerationModel } from "../nvidia-model.ts";
 import type { OpenAIUsage } from "../openai-responses.ts";
 import { migrateProfileDb } from "./profile-db.ts";
 
@@ -11,6 +12,7 @@ const pricing = JSON.parse(readFileSync(new URL("../../ai-generation/pricing/ope
 export function estimatedUsd(model: string, usage: OpenAIUsage): number | undefined {
   const price = Object.hasOwn(pricing.models, model) ? pricing.models[model] : undefined;
   const { inputTokens, outputTokens, cachedInputTokens = 0 } = usage;
+  if (model === nvidiaGenerationModel && inputTokens !== undefined && outputTokens !== undefined) return 0;
   if (!price || inputTokens === undefined || outputTokens === undefined || cachedInputTokens > inputTokens) return;
   return ((inputTokens - cachedInputTokens) * price.inputPerMillion +
     cachedInputTokens * price.cachedInputPerMillion + outputTokens * price.outputPerMillion) / 1e6;
@@ -20,7 +22,7 @@ export type UsageEvent = OpenAIUsage & {
   model: string; responseModel?: string; edition?: string; task?: string; pages?: number[]; durationMs?: number;
   status: string; groundingCacheHit?: boolean; fallbackUsed?: boolean; resourceId?: string;
   avoidedInputTokens?: number; avoidedUsd?: number;
-  validationDiagnostic?: { path: string; validator: string; expected: string; actual: string };
+  validationDiagnostic?: import('../../src/lib/generation-contract.ts').GenerationErrorDiagnostic;
 };
 type CacheRow = { cache_key: string; status: "VALID" | "NEEDS_REVIEW" | "INVALID"; payload: string | null; lease: string | null };
 export const PILOT_RESERVATION_TTL_SECONDS = 600;
@@ -112,14 +114,28 @@ export function openAIPilotStore(filename: string) {
       db.exec("BEGIN IMMEDIATE");
       try {
         const now = new Date();
+        const expiresAt = new Date(now.getTime() + PILOT_RESERVATION_TTL_SECONDS * 1000).toISOString();
         db.prepare("UPDATE pilot_budget_reservations SET status='RELEASED',updated_at=?,completed_at=? WHERE status='RESERVED' AND ((owner_id IS NULL AND expires_at IS NOT NULL AND expires_at < ?) OR (owner_id IS NOT NULL AND lease_expires_at IS NOT NULL AND lease_expires_at <= ?))")
           .run(now.toISOString(), now.toISOString(), now.toISOString(), ownership?.now ?? now.getTime());
-        const prior = db.prepare("SELECT status FROM pilot_budget_reservations WHERE request_id=?").get(requestId);
+        const prior = db.prepare("SELECT status FROM pilot_budget_reservations WHERE request_id=?").get(requestId) as { status: string } | undefined;
+        if (prior?.status === "RELEASED") {
+          // A released reservation never consumed spend, while provider attempt
+          // ids are deterministic. A client retry of the same logical request
+          // therefore re-adopts the row instead of being blocked forever by an
+          // earlier attempt that failed before the provider reported usage.
+          const reused = db.prepare(`UPDATE pilot_budget_reservations
+            SET status='RESERVED',reserved_microusd=?,actual_microusd=NULL,completed_at=NULL,updated_at=?,expires_at=?,
+                owner_id=?,lease_token=?,lease_expires_at=?,lease_version=0
+            WHERE request_id=? AND status='RELEASED'`)
+            .run(amount, now.toISOString(), expiresAt, ownership?.ownerId ?? null, ownership?.leaseToken ?? null,
+              ownership ? ownership.now + ownership.leaseDuration : null, requestId).changes;
+          if (reused === 1) { db.exec("COMMIT"); return true; }
+        }
         if (prior) { db.exec("COMMIT"); throw Error(prior.status === "RESERVED" ? "REQUEST_ALREADY_IN_PROGRESS" : prior.status === "COMPLETED" ? "REQUEST_ALREADY_COMPLETED" : "REQUEST_ID_REQUIRES_REPLACEMENT"); }
         const total = db.prepare("SELECT COALESCE(SUM(CASE WHEN status='RESERVED' THEN reserved_microusd WHEN status='COMPLETED' THEN actual_microusd ELSE 0 END),0) AS total FROM pilot_budget_reservations").get();
         if (Number(total?.total) + amount > limit) { db.exec("COMMIT"); return false; }
         db.prepare("INSERT INTO pilot_budget_reservations (request_id,id,generation_request_id,reserved_microusd,status,created_at,updated_at,expires_at,owner_id,lease_token,lease_expires_at) VALUES (?, ?, ?, ?, 'RESERVED', ?, ?, ?, ?, ?, ?)")
-          .run(requestId, requestId, requestId, amount, now.toISOString(), now.toISOString(), new Date(now.getTime() + PILOT_RESERVATION_TTL_SECONDS * 1000).toISOString(), ownership?.ownerId ?? null, ownership?.leaseToken ?? null, ownership ? ownership.now + ownership.leaseDuration : null);
+          .run(requestId, requestId, requestId, amount, now.toISOString(), now.toISOString(), expiresAt, ownership?.ownerId ?? null, ownership?.leaseToken ?? null, ownership ? ownership.now + ownership.leaseDuration : null);
         db.exec("COMMIT");
         return true;
       } catch (error) { if (db.isTransaction) db.exec("ROLLBACK"); throw error; }

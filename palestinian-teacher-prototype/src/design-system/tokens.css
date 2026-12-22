@@ -175,15 +175,16 @@
 /* ---- Theme-aware palette (modern browsers) ----------------- */
 @supports (color: light-dark(#fff, #000)) {
   :root {
-    --color-canvas: light-dark(#f5f7fa, #101826);
-    --color-surface: light-dark(#ffffff, #182335);
-    --color-surface-subtle: light-dark(#f0f3f8, #202e44);
-    --color-border: light-dark(#e3e9f1, #2e3d55);
-    --color-border-strong: light-dark(#c9d3e0, #44546e);
-    --color-text-primary: light-dark(#16233a, #eaf0f9);
+    /* Dark values are the TeachPad `html.dark` block, verbatim. */
+    --color-canvas: light-dark(#f5f7fa, #0c1424);
+    --color-surface: light-dark(#ffffff, #152136);
+    --color-surface-subtle: light-dark(#f0f3f8, #1d2b42);
+    --color-border: light-dark(#e3e9f1, #2d3d53);
+    --color-border-strong: light-dark(#c9d3e0, #3d4d6a);
+    --color-text-primary: light-dark(#16233a, #eef3fc);
     --color-text-secondary: light-dark(#5c6e87, #b9c7d9);
-    --color-text-muted: light-dark(#5c6e87, #9daec5);
-    --color-text-disabled: light-dark(#93a1b5, #6c7d95);
+    --color-text-muted: light-dark(#5c6e87, #a5b4cb);
+    --color-text-disabled: light-dark(#93a1b5, #91a3bf);
 
     --color-primary: light-dark(#0f714b, #4cc08d);
     --color-primary-hover: light-dark(#0b5c3d, #5ecfa0);

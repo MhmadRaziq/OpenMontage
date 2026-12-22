@@ -1,0 +1,162 @@
+{
+  "landingUnchanged": true,
+  "landingChangedFiles": [],
+  "source": [
+    "reference/teachpad/live",
+    "reference/teachpad/capture-runs/source-full-2026-12-10",
+    "reference/teachpad/capture-runs/source-settings-2026-12-11"
+  ],
+  "sourceBasedScreens": [
+    "dashboard shell",
+    "dashboard",
+    "creation tools",
+    "login",
+    "assistant preview",
+    "recent",
+    "saved",
+    "settings cards",
+    "display and sound",
+    "book library",
+    "billing",
+    "workshops information header",
+    "four disabled source tool previews"
+  ],
+  "responsiveWidths": [
+    390,
+    412,
+    768,
+    1024,
+    1440
+  ],
+  "themes": [
+    "light",
+    "dark"
+  ],
+  "computedSourceParity": {
+    "surface": "all four dashboard cards",
+    "properties": [
+      "width",
+      "height",
+      "backgroundColor",
+      "backgroundImage",
+      "borderColor",
+      "borderRadius",
+      "boxShadow",
+      "padding",
+      "gap"
+    ],
+    "status": "PASS"
+  },
+  "realProviderCalls": 0,
+  "checks": {
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "frontendBuild": "PASS",
+    "appBrowserTests": {
+      "passed": 19,
+      "failed": 0,
+      "command": "npm run test:app-fidelity"
+    },
+    "extensionTests": {
+      "passed": 6,
+      "failed": 0
+    }
+  },
+  "uncapturedScreens": "Later wizard steps, generated outputs, menus and book detail states still need capture/binding. Fresh profile/preferences/security captures exist; profile/preferences interiors still use own implementation. Full pixel parity is not claimed.",
+  "expandedMenu": {
+    "surface": "transparent",
+    "borderWidth": 0,
+    "iconColumnFixed": true,
+    "expandedContentInsetPx": 304,
+    "widths": [
+      1024,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "noOverlap": true
+  },
+  "outletLayoutRegression": {
+    "views": [
+      "assistant",
+      "books",
+      "resources",
+      "saved",
+      "account"
+    ],
+    "widths": [
+      390,
+      412,
+      768,
+      1024,
+      1440
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "collapsedAndExpandedRail": true,
+    "assistantComposerInsideViewport": true,
+    "assistantHistoryToggle": true,
+    "productionBookLibrary": "PASS; canonical Grade 8 catalog response, mocked image/network traffic",
+    "noHorizontalOverflow": true
+  },
+  "assistantControls": {
+    "sourceComposerHeightPx": 88,
+    "sourceTextareaHeightPx": 48,
+    "actualComposerHeightMatchesSource": true,
+    "genericFooterRemoved": true,
+    "noViewportScrollAtTestHeight": true,
+    "mobileHistoryDrawer": "PASS",
+    "homeAndBooksUseAppNavigation": true,
+    "newChatResetsLocalPreview": true,
+    "unavailableVoiceAndUploadExplicit": true,
+    "chatBackend": "preview only; no provider calls",
+    "duplicateDashboardToolbarRemoved": true,
+    "originalAssistantViewportShell": true
+  },
+  "toolCatalog": {
+    "originalSixIdentities": [
+      "lesson_plan",
+      "worksheet",
+      "presentation",
+      "notes",
+      "activity",
+      "writing"
+    ],
+    "additionalSupportedCards": [
+      "exam",
+      "monthly"
+    ],
+    "unavailable": [
+      "presentation",
+      "notes",
+      "activity",
+      "writing"
+    ],
+    "availabilitySource": "src/lib/document-tool-registry.ts",
+    "sourceSvgGeometry": "PASS; all original six",
+    "matchingThemeStyleComparison": "PASS; light/light and dark/dark; original six card width, height, background, gradient, border, radius, shadow, padding, gap",
+    "workingCreationLinks": "PASS; lesson plan, worksheet, exam, monthly",
+    "realProviderCalls": 0
+  },
+  "updatedAt": "2026-12-11",
+  "fullFidelityProven": false,
+  "captureIntegrity": {
+    "localCaptureNotSource": true,
+    "sourceRoleChecked": true,
+    "localRouteStateAsserted": true,
+    "queryStringPreserved": true,
+    "examSourceEquivalence": false
+  },
+  "settingsDisplay": {
+    "sourceCaptured": true,
+    "themeRadioStateBound": true,
+    "sidebarStylePersisted": true,
+    "originalSoundControlsBound": true,
+    "soundPreferenceSynchronized": true
+  },
+  "report": "reference/teachpad/app-port/CONTINUATION_2026-12-11.md"
+}

@@ -1,0 +1,804 @@
+{
+  "generatedAt": "2026-12-08T11:32:12.990Z",
+  "sourceTree": "curriculum-final/TEACHER-LIBRARY-TREE.json",
+  "cohortName": "First Activation Cohort",
+  "totalBooks": 23,
+  "totalLessons": 29,
+  "booksWithLessonStructure": 4,
+  "selectionCriteria": [
+    "CURRENT_CONFIRMED book status",
+    "file_verified = true",
+    "strong lesson metadata (units/lessons) preferred",
+    "representative subject archetype",
+    "minimal edition ambiguity",
+    "grade 11-12: both academic and vocational tracks"
+  ],
+  "coverageNotes": {
+    "gradesCovered": [
+      1,
+      10,
+      11,
+      12,
+      4,
+      7,
+      8
+    ],
+    "tracksCovered": [
+      "academic",
+      "general",
+      "vocational"
+    ],
+    "archetypesCovered": [
+      "COMPUTER_TECHNOLOGY",
+      "EARLY_PRIMARY",
+      "HUMANITIES_SOCIAL",
+      "ISLAMIC_STUDIES",
+      "LANGUAGE_ARABIC",
+      "LANGUAGE_ENGLISH",
+      "MATHEMATICS",
+      "SCIENCE",
+      "VOCATIONAL_THEORY"
+    ],
+    "archetypesMissing": [
+      "PROGRAMMING_PRACTICAL"
+    ],
+    "booksWithLessonStructure": 4,
+    "booksWithoutLessonStructure": 19
+  },
+  "books": [
+    {
+      "bookEditionId": "ps-edition-c7c61c84958a9f0b9570",
+      "bookTitle": "التربية الوطنية والحياتية",
+      "gradeId": "grade-01",
+      "gradeNum": 1,
+      "track": "general",
+      "subjectId": "subject-aad37fef17ca931970cd",
+      "archetypeId": "EARLY_PRIMARY",
+      "branchId": "path-a833885365632ac9",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 3,
+      "totalLessons": 6,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 6,
+      "hasLessonStructure": true,
+      "assignmentIds": [
+        "official-256248a80fb60abf45"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 3,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-31926503433333c1b87a",
+      "bookTitle": "التربية المسيحية",
+      "gradeId": "grade-01",
+      "gradeNum": 1,
+      "track": "general",
+      "subjectId": "christian",
+      "archetypeId": "HUMANITIES_SOCIAL",
+      "branchId": "path-a833885365632ac9",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-71c30376b3c55af736"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-f227c6d099f24802aaa5",
+      "bookTitle": "لغتنا الجميلة",
+      "gradeId": "grade-01",
+      "gradeNum": 1,
+      "track": "general",
+      "subjectId": "arabic",
+      "archetypeId": "LANGUAGE_ARABIC",
+      "branchId": "path-a833885365632ac9",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الرابعة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-b7b59ca015d398b458"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-66c40a30cf0ab9e88ab1",
+      "bookTitle": "اللغة الإنجليزية",
+      "gradeId": "grade-01",
+      "gradeNum": 1,
+      "track": "general",
+      "subjectId": "english",
+      "archetypeId": "LANGUAGE_ENGLISH",
+      "branchId": "path-a833885365632ac9",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-71d1a02a8635dcebba"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-0c63ba40de2d3397429c",
+      "bookTitle": "التربية الإسلامية",
+      "gradeId": "grade-04",
+      "gradeNum": 4,
+      "track": "general",
+      "subjectId": "islamic",
+      "archetypeId": "ISLAMIC_STUDIES",
+      "branchId": "path-7b9ed6f70875b114",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-a713eaa4a264f1dd03"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-1dd94b398cc8f1013e8b",
+      "bookTitle": "لغتنا الجميلة",
+      "gradeId": "grade-04",
+      "gradeNum": 4,
+      "track": "general",
+      "subjectId": "arabic",
+      "archetypeId": "LANGUAGE_ARABIC",
+      "branchId": "path-7b9ed6f70875b114",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الرابعة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-1de783312e7567763d"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-5ab0b1bead844cd26eda",
+      "bookTitle": "الرياضيات",
+      "gradeId": "grade-04",
+      "gradeNum": 4,
+      "track": "general",
+      "subjectId": "mathematics",
+      "archetypeId": "MATHEMATICS",
+      "branchId": "path-7b9ed6f70875b114",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الرابعة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-d1fdd81515ce1a6af0"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-ce16a04cb0d45feb1c93",
+      "bookTitle": "البرمجة",
+      "gradeId": "grade-07",
+      "gradeNum": 7,
+      "track": "general",
+      "subjectId": "subject-2210aff562127cf1143b",
+      "archetypeId": "COMPUTER_TECHNOLOGY",
+      "branchId": "path-41519ad4c048bf4c",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الأولى",
+      "units": 3,
+      "totalLessons": 10,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 10,
+      "hasLessonStructure": true,
+      "assignmentIds": [
+        "official-25da950e0134912b95"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 3,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-80cb98f240daad4f2533",
+      "bookTitle": "التربية الإسلامية",
+      "gradeId": "grade-07",
+      "gradeNum": 7,
+      "track": "general",
+      "subjectId": "islamic",
+      "archetypeId": "ISLAMIC_STUDIES",
+      "branchId": "path-41519ad4c048bf4c",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-670569df34bfd9c779"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-366dd75228620d9a4b5c",
+      "bookTitle": "اللغة العربية",
+      "gradeId": "grade-07",
+      "gradeNum": 7,
+      "track": "general",
+      "subjectId": "arabic",
+      "archetypeId": "LANGUAGE_ARABIC",
+      "branchId": "path-41519ad4c048bf4c",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-a3f49434dac7107a1e"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-8c429624e268cbc71ea4",
+      "bookTitle": "التربية الإسلامية",
+      "gradeId": "grade-08",
+      "gradeNum": 8,
+      "track": "general",
+      "subjectId": "islamic",
+      "archetypeId": "ISLAMIC_STUDIES",
+      "branchId": "path-9ef432c9f5ea0406",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-ed2e5dcaecd66ebbb8"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-a75ca7e0b9663a115864",
+      "bookTitle": "اللغة العربية",
+      "gradeId": "grade-08",
+      "gradeNum": 8,
+      "track": "general",
+      "subjectId": "arabic",
+      "archetypeId": "LANGUAGE_ARABIC",
+      "branchId": "path-9ef432c9f5ea0406",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-3d62a44257664526cb"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-a632bad1b2a300e498c9",
+      "bookTitle": "الرياضيات",
+      "gradeId": "grade-08",
+      "gradeNum": 8,
+      "track": "general",
+      "subjectId": "mathematics",
+      "archetypeId": "MATHEMATICS",
+      "branchId": "path-9ef432c9f5ea0406",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-f4766bdb55f749e193"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-20879716e7aa609dfa5b",
+      "bookTitle": "التربية الإسلامية",
+      "gradeId": "grade-10",
+      "gradeNum": 10,
+      "track": "general",
+      "subjectId": "islamic",
+      "archetypeId": "ISLAMIC_STUDIES",
+      "branchId": "path-50a08b265748fc56",
+      "semester": 2,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثانية",
+      "units": 4,
+      "totalLessons": 3,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 3,
+      "hasLessonStructure": true,
+      "assignmentIds": [
+        "official-61fcb184ae9d0e74eb"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 3,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-2bedeee676ce78c283de",
+      "bookTitle": "اللغة العربية",
+      "gradeId": "grade-10",
+      "gradeNum": 10,
+      "track": "general",
+      "subjectId": "arabic",
+      "archetypeId": "LANGUAGE_ARABIC",
+      "branchId": "path-50a08b265748fc56",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-c4357768ec6d33fcea"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-eaeaaecfe837c43f880c",
+      "bookTitle": "العلوم المهنية",
+      "gradeId": "grade-10",
+      "gradeNum": 10,
+      "track": "general",
+      "subjectId": "subject-ac224dd8b71338b33ddb",
+      "archetypeId": "VOCATIONAL_THEORY",
+      "branchId": "path-32a3dead885f2ae1",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-e97f45bd9dec033638",
+        "official-c76a8be8ca96be0fe7"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-eb881af84f01b8c980e7",
+      "bookTitle": "التربية الإسلامية",
+      "gradeId": "grade-11",
+      "gradeNum": 11,
+      "track": "academic",
+      "subjectId": "islamic",
+      "archetypeId": "ISLAMIC_STUDIES",
+      "branchId": "path-da05060b5bee11d4",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثاتية",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-0817be4a8f75d901af"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-c52b9b436b25070a986f",
+      "bookTitle": "التكنولوجيا",
+      "gradeId": "grade-11",
+      "gradeNum": 11,
+      "track": "vocational",
+      "subjectId": "technology",
+      "archetypeId": "COMPUTER_TECHNOLOGY",
+      "branchId": "path-da05060b5bee11d4",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-969a825957eb1e3333"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-5bc009103a9edbb96b7a",
+      "bookTitle": "الفيزياء",
+      "gradeId": "grade-12",
+      "gradeNum": 12,
+      "track": "academic",
+      "subjectId": "physics",
+      "archetypeId": "SCIENCE",
+      "branchId": "path-9d7ea2beb515c3a5",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثانية",
+      "units": 4,
+      "totalLessons": 10,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 10,
+      "hasLessonStructure": true,
+      "assignmentIds": [
+        "official-c63130a5e765cd2a50"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 3,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-2f3226e744fdeabf6443",
+      "bookTitle": "إدارة واقتصاد",
+      "gradeId": "grade-12",
+      "gradeNum": 12,
+      "track": "vocational",
+      "subjectId": "subject-8622120952c7ab73e370",
+      "archetypeId": "VOCATIONAL_THEORY",
+      "branchId": "path-b984c0c283718df2",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-1a9d6c03ea8f0f06f5"
+      ],
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": [
+          "lesson_identity",
+          "page_boundaries",
+          "unit_ownership",
+          "source_fingerprint",
+          "source_provenance"
+        ]
+      }
+    },
+    {
+      "bookEditionId": "ps-edition-6c26589ec69bb0d215f2",
+      "bookTitle": "لغتنا الجميلة",
+      "gradeId": "grade-01",
+      "gradeNum": 1,
+      "subjectId": "arabic",
+      "archetypeId": "LANGUAGE_ARABIC",
+      "branchId": "path-a833885365632ac9",
+      "semester": 2,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": "الطبعة الثالثة",
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-3652f2ccd4b793dd0a"
+      ],
+      "track": "general",
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": []
+      },
+      "archetypeCoverageGap": false
+    },
+    {
+      "bookEditionId": "ps-edition-d7f7a6b35b6056ad6d2a",
+      "bookTitle": "الرياضيات",
+      "gradeId": "grade-01",
+      "gradeNum": 1,
+      "subjectId": "mathematics",
+      "archetypeId": "MATHEMATICS",
+      "branchId": "path-a833885365632ac9",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-84ade7517d62ec787d"
+      ],
+      "track": "general",
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": []
+      },
+      "archetypeCoverageGap": false
+    },
+    {
+      "bookEditionId": "ps-edition-85eb275bdf3516357066",
+      "bookTitle": "العلوم المهنية",
+      "gradeId": "grade-10",
+      "gradeNum": 10,
+      "subjectId": "subject-ac224dd8b71338b33ddb",
+      "archetypeId": "VOCATIONAL_THEORY",
+      "branchId": "path-32a3dead885f2ae1",
+      "semester": 1,
+      "currentStatus": "CURRENT_CONFIRMED",
+      "fileVerified": true,
+      "editionLabel": null,
+      "units": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "autoInferredLessons": 0,
+      "hasLessonStructure": false,
+      "assignmentIds": [
+        "official-e97f45bd9dec033638",
+        "official-c76a8be8ca96be0fe7"
+      ],
+      "track": "general",
+      "reviewPlan": {
+        "lessonsToReview": 0,
+        "reviewFocus": []
+      },
+      "archetypeCoverageGap": false
+    }
+  ],
+  "additions": [
+    {
+      "bookEditionId": "ps-edition-6c26589ec69bb0d215f2",
+      "bookTitle": "لغتنا الجميلة",
+      "gradeNum": 1,
+      "archetypeId": "LANGUAGE_ARABIC",
+      "reason": "Added for archetype coverage (SOURCE_AVAILABLE, no lesson structure)"
+    },
+    {
+      "bookEditionId": "ps-edition-d7f7a6b35b6056ad6d2a",
+      "bookTitle": "الرياضيات",
+      "gradeNum": 1,
+      "archetypeId": "MATHEMATICS",
+      "reason": "Added for archetype coverage (SOURCE_AVAILABLE, no lesson structure)"
+    },
+    {
+      "bookEditionId": "ps-edition-85eb275bdf3516357066",
+      "bookTitle": "العلوم المهنية",
+      "gradeNum": 10,
+      "archetypeId": "VOCATIONAL_THEORY",
+      "reason": "Added for archetype coverage (SOURCE_AVAILABLE, no lesson structure)"
+    }
+  ],
+  "programmingPracticalResolution": {
+    "archetypeId": "PROGRAMMING_PRACTICAL",
+    "subjectId": "subject-specialization-mobile-applications",
+    "catalogStatus": "ABSENT_FROM_CATALOG",
+    "booksFound": 0,
+    "books": [],
+    "resolution": "No CURRENT_CONFIRMED book exists for Smartphone Applications (PROGRAMMING_PRACTICAL) in TEACHER-LIBRARY-TREE.json. The subject ID exists in the curriculum catalog but has no associated book edition. This is a genuine catalog gap — cannot fabricate production coverage. Requires Ministry roster or publisher data to add a valid book edition. Old Grade 11 Smartphone Applications / Practical Training work (if any) must be reconciled separately as it may be local/demo-only or reference a CURRENT_UNCONFIRMED source edition."
+  }
+}

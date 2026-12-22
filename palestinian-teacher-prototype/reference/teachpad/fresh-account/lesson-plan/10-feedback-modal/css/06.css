@@ -1,0 +1,19 @@
+
+        @page { size: A4; margin: 12mm; }
+        @media print {
+          body { background: var(--fixed-bg-fff,#fff) !important; }
+          .no-print { display: none !important; }
+          .lesson-plan-print-page { box-shadow: none !important; border: 0 !important; width: 100% !important; max-width: none !important; padding: 0 !important; }
+          .print-shell { padding: 0 !important; }
+        }
+        .lesson-plan-print-page [contenteditable],
+        .lesson-plan-print-page [contenteditable]:focus,
+        .lesson-plan-print-page [contenteditable]:focus-visible,
+        .lesson-plan-print-page [contenteditable]:active,
+        .lesson-plan-print-page [role="textbox"]:focus,
+        .lesson-plan-print-page [role="textbox"]:focus-visible,
+        .lesson-plan-print-page [role="textbox"]:active {
+          outline: none !important;
+          box-shadow: none !important;
+        }
+      

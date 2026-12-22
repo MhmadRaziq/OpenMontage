@@ -108,7 +108,7 @@ test("blueprint totals reconcile to the requested marks", () => {
 
 test("unsupported profile combinations fail safely", () => {
   assert.throws(() => createAssessmentBlueprint({ ...baseInput, grade: 13 }), UnsupportedProfileCombinationError);
-  assert.throws(() => createAssessmentBlueprint({ ...baseInput, subject: "physics" as SubjectId }), UnsupportedProfileCombinationError);
+  assert.throws(() => createAssessmentBlueprint({ ...baseInput, subject: "nonexistent_subject" as SubjectId }), UnsupportedProfileCombinationError);
   assert.throws(() => createAssessmentBlueprint({ ...baseInput, documentType: "unknown" as BlueprintInput["documentType"] }), UnsupportedProfileCombinationError);
   assert.throws(() => createAssessmentBlueprint({ ...baseInput, totalMarks: 0 }), UnsupportedProfileCombinationError);
   assert.throws(

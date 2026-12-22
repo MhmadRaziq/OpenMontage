@@ -1,0 +1,9 @@
+{
+  "src/entry.tsx": "d846b8f38d5d9244baf76b819d54477d5887f43cdd5a856929b6569b5a6d7ed7",
+  "src/features/Landing.tsx": "e3c66cfafef88b1fa6b6e5a1884ce90d560cc98fbbe908774706d5da6c677bbf",
+  "src/features/LandingEnglish.tsx": "9dbbdc0edd3ebd4ce2cf488e6211d8a0bf7cc7e09afbe9c8806713a7504b6288",
+  "src/features/landing.css": "0c005fdbd5de112a334f218f46e040ad6d0726e55ae5531d5ab6d9a213a81326",
+  "src/features/landing-localization.css": "12f7e341f3878058a181f9d1601769bda1826ebbcfce552c2e1deb0c60ed574d",
+  "src/features/teachpad-original.css": "2c2e84c54b5700781bdaee1ab073f668db0bd6ec8799c8f5a14abdd59c8debeb",
+  "src/features/teachpad-original/behavior.tsx": "97339c287357f7d9cb8d6c5a6d479a03a0a29c0f52fc7e2eceeac79766121b5d"
+}

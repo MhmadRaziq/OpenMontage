@@ -469,7 +469,7 @@ test("live route uses one compiled prompt and blocks FAIL before persistence", (
   assert.ok(failIndex > -1 && adapterIndex > failIndex && artifactIndex > failIndex);
 
   const books = readFileSync("server/curriculum/books.ts", "utf8");
-  assert.match(books, /useAssessmentEngine: !options\.resolveGrounding/);
+  assert.match(books, /useAssessmentEngine: !lessonPlan && !options\.resolveGrounding/);
   assert.match(books, /claimLogical\(principal\.id, token, fingerprint\)/);
   assert.match(books, /REQUEST_ALREADY_IN_PROGRESS/);
 

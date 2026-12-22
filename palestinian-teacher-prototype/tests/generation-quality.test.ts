@@ -64,8 +64,8 @@ test('exact and near duplicate questions are detected, including nested items',(
  a.questions[1].items=[{id:'nested-a',prompt:a.questions[0].prompt,marks:2,answer:'تكبر الصورة',rubric:'علامتان'}];assert.ok(blocking(a,context).some(i=>i.code==='duplicate_question'));
 });
 test('partial question repair is limited to affected item, retains identity/marks and reruns evidence checks',async()=>{
- const {a,context}=fixture();a.questions[1].prompt=a.questions[0].prompt;const first=structuredClone(a.questions[0]);let calls=0;
- const repaired=await runGenerationQuality(a,context,async(target,current)=>{calls++;assert.equal(target.id,'q1');assert.equal(target.kind,'question');return{...current.questions[1],prompt:'صف دور المجهر في فحص العينة.'};});
+ const {a,context}=fixture();a.questions[1].answer='';const first=structuredClone(a.questions[0]);let calls=0;
+ const repaired=await runGenerationQuality(a,context,async(target,current)=>{calls++;assert.equal(target.id,a.questions[1]!.id);assert.equal(target.kind,'question');return{...current.questions[1],prompt:'صف دور المجهر في فحص العينة.',answer:'تساعد العدسة على تكبير صورة العينة.',rubric:'علامة لشرح وظيفة العدسة'};});
  assert.equal(calls,1);assert.deepEqual(repaired.questions[0],first);assert.equal(repaired.generationMeta!.quality!.repairs.length,1);
  await assert.rejects(runGenerationQuality(a,context,async(_t,current)=>({...current.questions[1],prompt:'سؤال جديد',answerEvidence:['forged']})),GenerationQualityError);
  await assert.rejects(runGenerationQuality(a,context,async(_t,current)=>({...current.questions[1],marks:20})),GenerationQualityError);
@@ -104,6 +104,16 @@ test('Arabic corruption blocks, print risk and unsupported semantic inference st
  assert.ok(r.report.remainingWarnings.some(i=>i.code==='print_overflow_risk'));assert.ok(r.report.informationalFindings?.some(i=>i.code==='answer_semantics_requires_review'&&i.confidence==='LOW'));
  assert.equal(r.artifact.generationMeta!.reviewStatus,'HUMAN_REVIEW_REQUIRED');
 });
+test('repairable warnings save and persist as a review-required DRAFT without removing the warning',async t=>{
+ const dir=mkdtempSync(join(tmpdir(),'quality-warning-draft-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));
+ const {a,context}=fixture();a.questions[0].prompt='ملاحظة تعليمية '.repeat(100);
+ const result=await runGenerationQuality(a,context);const report=result.generationMeta!.quality!;
+ assert.equal(report.status,'WARNING');assert.ok(report.remainingWarnings.some(issue=>issue.code==='print_overflow_risk'&&issue.path==='questions.0.prompt'));
+ assert.equal(result.generationMeta!.artifactState,'DRAFT');assert.equal(result.generationMeta!.reviewStatus,'HUMAN_REVIEW_REQUIRED');
+ const store=visualArtifactStore(join(dir,'history.sqlite'));
+ store.record({requestId:'warning-draft',teacherId:'teacher-a',task:'worksheet',bookEditionId:a.scope.bookEdition,lessonIds:a.scope.lessonIds,pageCount:2,groundingMode:'VISUAL_ONLY',provider:'offline-test',model:'offline-test',requestedAt:a.createdAt,durationMs:0,status:'completed',modelCalls:0},result);
+ const saved=store.list('teacher-a')[0]!;assert.equal(saved.generationMeta!.artifactState,'DRAFT');assert.equal(saved.generationMeta!.reviewStatus,'HUMAN_REVIEW_REQUIRED');assert.ok(saved.generationMeta!.quality!.remainingWarnings.some(issue=>issue.code==='print_overflow_risk'));
+});
 test('quality metadata, original fixes and history survive SQLite refresh with owner isolation; edits invalidate prior quality',async t=>{
  const dir=mkdtempSync(join(tmpdir(),'quality-v2-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));
  const {a,context}=fixture();a.title='  عنوان  ';const result=await runGenerationQuality(a,context);const path=join(dir,'history.sqlite');let store=visualArtifactStore(path);
@@ -129,7 +139,7 @@ test('targeted cached repair uses the existing provider schema and accepts only 
 test('targeted plan repair accepts one section, validates against preserved siblings and rejects a full plan',async()=>{
  const {buildTargetedQualityRepair}=await import('../server/curriculum/cached-openai.ts');
  const {a,context,pack}=fixture('lesson_plan');a.questions=[];
- a.sections=sectionTypes.map((type,i)=>({id:'s'+i,type,title:'عنوان تعليمي',text:'توجيه للطلبة عن العدسة.',minutes:timedSections.includes(type)?(type==='main_activity'?30:5):undefined,sourceEvidence:['lesson-test:concept:one'],sources:[{page:8}]}));
+ a.sections=sectionTypes.map((type,i)=>({id:'s'+i,type,title:'عنوان تعليمي',text:type==='materials'?'سبورة، أوراق.':'توجيه للطلبة عن العدسة.',minutes:timedSections.includes(type)?(type==='main_activity'?30:5):undefined,sourceEvidence:['lesson-test:concept:one'],sources:[{page:8}]}));
  const scope={context:{task:'lesson_plan',config:context.config,input:{task:'lesson_plan',config:context.config}},pages:[{physicalPage:8},{physicalPage:9}],lessons:[{id:pack.lessonId,pages:[8,9]}]} as unknown as import('../server/curriculum/visual-pilot.ts').Grounding;
  const plan=buildTargetedQualityRepair(scope,[pack as import('../server/curriculum/grounding-pack.ts').LessonGroundingPack],'offline-model',{kind:'section',id:'s3',issues:[]},a);
  const wire={title:'عنوان',instructions:'توجيه',insufficientSource:false,lowConfidence:false,groundingSuspect:false,sections:[{type:'main_activity',title:'النشاط',text:'يناقش المعلم وظيفة العدسة.',minutes:30,sourceEvidence:['lesson-test:concept:one'],sourcePages:[8],requiresVisualContext:false}]};

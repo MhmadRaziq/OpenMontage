@@ -23,8 +23,8 @@ export function DocumentHistory({artifact,history,close,open,action,busy,error}:
       <div className="actions"><button onClick={open} disabled={busy}>فتح النسخة الحالية</button>
         <button onClick={()=>action('duplicate')} disabled={busy}>تكرار المستند</button></div>
       {!!history.reviews?.length&&<section aria-label="مراجعات المعلم"><h3>مراجعات المعلم</h3>{history.reviews.map(r=><article key={r.id}>
-        <p>v{r.version} · {reviewDecisions[r.decision]} · <time dateTime={r.createdAt}>{new Date(r.createdAt).toLocaleString('ar')}</time></p>
-        <p className="muted">{r.reviewerId} · HUMAN · {r.fingerprint}</p>
+        <p>{r.decision==='READY'?'اعتماد المعلم':'مراجعة المعلم'} · النسخة v{r.version} · {reviewDecisions[r.decision]} · <time dateTime={r.createdAt}>{new Date(r.createdAt).toLocaleString('ar')}</time></p>
+        <p className="muted">اعتمده الحساب: {r.reviewerId}</p>
         <ul>{Object.entries(r.questions).map(([id,value])=><li key={id}>السؤال {history.versions.find(v=>v.number===r.version)?.snapshot.questions.findIndex(q=>q.id===id)!+1}: {questionFeedbackLabels[value]}</li>)}</ul>
       </article>)}</section>}
       <ol className="history-versions">{history.versions.map(v=><li key={v.id}>

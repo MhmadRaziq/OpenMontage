@@ -1,0 +1,395 @@
+{
+  "tool": "Worksheet",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "01-input",
+      "label": "Input",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "entry"
+      },
+      "resultState": "Input",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "01-input/viewport.png",
+        "fullPageScreenshot": "01-input/full-page.png",
+        "htmlSnapshot": "01-input/index.html",
+        "domStructure": "01-input/dom-structure.json",
+        "layout": "01-input/layout.json",
+        "cssDirectory": "01-input/css/",
+        "stylesheetReferences": "01-input/stylesheet-refs.json",
+        "animationEvidence": "01-input/animations.json",
+        "visibleText": "01-input/visible-text.txt",
+        "formValues": "01-input/form-values.json",
+        "buttons": "01-input/buttons.json",
+        "networkEndpoints": "01-input/network-endpoints.json",
+        "stateMetadata": "01-input/state.json"
+      }
+    },
+    {
+      "id": "02-grade-selected",
+      "label": "Grade Selected",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "01-input"
+      },
+      "resultState": "Grade Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "02-grade-selected/viewport.png",
+        "fullPageScreenshot": "02-grade-selected/full-page.png",
+        "htmlSnapshot": "02-grade-selected/index.html",
+        "domStructure": "02-grade-selected/dom-structure.json",
+        "layout": "02-grade-selected/layout.json",
+        "cssDirectory": "02-grade-selected/css/",
+        "stylesheetReferences": "02-grade-selected/stylesheet-refs.json",
+        "animationEvidence": "02-grade-selected/animations.json",
+        "visibleText": "02-grade-selected/visible-text.txt",
+        "formValues": "02-grade-selected/form-values.json",
+        "buttons": "02-grade-selected/buttons.json",
+        "networkEndpoints": "02-grade-selected/network-endpoints.json",
+        "stateMetadata": "02-grade-selected/state.json"
+      }
+    },
+    {
+      "id": "03-subject-selected",
+      "label": "Subject Selected",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "02-grade-selected"
+      },
+      "resultState": "Subject Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "03-subject-selected/viewport.png",
+        "fullPageScreenshot": "03-subject-selected/full-page.png",
+        "htmlSnapshot": "03-subject-selected/index.html",
+        "domStructure": "03-subject-selected/dom-structure.json",
+        "layout": "03-subject-selected/layout.json",
+        "cssDirectory": "03-subject-selected/css/",
+        "stylesheetReferences": "03-subject-selected/stylesheet-refs.json",
+        "animationEvidence": "03-subject-selected/animations.json",
+        "visibleText": "03-subject-selected/visible-text.txt",
+        "formValues": "03-subject-selected/form-values.json",
+        "buttons": "03-subject-selected/buttons.json",
+        "networkEndpoints": "03-subject-selected/network-endpoints.json",
+        "stateMetadata": "03-subject-selected/state.json"
+      }
+    },
+    {
+      "id": "04-chapter-selected",
+      "label": "Chapter Selected",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "03-subject-selected"
+      },
+      "resultState": "Chapter Selected",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "04-chapter-selected/viewport.png",
+        "fullPageScreenshot": "04-chapter-selected/full-page.png",
+        "htmlSnapshot": "04-chapter-selected/index.html",
+        "domStructure": "04-chapter-selected/dom-structure.json",
+        "layout": "04-chapter-selected/layout.json",
+        "cssDirectory": "04-chapter-selected/css/",
+        "stylesheetReferences": "04-chapter-selected/stylesheet-refs.json",
+        "animationEvidence": "04-chapter-selected/animations.json",
+        "visibleText": "04-chapter-selected/visible-text.txt",
+        "formValues": "04-chapter-selected/form-values.json",
+        "buttons": "04-chapter-selected/buttons.json",
+        "networkEndpoints": "04-chapter-selected/network-endpoints.json",
+        "stateMetadata": "04-chapter-selected/state.json"
+      }
+    },
+    {
+      "id": "06-customize",
+      "label": "Customize",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "04-chapter-selected"
+      },
+      "resultState": "Customize",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "06-customize/viewport.png",
+        "fullPageScreenshot": "06-customize/full-page.png",
+        "htmlSnapshot": "06-customize/index.html",
+        "domStructure": "06-customize/dom-structure.json",
+        "layout": "06-customize/layout.json",
+        "cssDirectory": "06-customize/css/",
+        "stylesheetReferences": "06-customize/stylesheet-refs.json",
+        "animationEvidence": "06-customize/animations.json",
+        "visibleText": "06-customize/visible-text.txt",
+        "formValues": "06-customize/form-values.json",
+        "buttons": "06-customize/buttons.json",
+        "networkEndpoints": "06-customize/network-endpoints.json",
+        "stateMetadata": "06-customize/state.json"
+      }
+    },
+    {
+      "id": "07-minimal-config",
+      "label": "Minimal Config",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "06-customize"
+      },
+      "resultState": "Minimal Config",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "07-minimal-config/viewport.png",
+        "fullPageScreenshot": "07-minimal-config/full-page.png",
+        "htmlSnapshot": "07-minimal-config/index.html",
+        "domStructure": "07-minimal-config/dom-structure.json",
+        "layout": "07-minimal-config/layout.json",
+        "cssDirectory": "07-minimal-config/css/",
+        "stylesheetReferences": "07-minimal-config/stylesheet-refs.json",
+        "animationEvidence": "07-minimal-config/animations.json",
+        "visibleText": "07-minimal-config/visible-text.txt",
+        "formValues": "07-minimal-config/form-values.json",
+        "buttons": "07-minimal-config/buttons.json",
+        "networkEndpoints": "07-minimal-config/network-endpoints.json",
+        "stateMetadata": "07-minimal-config/state.json"
+      }
+    },
+    {
+      "id": "08-generating",
+      "label": "Generating",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "07-minimal-config"
+      },
+      "resultState": "Generating",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "08-generating/viewport.png",
+        "fullPageScreenshot": "08-generating/full-page.png",
+        "htmlSnapshot": "08-generating/index.html",
+        "domStructure": "08-generating/dom-structure.json",
+        "layout": "08-generating/layout.json",
+        "cssDirectory": "08-generating/css/",
+        "stylesheetReferences": "08-generating/stylesheet-refs.json",
+        "animationEvidence": "08-generating/animations.json",
+        "visibleText": "08-generating/visible-text.txt",
+        "formValues": "08-generating/form-values.json",
+        "buttons": "08-generating/buttons.json",
+        "networkEndpoints": "08-generating/network-endpoints.json",
+        "stateMetadata": "08-generating/state.json"
+      }
+    },
+    {
+      "id": "09-writing-questions",
+      "label": "Writing Questions",
+      "route": "https://teachpad.in/dashboard/worksheets/new",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "08-generating"
+      },
+      "resultState": "Writing Questions",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "09-writing-questions/viewport.png",
+        "fullPageScreenshot": "09-writing-questions/full-page.png",
+        "htmlSnapshot": "09-writing-questions/index.html",
+        "domStructure": "09-writing-questions/dom-structure.json",
+        "layout": "09-writing-questions/layout.json",
+        "cssDirectory": "09-writing-questions/css/",
+        "stylesheetReferences": "09-writing-questions/stylesheet-refs.json",
+        "animationEvidence": "09-writing-questions/animations.json",
+        "visibleText": "09-writing-questions/visible-text.txt",
+        "formValues": "09-writing-questions/form-values.json",
+        "buttons": "09-writing-questions/buttons.json",
+        "networkEndpoints": "09-writing-questions/network-endpoints.json",
+        "stateMetadata": "09-writing-questions/state.json"
+      }
+    },
+    {
+      "id": "10-result",
+      "label": "Result",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "route-transition",
+        "from": "09-writing-questions"
+      },
+      "resultState": "Result",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "10-result/viewport.png",
+        "fullPageScreenshot": "10-result/full-page.png",
+        "htmlSnapshot": "10-result/index.html",
+        "domStructure": "10-result/dom-structure.json",
+        "layout": "10-result/layout.json",
+        "cssDirectory": "10-result/css/",
+        "stylesheetReferences": "10-result/stylesheet-refs.json",
+        "animationEvidence": "10-result/animations.json",
+        "visibleText": "10-result/visible-text.txt",
+        "formValues": "10-result/form-values.json",
+        "buttons": "10-result/buttons.json",
+        "networkEndpoints": "10-result/network-endpoints.json",
+        "stateMetadata": "10-result/state.json"
+      }
+    },
+    {
+      "id": "11-answer-key",
+      "label": "Answer Key",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "10-result"
+      },
+      "resultState": "Answer Key",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "11-answer-key/viewport.png",
+        "fullPageScreenshot": "11-answer-key/full-page.png",
+        "htmlSnapshot": "11-answer-key/index.html",
+        "domStructure": "11-answer-key/dom-structure.json",
+        "layout": "11-answer-key/layout.json",
+        "cssDirectory": "11-answer-key/css/",
+        "stylesheetReferences": "11-answer-key/stylesheet-refs.json",
+        "animationEvidence": "11-answer-key/animations.json",
+        "visibleText": "11-answer-key/visible-text.txt",
+        "formValues": "11-answer-key/form-values.json",
+        "buttons": "11-answer-key/buttons.json",
+        "networkEndpoints": "11-answer-key/network-endpoints.json",
+        "stateMetadata": "11-answer-key/state.json"
+      }
+    },
+    {
+      "id": "12-marking-scheme",
+      "label": "Marking Scheme",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "11-answer-key"
+      },
+      "resultState": "Marking Scheme",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "12-marking-scheme/viewport.png",
+        "fullPageScreenshot": "12-marking-scheme/full-page.png",
+        "htmlSnapshot": "12-marking-scheme/index.html",
+        "domStructure": "12-marking-scheme/dom-structure.json",
+        "layout": "12-marking-scheme/layout.json",
+        "cssDirectory": "12-marking-scheme/css/",
+        "stylesheetReferences": "12-marking-scheme/stylesheet-refs.json",
+        "animationEvidence": "12-marking-scheme/animations.json",
+        "visibleText": "12-marking-scheme/visible-text.txt",
+        "formValues": "12-marking-scheme/form-values.json",
+        "buttons": "12-marking-scheme/buttons.json",
+        "networkEndpoints": "12-marking-scheme/network-endpoints.json",
+        "stateMetadata": "12-marking-scheme/state.json"
+      }
+    },
+    {
+      "id": "13-feedback-modal",
+      "label": "Feedback Modal",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "12-marking-scheme"
+      },
+      "resultState": "Feedback dialog captured; skipped without submitting.",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "13-feedback-modal/viewport.png",
+        "fullPageScreenshot": "13-feedback-modal/full-page.png",
+        "htmlSnapshot": "13-feedback-modal/index.html",
+        "domStructure": "13-feedback-modal/dom-structure.json",
+        "layout": "13-feedback-modal/layout.json",
+        "cssDirectory": "13-feedback-modal/css/",
+        "stylesheetReferences": "13-feedback-modal/stylesheet-refs.json",
+        "animationEvidence": "13-feedback-modal/animations.json",
+        "visibleText": "13-feedback-modal/visible-text.txt",
+        "formValues": "13-feedback-modal/form-values.json",
+        "buttons": "13-feedback-modal/buttons.json",
+        "networkEndpoints": "13-feedback-modal/network-endpoints.json",
+        "stateMetadata": "13-feedback-modal/state.json"
+      }
+    },
+    {
+      "id": "14-marking-scheme",
+      "label": "Marking Scheme",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "13-feedback-modal"
+      },
+      "resultState": "Marking Scheme",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "14-marking-scheme/viewport.png",
+        "fullPageScreenshot": "14-marking-scheme/full-page.png",
+        "htmlSnapshot": "14-marking-scheme/index.html",
+        "domStructure": "14-marking-scheme/dom-structure.json",
+        "layout": "14-marking-scheme/layout.json",
+        "cssDirectory": "14-marking-scheme/css/",
+        "stylesheetReferences": "14-marking-scheme/stylesheet-refs.json",
+        "animationEvidence": "14-marking-scheme/animations.json",
+        "visibleText": "14-marking-scheme/visible-text.txt",
+        "formValues": "14-marking-scheme/form-values.json",
+        "buttons": "14-marking-scheme/buttons.json",
+        "networkEndpoints": "14-marking-scheme/network-endpoints.json",
+        "stateMetadata": "14-marking-scheme/state.json"
+      }
+    },
+    {
+      "id": "15-share-dialog",
+      "label": "Share Dialog",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "14-marking-scheme"
+      },
+      "resultState": "Share dialog only; publish action not clicked.",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "15-share-dialog/viewport.png",
+        "fullPageScreenshot": "15-share-dialog/full-page.png",
+        "htmlSnapshot": "15-share-dialog/index.html",
+        "domStructure": "15-share-dialog/dom-structure.json",
+        "layout": "15-share-dialog/layout.json",
+        "cssDirectory": "15-share-dialog/css/",
+        "stylesheetReferences": "15-share-dialog/stylesheet-refs.json",
+        "animationEvidence": "15-share-dialog/animations.json",
+        "visibleText": "15-share-dialog/visible-text.txt",
+        "formValues": "15-share-dialog/form-values.json",
+        "buttons": "15-share-dialog/buttons.json",
+        "networkEndpoints": "15-share-dialog/network-endpoints.json",
+        "stateMetadata": "15-share-dialog/state.json"
+      }
+    },
+    {
+      "id": "16-pdf-downloaded",
+      "label": "Pdf Downloaded",
+      "route": "https://teachpad.in/dashboard/worksheets/12ca1bbf-ec43-443b-bced-d80fbe0ad5e2?new=true",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "15-share-dialog"
+      },
+      "resultState": "Pdf Downloaded",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "16-pdf-downloaded/viewport.png",
+        "fullPageScreenshot": "16-pdf-downloaded/full-page.png",
+        "htmlSnapshot": "16-pdf-downloaded/index.html",
+        "domStructure": "16-pdf-downloaded/dom-structure.json",
+        "layout": "16-pdf-downloaded/layout.json",
+        "cssDirectory": "16-pdf-downloaded/css/",
+        "stylesheetReferences": "16-pdf-downloaded/stylesheet-refs.json",
+        "animationEvidence": "16-pdf-downloaded/animations.json",
+        "visibleText": "16-pdf-downloaded/visible-text.txt",
+        "formValues": "16-pdf-downloaded/form-values.json",
+        "buttons": "16-pdf-downloaded/buttons.json",
+        "networkEndpoints": "16-pdf-downloaded/network-endpoints.json",
+        "stateMetadata": "16-pdf-downloaded/state.json"
+      }
+    }
+  ]
+}

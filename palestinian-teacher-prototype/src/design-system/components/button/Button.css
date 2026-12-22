@@ -22,7 +22,12 @@
   font-family: var(--font-ui);
   line-height: var(--line-tight);
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  transition:
+    background-color var(--motion-fast),
+    border-color var(--motion-fast),
+    color var(--motion-fast),
+    box-shadow var(--motion-fast),
+    transform var(--motion-fast);
   user-select: none;
 }
 
@@ -34,35 +39,46 @@
 /* Focus-visible — one global ring */
 :focus-visible { outline: none; }
 
-/* Variant colors — all from token system */
-
-/* Primary */
-.btn-primary .btn { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); }
-.btn-primary .btn:hover:not(:disabled) { background: var(--color-primary-hover); border-color: var(--color-primary-hover); }
+/* Primary — hover: tiny lift + subtle shadow increase; active: translateY(1px) + scale 0.98–0.99 */
+.btn-primary .btn { background: var(--color-primary); color: var(--color-on-primary); border-color: var(--color-primary); box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 30%); }
+.btn-primary .btn:hover:not(:disabled) {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-primary) 35%);
+}
+.btn-primary .btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.985);
+  box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-primary) 30%);
+}
 .btn-primary .btn:focus-visible { outline: var(--focus-ring-width) solid var(--color-primary); outline-offset: var(--focus-offset); }
 .btn-primary .btn:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
 
 /* Secondary */
-.btn-secondary .btn { background: var(--color-surface-subtle); color: var(--color-text-primary); border-color: var(--color-border); }
-.btn-secondary .btn:hover:not(:disabled) { background: var(--color-surface); }
+.btn-secondary .btn { background: var(--color-surface-subtle); color: var(--color-text-primary); border-color: var(--color-border); box-shadow: 0 0 0 0 transparent; }
+.btn-secondary .btn:hover:not(:disabled) { background: var(--color-surface); transform: translateY(-1px); box-shadow: var(--shadow-1); }
+.btn-secondary .btn:active:not(:disabled) { transform: translateY(1px) scale(0.985); box-shadow: 0 0 0 0 transparent; }
 .btn-secondary .btn:focus-visible { outline: var(--focus-ring-width) solid var(--color-primary-edge); outline-offset: var(--focus-offset); }
 .btn-secondary .btn:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
 
 /* Tertiary (no border, underline on hover) */
-.btn-tertiary .btn { background: transparent; color: var(--color-text-primary); border: none; text-decoration: none; }
-.btn-tertiary .btn:hover:not(:disabled) { text-decoration: var(--color-primary); }
+.btn-tertiary .btn { background: transparent; color: var(--color-text-primary); border: none; text-decoration: none; box-shadow: none; }
+.btn-tertiary .btn:hover:not(:disabled) { text-decoration: var(--color-primary); color: var(--color-primary); background: var(--color-primary-wash); transform: translateY(-1px); }
+.btn-tertiary .btn:active:not(:disabled) { transform: translateY(1px) scale(0.985); }
 .btn-tertiary .btn:focus-visible { outline: var(--focus-ring-width) solid var(--color-primary-edge); outline-offset: var(--focus-offset); }
 .btn-tertiary .btn:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
 
 /* Danger */
-.btn-danger .btn { background: var(--color-danger); color: var(--color-on-danger); border-color: var(--color-danger); }
-.btn-danger .btn:hover:not(:disabled) { background: var(--color-primary-hover); border-color: var(--color-primary-hover); }
+.btn-danger .btn { background: var(--color-danger); color: var(--color-on-danger); border-color: var(--color-danger); box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-danger) 30%); }
+.btn-danger .btn:hover:not(:disabled) { background: var(--color-primary-hover); border-color: var(--color-primary-hover); transform: translateY(-1px); box-shadow: 0 4px 12px color-mix(in srgb, var(--color-danger) 35%); }
+.btn-danger .btn:active:not(:disabled) { transform: translateY(1px) scale(0.985); box-shadow: 0 0 0 0 color-mix(in srgb, var(--color-danger) 30%); }
 .btn-danger .btn:focus-visible { outline: var(--focus-ring-width) solid var(--color-primary-edge); outline-offset: var(--focus-offset); }
 .btn-danger .btn:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
 
 /* Quiet danger */
-.btn-"quiet-danger" .btn { background: var(--color-surface-subtle); color: var(--color-danger); border-color: var(--color-border); }
-.btn-"quiet-danger" .btn:hover:not(:disabled) { background: var(--color-primary-wash); }
+.btn-"quiet-danger" .btn { background: var(--color-surface-subtle); color: var(--color-danger); border-color: var(--color-border); box-shadow: none; }
+.btn-"quiet-danger" .btn:hover:not(:disabled) { background: var(--color-primary-wash); transform: translateY(-1px); box-shadow: var(--shadow-1); }
+.btn-"quiet-danger" .btn:active:not(:disabled) { transform: translateY(1px) scale(0.985); box-shadow: none; }
 .btn-"quiet-danger" .btn:focus-visible { outline: var(--focus-ring-width) solid var(--color-primary-edge); outline-offset: var(--focus-offset); }
 .btn-"quiet-danger" .btn:disabled { opacity: var(--disabled-opacity); cursor: not-allowed; }
 
@@ -77,6 +93,8 @@
 .btn .button-icon-left { flex-shrink: 0; margin-inline-end: var(--space-2); direction: rtl; }
 .btn .button-icon-right { flex-shrink: 0; margin-inline-start: var(--space-2); direction: ltr; }
 
-/* Accessible disabled / loading */
+/* Accessible disabled / loading — never lift, glow or change border on hover */
 :disabled,
 [aria-disabled="true"] { opacity: var(--disabled-opacity); cursor: not-allowed; }
+:disabled:hover,
+[aria-disabled="true"]:hover { transform: none; box-shadow: none; background: inherit; border-color: inherit; }

@@ -1,0 +1,188 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1.5 text-sm font-black text-rose-500 transition hover:text-rose-700"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dismiss",
+    "disabled": false,
+    "className": "shrink-0 rounded-full p-1.5 text-fg-muted transition hover:bg-teachpad-input hover:text-fg"
+  },
+  {
+    "text": "6 slides",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "8 slides",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-rose-200 bg-gradient-to-r from-rose-500 to-rose-400 text-white shadow-sm"
+  },
+  {
+    "text": "10 slides",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "12 slides",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "English",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-rose-200 bg-gradient-to-r from-rose-500 to-rose-400 text-white shadow-sm"
+  },
+  {
+    "text": "Hindi",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Urdu",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Clean classroom",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-rose-200 bg-gradient-to-r from-rose-500 to-rose-400 text-white shadow-sm"
+  },
+  {
+    "text": "Visual story",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Activity based",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Exam revision",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Simple",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-rose-200 bg-gradient-to-r from-rose-500 to-rose-400 text-white shadow-sm"
+  },
+  {
+    "text": "Conversational",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Academic",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Revision focused",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Brief",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Balanced",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-rose-200 bg-gradient-to-r from-rose-500 to-rose-400 text-white shadow-sm"
+  },
+  {
+    "text": "Detailed",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Light visuals",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Balanced visuals",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-rose-200 bg-gradient-to-r from-rose-500 to-rose-400 text-white shadow-sm"
+  },
+  {
+    "text": "Image rich",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-2 rounded-card border px-3.5 py-2 text-sm font-semibold transition-all duration-200 border-teachpad-red bg-white text-fg-muted hover:border-teachpad-red hover:bg-rose-50"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card border border-teachpad-red bg-white px-5 text-sm font-semibold text-fg-muted shadow-sm transition-all duration-200 hover:border-rose-500 hover:text-rose-500 max-sm:px-3 max-sm:text-xs"
+  },
+  {
+    "text": "Next",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card bg-gradient-to-r from-rose-500 to-rose-400 px-5 text-sm font-bold text-white shadow-[0_10px_22px_rgba(235,59,90,0.2)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_rgba(235,59,90,0.3)] max-sm:px-4 max-sm:text-xs"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]

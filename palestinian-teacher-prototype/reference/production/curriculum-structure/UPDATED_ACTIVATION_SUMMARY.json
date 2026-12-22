@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-08T13:41:18.363Z",
+  "sourceFiles": [
+    "reference/production/curriculum-activation/NATIONAL_ACTIVATION_SUMMARY.json",
+    "reference/production/curriculum-structure/LESSON_STRUCTURE_STATUS.json"
+  ],
+  "totals": {
+    "assignmentsIterated": 354,
+    "assignmentsResolved": 354,
+    "uniqueBooks": 230,
+    "totalLessons": 49,
+    "humanReviewedLessons": 5,
+    "autoInferredLessons": 44,
+    "needsReviewLessons": 0
+  },
+  "activationStateDistribution": {
+    "CATALOG_ONLY": 0,
+    "SOURCE_AVAILABLE": 223,
+    "STRUCTURED": 0,
+    "REVIEW_REQUIRED": 6,
+    "PARTIALLY_REVIEWED": 1,
+    "GROUNDING_READY": 0,
+    "PARTIALLY_ACTIVATED": 0,
+    "ACTIVATED": 0,
+    "BLOCKED": 0,
+    "AMBIGUOUS_EDITION": 0
+  },
+  "canGenerateCount": 0,
+  "activatedCount": 0,
+  "changes": {
+    "booksMovedFromSourceAvailableToStructured": 7,
+    "lessonsMovedToHumanReviewed": 5,
+    "groundingReadinessChanged": true
+  }
+}

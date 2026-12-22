@@ -27,6 +27,20 @@ test('account HTTP: cookie security, CSRF, context isolation and disabled fake p
  const login=await call('session',{email:'teacher@example.test',password:'valid-password-123'});assert.equal(login.status,200);
  assert.equal((await call('session',undefined,login.headers['Set-Cookie'].split(';')[0])).value.account.id,session.value.account.id);
 });
+test('LAN local sign-in is opt-in and limited to private-network clients',async t=>{
+ const dir=mkdtempSync(join(tmpdir(),'account-lan-login-'));t.after(()=>rmSync(dir,{recursive:true,force:true}));
+ async function call(allowLanLogin:boolean,remoteAddress:string){
+  const identity=localIdentity({dbPath:join(dir,`${allowLanLogin}-${remoteAddress.replaceAll('.','_')}.sqlite3`),allowLocalLogin:true,allowLanLogin});
+  const host='192.168.1.3:5174';
+  const req=Object.assign(Readable.from(['{}']),{url:'/api/local/session',method:'POST',socket:{remoteAddress},headers:{host,origin:`http://${host}`,'content-type':'application/json'}}) as unknown as IncomingMessage;
+  let status=0;const headers:Record<string,string>={};
+  const res={setHeader(k:string,v:string){headers[k]=v;},writeHead(n:number){status=n;},end(){}} as unknown as ServerResponse;
+  await identity.localHttp(req,res,()=>assert.fail('unhandled'));return {status,headers};
+ }
+ assert.equal((await call(false,'192.168.1.8')).status,403);
+ const allowed=await call(true,'192.168.1.8');assert.equal(allowed.status,200);assert.match(allowed.headers['Set-Cookie'],/teacher_local_session=/);
+ assert.equal((await call(true,'198.51.100.8')).status,403);
+});
 test('uncertain generation key survives refresh, remains owner scoped, and clears on known completion',t=>{
  const original=Object.getOwnPropertyDescriptor(globalThis,'localStorage');const values=new Map<string,string>();
  Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem:(k:string)=>values.get(k)??null,setItem:(k:string,v:string)=>values.set(k,v),removeItem:(k:string)=>values.delete(k)}});

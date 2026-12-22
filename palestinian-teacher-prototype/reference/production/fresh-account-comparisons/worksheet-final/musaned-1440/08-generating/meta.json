@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "08-generating",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 960,
+  "viewport": {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1
+  },
+  "overflow": false,
+  "palestinianCurriculum": false,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك جارٍ التحقق من الدروس المحددة... نجمع المفاهيم الأساسية ونُعدّ محتوى جاهزاً للمعلم",
+  "capturedAt": "2026-12-13T13:58:32.466Z",
+  "note": "Actual Musaned client-readiness phase held at the network boundary."
+}

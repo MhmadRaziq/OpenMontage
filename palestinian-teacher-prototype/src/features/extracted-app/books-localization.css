@@ -1,0 +1,8 @@
+/* Direction only; geometry and animation values remain in the original source. */
+.source-book-details .text-left { text-align:right; }
+.source-book-details .lucide-chevron-right,.source-book-details .lucide-chevron-left,.source-book-details .lucide-arrow-right { transform:scaleX(-1); }
+.source-book-reader .tv-chapter-row { text-align:right; }
+.source-book-reader .tv-floating-controls { right:auto;inset-inline-end:16px; }
+/* The content slot contains the actual PDF page, including its own title/margins. */
+.source-book-reader .tv-pdf-sheet { padding:0;aspect-ratio:auto; }
+.source-book-reader .tv-pdf-sheet img { display:block;max-inline-size:100%;height:auto; }

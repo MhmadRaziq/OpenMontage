@@ -5,7 +5,7 @@ import type { Artifact } from '../../src/types.ts';
 import type { TeacherUsage } from '../../src/data/teacher-usage.ts';
 import {hasGenerationEntitlement,resolveSubscription} from '../payments/lifecycle.ts';
 import {paymentPlans} from '../payments/store.ts';
-export type UsageConfig = { trialLimit:number; monthlyLimit:number; costCeiling:number; overrideIds:string[] };
+export type UsageConfig = { trialLimit:number; monthlyLimit:number; costCeiling:number; overrideIds:string[]; betaOverrideEnabled?:boolean; betaQuotaOverrideIds?:string[] };
 export type GenerationDiagnostic = {
   requestId:string; task:string; documentType?:string; startedAt:string;
   outcome:'succeeded'|'failed'; failureReason?:string; validationReason?:string;
@@ -16,7 +16,9 @@ export function usageConfig(env:Record<string,string|undefined>=process.env):Usa
     const n=Number(env[key]??fallback);if(!Number.isSafeInteger(n)||n<min||n>max)throw Error('Invalid '+key);return n;
   };
   return { trialLimit:number('TEACHER_TRIAL_GENERATIONS',2,1,3),monthlyLimit:number('TEACHER_MONTHLY_GENERATIONS',30,1),
-    costCeiling:number('TEACHER_MONTHLY_COST_MICROUSD',5_000_000,0),overrideIds:(env.TEACHER_USAGE_OVERRIDE_IDS??'').split(',').map(s=>s.trim()).filter(Boolean) };
+    costCeiling:number('TEACHER_MONTHLY_COST_MICROUSD',5_000_000,0),overrideIds:(env.TEACHER_USAGE_OVERRIDE_IDS??'').split(',').map(s=>s.trim()).filter(Boolean),
+    betaOverrideEnabled:env.NODE_ENV!=='production'&&env.TEACHER_BETA_QUOTA_OVERRIDE_ENABLED==='true',
+    betaQuotaOverrideIds:(env.TEACHER_BETA_QUOTA_OVERRIDE_IDS??'').split(',').map(s=>s.trim()).filter(Boolean) };
 }
 type Plan={plan:'free'|'paid';status:'active'|'expired';trial_limit:number;monthly_limit:number;cost_ceiling:number;paid_until:string|null};
 export function usageStore(path:string,config=usageConfig(),clock=()=>new Date()) {
@@ -38,6 +40,7 @@ export function usageStore(path:string,config=usageConfig(),clock=()=>new Date()
     const rows=db.prepare(`SELECT kind,SUM(CASE WHEN state='settled' THEN actual ELSE reserved END) AS cost FROM teacher_cost_usage WHERE teacher_id=? AND period=? GROUP BY kind`).all(id,period());
     return {terra:Number(rows.find(r=>r.kind==='terra')?.cost??0),luna:Number(rows.find(r=>r.kind==='luna')?.cost??0)};
   }
+  function isBetaQuotaOverride(id:string){return config.betaOverrideEnabled===true&&!!config.betaQuotaOverrideIds?.includes(id);}
   function summary(id:string):TeacherUsage {
     const p=plan(id);
     const live=resolveSubscription(db,id,clock());
@@ -50,9 +53,9 @@ export function usageStore(path:string,config=usageConfig(),clock=()=>new Date()
     const used=Number(count.find(r=>r.state==='succeeded')?.count??0),pending=Number(count.find(r=>r.state==='pending')?.count??0);
     const limit=paid?(entitlementPlan?.monthlyGenerations??p.monthly_limit):p.trial_limit;const costs=totals(id);
     const inactive=!hasGenerationEntitlement(live);
-    const status=inactive?'expired':used+pending>=limit?'quota_exhausted':costs.terra+costs.luna>=p.cost_ceiling?'cost_limit':'active';
+    const status=inactive?'expired':costs.terra+costs.luna>=p.cost_ceiling?'cost_limit':used+pending>=limit?'quota_exhausted':'active';
     return {plan:paid?'paid':'free',status,remaining:Math.max(0,limit-used-pending),limit,used,pending,period:period(),renewsAt:sub?.period_end??renewsAt(),trialLimit:p.trial_limit,monthlyLimit:entitlementPlan?.monthlyGenerations??p.monthly_limit,
-      canGenerate:config.overrideIds.includes(id)||(!inactive&&status==='active'),canSimulatePayment:false,
+      canGenerate:config.overrideIds.includes(id)||(!inactive&&(status==='active'||(status==='quota_exhausted'&&isBetaQuotaOverride(id)))),betaOverride:isBetaQuotaOverride(id),canSimulatePayment:false,
       subscriptionStatus:sub?.status??'expired', renewalDate:sub?.period_end??p.paid_until, cancelAtPeriodEnd:!!sub?.cancel_at_period_end, planId:sub?.plan_id??null};
   }
   function assertAllowed(id:string) {
@@ -103,6 +106,37 @@ export function usageStore(path:string,config=usageConfig(),clock=()=>new Date()
       db.prepare('UPDATE teacher_cost_usage SET state=?,actual=? WHERE teacher_id=? AND attempt_id=?').run(actual===undefined?'uncertain':'settled',actual??null,id,attempt);
       return actual!==undefined&&actual>Number(row.reserved);
     });if(exceeded)throw new GenerationError('TEACHER_COST_LIMIT');},
+    reserveProviderAttempt(id:string,input:{logicalRequestId:string;groundingAttemptId?:string;providerAttemptId:string;provider:'terra'|'luna';reservation:number}){tx(()=>{
+      assertEntitled(id);
+      if(!Number.isSafeInteger(input.reservation)||input.reservation<1)throw new GenerationError('PILOT_COST_ESTIMATE_UNAVAILABLE');
+      const request=db.prepare("SELECT state FROM teacher_document_usage WHERE teacher_id=? AND request_id=?").get(id,input.logicalRequestId);
+      if(request?.state!=='pending')throw new GenerationError('REPLACEMENT_ID_REQUIRED');
+      if(db.prepare('SELECT 1 FROM teacher_cost_usage WHERE teacher_id=? AND attempt_id=?').get(id,input.providerAttemptId))throw new GenerationError('REQUEST_ALREADY_COMPLETED');
+      const p=plan(id),t=totals(id);
+      if(!config.overrideIds.includes(id)&&t.terra+t.luna+input.reservation>p.cost_ceiling)throw new GenerationError('TEACHER_COST_LIMIT');
+      db.prepare("INSERT INTO teacher_cost_usage VALUES (?,?,?,?,?,?,NULL,'reserved')").run(id,input.providerAttemptId,input.logicalRequestId,period(),input.provider,input.reservation);
+      db.prepare(`INSERT INTO provider_attempt_diagnostics(teacher_id,logical_request_id,grounding_attempt_id,provider_attempt_id,provider,status,
+        reservation_micro_usd,actual_cost_micro_usd,response_persistence_status,started_at,completed_at,error_code)
+        VALUES (?,?,?,?,?,'started',?,NULL,'pending',?,NULL,NULL)`)
+        .run(id,input.logicalRequestId,input.groundingAttemptId??null,input.providerAttemptId,input.provider,input.reservation,clock().toISOString());
+    });},
+    finishProviderAttempt(id:string,attempt:string,input:{status:'completed'|'failed'|'uncertain';providerRequestId?:string;actualCost?:number;errorCode?:string}){tx(()=>{
+      db.prepare(`UPDATE provider_attempt_diagnostics SET status=?,provider_request_id=COALESCE(?,provider_request_id),actual_cost_micro_usd=?,
+        completed_at=?,error_code=? WHERE teacher_id=? AND provider_attempt_id=? AND status='started'`)
+        .run(input.status,input.providerRequestId??null,input.actualCost??null,clock().toISOString(),input.errorCode??null,id,attempt);
+    });},
+    providerResponsePersistence(id:string,attempt:string,status:'persisted'|'failed'|'not_received'){tx(()=>{
+      db.prepare('UPDATE provider_attempt_diagnostics SET response_persistence_status=? WHERE teacher_id=? AND provider_attempt_id=?')
+        .run(status,id,attempt);
+    });},
+    startGroundingAttempt(id:string,input:{logicalRequestId:string;groundingAttemptId:string;lessonId:string;cacheKey:string}){tx(()=>{
+      db.prepare(`INSERT INTO grounding_attempt_diagnostics(teacher_id,logical_request_id,grounding_attempt_id,lesson_id,cache_key,status,started_at,completed_at,error_code)
+        VALUES (?,?,?,?,?,'started',?,NULL,NULL)`).run(id,input.logicalRequestId,input.groundingAttemptId,input.lessonId,input.cacheKey,clock().toISOString());
+    });},
+    finishGroundingAttempt(id:string,attempt:string,status:'completed'|'failed'|'uncertain',errorCode?:string){tx(()=>{
+      db.prepare(`UPDATE grounding_attempt_diagnostics SET status=?,completed_at=?,error_code=? WHERE teacher_id=? AND grounding_attempt_id=? AND status='started'`)
+        .run(status,clock().toISOString(),errorCode??null,id,attempt);
+    });},
     recordDiagnostic(id:string,input:GenerationDiagnostic){tx(()=>{
       const calls=db.prepare(`SELECT kind,COUNT(*) AS calls,
         SUM(CASE WHEN state='settled' THEN COALESCE(actual,reserved) ELSE reserved END) AS cost

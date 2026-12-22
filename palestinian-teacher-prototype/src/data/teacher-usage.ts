@@ -3,6 +3,7 @@ export type TeacherUsage = {
   remaining: number; limit: number; used: number; pending: number;
   period: string; renewsAt: string; trialLimit: number; monthlyLimit: number;
   canGenerate: boolean; canSimulatePayment: boolean;
+  betaOverride?: boolean;
   subscriptionStatus: 'trial'|'active'|'past_due'|'grace'|'expired'|'cancelled'; renewalDate: string|null;
   cancelAtPeriodEnd: boolean; planId: string|null;
   plans?: {id:string;label:string;priceMinor:number;currency:string;monthlyGenerations:number;periodDays:number}[];

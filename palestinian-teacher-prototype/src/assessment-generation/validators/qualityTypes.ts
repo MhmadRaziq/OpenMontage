@@ -23,6 +23,7 @@ export type QualityFinding = {
 
 export type RubricPoint = { point: string; marks: number };
 export type GeneratedRubric = RubricPoint[] | string;
+export type PracticalReferenceSolution = { language: "kotlin"; code: string; testCases: { input: string; expectedOutput: string }[]; explanation?: string };
 
 export type GeneratedItem = {
   id: string;
@@ -41,6 +42,7 @@ export type GeneratedItem = {
   comparisonSubjects?: string[] | null;
   comparisonDimensions?: string[] | null;
   answer?: string;
+  practicalReference?: PracticalReferenceSolution;
 };
 
 export type GeneratedPart = {

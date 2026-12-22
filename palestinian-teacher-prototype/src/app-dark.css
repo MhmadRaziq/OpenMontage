@@ -1,0 +1,473 @@
+/* ============================================================
+   App dark theme — TeachPad `html.dark` palette
+   Applies to the authenticated workspace only (/app).
+   Loaded LAST in main.tsx so it wins over page-level stylesheets
+   that still hardcode the light reference values.
+   Values are the captured TeachPad dark tokens:
+     canvas #0c1424 · surface #152136 · soft #111c2e
+     line #2d3d53 · ink #eef3fc · muted #a5b4cb
+     pastels: mint #173c35 · sky #19374b · yellow #3c3420
+              peach #402f2c · pink #40283d · lavender #2c2b49
+   ============================================================ */
+
+html.dark,
+html[data-theme="dark"] {
+  --app-dark-canvas: #0c1424;
+  --app-dark-surface: #152136;
+  --app-dark-soft: #111c2e;
+  --app-dark-line: #2d3d53;
+  --app-dark-ink: #eef3fc;
+  --app-dark-muted: #a5b4cb;
+}
+
+/* ============================================================
+   1. Creation tools (/app tools state)
+   ============================================================ */
+html.dark .workspace .tp-tools,
+html[data-theme="dark"] .workspace .tp-tools {
+  color: var(--app-dark-ink);
+}
+html.dark .tp-tools-plan,
+html[data-theme="dark"] .tp-tools-plan {
+  border-color: var(--app-dark-line);
+  background: linear-gradient(to left, #1d2b42, #152136);
+}
+html.dark .tp-tools-plan-icon,
+html[data-theme="dark"] .tp-tools-plan-icon {
+  background: #1d2b42;
+  color: var(--app-dark-muted);
+}
+html.dark .tp-tools-plan p,
+html[data-theme="dark"] .tp-tools-plan p { color: var(--app-dark-ink); }
+html.dark .tp-tools-plan p span,
+html[data-theme="dark"] .tp-tools-plan p span { color: var(--app-dark-muted); }
+html.dark .tp-tools-plan button,
+html[data-theme="dark"] .tp-tools-plan button {
+  background: var(--app-primary);
+  color: #06251a;
+}
+html.dark .tp-tools-plan button:hover,
+html[data-theme="dark"] .tp-tools-plan button:hover { background: var(--app-primary-hover); }
+
+html.dark .workspace .tp-tools-header,
+html[data-theme="dark"] .workspace .tp-tools-header {
+  border-color: var(--app-dark-line);
+  background: linear-gradient(to left, #152136, #17273f);
+  box-shadow: 0 1px 2px #00000059;
+}
+html.dark .tp-tools-header h1,
+html[data-theme="dark"] .tp-tools-header h1 { color: var(--app-dark-ink); }
+html.dark .tp-tools-header em,
+html[data-theme="dark"] .tp-tools-header em { color: var(--app-primary-text); }
+html.dark .tp-tools-art span,
+html[data-theme="dark"] .tp-tools-art span {
+  border-color: #24405f;
+  background: #1b3354;
+  color: #73aeff;
+  box-shadow: 0 8px 16px #00000066;
+}
+html.dark .tp-tools-art span:nth-child(2),
+html[data-theme="dark"] .tp-tools-art span:nth-child(2) { background: #173c35; color: #6ee7b7; }
+html.dark .tp-tools-art span:nth-child(3),
+html[data-theme="dark"] .tp-tools-art span:nth-child(3) { background: #3c3420; color: #fbd38d; }
+
+html.dark .workspace .tp-tool-card,
+html[data-theme="dark"] .workspace .tp-tool-card {
+  border-color: #24344c;
+  background: linear-gradient(135deg, #152136, #152136, #19263d);
+  color: var(--app-dark-ink);
+  box-shadow: 0 14px 34px #00000059;
+}
+html.dark .workspace .tp-tool-card:hover,
+html[data-theme="dark"] .workspace .tp-tool-card:hover {
+  box-shadow: 0 18px 40px #00000080;
+}
+html.dark .tp-tool-icon,
+html[data-theme="dark"] .tp-tool-icon {
+  box-shadow: 0 0 0 1px #2d3d53, 0 14px 30px #00000066, inset 0 1px 0 #ffffff14;
+}
+html.dark .tp-tool-copy p,
+html[data-theme="dark"] .tp-tool-copy p { color: var(--app-dark-muted); }
+html.dark .tp-tool-arrow,
+html[data-theme="dark"] .tp-tool-arrow { color: #6f819c; }
+
+/* tone washes — dark */
+html.dark .workspace .tp-tool-card:not([class*="tp-tool-mint"]):not([class*="tp-tool-rose"]):not([class*="tp-tool-pink"]):not([class*="tp-tool-cyan"]),
+html[data-theme="dark"] .workspace .tp-tool-card:not([class*="tp-tool-mint"]):not([class*="tp-tool-rose"]):not([class*="tp-tool-pink"]):not([class*="tp-tool-cyan"]) {
+  --tool-wash: #1b3354;
+  --tool-ink: #73aeff;
+  --tool-edge: #24405f;
+  background: linear-gradient(135deg, #17263f, #152136);
+}
+html.dark .workspace .tp-tool-mint,
+html[data-theme="dark"] .workspace .tp-tool-mint {
+  --tool-wash: #173c35;
+  --tool-ink: #6ee7b7;
+  --tool-edge: #1f5147;
+  background: linear-gradient(135deg, #152136, #16332d, #152136);
+}
+html.dark .workspace .tp-tool-rose,
+html[data-theme="dark"] .workspace .tp-tool-rose {
+  --tool-wash: #422b35;
+  --tool-ink: #ffa0ae;
+  --tool-edge: #5a3743;
+  background: linear-gradient(135deg, #152136, #2a2029, #152136);
+}
+html.dark .workspace .tp-tool-pink,
+html[data-theme="dark"] .workspace .tp-tool-pink {
+  --tool-wash: #40283d;
+  --tool-ink: #f9a8d4;
+  --tool-edge: #553349;
+  background: linear-gradient(135deg, #152136, #2b1f2c, #152136);
+}
+html.dark .workspace .tp-tool-cyan,
+html[data-theme="dark"] .workspace .tp-tool-cyan {
+  --tool-wash: #19374b;
+  --tool-ink: #67e8f9;
+  --tool-edge: #23495f;
+  background: linear-gradient(135deg, #152136, #172b3c, #152136);
+}
+
+/* ============================================================
+   2. Creation wizard / selector / config
+   ============================================================ */
+html.dark .tp-wizard-flow,
+html[data-theme="dark"] .tp-wizard-flow {
+  --blue: var(--app-primary);
+  --action: var(--app-primary);
+  --muted: var(--app-dark-muted);
+  --border: var(--app-dark-line);
+  --surface: var(--app-dark-surface);
+  --color-primary: var(--app-primary);
+  --color-primary-text: var(--app-primary-text);
+  --color-primary-wash: var(--app-primary-wash);
+  --color-primary-edge: var(--app-primary-edge);
+  --workspace-accent: var(--app-primary);
+  color: var(--app-dark-ink);
+}
+html.dark .tp-wizard-flow > .back,
+html[data-theme="dark"] .tp-wizard-flow > .back { color: var(--app-primary-text); }
+html.dark .tp-wizard-surface,
+html[data-theme="dark"] .tp-wizard-surface {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-surface);
+  box-shadow: 0 12px 30px #00000059;
+}
+html.dark .tp-wizard-flow .tool-heading,
+html[data-theme="dark"] .tp-wizard-flow .tool-heading {
+  border-color: var(--app-dark-line);
+  background: linear-gradient(to left, #17273f, #152136);
+}
+html.dark .tp-wizard-flow .tool-heading h1,
+html[data-theme="dark"] .tp-wizard-flow .tool-heading h1 { color: var(--app-dark-ink); }
+html.dark .tp-wizard-flow .tool-heading p,
+html[data-theme="dark"] .tp-wizard-flow .tool-heading p { color: var(--app-dark-muted); }
+html.dark .tp-wizard-flow .tp-wizard-progress,
+html[data-theme="dark"] .tp-wizard-flow .tp-wizard-progress {
+  background: var(--app-dark-surface);
+  color: var(--app-primary-text);
+}
+html.dark .tp-wizard-progress li,
+html[data-theme="dark"] .tp-wizard-progress li {
+  background: #1d2b42;
+  color: var(--app-dark-muted);
+}
+html.dark .tp-wizard-progress li + li:before,
+html[data-theme="dark"] .tp-wizard-progress li + li:before { background: var(--app-dark-line); }
+html.dark .tp-wizard-progress li[aria-current="step"],
+html.dark .tp-wizard-progress li[data-complete="true"],
+html[data-theme="dark"] .tp-wizard-progress li[aria-current="step"],
+html[data-theme="dark"] .tp-wizard-progress li[data-complete="true"] {
+  background: var(--app-primary);
+  color: #06251a;
+  box-shadow: 0 3px 8px #00000059;
+}
+html.dark .tp-wizard-step-label,
+html[data-theme="dark"] .tp-wizard-step-label { color: var(--app-dark-muted); }
+html.dark .tp-wizard-flow .teacher-curriculum,
+html[data-theme="dark"] .tp-wizard-flow .teacher-curriculum { background: var(--app-dark-surface); }
+html.dark .tp-wizard-flow .curriculum-path,
+html[data-theme="dark"] .tp-wizard-flow .curriculum-path { color: var(--app-dark-muted); }
+html.dark .tp-wizard-group h2,
+html[data-theme="dark"] .tp-wizard-group h2 { color: var(--app-dark-ink); }
+html.dark .tp-wizard-group h2 > span,
+html[data-theme="dark"] .tp-wizard-group h2 > span { color: var(--app-primary-text); }
+html.dark .tp-wizard-flow .portal-filters > label,
+html.dark .tp-wizard-book,
+html[data-theme="dark"] .tp-wizard-flow .portal-filters > label,
+html[data-theme="dark"] .tp-wizard-book {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-surface);
+  color: var(--app-dark-muted);
+  box-shadow: none;
+}
+html.dark .tp-field-label svg,
+html[data-theme="dark"] .tp-field-label svg { background: #1b3354; color: #73aeff; }
+html.dark .tp-wizard-flow .tp-wizard-book p,
+html[data-theme="dark"] .tp-wizard-flow .tp-wizard-book p {
+  background: var(--app-dark-soft);
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark .tp-wizard-flow :is(select, input:not([type="checkbox"], [type="radio"]), textarea),
+html[data-theme="dark"] .tp-wizard-flow :is(select, input:not([type="checkbox"], [type="radio"]), textarea) {
+  background: #101b2e;
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark .tp-wizard-flow select:disabled,
+html[data-theme="dark"] .tp-wizard-flow select:disabled {
+  background: #101b2e;
+  color: #91a3bf;
+}
+html.dark .tp-wizard-flow .tp-field-value,
+html[data-theme="dark"] .tp-wizard-flow .tp-field-value { color: var(--app-dark-muted); }
+html.dark .tp-wizard-flow .wizard-actions,
+html[data-theme="dark"] .tp-wizard-flow .wizard-actions { border-color: var(--app-dark-line); }
+html.dark .tp-wizard-flow .primary,
+html[data-theme="dark"] .tp-wizard-flow .primary {
+  background: var(--app-primary);
+  border-color: transparent;
+  color: #06251a;
+}
+html.dark .tp-wizard-flow .primary:hover:not(:disabled),
+html[data-theme="dark"] .tp-wizard-flow .primary:hover:not(:disabled) {
+  background: var(--app-primary-hover);
+  border-color: transparent;
+}
+html.dark .tp-wizard-flow .source-note,
+html[data-theme="dark"] .tp-wizard-flow .source-note {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-soft);
+  color: var(--app-dark-muted);
+}
+html.dark .tp-wizard-flow .source-note h2,
+html[data-theme="dark"] .tp-wizard-flow .source-note h2 { color: var(--app-dark-ink); }
+html.dark .tp-wizard-flow .source-note a,
+html[data-theme="dark"] .tp-wizard-flow .source-note a { color: var(--app-primary-text); }
+html.dark .tp-wizard-config > .tool-heading,
+html[data-theme="dark"] .tp-wizard-config > .tool-heading { border-color: var(--app-dark-line); }
+html.dark .tp-wizard-config .panel,
+html.dark .tp-wizard-flow .task-card,
+html.dark .tp-wizard-config .sticky-action,
+html.dark .tp-wizard-config .mix-row,
+html.dark .tp-wizard-config .fixture-context-picker,
+html.dark .creation-options,
+html[data-theme="dark"] .tp-wizard-config .panel,
+html[data-theme="dark"] .tp-wizard-flow .task-card,
+html[data-theme="dark"] .tp-wizard-config .sticky-action,
+html[data-theme="dark"] .tp-wizard-config .mix-row,
+html[data-theme="dark"] .tp-wizard-config .fixture-context-picker,
+html[data-theme="dark"] .creation-options {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-surface);
+  color: var(--app-dark-ink);
+}
+html.dark .tp-wizard-config :is(h2, h3),
+html.dark .tp-wizard-config .creation-options > summary,
+html[data-theme="dark"] .tp-wizard-config :is(h2, h3),
+html[data-theme="dark"] .tp-wizard-config .creation-options > summary { color: var(--app-dark-ink); }
+html.dark .tp-wizard-config .exam-type-option:has(input:checked),
+html[data-theme="dark"] .tp-wizard-config .exam-type-option:has(input:checked) {
+  border-color: var(--app-primary-edge);
+  background: var(--app-primary-wash);
+}
+html.dark .tp-wizard-config .fixture-context-picker select,
+html[data-theme="dark"] .tp-wizard-config .fixture-context-picker select {
+  background: #101b2e;
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark .tp-wizard-config .fixture-context-label,
+html[data-theme="dark"] .tp-wizard-config .fixture-context-label { color: var(--app-dark-muted); }
+html.dark .tp-wizard-config .fixture-context-chips button,
+html[data-theme="dark"] .tp-wizard-config .fixture-context-chips button {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-soft);
+  color: var(--app-dark-ink);
+}
+html.dark .tp-wizard-config .fixture-context-chips button[aria-pressed="true"],
+html[data-theme="dark"] .tp-wizard-config .fixture-context-chips button[aria-pressed="true"] {
+  border-color: var(--app-primary-edge);
+  background: var(--app-primary-wash);
+  color: var(--app-primary-text);
+}
+html.dark .creation-tools button,
+html[data-theme="dark"] .creation-tools button {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-soft);
+  color: var(--app-dark-ink);
+}
+html.dark .creation-tools button[aria-pressed="true"],
+html[data-theme="dark"] .creation-tools button[aria-pressed="true"] {
+  border-color: var(--app-primary-edge);
+  background: var(--app-primary-wash);
+  color: var(--app-primary-text);
+}
+html.dark .content-summary,
+html[data-theme="dark"] .content-summary { background: #142a45; color: #bcd7ff; }
+html.dark .content-unit,
+html[data-theme="dark"] .content-unit { border-color: var(--app-dark-line); }
+html.dark .content-unit summary small,
+html[data-theme="dark"] .content-unit summary small { color: var(--app-dark-muted); }
+html.dark .tp-wizard-config .warning,
+html[data-theme="dark"] .tp-wizard-config .warning {
+  border-color: #5c4a26;
+  background: #3c3420;
+  color: #ffd18a;
+}
+html.dark .creation-context-switch > summary,
+html[data-theme="dark"] .creation-context-switch > summary { color: var(--app-primary-text); }
+
+/* ============================================================
+   3. Books / library
+   ============================================================ */
+html.dark main[data-workspace-page="books"] .library,
+html[data-theme="dark"] main[data-workspace-page="books"] .library {
+  --border: var(--app-dark-line);
+  --surface: var(--app-dark-surface);
+  --shelf-edge: var(--app-dark-line);
+  --muted: var(--app-dark-muted);
+  color: var(--app-dark-ink);
+}
+html.dark main[data-workspace-page="books"] .shelf-heading,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-heading {
+  border-color: var(--app-dark-line);
+  background: linear-gradient(to left, #152136, #17273f);
+  box-shadow: 0 1px 2px #00000059;
+}
+html.dark main[data-workspace-page="books"] .shelf-heading h1,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-heading h1 { color: var(--app-dark-ink); }
+html.dark main[data-workspace-page="books"] .shelf-heading h1 span,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-heading h1 span { color: var(--app-primary-text); }
+html.dark main[data-workspace-page="books"] .shelf-controls,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-controls {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-surface);
+  box-shadow: 0 14px 34px #00000059;
+}
+html.dark main[data-workspace-page="books"] .shelf-controls input,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-controls input {
+  background: #101b2e;
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark main[data-workspace-page="books"] .shelf-controls input::placeholder,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-controls input::placeholder { color: #91a3bf; }
+html.dark main[data-workspace-page="books"] .shelf-chips button,
+html.dark main[data-workspace-page="books"] .shelf-scope select,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-chips button,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-scope select {
+  background: var(--app-dark-soft);
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark main[data-workspace-page="books"] .shelf-chips button[aria-pressed="true"],
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-chips button[aria-pressed="true"] {
+  background: var(--app-primary);
+  border-color: transparent;
+  color: #06251a;
+}
+html.dark main[data-workspace-page="books"] .shelf-count,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-count { color: var(--app-dark-muted); }
+html.dark main[data-workspace-page="books"] .library-card,
+html[data-theme="dark"] main[data-workspace-page="books"] .library-card {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-surface);
+  color: var(--app-dark-ink);
+}
+html.dark main[data-workspace-page="books"] .library-card .library-cover,
+html[data-theme="dark"] main[data-workspace-page="books"] .library-card .library-cover { background: var(--app-dark-soft); }
+html.dark main[data-workspace-page="books"] .shelf-card-caption strong,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-card-caption strong { color: var(--app-dark-ink); }
+html.dark main[data-workspace-page="books"] .shelf-card-caption small,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-card-caption small { color: var(--app-dark-muted); }
+html.dark main[data-workspace-page="books"] .library-card .shelf-period,
+html[data-theme="dark"] main[data-workspace-page="books"] .library-card .shelf-period {
+  background: #152136e6;
+  color: var(--app-dark-ink);
+}
+html.dark main[data-workspace-page="books"] .library-card:hover,
+html[data-theme="dark"] main[data-workspace-page="books"] .library-card:hover {
+  background: #182741;
+  border-color: var(--app-primary-edge);
+  box-shadow: 0 16px 34px #00000080;
+}
+html.dark main[data-workspace-page="books"] .library-details,
+html[data-theme="dark"] main[data-workspace-page="books"] .library-details {
+  border-color: var(--app-dark-line);
+  background: linear-gradient(to left, #152136, #17273f);
+}
+html.dark main[data-workspace-page="books"] .shelf-empty,
+html[data-theme="dark"] main[data-workspace-page="books"] .shelf-empty {
+  border-color: var(--app-dark-line);
+  background: var(--app-dark-surface);
+}
+
+/* ============================================================
+   4. Workspace surfaces shared by the remaining /app pages
+   ============================================================ */
+html.dark .workspace .panel,
+html.dark .workspace .card,
+html[data-theme="dark"] .workspace .panel,
+html[data-theme="dark"] .workspace .card {
+  background: var(--app-dark-surface);
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark .workspace :is(.panel, .card) :is(h2, h3, h4, strong),
+html[data-theme="dark"] .workspace :is(.panel, .card) :is(h2, h3, h4, strong) { color: var(--app-dark-ink); }
+html.dark .page-intro h1,
+html[data-theme="dark"] .page-intro h1 { color: var(--app-dark-ink); }
+html.dark .page-intro p,
+html[data-theme="dark"] .page-intro p { color: var(--app-dark-muted); }
+html.dark .workspace :is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="range"], [type="color"]),
+html[data-theme="dark"] .workspace :is(input, select, textarea):not([type="checkbox"], [type="radio"], [type="range"], [type="color"]) {
+  background: #101b2e;
+  border-color: var(--app-dark-line);
+  color: var(--app-dark-ink);
+}
+html.dark .workspace :is(input, textarea)::placeholder,
+html[data-theme="dark"] .workspace :is(input, textarea)::placeholder { color: #91a3bf; }
+
+/* ============================================================
+   5. Dashboard home — stat cards + hero (dark)
+   ============================================================ */
+html.dark .tp-stat-card,
+html[data-theme="dark"] .tp-stat-card {
+  border-color: #24344c;
+  box-shadow: 0 14px 34px #00000059;
+}
+html.dark .tp-stat-card:hover,
+html[data-theme="dark"] .tp-stat-card:hover { border-color: #2f4a6b; }
+html.dark .tp-stat-title,
+html[data-theme="dark"] .tp-stat-title { color: var(--app-dark-ink); }
+html.dark .tp-stat-value,
+html[data-theme="dark"] .tp-stat-value { color: var(--app-dark-ink); }
+html.dark .tp-stat-meta,
+html[data-theme="dark"] .tp-stat-meta { color: var(--app-dark-muted); }
+
+html.dark .tp-stat-mint,
+html[data-theme="dark"] .tp-stat-mint { background: linear-gradient(160deg, #16332d, #152c28); }
+html.dark .tp-stat-indigo,
+html[data-theme="dark"] .tp-stat-indigo { background: linear-gradient(160deg, #1d2440, #1a2138); }
+html.dark .tp-stat-violet,
+html[data-theme="dark"] .tp-stat-violet { background: linear-gradient(160deg, #241f40, #201b38); }
+html.dark .tp-stat-blue,
+html[data-theme="dark"] .tp-stat-blue { background: linear-gradient(160deg, #172a45, #152439); }
+html.dark .tp-stat-rose,
+html[data-theme="dark"] .tp-stat-rose { background: linear-gradient(160deg, #36202c, #2f1c27); }
+html.dark .tp-stat-sand,
+html[data-theme="dark"] .tp-stat-sand { background: linear-gradient(160deg, #332c1c, #2d271a); }
+html.dark .tp-stat-cyan,
+html[data-theme="dark"] .tp-stat-cyan { background: linear-gradient(160deg, #172e38, #142932); }
+html.dark .tp-stat-green,
+html[data-theme="dark"] .tp-stat-green { background: linear-gradient(160deg, #23301f, #1f2b1c); }
+html.dark .tp-stat-peach,
+html[data-theme="dark"] .tp-stat-peach { background: linear-gradient(160deg, #35251f, #2f211c); }
+html.dark .tp-stat-aqua,
+html[data-theme="dark"] .tp-stat-aqua { background: linear-gradient(160deg, #172f34, #14292e); }
+html.dark .tp-stat-tile,
+html[data-theme="dark"] .tp-stat-tile {
+  box-shadow: 0 10px 22px #00000066, inset 0 1px 0 #ffffff12;
+}

@@ -1,0 +1,21 @@
+{
+  "tool": "lesson-plan",
+  "step": "12-share-dialog",
+  "route": "http://127.0.0.1:5271/app/create/lesson-plan",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 2704,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك اختبار تجريبي — المصدر غير معتمد نهائياً مراجعة المعلم DEV ONLY قيّم النسخة v2. ملاحظاتك تحفظ مع السجل وأدلة معايرة الجودة؛ لا تغير الأسئل",
+  "capturedAt": "2026-12-18T21:03:56.787Z",
+  "note": "The teacher can copy the plan or export the approved copy; public publication is unsupported."
+}

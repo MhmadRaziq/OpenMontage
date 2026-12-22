@@ -20,7 +20,10 @@ export interface PilotEventSink {
   record(event: PilotEvent): void;
 }
 const key = "teacher-pilot-events-v1";
-const sessionId = crypto.randomUUID();
+const sessionId =
+  typeof globalThis.crypto?.randomUUID === "function"
+    ? globalThis.crypto.randomUUID()
+    : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
 const localSink: PilotEventSink = {
   record(event) {
     try {

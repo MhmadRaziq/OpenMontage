@@ -1,0 +1,134 @@
+{
+  "rootCause": "Saved JPEG derivatives contain baked-in black background pixels and no alpha channel.",
+  "resolution": "Downloaded the original referenced WebP files byte-for-byte; no conversion, flattening, background removal or illustration changes.",
+  "assets": [
+    {
+      "url": "https://teachpad.in/assets/teachpad-logo.webp",
+      "local": "public/teachpad-original/teachpad-logo.webp",
+      "format": "image/webp",
+      "sha256": "e200ef04f23b3c2f54370b6cf492b663fa20360c4514b409f7af9fab5da496e3",
+      "bytes": 182636,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/teachpad-main-hero-centered.webp",
+      "local": "public/teachpad-original/teachpad-main-hero-centered.webp",
+      "format": "image/webp",
+      "sha256": "f5f5a3aa48f14b2d1848c34c3e14c26ef4dc3a6f78d995073b0113c1a963f6b5",
+      "bytes": 137390,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/ai-tools/showcase-lesson-plan.webp",
+      "local": "public/teachpad-original/showcase-lesson-plan.webp",
+      "format": "image/webp",
+      "sha256": "0274af8a5d3b3ed061ea9e29c47d68d90f1b29e0dd327e6a56b27c3bd3aeca53",
+      "bytes": 64970,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/ai-tools/showcase-worksheet.webp",
+      "local": "public/teachpad-original/showcase-worksheet.webp",
+      "format": "image/webp",
+      "sha256": "13a96de756b5eaa9c6d69464b36e4510d266642363e018c36073f0d2fa7b2d1f",
+      "bytes": 64666,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/ai-tools/showcase-presentation.webp",
+      "local": "public/teachpad-original/showcase-presentation.webp",
+      "format": "image/webp",
+      "sha256": "1e3d36d8270d416e75301b5724250231864d8b2a6e35c5e87c85bd7f3d2e8f08",
+      "bytes": 78390,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/ai-tools/showcase-notes.webp",
+      "local": "public/teachpad-original/showcase-notes.webp",
+      "format": "image/webp",
+      "sha256": "27dabf1173cefb10cbb7a3a272566c95098d2f0772e80456e10dc8f13f9860ca",
+      "bytes": 75046,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/ai-tools/showcase-activity.webp",
+      "local": "public/teachpad-original/showcase-activity.webp",
+      "format": "image/webp",
+      "sha256": "9f6f9ddeb3c658b19fd7cacba1cd2fe46beded23f8a5e3421edd90008aa1607a",
+      "bytes": 67734,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/textbook-grounded-v2.webp",
+      "local": "public/teachpad-original/textbook-grounded-v2.webp",
+      "format": "image/webp",
+      "sha256": "094aa7a7907038eff00f23f2a5a74cbebf2c317acdd8649fa90c14b07233bd2b",
+      "bytes": 65896,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/assets/illustrations/textbook-library-header.webp",
+      "local": "public/teachpad-original/textbook-library-header.webp",
+      "format": "image/webp",
+      "sha256": "570174a66f645282e93d2ec0540703b9e77e813a5c67ba4c9132bb6f68cdac93",
+      "bytes": 60798,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/ai-tools/tool-icons.webp",
+      "local": "public/teachpad-original/tool-icons.webp",
+      "format": "image/webp",
+      "sha256": "5b3cc3e4c4f39a824c766586c1fa59c9208b602cc81a24da627f7af8b84b9937",
+      "bytes": 41322,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/beautiful-content-lesson-plan.webp",
+      "local": "public/teachpad-original/beautiful-content-lesson-plan.webp",
+      "format": "image/webp",
+      "sha256": "0274af8a5d3b3ed061ea9e29c47d68d90f1b29e0dd327e6a56b27c3bd3aeca53",
+      "bytes": 64970,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/output-quality-presentation.webp",
+      "local": "public/teachpad-original/output-quality-presentation.webp",
+      "format": "image/webp",
+      "sha256": "1e3d36d8270d416e75301b5724250231864d8b2a6e35c5e87c85bd7f3d2e8f08",
+      "bytes": 78390,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/school-3d-v2.webp",
+      "local": "public/teachpad-original/school-3d-v2.webp",
+      "format": "image/webp",
+      "sha256": "497eecb90b9077ec45a303c2b1cc09d9b1b2e6191b63e38ed4db1d6c0503d9f6",
+      "bytes": 59244,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/backpack-globe-v2.webp",
+      "local": "public/teachpad-original/backpack-globe-v2.webp",
+      "format": "image/webp",
+      "sha256": "f7fd74cd02863b87e0c881a720d472ca0d00b3c148e66eeb154138f694ef8b12",
+      "bytes": 96756,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/assets/teachpad-footer-logo-cropped.webp",
+      "local": "public/teachpad-original/teachpad-footer-logo-cropped.webp",
+      "format": "image/webp",
+      "sha256": "776b4288779b7ce86b6ef175d26128eb38a14c70f16e709ef667d73f86e331e7",
+      "bytes": 160680,
+      "converted": false
+    },
+    {
+      "url": "https://teachpad.in/landing/worksheet-3d-v2.webp",
+      "local": "public/teachpad-original/worksheet-3d-v2.webp",
+      "format": "image/webp",
+      "sha256": "245cdecd1c1d0b509dc3cedd79711c7bc3b359ec100409d73eed735897e85302",
+      "bytes": 23070,
+      "converted": false
+    }
+  ]
+}

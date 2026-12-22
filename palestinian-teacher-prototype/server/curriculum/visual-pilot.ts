@@ -7,9 +7,12 @@ import { cleanArabic } from "../../src/data/teacher-curriculum.ts";
 import { GenerationError, type GenerationInput } from "../../src/lib/generation-contract.ts";
 import type { Artifact, VisualGroundingProvenance } from "../../src/types.ts";
 import { openAIModels, openAIResponses, type OpenAIModels, type ResponsesAdapter } from "../openai-responses.ts";
+import { nvidiaGeneration } from "../nvidia-generation.ts";
+import { nvidiaGenerationModel } from "../nvidia-model.ts";
 import { ollamaVisualProvider } from "../ollama-provider.ts";
 import { validateDocument } from "../service.ts";
 import { realVisualProvider, type AIProvider, type ModelUsage, type VisualModelInput } from "../visual-provider.ts";
+import { visualDbPath } from "../local/visual-artifacts.ts";
 import { readReconstruction } from "./reconstruction-dev.ts";
 import { pageApproved, sourceHash } from "./text-review.ts";
 import { buildTextbookContext, textbookRepository } from "./textbook.ts";
@@ -27,14 +30,55 @@ export const defaultLimits: Limits = { pages: 12, images: 12, chars: 24000 };
 const fail = (code: string): never => { throw new GenerationError(code); };
 
 export type VisualPilotSettings = {
-  provider?: AIProvider; cachedOpenAI?: { models: OpenAIModels; adapter?: ResponsesAdapter };
+  provider?: AIProvider; cachedOpenAI?: {
+    models: OpenAIModels; adapter?: ResponsesAdapter;
+    /** Exams always generate through OpenAI, even when DEFAULT_GENERATION_PROVIDER=nvidia. */
+    examModels?: OpenAIModels; examAdapter?: ResponsesAdapter;
+  };
   allowUnreviewed: boolean; authorizedExternalUse: boolean; limits: Limits;
 };
 export function visualPilotSettings(env: Record<string, string | undefined>, development: boolean, fixture: boolean): VisualPilotSettings | undefined {
   const localOllama = env.AI_PROVIDER === "ollama";
   const cached = env.AI_PROVIDER === "openai";
-  if (!development || fixture || env.E2E_MOCK_ONLY === "1" || (!localOllama && !cached && env.AI_PROVIDER !== "real")) return;
+  // New: explicit generation provider selection. "nvidia" uses the free NVIDIA
+  // Nemotron model for generation; "openai" uses the OpenAI cached-grounding
+  // provider (Luna/Terra). Defaults to "openai" for backward compatibility.
+  const generationProvider = (env.DEFAULT_GENERATION_PROVIDER ?? "openai").toLowerCase();
+  const useNvidiaGeneration = generationProvider === "nvidia";
+  // Local development may use any explicitly selected provider. Outside
+  // development only the server-keyed cached OpenAI route stays available, so
+  // the real beta deployment keeps working while local Ollama/real modes do not.
+  if (!development && !cached) return;
+  if (fixture || env.E2E_MOCK_ONLY === "1") return;
+  if (!localOllama && !cached && env.AI_PROVIDER !== "real") return;
   const key = env.OPENAI_API_KEY?.trim();
+  const nvidiaKey = env.NVIDIA_API_KEY?.trim();
+  // The pilot ledger caps cumulative reserved spend across providers.
+  const pilotBudgetMicroUsd = (() => {
+    const value = Number(env.OPENAI_PILOT_BUDGET_MICROUSD ?? 1_000_000);
+    if (!Number.isSafeInteger(value) || value < 1 || value > 1_000_000_000) throw new Error("Invalid OPENAI_PILOT_BUDGET_MICROUSD");
+    return value;
+  })();
+  // Provider budget reservations must settle in the same ledger as usage,
+  // artifacts and diagnostics. Defaulting to `visualDbPath()` would silently
+  // split accounting into `data/teacher-platform.sqlite3` whenever the app
+  // runs against another teacher database.
+  const ledgerPath = visualDbPath(env.LOCAL_TEACHER_DB?.trim() || undefined);
+  const openAI = key ? openAIResponses(key, undefined, { path: ledgerPath, limitMicroUsd: pilotBudgetMicroUsd }) : undefined;
+  // NVIDIA adapter is created when generation provider is NVIDIA (not just in development).
+  const nvidiaAdapter = useNvidiaGeneration && nvidiaKey ? nvidiaGeneration(nvidiaKey, undefined, ledgerPath) : undefined;
+  const models = openAIModels(env);
+  // When NVIDIA is the selected generation provider, override the generation
+  // and fallback models to the NVIDIA model. Grounding stays on Terra. Every
+  // document type, Lesson Plan included, follows this same global selection.
+  const effectiveModels = useNvidiaGeneration
+    ? { ...models, generation: nvidiaGenerationModel, fallback: nvidiaGenerationModel }
+    : models;
+  const adapter: ResponsesAdapter | undefined = useNvidiaGeneration ? async (call, measured) => {
+    const selected = call.model === nvidiaGenerationModel ? nvidiaAdapter : openAI;
+    if (!selected) throw new GenerationError("provider_unconfigured");
+    return selected(call, measured);
+  } : openAI;
   const authorizedExternalUse = env.ALLOW_EXTERNAL_TEXTBOOK_AI === "true";
   const bound = (value: string | undefined, fallback: number, upper: number) => {
     const number = Number(value || fallback);
@@ -42,7 +86,14 @@ export function visualPilotSettings(env: Record<string, string | undefined>, dev
     return number;
   };
   return {
-    cachedOpenAI: cached ? { models: openAIModels(env), adapter: key ? openAIResponses(key) : undefined } : undefined,
+    cachedOpenAI: cached ? {
+      models: effectiveModels,
+      adapter: useNvidiaGeneration && !nvidiaAdapter ? undefined : adapter,
+      // Exams (daily/daily_2/monthly/midterm/final) always use OpenAI Luna,
+      // never the free NVIDIA model, regardless of the global provider.
+      examModels: models,
+      examAdapter: openAI,
+    } : undefined,
     provider: localOllama ? ollamaVisualProvider(env.OLLAMA_BASE_URL ?? "http://127.0.0.1:11434", env.OLLAMA_MODEL ?? "qwen3-vl:4b")
       : !cached && key ? realVisualProvider(key, env.OPENAI_MODEL || "gpt-4.1-mini") : undefined,
     allowUnreviewed: env.ALLOW_VISUAL_AI_GROUNDING === "true",
@@ -71,8 +122,10 @@ export async function renderVisualPage(pdf: string, page: number, folder: string
   }
 }
 
-export function resolveVisualGrounding(payload: unknown, allowUnreviewed: boolean, repository = textbookRepository()) {
-  const context = buildTextbookContext(payload, allowUnreviewed, repository, true);
+type VisualSourceRepository = Pick<ReturnType<typeof textbookRepository>, "source" | "audited">
+  & Pick<NonNullable<Parameters<typeof buildTextbookContext>[2]>, "getLessonSource" | "tree" | "index" | "units">;
+export function resolveVisualGrounding(payload: unknown, allowUnreviewed: boolean, repository: VisualSourceRepository = textbookRepository()) {
+  const context = buildTextbookContext(payload, allowUnreviewed, repository as any, true);
   const { assignmentId, bookEditionId, fileSha256, rights } = repository.source;
   const pages: PageSource[] = context.pages.map((page) => {
     const audit = repository.audited[page.page - 1];
@@ -210,8 +263,9 @@ export function assembleVisualArtifact(sources: Grounding, provider: Pick<AIProv
   const document = documents[0];
   const included = units.filter((unit) => lessons.some((lesson) => lesson.unitId === unit.id));
   const now = new Date().toISOString();
+  const orderedRows = config.rows ?? [];
   const questions = documents.flatMap((part) => part.questions).sort((a, b) =>
-    config.rows.findIndex((row) => row.type === a.type) - config.rows.findIndex((row) => row.type === b.type));
+    orderedRows.findIndex((row) => row.type === a.type) - orderedRows.findIndex((row) => row.type === b.type));
   if (context.task === "exam" && questions.reduce((sum, question) => sum + question.marks, 0) !== config.target)
     return fail("invalid_output");
   const selected = lessons.find((lesson) => lesson.id === anchor.lesson?.id) ?? lessons[0];

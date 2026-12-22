@@ -1,12 +1,11 @@
 /**
  * Fresh Teacher Onboarding V1
  *
- * 5-step flow:
+ * 4-step flow:
  * 1. الصف (Grade)
  * 2. المسار/التخصص (Track/Specialization) — if needed
  * 3. المواد التي يدرسها (Subjects taught)
- * 4. الفصل الدراسي (Semester)
- * 5. دخول المنصة (Enter platform)
+ * 4. دخول المنصة (Enter platform)
  *
  * Requirements:
  * - Multiple grades/subjects supported
@@ -21,7 +20,7 @@
  * - No provider calls
  */
 import { useEffect, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, Check, GraduationCap, School, BookOpen, Calendar, CheckCircle } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, GraduationCap, School, BookOpen, CheckCircle } from "lucide-react";
 import { useTeachingChoices } from "../../data/use-teacher-curriculum";
 import { cleanArabic, decodeTeachingPath, encodeTeachingPath, type Label } from "../../data/teacher-curriculum";
 import { type TeacherAccount, type TeacherSetup } from "./model";
@@ -30,13 +29,12 @@ const headings = [
   ["ما الصف الذي تدرسه؟", "سنخصص المحتوى والأدوات للصف المحدد."],
   ["ما المسار/التخصص؟", "اختر المسار التعليمي إن وجد (صناعي، مهني، عام، إلخ)."],
   ["ما المواد التي تدرسها؟", "اختر مادة أو أكثر — سيتم تحميل الكتاب الصحيح تلقائيًا."],
-  ["ما الفصل الدراسي؟", "الفصل الأول أو الثاني أو سنوي."],
   ["أهلاً بك في منصة المعلم", "اضغط \"ابدأ الآن\" للدخول إلى مساحة العمل."],
 ] as const;
-const numbers = ["١", "٢", "٣", "٤", "٥"];
+const numbers = ["١", "٢", "٣", "٤"];
 
 function OnboardingArtV1({ step }: { step: number }) {
-  const Central = step === 1 ? GraduationCap : step === 2 ? School : step === 3 ? BookOpen : step === 4 ? Calendar : CheckCircle;
+  const Central = step === 1 ? GraduationCap : step === 2 ? School : step === 3 ? BookOpen : CheckCircle;
   return <aside className={`auth-art onboarding-art auth-art-step-${step}`} aria-hidden="true">
     <div className="onboard-orbit orbit-outer" />
     <div className="onboard-orbit orbit-inner" />
@@ -44,7 +42,7 @@ function OnboardingArtV1({ step }: { step: number }) {
       <Central size={100} strokeWidth={1.2} />
       <span className="onboard-art-line" />
     </div>
-    {step < 5 && <>
+    {step < 4 && <>
       <div className="onboard-float float-upper"><div className="onboard-float-icon" style={{ background: step === 1 ? "var(--blue-500)" : step === 2 ? "var(--violet-500)" : step === 3 ? "var(--mint-500)" : "var(--rose-500)" }} /></div>
       <div className="onboard-float float-lower"><div className="onboard-float-icon" style={{ background: step === 1 ? "var(--mint-500)" : step === 2 ? "var(--rose-500)" : step === 3 ? "var(--blue-500)" : "var(--violet-500)" }} /></div>
     </>}
@@ -61,7 +59,7 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
 
   const [setup, setSetup] = useState<TeacherSetup>(() => ({
     ...account.setup,
-    step: account.setup.completed ? 5 : account.setup.step,
+    step: account.setup.completed ? 4 : account.setup.step,
   }));
 
   const [busy, setBusy] = useState(false);
@@ -72,7 +70,6 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
   const [branchId, setBranchId] = useState("");
   const [specializationId, setSpecializationId] = useState("");
   const [subjectIds, setSubjectIds] = useState<string[]>([]);
-  const [semester, setSemester] = useState<string>("");
 
   const unique=(rows:(Label|undefined)[])=>[...new Map(rows.flatMap(row=>row?[[row.id,row] as const]:[])).values()];
   const grades=unique((choices??[]).map(c=>c.grade));
@@ -107,7 +104,6 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
     if (step === 1 && !gradeId) { valid = false; setOnboardError("اختر صفًا للمتابعة."); }
     else if (step === 2 && branches.length > 0 && !branchId) { valid = false; setOnboardError("اختر فرعًا/مسارًا للمتابعة."); }
     else if (step === 3 && subjectIds.length === 0) { valid = false; setOnboardError("اختر مادة واحدة على الأقل."); }
-    else if (step === 4 && !semester) { valid = false; setOnboardError("اختر فصلًا دراسيًا."); }
 
     if (!valid) { setBusy(false); return; }
 
@@ -126,10 +122,6 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
       );
       teachingPairs = [...teachingPairs.filter(p => !subjectIds.some(s => p.includes(s))), ...newPairs];
     }
-    if (step === 4) {
-      // Semester is stored in activeScope, not teachingPairs
-    }
-
     const next = {
       ...setup,
       step: nextStep,
@@ -157,7 +149,7 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
   if (!choices) return <main className="auth-page auth-centered"><div className="auth-status" role="status">جارٍ تحميل المنهاج...</div></main>;
 
   // If onboarding completed, redirect to app
-  if (setup.completed && step === 5) {
+  if (setup.completed && step === 4) {
     return <><script dangerouslySetInnerHTML={{ __html: "location.replace('/app');" }} /></>;
   }
 
@@ -171,7 +163,7 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
               {index + 1 < step ? <Check size={17} aria-label={`اكتملت الخطوة ${number}`} /> : number}
             </li>)}
           </ol>
-          <span>الخطوة {numbers[step - 1]} من ٥</span>
+          <span>الخطوة {numbers[step - 1]} من ٤</span>
         </div>
         <section className="onboard-step" aria-labelledby="onboard-title">
           <div className="auth-heading">
@@ -222,33 +214,8 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
               {subjectIds.length === 0 && <p className="onboard-hint">اختر مادة واحدة على الأقل للمتابعة.</p>}
             </div>}
 
-            {/* Step 4: Semester */}
-            {step === 4 && <div className="onboard-section">
-              <div className="onboard-label">الفصل الدراسي</div>
-              <div className="onboard-options">
-                <button type="button" className={`onboard-option ${semester === "1" ? "selected" : ""}`}
-                  aria-pressed={semester === "1"} onClick={() => setSemester("1")}>
-                  <Calendar size={24} className="onboard-icon" />
-                  <span>الفصل الدراسي الأول</span>
-                  {semester === "1" && <Check className="onboard-check" size={18} />}
-                </button>
-                <button type="button" className={`onboard-option ${semester === "2" ? "selected" : ""}`}
-                  aria-pressed={semester === "2"} onClick={() => setSemester("2")}>
-                  <Calendar size={24} className="onboard-icon" />
-                  <span>الفصل الدراسي الثاني</span>
-                  {semester === "2" && <Check className="onboard-check" size={18} />}
-                </button>
-                <button type="button" className={`onboard-option ${semester === "year" ? "selected" : ""}`}
-                  aria-pressed={semester === "year"} onClick={() => setSemester("year")}>
-                  <Calendar size={24} className="onboard-icon" />
-                  <span>سنوي (الفصلان)</span>
-                  {semester === "year" && <Check className="onboard-check" size={18} />}
-                </button>
-              </div>
-            </div>}
-
-            {/* Step 5: Welcome */}
-            {step === 5 && <div className="onboard-section onboard-welcome">
+            {/* Step 4: Welcome */}
+            {step === 4 && <div className="onboard-section onboard-welcome">
               <div className="welcome-content">
                 <CheckCircle size={64} className="welcome-icon" />
                 <h2>أهلاً بك في منصة المعلم</h2>
@@ -266,12 +233,12 @@ export function OnboardingV1({ account, save }: OnboardingV1Props) {
         <footer className="onboard-actions">
           {step === 1 ? <button className="auth-secondary" disabled={busy} onClick={() => void advance(2, false)}>تخطي الآن</button>
             : <button className="auth-secondary" disabled={busy} onClick={() => void advance(step - 1, false)}><ArrowRight size={16} /> رجوع</button>}
-          {step > 1 && step < 5 && <button className="auth-text" disabled={busy} onClick={() => void advance(step + 1, step === 4)}>
+          {step > 1 && step < 4 && <button className="auth-text" disabled={busy} onClick={() => void advance(step + 1, false)}>
             تخطي
           </button>}
-          <button className="auth-primary" disabled={busy || (step === 1 && !gradeId) || (step === 2 && branches.length > 0 && !branchId) || (step === 3 && subjectIds.length === 0) || (step === 4 && !semester)}
-            onClick={() => void advance(step === 5 ? 5 : Math.min(step + 1, 5), step === 5)}>
-            {step === 5 ? "ابدأ الآن" : "متابعة"} <ArrowLeft size={17} />
+          <button className="auth-primary" disabled={busy || (step === 1 && !gradeId) || (step === 2 && branches.length > 0 && !branchId) || (step === 3 && subjectIds.length === 0)}
+            onClick={() => void advance(step === 4 ? 4 : Math.min(step + 1, 4), step === 4)}>
+            {step === 4 ? "ابدأ الآن" : "متابعة"} <ArrowLeft size={17} />
           </button>
         </footer>
       </div>

@@ -3,6 +3,7 @@ import {
   type AssessmentBlueprint,
 } from "../../src/assessment-style/index.ts";
 import { GenerationError, resolveLiveDocumentType } from "../../src/lib/generation-contract.ts";
+import { isSchoolAssessment } from "../../src/assessment-style/school-assessments.ts";
 import {
   planTeacherWorksheetGeneration,
   type GroundingPackLookup,
@@ -119,9 +120,10 @@ export function monthlyExamDocumentFromScope(scope: Grounding): import("../../sr
 export function monthlyExamRequestFromScope(scope: Grounding): TeacherMonthlyExamRequest {
   const input = scope.context?.input;
   const selection = input?.selection ?? {};
+  const documentType = isSchoolAssessment(input?.documentType) ? input!.documentType : "monthly_exam";
   return {
     task: "exam",
-    documentType: "monthly_exam",
+    documentType,
     selection: {
       ...(selection.gradeId ? { gradeId: selection.gradeId } : {}),
       ...(selection.subjectId ? { subjectId: selection.subjectId } : {}),
@@ -205,6 +207,7 @@ export function planLiveRouteWorksheet(options: {
   packs: LessonGroundingPack[];
   model: string;
   unitLabelAr?: string;
+  exactQuestionMix?: boolean;
 }): LiveRouteDryRun {
   const pack = options.packs.find((entry) => entry.lessonId === options.scope.context.config.lessonIds[0]) ?? options.packs[0];
   const lookup: GroundingPackLookup = (lessonId) => pack?.lessonId === lessonId
@@ -212,6 +215,7 @@ export function planLiveRouteWorksheet(options: {
     : { status: "MISS", reason: "No cached grounding pack for this lesson." };
   return planTeacherWorksheetGeneration({
     request: teacherWorksheetRequestFromScope(options.scope),
+    exactQuestionMix: options.exactQuestionMix,
     lookup,
     model: options.model,
     ...(options.unitLabelAr ? { unitLabelAr: options.unitLabelAr } : {}),
@@ -224,6 +228,8 @@ export function planMonthlyExamLiveRouteFromScope(options: {
   model: string;
   unitLabelAr?: string;
   enabled?: boolean;
+  /** Defaults to true: a live request always compiles the teacher's selected mix. */
+  exactQuestionMix?: boolean;
   repository?: { getLessonGroundingReadiness: (id: string) => { lessonGroundingReady: boolean; reason?: string } };
   /** Source-readiness lookup override (e.g. verified development sources). Defaults to the textbook repository review readiness. */
   readiness?: MonthlyExamReadinessLookup;
@@ -236,6 +242,7 @@ export function planMonthlyExamLiveRouteFromScope(options: {
     readiness: options.readiness ?? monthlyExamReadinessLookupFromRepository(scope, repository),
     enabled: options.enabled ?? monthlyExamLiveGenerationEnabled,
     model: options.model,
+    exactQuestionMix: options.exactQuestionMix ?? true,
     ...(options.unitLabelAr ? { unitLabelAr: options.unitLabelAr } : {}),
   });
 }
@@ -282,7 +289,7 @@ export function liveRouteGates(options: {
   const compilerPacks = packs.map((entry) => compilerPackFromLessonPack(entry));
   const compiledPrompt = { responseSchema: plan.compiledPromptPreview.responseSchema } as CompiledAssessmentPrompt;
   const blueprint: AssessmentBlueprint = plan.blueprint;
-  return runAssessmentValidationGates({
+  const result=runAssessmentValidationGates({
     response: options.response,
     compiledPrompt,
     blueprint,
@@ -293,6 +300,7 @@ export function liveRouteGates(options: {
     requestedDuration: plan.teacherRequest.config.duration,
     requestedQuestionCount: plan.teacherSelection.requestedQuestionCount,
   });
+  return result;
 }
 
 export function gradeAndSubjectFromScope(scope: Grounding) {

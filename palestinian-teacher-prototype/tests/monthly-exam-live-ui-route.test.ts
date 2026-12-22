@@ -22,10 +22,10 @@ import { visualDbPath } from "../server/local/visual-artifacts.ts";
 import { defaultOpenAIModels, openAIResponses, type ResponsesAdapter } from "../server/openai-responses.ts";
 import {
   assessmentResponseSchemaVersion,
-  grade8ScienceMonthlyExamResponse,
   monthlyExamPromptCompilerVersion,
   monthlyExamQualityValidatorVersion,
 } from "../src/assessment-generation/index.ts";
+import { monthlyExactMixResponse } from "./fixtures/monthly-exact-mix-response.ts";
 import { adaptArtifactToAssessmentDocument } from "../src/document-engine/adapter.ts";
 import { demoAssessmentProfile } from "../src/document-engine/fixtures.ts";
 import { renderAssessmentDocument } from "../src/document-engine/renderer.ts";
@@ -137,7 +137,7 @@ function fakeMonthlyAdapter(options: {
     return Response.json({
       status: "completed",
       model: body.model,
-      output_text: JSON.stringify(options.response ?? grade8ScienceMonthlyExamResponse),
+      output_text: JSON.stringify(options.response ?? monthlyExactMixResponse()),
       output: [],
       usage: { input_tokens: 100, input_tokens_details: { cached_tokens: 0 }, output_tokens: 20 },
     });
@@ -271,9 +271,9 @@ test("dev:server startup reads the canary from an env file into real process.env
 
 test("startup config handoff leaves the Worksheet V2.1 route unchanged", () => {
   const books = readFileSync("server/curriculum/books.ts", "utf8");
-  assert.match(books, /if \(documentType !== "worksheet"\) throw new GenerationError\("unsupported_document_type"\)/u);
+  assert.match(books, /if \(documentType !== "worksheet" && !lessonPlan\) throw new GenerationError\("unsupported_document_type"\)/u);
   assert.match(books, /await generateCachedOpenAI\(grounding, resolved\.pdf, settings\.limits, models, adapter, store, principal\.id,/u);
-  assert.match(books, /useAssessmentEngine: !options\.resolveGrounding/u);
+  assert.match(books, /useAssessmentEngine: !lessonPlan && !options\.resolveGrounding/u);
   assert.doesNotMatch(books, /monthlyExamLiveGenerationEnabledFromEnv/u);
 });
 
@@ -298,10 +298,10 @@ test("teacher UI builder sends explicit monthly documentType and leaves workshee
   assert.match(main, /developmentAllowed \? buildTeacherGenerationRequest : buildLiveTeacherGenerationRequest/u);
   assert.doesNotMatch(main, /setup\(type, curriculumFixtureMode \? selection : officialSelection\)/u);
   assert.match(main, /const creationTasks = tasks/u);
-  assert.match(main, /monthlyExamCreateHref\(location\.search\)/u);
+  assert.doesNotMatch(main, /monthlyExamCreateHref\(location\.search\)/u);
   assert.match(main, /if \(id === "exam"\) history\.replaceState\(null, "", examCreateHref\(location\.search\)\)/u);
-  // SmartSelector forwards lesson/unit coordinates directly; keep the subtype guard.
-  assert.match(main, /setupIntent\(requestedTask, \{ \.\.\.officialSelection, lessonId, unitId \}, requestedDocumentType\)/u);
+  // Lesson selection preserves the requested exam subtype through setup.
+  assert.match(main, /setupIntent\(requestedTask, selection, requestedDocumentType\)/u);
   assert.match(main, /setupIntent\(type, chosen, requestedDocumentType\)/u);
   assert.match(main, /addEventListener\("popstate", syncDocumentTypeFromLocation\)/u);
   assert.match(main, /data-testid="document-type-indicator"/u);
@@ -321,10 +321,7 @@ test("teacher UI builder sends explicit monthly documentType and leaves workshee
   assert.match(setupIntent, /if \(task === "exam"\) setup\(\{ task, documentType, selection \}\)/u);
   assert.match(setupIntent, /else setup\(\{ task, selection \}\)/u);
 
-  const monthlyEntry = main.match(/function openMonthlyExam\(\) \{[\s\S]*?\n  \}/u)?.[0] ?? "";
-  assert.match(monthlyEntry, /setRequestedTask\("exam"\)/u);
-  assert.match(monthlyEntry, /history.replaceState\(null, "", monthlyExamCreateHref\(location.search\)\)/u);
-  assert.doesNotMatch(monthlyEntry, /setDocumentType\(/u);
+  assert.doesNotMatch(main, /function openMonthlyExam\(\)/u);
 });
 
 test("exam setup input requires an explicit documentType", () => {
@@ -353,12 +350,12 @@ test("monthly create route carries the subtype through query state", () => {
 
 test("exam type mapping exposes school assessments and preserves monthly", () => {
   assert.deepEqual(examTypeOptions.map((option) => option.value), [
-    "daily_exam", "monthly_exam", "daily_exam_2", "midterm_exam", "final_exam",
+    "daily_exam", "monthly_exam", "daily_exam_2", "final_exam", "midterm_exam",
   ]);
   assert.deepEqual(examTypeOptions.map((option) => option.labelAr), [
-    "يومي 1", "اختبار شهري", "يومي 2", "اختبار نصفي", "اختبار نهائي",
+    "يومي 1", "اختبار شهري", "يومي 2", "اختبار نهائي", "اختبار نصفي",
   ]);
-  assert.deepEqual(examTypeOptions.map((option) => option.enabled), [true, true, true, false, true]);
+  assert.deepEqual(examTypeOptions.map((option) => option.enabled), [true, true, true, true, false]);
   assert.equal(supportedExamDocumentType, "monthly_exam");
   assert.equal(examTypeLabel("monthly_exam"), "اختبار شهري");
   assert.equal(examTypeLabel("midterm_exam"), "اختبار نصفي");
@@ -495,7 +492,7 @@ test("flag ON reaches fake Luna once through the exact UI body and persists a mo
   assert.equal(engine.qualityValidatorVersion, monthlyExamQualityValidatorVersion);
   assert.equal(engine.responseSchemaVersion, assessmentResponseSchemaVersion);
   assert.equal(engine.adapterVersion, "assessment-response-adapter-v2.1");
-  assert.equal(engine.blueprintSections, 3);
+  assert.equal(engine.blueprintSections, 4);
   assert.notEqual(engine.validationStatus, "FAIL");
   assert.deepEqual(calls, { luna: 1, terra: 0, total: 1 });
 
@@ -581,9 +578,9 @@ test("monthly live route reuses the guarded provider path without a dry-run term
   assert.match(cached, /generateMonthlyExam/u);
   assert.match(cached, /reconcileMonthlyExamResponse/u);
   assert.match(cached, /liveRouteGates\(\{ response: value, plan, pack, grade, subject \}\)/u);
-  const components = readFileSync("src/components.tsx", "utf8");
-  assert.match(components, /assessmentDocumentType === "monthly_exam"/u);
-  assert.match(components, /template: assessmentDocumentType/u);
+  const printDocument = readFileSync("src/document-engine/exam-print.ts", "utf8");
+  assert.match(printDocument, /assessmentDocumentType === "monthly_exam"/u);
+  assert.match(printDocument, /template: assessmentDocumentType/u);
 });
 
 test("flag ON with an invalid cached pack blocks before any provider", async (t) => {
@@ -614,8 +611,8 @@ test("flag ON with an invalid provider response persists no monthly artifact", a
   const profileDb = join(dir, "profiles.sqlite3");
   const artifactsDb = visualDbPath(profileDb);
   if (!seedValidCache(artifactsDb)) { t.skip("no installed cached GroundingPack"); return; }
-  const invalid = JSON.parse(JSON.stringify(grade8ScienceMonthlyExamResponse)) as typeof grade8ScienceMonthlyExamResponse;
-  invalid.metadata!.documentType = "worksheet";
+  const invalid = monthlyExactMixResponse() as { metadata: Record<string, unknown> };
+  invalid.metadata.documentType = "worksheet";
   const calls = { luna: 0, terra: 0, total: 0 };
   const token = "66666666-6666-4666-8666-666666666666";
   const result = await post(roundTrip(interceptedUiBody), {

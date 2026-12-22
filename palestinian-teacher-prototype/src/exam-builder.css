@@ -350,37 +350,41 @@
   }
 
   .exam-header-preview-sheet .assessment-exam-grid {
-    grid-template-columns: 1fr 1.2fr 1fr;
     border: 1px solid #222;
   }
 
   .exam-header-preview-sheet .assessment-exam-cell {
     min-block-size: 0;
-    padding: 4px;
+    padding: 2px 4px;
     font-size: 8px;
   }
 
   .exam-header-preview-sheet .assessment-exam-crest {
     inline-size: auto;
     block-size: 30px;
-    margin-block-end: 2px;
+    margin-block-end: 0;
   }
 
-  .exam-header-preview-sheet .assessment-exam-cell h1 {
-    margin: 2px 0 4px;
-    font-size: 11px;
+  .exam-header-preview-sheet .assessment-exam-title-row {
+    padding: 2px 4px;
+  }
+
+  .exam-header-preview-sheet .assessment-exam-title-row h1 {
+    font-size: 10px;
+  }
+
+  .exam-header-preview-sheet .assessment-exam-total {
+    font-size: 8px;
+  }
+
+  .exam-header-preview-sheet .assessment-exam-meta {
+    padding: 1px 4px;
+    font-size: 8px;
   }
 
   .exam-header-preview-sheet .assessment-field {
     margin: 1px 0;
     white-space: normal;
-  }
-
-  .exam-header-preview-sheet .assessment-exam-scope {
-    gap: 2px 8px;
-    padding-block-start: 2px;
-    margin-block-start: 2px;
-    font-size: 8px;
   }
 
   .exam-header-preview-sheet .assessment-student-row {

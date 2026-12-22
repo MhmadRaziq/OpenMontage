@@ -1,0 +1,161 @@
+{
+  "tool": "Writing Assistant",
+  "status": "captured",
+  "steps": [
+    {
+      "id": "01-input",
+      "label": "Input",
+      "route": "https://teachpad.in/dashboard/writing-assistant",
+      "transition": {
+        "type": "entry"
+      },
+      "resultState": "Input",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "01-input/viewport.png",
+        "fullPageScreenshot": "01-input/full-page.png",
+        "htmlSnapshot": "01-input/index.html",
+        "domStructure": "01-input/dom-structure.json",
+        "layout": "01-input/layout.json",
+        "cssDirectory": "01-input/css/",
+        "stylesheetReferences": "01-input/stylesheet-refs.json",
+        "animationEvidence": "01-input/animations.json",
+        "visibleText": "01-input/visible-text.txt",
+        "formValues": "01-input/form-values.json",
+        "buttons": "01-input/buttons.json",
+        "networkEndpoints": "01-input/network-endpoints.json",
+        "stateMetadata": "01-input/state.json"
+      }
+    },
+    {
+      "id": "02-parent-communication",
+      "label": "Parent Communication",
+      "route": "https://teachpad.in/dashboard/writing-assistant",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "01-input"
+      },
+      "resultState": "Parent Communication",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "02-parent-communication/viewport.png",
+        "fullPageScreenshot": "02-parent-communication/full-page.png",
+        "htmlSnapshot": "02-parent-communication/index.html",
+        "domStructure": "02-parent-communication/dom-structure.json",
+        "layout": "02-parent-communication/layout.json",
+        "cssDirectory": "02-parent-communication/css/",
+        "stylesheetReferences": "02-parent-communication/stylesheet-refs.json",
+        "animationEvidence": "02-parent-communication/animations.json",
+        "visibleText": "02-parent-communication/visible-text.txt",
+        "formValues": "02-parent-communication/form-values.json",
+        "buttons": "02-parent-communication/buttons.json",
+        "networkEndpoints": "02-parent-communication/network-endpoints.json",
+        "stateMetadata": "02-parent-communication/state.json"
+      }
+    },
+    {
+      "id": "03-message-input",
+      "label": "Message Input",
+      "route": "https://teachpad.in/dashboard/writing-assistant",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "02-parent-communication"
+      },
+      "resultState": "Message Input",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "03-message-input/viewport.png",
+        "fullPageScreenshot": "03-message-input/full-page.png",
+        "htmlSnapshot": "03-message-input/index.html",
+        "domStructure": "03-message-input/dom-structure.json",
+        "layout": "03-message-input/layout.json",
+        "cssDirectory": "03-message-input/css/",
+        "stylesheetReferences": "03-message-input/stylesheet-refs.json",
+        "animationEvidence": "03-message-input/animations.json",
+        "visibleText": "03-message-input/visible-text.txt",
+        "formValues": "03-message-input/form-values.json",
+        "buttons": "03-message-input/buttons.json",
+        "networkEndpoints": "03-message-input/network-endpoints.json",
+        "stateMetadata": "03-message-input/state.json"
+      }
+    },
+    {
+      "id": "04-generating",
+      "label": "Generating",
+      "route": "https://teachpad.in/dashboard/writing-assistant",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "03-message-input"
+      },
+      "resultState": "Generating",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "04-generating/viewport.png",
+        "fullPageScreenshot": "04-generating/full-page.png",
+        "htmlSnapshot": "04-generating/index.html",
+        "domStructure": "04-generating/dom-structure.json",
+        "layout": "04-generating/layout.json",
+        "cssDirectory": "04-generating/css/",
+        "stylesheetReferences": "04-generating/stylesheet-refs.json",
+        "animationEvidence": "04-generating/animations.json",
+        "visibleText": "04-generating/visible-text.txt",
+        "formValues": "04-generating/form-values.json",
+        "buttons": "04-generating/buttons.json",
+        "networkEndpoints": "04-generating/network-endpoints.json",
+        "stateMetadata": "04-generating/state.json"
+      }
+    },
+    {
+      "id": "05-editor",
+      "label": "Editor",
+      "route": "https://teachpad.in/dashboard/writing-assistant",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "04-generating"
+      },
+      "resultState": "Editor",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "05-editor/viewport.png",
+        "fullPageScreenshot": "05-editor/full-page.png",
+        "htmlSnapshot": "05-editor/index.html",
+        "domStructure": "05-editor/dom-structure.json",
+        "layout": "05-editor/layout.json",
+        "cssDirectory": "05-editor/css/",
+        "stylesheetReferences": "05-editor/stylesheet-refs.json",
+        "animationEvidence": "05-editor/animations.json",
+        "visibleText": "05-editor/visible-text.txt",
+        "formValues": "05-editor/form-values.json",
+        "buttons": "05-editor/buttons.json",
+        "networkEndpoints": "05-editor/network-endpoints.json",
+        "stateMetadata": "05-editor/state.json"
+      }
+    },
+    {
+      "id": "06-pdf-download",
+      "label": "Pdf Download",
+      "route": "https://teachpad.in/dashboard/writing-assistant",
+      "transition": {
+        "type": "in-place-ui-state",
+        "from": "05-editor"
+      },
+      "resultState": "Download action captured; no confirmation toast observed.",
+      "captureCompleteness": "Complete; all requested evidence files present",
+      "evidence": {
+        "viewportScreenshot": "06-pdf-download/viewport.png",
+        "fullPageScreenshot": "06-pdf-download/full-page.png",
+        "htmlSnapshot": "06-pdf-download/index.html",
+        "domStructure": "06-pdf-download/dom-structure.json",
+        "layout": "06-pdf-download/layout.json",
+        "cssDirectory": "06-pdf-download/css/",
+        "stylesheetReferences": "06-pdf-download/stylesheet-refs.json",
+        "animationEvidence": "06-pdf-download/animations.json",
+        "visibleText": "06-pdf-download/visible-text.txt",
+        "formValues": "06-pdf-download/form-values.json",
+        "buttons": "06-pdf-download/buttons.json",
+        "networkEndpoints": "06-pdf-download/network-endpoints.json",
+        "stateMetadata": "06-pdf-download/state.json"
+      }
+    }
+  ]
+}

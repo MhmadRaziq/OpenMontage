@@ -1,0 +1,187 @@
+{
+  "generatedAt": "2026-12-08T11:37:58.465Z",
+  "totalArchetypes": 9,
+  "coverage": [
+    {
+      "archetypeId": "EARLY_PRIMARY",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [],
+      "booksInCohort": 1,
+      "booksWithStructure": 1,
+      "booksWithReadyLessons": 1,
+      "applicableTools": [
+        "worksheet",
+        "lesson_plan"
+      ]
+    },
+    {
+      "archetypeId": "HUMANITIES_SOCIAL",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 1,
+      "booksWithStructure": 0,
+      "booksWithReadyLessons": 0,
+      "applicableTools": [
+        "worksheet"
+      ]
+    },
+    {
+      "archetypeId": "LANGUAGE_ARABIC",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 6,
+      "booksWithStructure": 0,
+      "booksWithReadyLessons": 0,
+      "applicableTools": [
+        "worksheet"
+      ]
+    },
+    {
+      "archetypeId": "LANGUAGE_ENGLISH",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 1,
+      "booksWithStructure": 0,
+      "booksWithReadyLessons": 0,
+      "applicableTools": [
+        "worksheet"
+      ]
+    },
+    {
+      "archetypeId": "ISLAMIC_STUDIES",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 5,
+      "booksWithStructure": 1,
+      "booksWithReadyLessons": 1,
+      "applicableTools": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ]
+    },
+    {
+      "archetypeId": "MATHEMATICS",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 3,
+      "booksWithStructure": 0,
+      "booksWithReadyLessons": 0,
+      "applicableTools": [
+        "worksheet"
+      ]
+    },
+    {
+      "archetypeId": "COMPUTER_TECHNOLOGY",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 2,
+      "booksWithStructure": 1,
+      "booksWithReadyLessons": 1,
+      "applicableTools": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ]
+    },
+    {
+      "archetypeId": "VOCATIONAL_THEORY",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 3,
+      "booksWithStructure": 0,
+      "booksWithReadyLessons": 0,
+      "applicableTools": [
+        "worksheet"
+      ]
+    },
+    {
+      "archetypeId": "SCIENCE",
+      "supportedDocumentTypes": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ],
+      "supportedAssessmentTypes": [
+        "daily_exam",
+        "monthly_exam",
+        "daily_exam_2",
+        "final_exam"
+      ],
+      "booksInCohort": 1,
+      "booksWithStructure": 1,
+      "booksWithReadyLessons": 1,
+      "applicableTools": [
+        "worksheet",
+        "exam",
+        "lesson_plan"
+      ]
+    }
+  ]
+}

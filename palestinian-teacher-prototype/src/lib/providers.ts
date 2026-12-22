@@ -69,6 +69,7 @@ export const failureMessage: Record<string, string> = {
   monthly_exam_disabled: "إنشاء الاختبار الشهري غير متاح حالياً.",
   unsupported_document_type: "نوع المستند هذا غير مدعوم للإنشاء.",
   document_type_required: "يرجى اختيار نوع الاختبار قبل المتابعة.",
+  practical_assessment_type_required: "اختر نوع تقييم التدريب العملي قبل الإنشاء، ثم تابع دروسك المحددة.",
   grounding_pack_missing: "النسخة المعتمدة من مادة الدرس غير متاحة حالياً.",
   MULTI_LESSON_MONTHLY_EXAM_NOT_YET_ENABLED: "الاختبار الشهري يدعم درساً واحداً حالياً. اختر درساً واحداً.",
   provider_unconfigured: "خدمة الإنشاء غير مهيأة.",

@@ -1,0 +1,232 @@
+name: CI — Palestinian Teacher Prototype
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+  checks: write
+
+env:
+  NODE_VERSION: "22"
+  FORCE_COLOR: "1"
+
+jobs:
+  typecheck:
+    name: TypeCheck
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: TypeCheck
+        run: npm run typecheck --prefix palestinian-teacher-prototype
+
+  lint:
+    name: Lint
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Lint
+        run: npm run lint --prefix palestinian-teacher-prototype
+
+  test:
+    name: Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Unit Tests
+        run: npm run test --prefix palestinian-teacher-prototype
+
+  e2e:
+    name: E2E Tests (Headless)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Build
+        run: npm run build --prefix palestinian-teacher-prototype
+      - name: Start dev server
+        run: |
+          cd palestinian-teacher-prototype
+          npm run dev:server &
+          sleep 10
+      - name: Install Playwright browsers
+        run: npx playwright install --with-deps chromium --prefix palestinian-teacher-prototype
+      - name: E2E Tests (headless)
+        run: npx playwright test --config palestinian-teacher-prototype/playwright.config.ts --project=chromium --headed=false
+      - name: Upload test artifacts
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-test-results
+          path: palestinian-teacher-prototype/test-results/
+          retention-days: 7
+
+  route-inventory:
+    name: Route Inventory Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Route Inventory Check
+        run: |
+          cd palestinian-teacher-prototype
+          node --experimental-strip-types scripts/route-inventory-check.ts
+
+  contract-tests:
+    name: Contract Tests (Objectives 1-4)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Run Contract Tests
+        run: npm run test --prefix palestinian-teacher-prototype -- --test-name-pattern="contract|dispatcher|grounding|idempotency|catalog|resolver"
+
+  validation-policy:
+    name: Validation Policy Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Validation Policy Tests
+        run: npm run test --prefix palestinian-teacher-prototype -- --test-name-pattern="validation"
+
+  idempotency:
+    name: Idempotency Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Idempotency Tests
+        run: npm run test --prefix palestinian-teacher-prototype -- --test-name-pattern="idempotency"
+
+  grounding:
+    name: Grounding Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Grounding Tests
+        run: npm run test --prefix palestinian-teacher-prototype -- --test-name-pattern="grounding"
+
+  catalog:
+    name: Catalog Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Catalog Tests
+        run: npm run test --prefix palestinian-teacher-prototype -- --test-name-pattern="catalog"
+
+  subject-resolver:
+    name: Subject Resolver Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+          cache-dependency-path: palestinian-teacher-prototype/package-lock.json
+      - name: Install dependencies
+        run: npm ci --prefix palestinian-teacher-prototype
+      - name: Subject Resolver Tests
+        run: npm run test --prefix palestinian-teacher-prototype -- --test-name-pattern="subject"
+
+  summary:
+    name: CI Summary
+    runs-on: ubuntu-latest
+    needs: [typecheck, lint, test, e2e, route-inventory, contract-tests, validation-policy, idempotency, grounding, catalog, subject-resolver]
+    if: always()
+    steps:
+      - name: Check all jobs passed
+        run: |
+          if [ "${{ needs.typecheck.result }}" != "success" ]; then echo "TypeCheck failed"; exit 1; fi
+          if [ "${{ needs.lint.result }}" != "success" ]; then echo "Lint failed"; exit 1; fi
+          if [ "${{ needs.test.result }}" != "success" ]; then echo "Unit Tests failed"; exit 1; fi
+          if [ "${{ needs.e2e.result }}" != "success" ]; then echo "E2E Tests failed"; exit 1; fi
+          if [ "${{ needs.route-inventory.result }}" != "success" ]; then echo "Route Inventory failed"; exit 1; fi
+          if [ "${{ needs.contract-tests.result }}" != "success" ]; then echo "Contract Tests failed"; exit 1; fi
+          if [ "${{ needs.validation-policy.result }}" != "success" ]; then echo "Validation Policy failed"; exit 1; fi
+          if [ "${{ needs.idempotency.result }}" != "success" ]; then echo "Idempotency failed"; exit 1; fi
+          if [ "${{ needs.grounding.result }}" != "success" ]; then echo "Grounding failed"; exit 1; fi
+          if [ "${{ needs.catalog.result }}" != "success" ]; then echo "Catalog failed"; exit 1; fi
+          if [ "${{ needs.subject-resolver.result }}" != "success" ]; then echo "Subject Resolver failed"; exit 1; fi
+          echo "All CI checks passed!"

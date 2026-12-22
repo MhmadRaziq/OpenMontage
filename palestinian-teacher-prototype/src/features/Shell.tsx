@@ -17,6 +17,7 @@ export const destinations = {
   tools: [curriculumFixtureMode ? "أدوات المعلم" : "أدوات الإنشاء", "grid"],
   books: [curriculumFixtureMode ? "الكتب" : "كتبي", "book"],
   resources: ["آخر الأعمال", "clock"],
+  workshops: ["ورش العمل", "brand"],
   saved: ["المحفوظات", "star"],
   account: ["الإعدادات", "settings"],
   billing: ["الفواتير", "card"],
@@ -28,30 +29,7 @@ export type { FutureTool, Shortcut } from "./tool-identities";
 export const isFunctional = (tool: Tool): tool is Task =>
   tool === "worksheet" || tool === "exam" || tool === "lesson_plan";
 
-/** Creation Tools only; destinations and callbacks remain the existing production flows. */
-export function ToolCatalog({ open, monthly, remaining, billing }: {
-  open: (id: Shortcut) => void; monthly: () => void; remaining: number; billing: () => void;
-}) {
-  const tools: {id: Shortcut | "monthly"; title: string; description: string; icon: IconName; tone: string}[] = [
-    {id:"lesson_plan",title:cards.lesson_plan.title,description:cards.lesson_plan.desc,icon:cards.lesson_plan.icon,tone:"blue"},
-    {id:"worksheet",title:cards.worksheet.title,description:cards.worksheet.desc,icon:cards.worksheet.icon,tone:"mint"},
-    {id:"exam",title:cards.exam.title,description:cards.exam.desc,icon:cards.exam.icon,tone:"rose"},
-    {id:"monthly",title:"اختبار شهري",description:"اختبار مدرسي رسمي وفق المخطط المعتمد",icon:cards.exam.icon,tone:"pink"},
-    {id:"books",title:"الكتب والمناهج",description:"تصفح كتبك واختر الدرس الذي تريد التحضير له",icon:"book",tone:"cyan"},
-  ];
-  return <div className="tp-tools">
-    <div className="tp-tools-plan"><span className="tp-tools-plan-icon"><Icon name="spark" /></span>
-      <p>نسخة تجريبية <span>— متبقي {remaining} عمليات إنشاء</span></p><button type="button" onClick={billing}>عرض الخطة</button></div>
-    <header className="tp-tools-header"><h1><span>اختر</span><span><em>أداة الإنشاء</em> التي تحتاجها.</span></h1>
-      <div className="tp-tools-art" aria-hidden="true"><span><Icon name="plan" /></span><span><Icon name="worksheet" /></span><span><Icon name="book" /></span></div>
-    </header>
-    <section className="tp-tools-grid" aria-label="أدوات الإنشاء">{tools.map(tool=><button type="button" key={tool.id}
-      className={`tp-tool-card tp-tool-${tool.tone}`} data-tool={tool.id} onClick={()=>tool.id === "monthly" ? monthly() : open(tool.id)}>
-      <span className="tp-tool-icon"><Icon name={tool.icon} /></span><span className="tp-tool-copy"><strong>{tool.title}</strong><p>{tool.description}</p></span>
-      <span className="tp-tool-arrow"><Icon name="chevron" /></span>
-    </button>)}</section>
-  </div>;
-}
+export { ExtractedTools as ToolCatalog } from "./extracted-app/Dashboard";
 
 export function ToolCards({
   items,

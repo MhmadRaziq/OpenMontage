@@ -1,87 +1,137 @@
-import {evaluateGenerationQuality} from '../src/lib/generation-quality.ts';
-import type {Artifact} from '../src/types.ts';
-import test from 'node:test';import assert from 'node:assert/strict';import {readFileSync} from 'node:fs';
-import {createAssessmentBlueprint} from '../src/assessment-style/index.ts';
-import {validatePracticalTraining} from '../src/assessment-generation/validators/validatePracticalTraining.ts';
-import {adaptGeneratedAssessmentToArtifact} from '../src/document-engine/structured-adapter.ts';
-import {adaptArtifactToAssessmentDocument} from '../src/document-engine/adapter.ts';
-import {renderAssessmentDocument} from '../src/document-engine/renderer.ts';
-import {buildMonthlyExamDocument} from '../src/document-engine/monthly-exam-document.ts';
-import {reviewedWorksheetArtifact,demoAssessmentProfile} from '../src/document-engine/fixtures.ts';
-import {compilerPackFromLessonPack,planMonthlyExamLiveRouteFromScope,liveRouteGates} from '../server/curriculum/assessment-route.ts';
-import {demoTeacherCatalog} from '../server/local/demo-catalog.ts';import {readTeacherCatalog} from '../server/local/profile-db.ts';
-import {developmentGrounding} from '../server/local/development-generation.ts';import {defaultConfig} from '../src/lib/generation.ts';
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {resolveMonthlyExamBlueprint} from '../src/assessment-style/monthly-exam.ts';
 import {assessmentScope,schoolAssessmentConfig} from '../src/assessment-style/school-assessments.ts';
-import type {GeneratedAssessmentResponse} from '../src/assessment-generation/validators/qualityTypes.ts';
-import type {LessonGroundingPack} from '../server/curriculum/grounding-pack.ts';
-const fixture=JSON.parse(readFileSync('tests/fixtures/practical-four-scenarios.json','utf8')) as {response:GeneratedAssessmentResponse;packs:LessonGroundingPack[]};
-const packs=fixture.packs.map(compilerPackFromLessonPack),response=fixture.response;
-const blueprint=createAssessmentBlueprint({grade:11,subject:'practical_training',documentType:'monthly_exam',totalMarks:40,difficulty:'balanced',sourceLessonIds:packs.map(p=>p.lessonId)});
-const findings=(r:GeneratedAssessmentResponse)=>validatePracticalTraining({response:r,blueprint,groundingPack:packs});
-test('historical real response has four concrete textbook-linked scenarios with three parts and ten marks each',()=>{
-  // Historical artifact was generated before the leaked-solution validator existed;
-  // it correctly passes structural checks but now FAILs on practical_problem_statement_leaks_solution
-  const fails = findings(response).filter(f=>f.severity==='FAIL');
-  const structuralFails = fails.filter(f=>f.code!=='practical_problem_statement_leaks_solution');
-  assert.deepEqual(structuralFails, []);
-  const adapted=adaptGeneratedAssessmentToArtifact(response,packs,{title:'اختبار عملي',instructions:'أجب',lessonId:packs[0].lessonId});
-  assert.equal(adapted.questions.length,4);assert.ok(adapted.questions.every(q=>q.marks===10&&q.parts?.length===3&&q.problemStatement&&q.sourceExercise&&q.sourceEvidence?.includes(q.sourceExercise.conceptRef)));
-});
-test('raw response -> artifact -> document -> renderer preserves four visible problems before أ/ب/ج',()=>{
-  const adapted=adaptGeneratedAssessmentToArtifact(response,packs,{title:'اختبار عملي',instructions:'أجب',lessonId:packs[0].lessonId});
-  const artifact={...structuredClone(reviewedWorksheetArtifact),...adapted,type:'exam' as const,target:40};
-  const doc=adaptArtifactToAssessmentDocument(artifact,{profile:demoAssessmentProfile,template:'monthly_exam'});
-  const questions=doc.sections.flatMap(s=>s.questions??[]);assert.equal(questions.length,4);
-  assert.ok(questions.every(q=>q.parts?.length===3&&q.marks===10&&q.problemStatement));
-  const html=renderAssessmentDocument(doc,'STUDENT',demoAssessmentProfile);
-  assert.equal((html.match(/class="assessment-problem-statement"/g)??[]).length,4);
-  for(const q of questions){const block=html.slice(html.indexOf('data-question-id="'+q.id+'"'));assert.ok(block.indexOf('assessment-problem-statement')<block.indexOf('assessment-parts'));}
-  const direct=buildMonthlyExamDocument({response,groundingPack:packs,profile:demoAssessmentProfile});assert.ok(direct.sections.flatMap(s=>s.questions??[]).every(q=>q.problemStatement));
-});
-for(const problem of [undefined,'','مسألة متسلسلة','حلل المدخلات والمخرجات والمعالجة واكتب الخوارزمية وارسم مخطط سير العمليات'])test('missing/generic problem blocked: '+String(problem),()=>{
-  const bad=structuredClone(response);bad.sections[0].questions![0].problemStatement=problem;
-  assert.ok(findings(bad).some(f=>f.code==='practical_missing_problem_statement'&&f.severity==='FAIL'));
-});
-test('a concrete prompt cannot substitute for a missing problemStatement',()=>{
-  const bad=structuredClone(response);const q=bad.sections[0].questions![0];q.prompt=q.problemStatement!;delete q.problemStatement;
-  assert.ok(findings(bad).some(f=>f.code==='practical_missing_problem_statement'));
-});
-test('missing exercise evidence is blocked; generic concept refs do not become exercise refs',()=>{
-  const bad=structuredClone(response);bad.sections[0].questions![0].evidenceRefs=[packs[0].lessonId+':concept:logic'];assert.ok(findings(bad).some(f=>f.code==='practical_missing_source_exercise'));
-});
-test('twelve main questions, wrong question marks and extra stages are blocked',()=>{
-  const bad=structuredClone(response);for(const s of bad.sections)s.questions=[...s.questions!,...s.questions!,...s.questions!];assert.ok(findings(bad).some(f=>f.code==='practical_question_count'));
-  const marks=structuredClone(response);marks.sections[0].questions![0].marks=9;assert.ok(findings(marks).some(f=>f.code==='practical_question_marks'));
-  const parts=structuredClone(response);parts.sections[0].questions![0].parts!.push(parts.sections[0].questions![0].parts![0]);assert.ok(findings(parts).some(f=>f.code==='practical_missing_stages'));
-});
-test('ordinary four-section academic exams are not misclassified as practical',()=>{
-  assert.deepEqual(validatePracticalTraining({response:{sections:[{id:'s',questions:[{id:'x',prompt:'سؤال علمي',marks:1}]}]},blueprint:{...blueprint,subjectProfile:'science'}}),[]);
-});
-test('real cached-source plan and full gates pass offline without a provider',()=>{
-  const d=demoTeacherCatalog(readTeacherCatalog()),unit=d.outline.find(u=>u.pageStart===34)!,ids=packs.map(p=>p.lessonId);
-  const config=schoolAssessmentConfig('monthly_exam',assessmentScope({gradeId:'grade-11',subjectId:d.practical.subjectId,branchLabel:'صناعي'}),defaultConfig('exam',ids[0]));config.lessonIds=ids;config.duration=response.metadata!.durationMinutes!;
-  const scope=developmentGrounding({task:'exam',documentType:'monthly_exam',selection:{...d.practical.coordinates,unitId:unit.id,lessonId:ids[0]},config},{id:'local-teacher-1',local:true,catalog:d.tree,teachingPairs:[d.practical.pair]},true);
-  const plan=planMonthlyExamLiveRouteFromScope({scope,packs:fixture.packs,model:'gpt-6-luna',enabled:true,readiness:id=>({lessonGroundingReady:true,sourcePages:packs.find(p=>p.lessonId===id)!.physicalPages})});
-  assert.equal(plan.status,'READY');assert.equal(plan.teacherSelection.requestedQuestionCount,4);
-  const gates=liveRouteGates({response,plan,pack:fixture.packs,grade:11,subject:'practical_training'});
-  // Historical artifact was generated before leaked-solution validator existed;
-  // gates now FAIL due to practical_problem_statement_leaks_solution, which is expected.
-  const structuralFails = gates.findings.filter(f=>f.severity==='FAIL' && f.code!=='practical_problem_statement_leaks_solution');
-  assert.deepEqual(structuralFails, []);
-  assert.ok(!gates.documentWarnings.some(w=>w.includes('12 assessable')));
-});
+import {defaultConfig} from '../src/lib/generation.ts';
+import {practicalTrainingSubjectId} from '../src/data/school-subjects.ts';
+import {validatePracticalTraining} from '../src/assessment-generation/validators/validatePracticalTraining.ts';
+import {compileAssessmentPrompt} from '../src/assessment-generation/compiler/compileAssessmentPrompt.ts';
+import {buildPromptInput,groundingSignalsFromPack,normalizeTeacherDifficulty,teacherSelectionDiagnostics,type TeacherAssessmentRequest} from '../src/assessment-generation/live-route.ts';
+import {validateResponseSchema} from '../src/assessment-generation/response-gates.ts';
+import {adaptGeneratedAssessmentToArtifact} from '../src/document-engine/structured-adapter.ts';
+import {answerSpaceForQuestion} from '../src/document-engine/answer-space.ts';
+import {buildLiveTeacherGenerationRequest} from '../src/lib/generation-request.ts';
+import {GenerationError,practicalAssessmentTypes} from '../src/lib/generation-contract.ts';
+import type {GroundingPack} from '../src/assessment-generation/compiler/compilerTypes.ts';
+import type {GeneratedAssessmentResponse,GeneratedQuestion} from '../src/assessment-generation/validators/qualityTypes.ts';
 
-test('question parts cannot borrow evidence from another lesson',()=>{
-  const bad=structuredClone(response),q=bad.sections[0].questions![0];const own=q.evidenceRefs![0].split(':')[0],foreign=packs.find(p=>p.lessonId!==own)!;
-  q.parts![0].evidenceRefs=[foreign.lessonId+':concept:'+foreign.concepts[0].id];assert.ok(findings(bad).some(f=>f.code==='practical_foreign_part_evidence'));
+const pack:GroundingPack={packKey:'offline-kotlin',lessonId:'lesson-kotlin',lessonTitle:'البرمجة العملية',physicalPages:[12,13],printedPages:[8,9],
+ concepts:[1,2,3,4,5].map((n)=>({id:`exercise-${n}`,label:`تمرين برمجي ${n}`,explanation:`اكتب برنامجاً يطبق مهارة ${n} باستخدام بيانات التمرين.`,sourcePages:[12+(n%2)]})),
+ facts:[],definitions:[],relationships:[],scientificNotation:[],tables:[],figures:[],learningObjectivesSuggested:[],
+ questionOpportunities:[{suggestedType:'problem | programming_exercise',conceptIds:[1,2,3,4,5].map(n=>`exercise-${n}`),sourcePages:[12,13]}]};
+function question(n:number,prompt?:string,marks=10):GeneratedQuestion{
+ const ref=`${pack.lessonId}:concept:exercise-${n}`;
+ const tasks=[
+  {prompt:'اكتب برنامج Kotlin يقرأ عددين ويطبع مجموعهما في IntelliJ IDEA.',code:'fun main() { val values = readLine()!!.trim().split(" ").map { it.toInt() }; println(values.sum()) }',explanation:'تقرأ الشفرة عددين وتطبع مجموعهما.',cases:[['2 3\n','5'],['10 -2\n','8']]},
+  {prompt:'اكتب برنامج Kotlin يقرأ عددين ويطبع حاصل ضربهما.',code:'fun main() { val values = readLine()!!.trim().split(" ").map { it.toInt() }; println(values[0] * values[1]) }',explanation:'تقرأ الشفرة عددين وتطبع حاصل ضربهما.',cases:[['2 3\n','6'],['4 -2\n','-8']]},
+  {prompt:'اكتب برنامجاً يقرأ ثلاثة أعداد ويطبع العدد الأكبر باستخدام if.',code:'fun main() { val values = readLine()!!.trim().split(" ").map { it.toInt() }; val largest = if (values[0] > values[1]) values[0] else values[1]; println(if (largest > values[2]) largest else values[2]) }',explanation:'تقارن الشفرة الأعداد وتطبع الأكبر.',cases:[['2 8 3\n','8'],['10 -2 4\n','10']]},
+  {prompt:'اكتب برنامج Kotlin يقرأ ثلاثة أعداد ويحسب مجموعها باستخدام حلقة for.',code:'fun main() { val values = readLine()!!.trim().split(" ").map { it.toInt() }; var total = 0; for (value in values) total += value; println(total) }',explanation:'تجمع الشفرة القيم داخل حلقة ثم تطبع الناتج.',cases:[['2 3 4\n','9'],['10 -2 1\n','9']]},
+  {prompt:'اكتب برنامجاً يقرأ ثلاث علامات في مصفوفة ويطبع أعلى علامة.',code:'fun main() { val values = readLine()!!.trim().split(" ").map { it.toInt() }; val marks = arrayOf(values[0], values[1], values[2]); println(marks.maxOrNull()) }',explanation:'تخزن الشفرة العلامات في مصفوفة ثم تطبع أعلاها.',cases:[['2 8 3\n','8'],['10 -2 4\n','10']]},
+ ];
+ const task=tasks[(n-1)%tasks.length]!;const code=task.code;
+ const first=Math.floor(marks*.3),second=Math.floor(marks*.4);
+ return {id:`task-${n}`,kind:'practical_scenario',questionType:'practical_scenario',prompt:prompt??task.prompt,problemStatement:task.prompt,marks,
+  options:null,parts:[],items:[],visualRef:null,comparisonSubjects:null,comparisonDimensions:null,cognitiveLevel:'application',difficulty:'balanced',expectedAnswer:code,rubric:[{point:'قراءة المدخلات',marks:first},{point:'تنفيذ المعالجة والطباعة',marks:second},{point:'تحقق السلوك والمخرجات',marks:marks-first-second}],evidenceRefs:[ref],
+  practicalReference:{language:'kotlin',code,explanation:task.explanation,testCases:task.cases.map(([input,expectedOutput])=>({input,expectedOutput:`${expectedOutput}\n`}))}};
+}
+function response(qs:GeneratedQuestion[]):GeneratedAssessmentResponse{return{metadata:{title:'تقييم عملي',documentType:'monthly_exam',totalMarks:qs.reduce((sum,q)=>sum+q.marks,0),durationMinutes:60,sourceLessonIds:[pack.lessonId]},sections:qs.map((q,i)=>({id:`s${i+1}`,title:`المهمة ${i+1}`,purpose:'تنفيذ مهمة برمجية',marks:q.marks,evidenceRefs:q.evidenceRefs,questions:[q]}))};}
+const blueprint=(marks:number)=>resolveMonthlyExamBlueprint({grade:11,subject:'practical_training',documentType:'monthly_exam',totalMarks:marks,difficulty:'balanced',sourceLessonIds:[pack.lessonId]});
+test('Grade 11 Practical Training task count and marks scale across all four assessments',()=>{
+ const scope=assessmentScope({gradeId:'grade-11',subjectId:practicalTrainingSubjectId,branchLabel:'صناعي'}),types=['daily_exam','monthly_exam','daily_exam_2','final_exam'] as const;
+ const marks=[20,40,20,80],counts=[2,4,2,5];
+ types.forEach((type,i)=>{const config=schoolAssessmentConfig(type,scope,defaultConfig('exam','lesson-kotlin'));const problem=config.rows.find(r=>r.type==='problem')!;
+  assert.equal(config.target,marks[i]);assert.equal(problem.count,counts[i]);assert.equal(problem.enabled,true);assert.ok(config.rows.filter(r=>r.enabled).every(r=>r.type==='problem'));});
+ for(const total of marks){const b=resolveMonthlyExamBlueprint({grade:11,subject:'practical_training',documentType:'monthly_exam',totalMarks:total,difficulty:'balanced'});
+  assert.equal(b.sections.length,counts[marks.indexOf(total)]);assert.equal(b.sections.reduce((sum,s)=>sum+s.marks,0),total);}
 });
-
-test('duplicate detection compares concrete problems rather than their shared part instructions',()=>{
-  const adapted=adaptGeneratedAssessmentToArtifact(response,packs,{title:'اختبار عملي',instructions:'أجب',lessonId:packs[0].lessonId});
-  const artifact:Artifact={...structuredClone(reviewedWorksheetArtifact),...adapted,type:'exam' as const,target:40,createdAt:'2026-12-05',updatedAt:'2026-12-05',saved:false,difficulty:'متوازن',approach:'تدريبي',duration:45,schoolName:'',generationMeta:{mode:'real',provider:'offline-test',model:'none',generatedAt:'2026-12-05',sourceLessonIds:packs.map(p=>p.lessonId),sourceEditionIds:[]}};
-  const config={...defaultConfig('exam',packs[0].lessonId),target:40};
-  const context={config,lessonIds:packs.map(p=>p.lessonId),packs,structured:true};
-  const quality=evaluateGenerationQuality(artifact,context);assert.ok(!quality.report.issuesFound.some(i=>i.code==='duplicate_question'));
-  const bad=structuredClone(artifact);bad.questions[1].problemStatement=bad.questions[0].problemStatement;
-  assert.ok(evaluateGenerationQuality(bad,context).report.issuesFound.some(i=>i.code==='duplicate_question'&&i.severity==='BLOCK'));
+test('Practical Training requests stay assessment-typed and route through the Kotlin task contract for all four types',()=>{
+ const ids=['lesson-kotlin','lesson-kotlin-2','lesson-kotlin-3','lesson-kotlin-4'];
+ const expected=[20,40,20,80];
+ for(const [index,type] of practicalAssessmentTypes.entries()){
+  const raw={task:'exam' as const,documentType:type,selection:{gradeId:'grade-11',subjectId:practicalTrainingSubjectId,assignmentId:'assignment-practical',unitId:'unit-practical',lessonId:ids[0],lessonIds:ids},config:{...defaultConfig('exam',ids[0]),lessonIds:ids}};
+  const request=buildLiveTeacherGenerationRequest(raw);
+  assert.equal(request.task,'exam');assert.equal(request.documentType,type);assert.equal(request.config.target,expected[index]);
+  assert.deepEqual(request.config.rows.filter(row=>row.enabled).map(row=>row.type),['problem']);
+  assert.equal(request.config.rows.find(row=>row.type==='problem')?.count,[2,4,2,5][index]);
+  assert.deepEqual(request.config.lessonIds,ids);
+  const planRequest={...request,task:'exam' as const,documentType:'monthly_exam' as const};
+  const selectionDiagnostics=teacherSelectionDiagnostics(planRequest,normalizeTeacherDifficulty(request.config.difficulty));
+  const bp=resolveMonthlyExamBlueprint({grade:11,subject:'practical_training',documentType:'monthly_exam',totalMarks:request.config.target,difficulty:'balanced',groundingSignals:groundingSignalsFromPack(pack),sourceLessonIds:ids});
+  const compiled=compileAssessmentPrompt(buildPromptInput({request:planRequest,pack,blueprint:bp,documentType:'monthly_exam',grade:11,subject:'practical_training',difficulty:'balanced',selectionDiagnostics,packs:[pack]}));
+  assert.match(compiled.generationInstructions,/Kotlin/u);assert.match(compiled.generationInstructions,/IntelliJ/u);
+  const generated=response(bp.sections.map((section,i)=>question(i+1,undefined,section.marks)));
+  generated.metadata!.documentType='monthly_exam';generated.metadata!.totalMarks=request.config.target;generated.metadata!.durationMinutes=request.config.duration;generated.metadata!.sourceLessonIds=ids;
+  const schema=validateResponseSchema(generated,compiled.responseSchema);assert.equal(schema.ok,true,schema.errors.join('; '));
+  const findings=validatePracticalTraining({response:generated,blueprint:bp,groundingPack:pack});
+  assert.deepEqual(findings.filter(f=>f.severity==='FAIL'),[],type);
+  const artifact=adaptGeneratedAssessmentToArtifact(generated,pack,{title:'تقييم عملي',instructions:'نفذ المهام',lessonId:ids[0]!});
+  assert.equal(artifact.questions.length,bp.sections.length);assert.equal(artifact.title,'تقييم عملي');
+  assert.ok(artifact.questions.every(q=>q.type==='problem'&&q.questionType==='practical_scenario'&&q.practicalReference));
+ }
+ assert.throws(()=>buildLiveTeacherGenerationRequest({task:'worksheet',selection:{gradeId:'grade-11',subjectId:practicalTrainingSubjectId},config:defaultConfig('worksheet','lesson-kotlin')}),
+  (error:unknown)=>error instanceof GenerationError&&error.code==='practical_assessment_type_required');
+});
+test('coding tasks require executable Kotlin, a proposed answer key, and a source exercise',()=>{
+ const findings=validatePracticalTraining({response:response([question(1),question(2,`أكمل برنامج Kotlin حتى يقرأ عددين ويطبع حاصل ضربهما في IntelliJ.`)]),blueprint:blueprint(20),groundingPack:pack});
+ assert.deepEqual(findings.filter(f=>f.severity==='FAIL'),[]);
+ const missing=structuredClone(question(1));delete missing.practicalReference;
+ assert.ok(validatePracticalTraining({response:response([missing]),blueprint:blueprint(10),groundingPack:pack}).some(f=>f.code==='practical_reference_solution_incomplete'));
+ const noSource=question(1);noSource.evidenceRefs=[];
+ assert.ok(validatePracticalTraining({response:response([noSource]),blueprint:blueprint(10),groundingPack:pack}).some(f=>f.code==='practical_requires_source_exercise'));
+});
+test('Practical Training schema requires Kotlin reference code and forbids theory types',()=>{
+ const scope=assessmentScope({gradeId:'grade-11',subjectId:practicalTrainingSubjectId,branchLabel:'صناعي'});
+ const config=schoolAssessmentConfig('monthly_exam',scope,defaultConfig('exam',pack.lessonId));
+ const request:TeacherAssessmentRequest={task:'exam',documentType:'monthly_exam',selection:{gradeId:'grade-11',subjectId:practicalTrainingSubjectId,assignmentId:'assignment-practical',unitId:'unit-practical',lessonId:pack.lessonId},config};
+ const selectionDiagnostics=teacherSelectionDiagnostics(request,normalizeTeacherDifficulty(config.difficulty));
+ const bp=resolveMonthlyExamBlueprint({grade:11,subject:'practical_training',documentType:'monthly_exam',totalMarks:40,difficulty:'balanced',groundingSignals:groundingSignalsFromPack(pack),sourceLessonIds:[pack.lessonId]});
+ const compiled=compileAssessmentPrompt(buildPromptInput({request,pack,blueprint:bp,documentType:'monthly_exam',grade:11,subject:'practical_training',difficulty:'balanced',selectionDiagnostics,packs:[pack]}));
+ assert.equal(bp.sections.length,4);assert.ok(JSON.stringify(compiled.generationInstructions).includes('teacher-only'));assert.ok(!JSON.stringify(compiled.generationInstructions).includes('compiled and executed'));
+ const schemaCheck=validateResponseSchema(response([question(1),question(2),question(3),question(4)]),compiled.responseSchema);assert.equal(schemaCheck.ok,true,schemaCheck.errors.join('; '));
+ const schema=compiled.responseSchema.properties as {sections:{items:{properties:{questions:{items:{anyOf?:{properties:Record<string,unknown>}[];properties?:Record<string,unknown>}}}}}};
+ const qSchema=(schema.sections.items.properties.questions.items.anyOf?.[0]??schema.sections.items.properties.questions.items.properties!) as Record<string,unknown>;
+ const props=qSchema.properties as Record<string,unknown>;
+ assert.ok(((props.practicalReference as {properties:Record<string,unknown>}).properties).code);
+ assert.deepEqual((props.questionType as {enum:string[]}).enum,['practical_scenario']);
+});
+test('MCQ, true/false, definitions, and recall-only tasks are hard blocked',()=>{
+ for(const [type,prompt] of [['mcq','اختر الإجابة الصحيحة حول تعريف الخوارزمية.'],['true_false','صح أم خطأ: Kotlin لغة برمجة.'],['definition','عرّف مفهوم الحلقة التكرارية.'],['short_answer','اذكر أنواع البيانات في Kotlin.']] as const){
+  const q=question(1,prompt);q.questionType=type;q.kind=type;
+  const findings=validatePracticalTraining({response:response([q]),blueprint:blueprint(10),groundingPack:pack});
+  assert.ok(findings.some(f=>f.code==='practical_disallows_theory_only'),type);
+  assert.ok(findings.some(f=>f.code==='practical_requires_executable_task'),type);
+ }
+});
+test('duplicate and near-duplicate programming tasks remain question-targeted warnings',()=>{
+ const first=question(1,'اكتب برنامج Kotlin يقرأ أربع علامات ثم يحسب المتوسط ويطبع النتيجة داخل IntelliJ IDEA.');
+ const exact=question(2,'اكتب برنامج Kotlin يقرأ أربع علامات ثم يحسب المتوسط ويطبع النتيجة داخل IntelliJ IDEA.');
+ const near=question(3,'اكتب برنامج Kotlin يقرأ أربع علامات ثم يحسب المتوسط ويطبع الناتج باستخدام IntelliJ IDEA.');
+ first.problemStatement=first.prompt;exact.problemStatement=exact.prompt;near.problemStatement=near.prompt;
+ const findings=validatePracticalTraining({response:response([first,exact,near]),blueprint:blueprint(30),groundingPack:pack});
+ const exactIssue=findings.find(f=>f.code==='practical_duplicate_task');assert.equal(exactIssue?.severity,'WARNING');assert.equal(exactIssue?.path,'sections[1].questions[0]');
+ const nearIssue=findings.find(f=>f.code==='practical_near_duplicate_task');assert.equal(nearIssue?.severity,'WARNING');assert.equal(nearIssue?.path,'sections[1].questions[0]');
+});
+test('all assessment types pass static Practical Training validation without a server compiler',()=>{
+ for(const [documentType,total,count] of [['daily_exam',20,2],['monthly_exam',40,4],['daily_exam_2',20,2],['final_exam',80,5]] as const){
+  const b=blueprint(total);const qs=Array.from({length:count},(_,i)=>question(i+1,undefined,b.sections[i]!.marks));const generated=response(qs);generated.metadata!.documentType=documentType;generated.metadata!.totalMarks=total;
+  const findings=validatePracticalTraining({response:generated,blueprint:blueprint(total),groundingPack:pack});
+  assert.deepEqual(findings.filter(f=>f.severity==='FAIL'),[],documentType);
+ }
+});
+test('static reference checks reject placeholders and missing task-required constructs',()=>{
+ const placeholder=question(1);placeholder.practicalReference!.code='// TODO: write the solution here';
+ assert.ok(validatePracticalTraining({response:response([placeholder]),blueprint:blueprint(10),groundingPack:pack}).some(f=>f.code==='practical_reference_solution_incomplete'));
+ const mismatch=question(1);mismatch.practicalReference!.code='fun main() { println("done") }';
+ assert.ok(validatePracticalTraining({response:response([mismatch]),blueprint:blueprint(10),groundingPack:pack}).some(f=>f.code==='practical_task_solution_mismatch'));
+});
+test('adaptation preserves textbook evidence and shows reference solution only in the teacher answer key',()=>{
+ const r=response([question(1)]),artifact=adaptGeneratedAssessmentToArtifact(r,pack,{title:'تقييم عملي',instructions:'نفذ المهام',lessonId:pack.lessonId});
+ const q=artifact.questions[0]!;assert.equal(q.type,'problem');assert.deepEqual(q.practicalReference?.testCases,question(1).practicalReference!.testCases);
+ assert.equal(q.sourceExercise?.lessonId,pack.lessonId);assert.deepEqual(q.sources?.map(s=>s.page),[13]);
+ assert.match(q.answer,/حل نموذجي مقترح/);assert.match(q.answer,/fun main/);assert.match(q.answer,/الناتج المتوقع: 5/);assert.match(q.answer,/الائتمان الجزئي/);assert.equal(q.questionType,'practical_scenario');
+ assert.equal(answerSpaceForQuestion({id:q.id,kind:'calculation',questionType:q.questionType,prompt:q.prompt,answerSpaceHint:q.answerSpaceHint}).lines,14);
+});
+test('theory subjects are not forced through the Practical Training contract',()=>{
+ const other={...blueprint(20),subjectProfile:'science' as const};
+ assert.deepEqual(validatePracticalTraining({response:response([question(1,'عرّف الحلقة.')]),blueprint:other,groundingPack:pack}),[]);
 });

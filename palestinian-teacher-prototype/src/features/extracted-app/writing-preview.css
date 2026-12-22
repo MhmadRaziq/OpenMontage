@@ -1,0 +1,110 @@
+@media screen {
+  .tool-flow-writing {
+    max-inline-size: 1240px;
+    margin-inline: auto;
+    min-inline-size: 0;
+  }
+}
+
+.writing-form-actions,
+.writing-editor-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-inline-size: 0;
+}
+
+.writing-editor-actions { justify-content: flex-start; }
+
+.writing-manual-action,
+.writing-editor-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 12px;
+  min-block-size: 44px;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 9px;
+  background: var(--theme-surface);
+  color: var(--teachpad-ink);
+}
+
+.writing-manual-action { color: var(--teachpad-blue); }
+.writing-editor-actions button:disabled { cursor: not-allowed; opacity: .55; }
+
+.writing-document-editor {
+  display: grid;
+  gap: 16px;
+  padding: clamp(16px, 3vw, 28px);
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 18px;
+  background: var(--theme-surface);
+  color: var(--teachpad-ink);
+  overflow-wrap: anywhere;
+}
+
+.writing-document-editor header { display: flex; align-items: center; gap: 12px; }
+.writing-document-editor header svg { flex: none; color: var(--teachpad-blue); }
+.writing-document-editor :is(h1, h2, p) { margin: 0; }
+.writing-document-editor h1 { font-size: clamp(20px, 3vw, 28px); }
+.writing-document-editor h2 { font-size: 16px; }
+.writing-document-editor p { color: var(--teachpad-muted); }
+
+.writing-refinements,
+.writing-editor-paper {
+  display: grid;
+  gap: 10px;
+  min-inline-size: 0;
+  padding: clamp(12px, 2.5vw, 24px);
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 12px;
+}
+
+.writing-editor-paper { background: var(--teachpad-inputBg); }
+.writing-editor-paper label { display: grid; gap: 6px; }
+.writing-editor-paper :is(input, textarea) {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-inline-size: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 8px;
+  background: var(--theme-surface);
+  color: var(--teachpad-ink);
+  text-align: start;
+}
+.writing-editor-paper textarea { resize: vertical; }
+
+@media print {
+  .writing-print-document { color: #000; background: #fff; }
+  .writing-print-document p { white-space: pre-wrap; overflow-wrap: anywhere; }
+}
+
+html[data-teachpad-app] .tool-flow-writing header.reveal-card {
+  border-color: var(--tool-accent-border);
+  background: linear-gradient(115deg, var(--tool-accent-soft), var(--theme-surface));
+}
+
+html[data-teachpad-app] .tool-flow-writing [data-tool-action="workflow_select"] {
+  border-color: var(--tool-accent-border);
+  background-image: linear-gradient(to bottom, var(--tool-accent-soft), var(--theme-surface));
+}
+
+html[data-teachpad-app] .tool-flow-writing [data-tool-action="workflow_select"] > div:first-child {
+  background-color: color-mix(in srgb, var(--tool-accent-ink) 20%, transparent);
+}
+
+html[data-teachpad-app] .tool-flow-writing [data-tool-action="workflow_select"] > div:nth-child(2) {
+  background: var(--tool-accent-soft);
+  color: var(--tool-accent-ink);
+  --tw-ring-color: var(--tool-accent-border);
+}
+
+html[data-teachpad-app] .tool-flow-writing [data-tool-action="workflow_select"]:is(:hover, :focus-visible) {
+  border-color: var(--tool-accent-ink);
+}
+
+html[data-teachpad-app] .tool-flow-writing .writing-document-editor header svg { color: var(--tool-accent-ink); }

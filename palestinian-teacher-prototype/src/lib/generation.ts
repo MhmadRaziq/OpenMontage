@@ -147,7 +147,8 @@ export function generateArtifact(
   grounding?: { snapshot: GroundedSnapshot; samples: Sample[] },
 ): Artifact {
   let index = 0;
-  const questions = config.rows
+  const isLessonPlan = type === "lesson_plan";
+  const questions = isLessonPlan ? [] : config.rows
     .filter((row) => row.enabled)
     .flatMap((row) =>
       Array.from({ length: row.count }, () => {

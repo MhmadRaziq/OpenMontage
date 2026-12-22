@@ -1,0 +1,14 @@
+[data-tool-stepper] [data-tool-step] {
+  background-color: var(--tool-accent-soft);
+  color: var(--teachpad-muted);
+}
+
+[data-tool-stepper] [data-tool-step-complete] { color: var(--tool-accent-ink); }
+
+[data-tool-stepper] [aria-current="step"] {
+  background-color: var(--tool-accent);
+  color: #fff;
+}
+
+[data-tool-step-link="pending"] { background-color: var(--teachpad-cardBorder); }
+[data-tool-step-link="complete"] { background-color: var(--tool-accent-border); }

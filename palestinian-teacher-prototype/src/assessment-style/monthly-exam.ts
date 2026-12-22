@@ -5,63 +5,63 @@ import type {
   BlueprintInput,
   BlueprintSection,
   CognitiveLevel,
+  DocumentTypeId,
 } from "./types.ts";
 
 export const monthlyExamBlueprintVersion = "monthly-exam-blueprint-v1" as const;
 
 export type MonthlyExamBlueprintInput = Omit<BlueprintInput, "documentType"> & {
-  documentType?: "monthly_exam";
+  documentType?: DocumentTypeId;
 };
 
 const cognitiveLevels: CognitiveLevel[] = ["knowledge", "understanding", "application", "analysis"];
 
-/**
- * Practical Training monthly exams are scenario-led. Each major question is a
- * complete practical task: analyse inputs/outputs/processing, write the
- * algorithm, then draw the flowchart. Section weights keep the 30/30/40
- * analysis/algorithm/flowchart split while the document still exposes three
- * numbered major questions.
- */
+/** Practical Training tasks are source-grounded Kotlin programs with tested answer keys. */
 const practicalMonthlySections = [
   {
-    id: "practical-sequential",
-    titleAr: "السؤال الأول: مسألة متسلسلة — الحساب والتحليل والخوارزمية والمخطط",
-    purposeAr: "تحليل مسألة عملية متسلسلة مع أرقام ملموسة، وتحديد مدخلاتها ومخرجاتها ومعالجتها، ثم كتابة الخوارزمية ورسم مخطط سير العمليات.",
+    id: "practical-program-1",
+    titleAr: "المهمة البرمجية الأولى",
+    purposeAr: "تنفيذ مهمة Kotlin قصيرة مستندة إلى تمرين من الدروس المختارة.",
     weight: 0.25,
     cognitive: { understanding: 0.3, application: 0.3, analysis: 0.4 },
-    answerSpace: "جدول تحليل، ثم خطوات الخوارزمية، ثم مساحة رسم مخطط سير العمليات.",
+    answerSpace: "مساحة كتابة برنامج Kotlin واختباره.",
   },
   {
-    id: "practical-branching",
-    titleAr: "السؤال الثاني: مسألة ذات تفرع — القرار والتحليل والخوارزمية والمخطط",
-    purposeAr: "تحليل مسألة تتضمن شرطاً أو قراراً مع بيانات فعلية، ثم كتابة خوارزمية ذات تفرع ورسم مخطط سير العمليات.",
+    id: "practical-program-2",
+    titleAr: "المهمة البرمجية الثانية",
+    purposeAr: "إكمال أو تعديل برنامج Kotlin وفق تمرين مصدر مختلف.",
     weight: 0.25,
     cognitive: { understanding: 0.3, application: 0.3, analysis: 0.4 },
-    answerSpace: "جدول تحليل، ثم خطوات الخوارزمية، ثم مساحة رسم مخطط سير العمليات.",
+    answerSpace: "مساحة كافية لكتابة الشفرة المعدلة واختبارها.",
   },
   {
-    id: "practical-iterative",
-    titleAr: "السؤال الثالث: مسألة تكرارية — التكرار والتحليل والخوارزمية والمخطط",
-    purposeAr: "تحليل مسألة تتطلب تكراراً مع قيم أولية وشروط خروج، ثم كتابة خوارزمية تكرارية ورسم مخطط سير العمليات.",
+    id: "practical-program-3",
+    titleAr: "المهمة البرمجية الثالثة",
+    purposeAr: "اختبار برنامج أو تصحيح خطأ برمجي في مهمة مصدرية مختلفة.",
     weight: 0.25,
     cognitive: { understanding: 0.3, application: 0.3, analysis: 0.4 },
-    answerSpace: "جدول تحليل، ثم خطوات الخوارزمية، ثم مساحة رسم مخطط سير العمليات.",
+    answerSpace: "مساحة كتابة الشفرة وحالات الاختبار.",
   },
   {
-    id: "practical-applications",
-    titleAr: "السؤال الرابع: مسألة تطبيقية — التطبيق المتكامل والتحليل والخوارزمية والمخطط",
-    purposeAr: "تحليل مسألة تطبيقية من تطبيقات الوحدة (متوسط، مجموع، مضروب، مساحة، أجور) مع بيانات كاملة، ثم كتابة الخوارزمية ورسم مخطط سير العمليات.",
+    id: "practical-program-4",
+    titleAr: "المهمة البرمجية الرابعة",
+    purposeAr: "تنفيذ برنامج متكامل مستند إلى تمرين مصدر مستقل.",
     weight: 0.25,
     cognitive: { understanding: 0.3, application: 0.3, analysis: 0.4 },
-    answerSpace: "جدول تحليل، ثم خطوات الخوارزمية، ثم مساحة رسم مخطط سير العمليات.",
+    answerSpace: "مساحة كتابة برنامج Kotlin كاملاً واختباره.",
+  },
+  {
+    id: "practical-program-5",
+    titleAr: "المهمة البرمجية الخامسة",
+    purposeAr: "بناء برنامج Kotlin متكامل يجمع مهارات من الدروس المختارة وتمرين مصدر مستقل.",
+    weight: 0.25,
+    cognitive: { understanding: 0.15, application: 0.45, analysis: 0.4 },
+    answerSpace: "مساحة واسعة لكتابة البرنامج المتكامل وحالات اختباره.",
   },
 ] as const;
 
 const practicalQuestionTypeTargets = [
-  { type: "practical_scenario", labelAr: "مهمة عملية متكاملة", weight: 1 },
-  { type: "procedure", labelAr: "كتابة خطوات الحل", weight: 0.9 },
-  { type: "representation", labelAr: "تمثيل الحل بمخطط", weight: 0.9 },
-  { type: "sequencing", labelAr: "ترتيب خطوات الخوارزمية", weight: 0.7 },
+  { type: "practical_scenario", labelAr: "مهمة برمجية بلغة Kotlin", weight: 1 },
 ] as const;
 
 function cognitiveTargetsForSection(
@@ -82,8 +82,11 @@ function cognitiveTargetsForSection(
 }
 
 function rebalancePracticalMonthly(blueprint: AssessmentBlueprint): AssessmentBlueprint {
-  const sectionMarks = allocateByShares(blueprint.totalMarks, practicalMonthlySections.map((section) => section.weight));
-  const sections: BlueprintSection[] = practicalMonthlySections.map((spec, index) => {
+  const taskCount=blueprint.totalMarks===80?5:blueprint.totalMarks===40?4:2;
+  const specs=practicalMonthlySections.slice(0,taskCount);
+  const weights=blueprint.totalMarks===80?[0.15,0.15,0.2,0.25,0.25]:specs.map(()=>1);
+  const sectionMarks = allocateByShares(blueprint.totalMarks, weights);
+  const sections: BlueprintSection[] = specs.map((spec, index) => {
     const marks = sectionMarks[index] ?? 0;
     return {
       id: spec.id,
@@ -111,8 +114,8 @@ function rebalancePracticalMonthly(blueprint: AssessmentBlueprint): AssessmentBl
     cognitiveTargets,
     notesAr: [
       ...blueprint.notesAr,
-      "بُني اختبار التدريب العملي من سيناريوهات عملية متكاملة: تحليل المدخلات والمخرجات والمعالجة، ثم كتابة الخوارزمية، ثم رسم مخطط سير العمليات.",
-      "وُزّعت علامات كل سيناريو على التحليل وكتابة الخوارزمية ورسم المخطط بنسبة تقارب ٣٠٪ و٣٠٪ و٤٠٪.",
+      "تقييم التدريب العملي يقيس تنفيذ برامج Kotlin على تمارين مصدرية متميزة، مع تشغيل حالات اختبار مرجعية.",
+      "تتدرج المهام وعددها وتعقيدها حسب مجموع العلامات؛ المخطط أو الخوارزمية عنصر مساعد فقط عندما يتطلبه الدرس.",
     ],
   };
 }
@@ -245,7 +248,7 @@ function rebalanceScienceMonthlyCognition(blueprint: AssessmentBlueprint): Asses
  * duration come from the request; they are never global constants here.
  */
 export function resolveMonthlyExamBlueprint(input: MonthlyExamBlueprintInput): AssessmentBlueprint {
-  const blueprint = createAssessmentBlueprint({ ...input, documentType: "monthly_exam" });
+  const blueprint = createAssessmentBlueprint({ ...input, documentType: input.documentType ?? "monthly_exam" });
   if (input.subject === "practical_training") return rebalancePracticalMonthly(blueprint);
   const scienceGrades8To10 = input.subject === "science" && input.grade >= 8 && input.grade <= 10;
   return scienceGrades8To10 ? rebalanceScienceMonthlyCognition(blueprint) : blueprint;

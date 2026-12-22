@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "04-lesson-selected",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 1440,
+  "scrollHeight": 1230,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "الرئيسية مساند أدوات الإنشاء كتبي ورش العمل آخر الأعمال المحفوظات الخطة والاستخدام الإعدادات أدوات الإنشاء كتبي عرض رصيدك رجوع مساند يساعدك في إعداد مواد من درسك عبر المحادثة. افتح مساند إنشاء ورقة عمل أنشئ أوراق عمل A4 من الدروس المحددة وبأنواع الأسئلة التي ت",
+  "capturedAt": "2026-12-18T21:03:39.651Z",
+  "note": "The selected book and unit filter are visible; lesson selection is retained across unit filters."
+}

@@ -3,7 +3,9 @@ import {adaptArtifactToAssessmentDocument} from '../document-engine/adapter';
 import type {DocumentHeaderSettings} from '../document-engine/header-settings';
 export function DocumentHeaderEditor({artifact:a,onChange,onSave,busy=false}:{artifact:Artifact;onChange:(value:DocumentHeaderSettings|undefined)=>void;onSave?:()=>void;busy?:boolean}){
  const doc=adaptArtifactToAssessmentDocument(a,{template:'monthly_exam'}),h=a.documentHeader??{};
- const defaults={schoolName:a.schoolName??'',directorate:'',title:a.generationMeta?.schoolAssessment?.label??doc.header.examTypeLabel??a.title,day:'',date:'',grade:a.scope.gradeLabel,section:'',semester:a.scope.semesterLabel,academicYear:doc.header.academicYear??'',instructions:doc.instructions.join('\n')};
+ const examLabel=a.generationMeta?.schoolAssessment?.label;
+ const defaultTitle=a.type==='exam'?(examLabel?`اختبار ${examLabel}`:doc.header.examTypeLabel??a.title):a.title;
+ const defaults={schoolName:a.schoolName??'',directorate:'',title:defaultTitle,day:'',date:'',grade:a.scope.gradeLabel,section:'',semester:a.scope.semesterLabel,academicYear:doc.header.academicYear??'',instructions:doc.instructions.join('\n')};
  const labels:Record<keyof typeof defaults,string>={schoolName:'اسم المدرسة',directorate:'المديرية',title:'عنوان الاختبار',day:'اليوم',date:'التاريخ',grade:'الصف',section:'الشعبة',semester:'الفصل الدراسي',academicYear:'العام الدراسي',instructions:'تعليمات الطباعة'};
  return <details className="document-header-editor screen-only"><summary>تعديل رأس المستند</summary><fieldset disabled={busy}><div className="header-fields">
  {Object.entries(labels).map(([key,label])=><label key={key}>{label}{key==='instructions'?<textarea aria-label={label} value={h.instructions??defaults.instructions} onChange={e=>onChange({...h,instructions:e.target.value})}/>:<input aria-label={label} maxLength={300} value={h[key as keyof typeof defaults]??defaults[key as keyof typeof defaults]} onChange={e=>onChange({...h,[key]:e.target.value})}/>}</label>)}

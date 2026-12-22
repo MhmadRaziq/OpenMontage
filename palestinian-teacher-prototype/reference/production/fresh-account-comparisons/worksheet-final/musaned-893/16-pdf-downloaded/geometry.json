@@ -1,0 +1,601 @@
+{
+  "scrollY": 557,
+  "theme": "light",
+  "elements": [
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "🔥",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 893,
+        "height": 64,
+        "top": 0,
+        "right": 893,
+        "bottom": 64,
+        "left": 0
+      },
+      "style": {
+        "position": "fixed",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "0px 16px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(30, 80, 90, 0.08) 0px 10px 28px 0px",
+        "backgroundColor": "rgba(255, 255, 255, 0.8)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "ورقة عملكتاب المنهاجورقة عمل الخوارزميات — اختبار آليحفظ كمسودةتنزيل PDF",
+      "rect": {
+        "x": 16,
+        "y": 59.984375,
+        "width": 861,
+        "height": 119,
+        "top": 59.984375,
+        "right": 877,
+        "bottom": 178.984375,
+        "left": 16
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "rgba(15, 23, 42, 0.04) 0px 1px 3px 0px",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "header",
+      "tag": "HEADER",
+      "text": "معتمد13‏/12‏/2026، 3:13:48 مالصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية طباعة / حفظ ",
+      "rect": {
+        "x": 61.859375,
+        "y": 220.84375,
+        "width": 769.28125,
+        "height": 190.296875,
+        "top": 220.84375,
+        "right": 831.140625,
+        "bottom": 411.140625,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "12px",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "main",
+      "tag": "MAIN",
+      "text": "تم الحفظاختبار تجريبي — المصدر غير معتمد نهائياًمراجعة المعلم DEV ONLYقيّم النسخة v2. ملاحظاتك تحفظ مع السجل وأدلة معاير",
+      "rect": {
+        "x": 0,
+        "y": -557,
+        "width": 893,
+        "height": 2948.28125,
+        "top": -557,
+        "right": 893,
+        "bottom": 2391.28125,
+        "left": 0
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "80px 16px 96px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".source-document-workspace",
+      "tag": "DIV",
+      "text": "ورقة عملكتاب المنهاجورقة عمل الخوارزميات — اختبار آليحفظ كمسودةتنزيل PDFمعتمد13‏/12‏/2026، 3:13:48 مالصف الحادي عشر · تط",
+      "rect": {
+        "x": 16,
+        "y": 59.984375,
+        "width": 861,
+        "height": 2160.296875,
+        "top": 59.984375,
+        "right": 877,
+        "bottom": 2220.28125,
+        "left": 16
+      },
+      "style": {
+        "position": "relative",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".context-title",
+      "tag": "H2",
+      "text": "ورقة عمل الخوارزميات — اختبار آلي",
+      "rect": {
+        "x": 265.609375,
+        "y": 138.1875,
+        "width": 595.390625,
+        "height": 21.59375,
+        "top": 138.1875,
+        "right": 861,
+        "bottom": 159.78125,
+        "left": 265.609375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "21.6px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-toolbar",
+      "tag": "HEADER",
+      "text": "معتمد13‏/12‏/2026، 3:13:48 مالصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية طباعة / حفظ ",
+      "rect": {
+        "x": 61.859375,
+        "y": 220.84375,
+        "width": 769.28125,
+        "height": 190.296875,
+        "top": 220.84375,
+        "right": 831.140625,
+        "bottom": 411.140625,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "12px",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-summary",
+      "tag": "DIV",
+      "text": "معتمد13‏/12‏/2026، 3:13:48 مالصف الحادي عشر · تطبيقات الهواتف الذكية · توظيف الخوارزميات لإيجاد حلول برمجية",
+      "rect": {
+        "x": 333.03125,
+        "y": 233.84375,
+        "width": 485.109375,
+        "height": 56.296875,
+        "top": 233.84375,
+        "right": 818.140625,
+        "bottom": 290.140625,
+        "left": 333.03125
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "6px",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-state",
+      "tag": "P",
+      "text": "معتمد13‏/12‏/2026، 3:13:48 م",
+      "rect": {
+        "x": 618.546875,
+        "y": 233.84375,
+        "width": 199.59375,
+        "height": 29.5,
+        "top": 233.84375,
+        "right": 818.140625,
+        "bottom": 263.34375,
+        "left": 618.546875
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "13px",
+        "lineHeight": "19.5px",
+        "gap": "6px",
+        "padding": "4px 10px",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "backgroundColor": "color(srgb 0.862745 0.942353 0.917647)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-canvas",
+      "tag": "SECTION",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيحالأسئلة ثم الإجابات منفصلةصفحة 1اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اخت",
+      "rect": {
+        "x": 61.859375,
+        "y": 698.140625,
+        "width": 769.28125,
+        "height": 628.78125,
+        "top": 698.140625,
+        "right": 831.140625,
+        "bottom": 1326.921875,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "13.395px",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-view-picker",
+      "tag": "DIV",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيحالأسئلة ثم الإجابات منفصلة",
+      "rect": {
+        "x": 76.25,
+        "y": 712.53125,
+        "width": 740.5,
+        "height": 102,
+        "top": 712.53125,
+        "right": 816.75,
+        "bottom": 814.53125,
+        "left": 76.25
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "4px",
+        "padding": "4px",
+        "borderRadius": "10px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-view-picker",
+      "tag": "DIV",
+      "text": "نسخة الطالبنموذج الإجابةسلم التصحيحالأسئلة ثم الإجابات منفصلة",
+      "rect": {
+        "x": 59.796875,
+        "y": 101.703125,
+        "width": 773.40625,
+        "height": 102,
+        "top": 101.703125,
+        "right": 833.203125,
+        "bottom": 203.703125,
+        "left": 59.796875
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "4px",
+        "padding": "4px",
+        "borderRadius": "10px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-viewport",
+      "tag": "DIV",
+      "text": "صفحة 1اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفص",
+      "rect": {
+        "x": 76.25,
+        "y": 826.53125,
+        "width": 740.5,
+        "height": 486,
+        "top": 826.53125,
+        "right": 816.75,
+        "bottom": 1312.53125,
+        "left": 76.25
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "16px",
+        "borderRadius": "10px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(247, 248, 251)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-viewport",
+      "tag": "DIV",
+      "text": "صفحة 1اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفص",
+      "rect": {
+        "x": 59.796875,
+        "y": 243.203125,
+        "width": 773.40625,
+        "height": 486,
+        "top": 243.203125,
+        "right": 833.203125,
+        "bottom": 729.203125,
+        "left": 59.796875
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "16px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(229, 231, 235)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-source .print-document",
+      "tag": "ARTICLE",
+      "text": "اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفصلانالو",
+      "rect": {
+        "x": 58.984375,
+        "y": 896.4375,
+        "width": 687.859375,
+        "height": 1016.6875,
+        "top": 896.4375,
+        "right": 746.84375,
+        "bottom": 1913.125,
+        "left": 58.984375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Tahoma, Arial, \"Noto Sans Arabic\", sans-serif",
+        "fontSize": "14.6667px",
+        "lineHeight": "22px",
+        "gap": "normal 105.827px",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".a4-preview-source .print-document",
+      "tag": "ARTICLE",
+      "text": "اسم المدرسة: مدرسة الاختبارورقة عمل الخوارزميات — اختبار آليالصف الحادي عشر · تطبيقات الهواتف الذكية · سنوي — الفصلانالو",
+      "rect": {
+        "x": 75.4375,
+        "y": 313.109375,
+        "width": 687.859375,
+        "height": 1016.6875,
+        "top": 313.109375,
+        "right": 763.296875,
+        "bottom": 1329.796875,
+        "left": 75.4375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Tahoma, Arial, \"Noto Sans Arabic\", sans-serif",
+        "fontSize": "14.6667px",
+        "lineHeight": "22px",
+        "gap": "normal 105.827px",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".workspace-more-tools",
+      "tag": "DETAILS",
+      "text": "أدوات تعديل إضافيةتعديلات سريعةالعنصر المحددالسؤال 1السؤال 2السؤال 3السؤال 4أسهلأصعباختصرأضف سؤالاحذف سؤالبدل هذا السؤال",
+      "rect": {
+        "x": 61.859375,
+        "y": 2081.421875,
+        "width": 769.28125,
+        "height": 57,
+        "top": 2081.421875,
+        "right": 831.140625,
+        "bottom": 2138.421875,
+        "left": 61.859375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": "dialog[open]",
+      "tag": "DIALOG",
+      "text": "معاينة الطباعةنسخة الطالبنموذج الإجابةسلم التصحيحالأسئلة ثم الإجابات منفصلةA4 · 210 × 297 مم · هوامش 14 مم · اسحب أفقيا ",
+      "rect": {
+        "x": 26.796875,
+        "y": 32.40625,
+        "width": 839.40625,
+        "height": 583.1875,
+        "top": 32.40625,
+        "right": 866.203125,
+        "bottom": 615.59375,
+        "left": 26.796875
+      },
+      "style": {
+        "position": "fixed",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "32px",
+        "borderRadius": "16px",
+        "boxShadow": "rgba(20, 36, 61, 0.14) 0px 16px 40px 0px",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-dialog button",
+      "tag": "BUTTON",
+      "text": "نسخة الطالب",
+      "rect": {
+        "x": 576.40625,
+        "y": 106.703125,
+        "width": 251.796875,
+        "height": 44,
+        "top": 106.703125,
+        "right": 828.203125,
+        "bottom": 150.703125,
+        "left": 576.40625
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "8px",
+        "padding": "6px 8px",
+        "borderRadius": "7px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-dialog button",
+      "tag": "BUTTON",
+      "text": "نموذج الإجابة",
+      "rect": {
+        "x": 320.609375,
+        "y": 106.703125,
+        "width": 251.796875,
+        "height": 44,
+        "top": 106.703125,
+        "right": 572.40625,
+        "bottom": 150.703125,
+        "left": 320.609375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "8px",
+        "padding": "6px 8px",
+        "borderRadius": "7px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".document-result-dialog button",
+      "tag": "BUTTON",
+      "text": "سلم التصحيح",
+      "rect": {
+        "x": 64.8125,
+        "y": 106.703125,
+        "width": 251.796875,
+        "height": 44,
+        "top": 106.703125,
+        "right": 316.609375,
+        "bottom": 150.703125,
+        "left": 64.8125
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, \"Noto Sans Arabic\", Tahoma, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "8px",
+        "padding": "6px 8px",
+        "borderRadius": "7px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 108.35920842681253,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 180,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    }
+  ]
+}

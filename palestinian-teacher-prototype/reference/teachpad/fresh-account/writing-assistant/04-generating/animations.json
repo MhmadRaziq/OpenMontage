@@ -1,0 +1,33 @@
+[
+  {
+    "name": "spin",
+    "playState": "running",
+    "currentTime": 1082.3819999953912,
+    "timing": {
+      "delay": 0,
+      "direction": "normal",
+      "duration": 1,
+      "easing": "linear",
+      "endDelay": 0,
+      "fill": "none",
+      "iterationStart": 0,
+      "iterations": null
+    },
+    "keyframes": [
+      {
+        "offset": 0,
+        "easing": "linear",
+        "composite": "replace",
+        "transform": "none",
+        "computedOffset": 0
+      },
+      {
+        "offset": 1,
+        "easing": "linear",
+        "composite": "auto",
+        "transform": "rotate(360deg)",
+        "computedOffset": 1
+      }
+    ]
+  }
+]

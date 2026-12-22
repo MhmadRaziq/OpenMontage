@@ -1,0 +1,15 @@
+/* Arabic font and directional mirrors only; original TeachPad colors. Original geometry/motion retained. */
+@font-face { font-family: Alexandria; src: url('/fonts/alexandria-arabic.woff2') format('woff2'); font-weight: 100 900; font-display: swap; unicode-range: U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+FB50-FDFF,U+FE70-FEFF; }
+@font-face { font-family: Alexandria; src: url('/fonts/alexandria-latin.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+html[lang='ar'], html[lang='ar'] body { font-family: Alexandria, sans-serif; }
+[dir='rtl'] .text-left { text-align: start; }
+[dir='rtl'] .lucide-arrow-right, [dir='rtl'] .lucide-play { scale: -1 1; }
+[dir='rtl'] [class~='ml-0.5'] { margin-left: 0; margin-inline-start: .125rem; }
+[dir='rtl'] [class~='ml-2'] { margin-left: 0; margin-inline-start: .5rem; }
+[dir='rtl'] [class~='pl-3'] { padding-left: 0; padding-inline-start: .75rem; }
+@media (min-width: 64rem) {
+  [dir='rtl'] [class~='lg:-mr-12'] { margin-right: 0; margin-left: -3rem; }
+  [dir='rtl'] [class~='lg:-ml-10'][class~='lg:-mr-2'] { margin-left: -.5rem; margin-right: -2.5rem; }
+  [dir='rtl'] [class~='lg:-ml-10'][class~='lg:-mr-4'] { margin-left: -1rem; margin-right: -2.5rem; }
+}
+[dir='rtl'] [class~='-left-2'] { left: auto; inset-inline-start: -.5rem; }

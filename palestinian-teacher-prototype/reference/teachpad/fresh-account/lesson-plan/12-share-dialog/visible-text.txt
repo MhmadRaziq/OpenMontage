@@ -1,0 +1,505 @@
+🔥
+
+Trial: 3 days left
+
+Active until Dec 15, 2026
+
+Manage
+BACK TO INPUTS
+/
+LESSON PLAN OUTPUT
+Parallel and Intersecting Lines
+
+Class 7 • Mathematics • Parallel and Intersecting Lines
+
+Copy
+PDF
+Share & Publish
+Save
+Lesson Plan: Parallel and Intersecting Lines
+Class 7
+·
+Mathematics
+·
+Parallel and Intersecting Lines
+·
+45 min
+01.
+Learning Objectives
+
+Identify that two straight lines can intersect at only one single point.
+
+Identify linear pairs and vertically opposite angles formed by intersecting lines and describe their angle relationships.
+
+Recognize parallel lines as lines that remain equidistant and perpendicular lines as lines meeting at a right angle (
+90
+∘
+90
+∘
+).
+
+Explore parallel and perpendicular lines using paper folding and dot-grid representations.
+
+Construct parallel lines using a ruler and set-square.
+
+02.
+Previous Knowledge
+
+Basic knowledge of points, line segments, straight lines, and angles.
+
+Understanding of right angles (
+90
+∘
+90
+∘
+) and straight angles (
+180
+∘
+180
+∘
+).
+
+03.
+Key Textbook Points
+
+Intersection point of straight lines
+
+Linear pairs (sum = 
+180
+∘
+180
+∘
+)
+
+Vertically opposite angles (equal)
+
+Parallel lines (equidistant)
+
+Perpendicular lines (
+90
+∘
+90
+∘
+ intersection)
+
+Construction of parallel lines using ruler and set-square
+
+04.
+Introduction / Warm-up
+
+The teacher draws two straight lines intersecting on the board and asks the class: 'Can two straight lines intersect at more than one point?' Students respond with 'No'. The teacher labels the four angles formed as 
+𝑎
+a, 
+𝑏
+b, 
+𝑐
+c, and 
+𝑑
+d around the vertex and invites students to observe angle relationships and discuss whether adjacent angles form straight lines (
+180
+∘
+180
+∘
+).
+
+05.
+Explanation of Concept
+
+When two straight lines 
+𝑙
+l and 
+𝑚
+m intersect, they meet at exactly one point and form four angles (
+𝑎
+a, 
+𝑏
+b, 
+𝑐
+c, 
+𝑑
+d). Adjacent angles forming a straight line are called linear pairs and sum up to 
+180
+∘
+180
+∘
+ (e.g., 
+∠
+𝑎
++
+∠
+𝑏
+=
+180
+∘
+∠a+∠b=180
+∘
+, 
+∠
+𝑏
++
+∠
+𝑐
+=
+180
+∘
+∠b+∠c=180
+∘
+). Angles opposite to each other at the intersection point are vertically opposite angles and are equal (
+∠
+𝑎
+=
+∠
+𝑐
+∠a=∠c and 
+∠
+𝑏
+=
+∠
+𝑑
+∠b=∠d). Next, parallel lines are lines that always remain the same distance apart and never meet. Perpendicular lines meet at a right angle (
+90
+∘
+90
+∘
+). By using a ruler and set-square, we can draw a line parallel to a given line through a given point outside it by sliding the set-square along the fixed ruler edge.
+
+06.
+Lesson Flow
+00:00 - 00:08
+
+Introduction
+
+Draw intersecting lines 
+𝑙
+l and 
+𝑚
+m on the board with angles 
+𝑎
+,
+𝑏
+,
+𝑐
+,
+𝑑
+a,b,c,d. Ask students how many points two straight lines can intersect at, and prompt them to spot patterns among angles.
+
+Students: Observe the board, identify that lines intersect at only one point, and identify linear pairs summing to 
+180
+∘
+180
+∘
+ and equal vertically opposite angles.
+00:08 - 00:20
+
+Explanation
+
+Explain the definitions of linear pairs and vertically opposite angles. Introduce parallel lines as lines that maintain constant distance and perpendicular lines meeting at 
+90
+∘
+90
+∘
+. Demonstrate set-square and ruler sliding method on the board.
+
+Students: Take notes, observe geometric relationships, and identify parallel and perpendicular edges in paper sheets and grid figures.
+00:20 - 00:32
+
+Activity
+
+Distribute square paper sheets and guide Activity 2: folding paper horizontally to create parallel creases, counting creases (
+2
+𝑛
++
+1
+2
+n
++1 pattern), and making a vertical fold perpendicular to horizontal lines.
+
+Students: Follow folding steps in pairs, count parallel lines after 1st and 2nd folds, verify perpendicularity of vertical folds, and record observations.
+00:32 - 00:40
+
+Assessment
+
+Pose quick textbook questions on angle calculations and identifying parallel lines on dot grids. Check student answers around the classroom.
+
+Students: Solve angle identification problems individually or in pairs and respond to teacher check questions.
+00:40 - 00:45
+
+Closure
+
+Summarize key ideas: properties of vertically opposite angles, linear pairs, parallel line equidistance, and assign homework.
+
+Students: Recap main concepts and write down homework questions.
+07.
+Classroom Activity
+
+Paper Folding Activity (Activity 2 from textbook): Each student takes a plain square sheet of paper. They identify that opposite edges are parallel and adjacent edges are perpendicular (
+90
+∘
+90
+∘
+). Students fold the sheet horizontally in half to observe 3 parallel lines perpendicular to the vertical edges. Folding it once more gives 5 parallel lines, and a third fold gives 9 parallel lines (discovering the 
+2
+𝑛
++
+1
+2
+n
++1 pattern). Finally, making a vertical fold creates a line perpendicular to all horizontal creases, and diagonal folding shows folds parallel to the diagonal.
+
+08.
+Main Concept Details
+
+Main Geometric Angle Relations:
+
+1
+Intersecting Lines: Two lines intersecting form linear pairs (
+∠
+𝑎
++
+∠
+𝑏
+=
+180
+∘
+∠a+∠b=180
+∘
+, 
+∠
+𝑏
++
+∠
+𝑐
+=
+180
+∘
+∠b+∠c=180
+∘
+, 
+∠
+𝑐
++
+∠
+𝑑
+=
+180
+∘
+∠c+∠d=180
+∘
+, 
+∠
+𝑑
++
+∠
+𝑎
+=
+180
+∘
+∠d+∠a=180
+∘
+) and equal vertically opposite angles (
+∠
+𝑎
+=
+∠
+𝑐
+∠a=∠c, 
+∠
+𝑏
+=
+∠
+𝑑
+∠b=∠d).
+2
+Parallel Lines & Transversal: In two parallel lines cut by a transversal, vertically opposite angles are equal (e.g., 
+∠
+1
+=
+∠
+3
+∠1=∠3, 
+∠
+2
+=
+∠
+4
+∠2=∠4, 
+∠
+5
+=
+∠
+7
+∠5=∠7, 
+∠
+6
+=
+∠
+8
+∠6=∠8) and corresponding angles are equal (e.g., if two lines are perpendicular to the same line, their corresponding angles are 
+90
+∘
+90
+∘
+ making them parallel).
+3
+Construction of Parallel Line: Align one edge of a set-square along line 
+𝑙
+l, hold ruler firmly against the other edge, slide set-square along ruler to point A, and draw the parallel line.
+09.
+Daily Life Connection
+
+Edges of square sheets/newspapers showing parallel opposite edges and perpendicular adjacent edges; grid lines and dot paper used for spotting equidistant paths and right angles.
+
+10.
+Assessment
+1
+Can two straight lines intersect at more than one point? (1 mark)
+2
+If two lines intersect and one angle is 
+48
+∘
+48
+∘
+, what is its vertically opposite angle? (1 mark)
+3
+If 
+∠
+𝑎
+∠a and 
+∠
+𝑏
+∠b form a linear pair and 
+∠
+𝑎
+=
+52
+∘
+∠a=52
+∘
+, what is the measure of 
+∠
+𝑏
+∠b? (1 mark)
+4
+How can you identify whether two lines on a grid are parallel? (1 mark)
+5
+What is the angle between two perpendicular lines? (1 mark)
+6
+In the paper folding activity, how many total parallel lines do you get after 3 horizontal folds? (1 mark)
+7
+Is it possible for all eight angles formed by two parallel lines and a transversal to have completely different measurements? Why or why not? (1 mark)
+11.
+Board Work
+
+Topic: Parallel and Intersecting Lines
+
+1
+Intersecting Lines:
+
+Intersect at exactly ONE point.
+
+Linear Pairs: 
+∠
+𝑎
++
+∠
+𝑏
+=
+180
+∘
+∠a+∠b=180
+∘
+
+Vertically Opposite Angles: 
+∠
+𝑎
+=
+∠
+𝑐
+∠a=∠c, 
+∠
+𝑏
+=
+∠
+𝑑
+∠b=∠d
+
+2
+Parallel Lines:
+
+Lines that always stay the same distance apart (equidistant).
+
+Notation: marked with arrowheads.
+
+3
+Perpendicular Lines:
+
+Lines meeting at a right angle (
+90
+∘
+90
+∘
+). Marked with a square symbol 
+⌞
+└.
+
+4
+Construction through point A:
+Place set⁻square on line 
+𝑙
+l → hold ruler along other edge → slide to point A → draw parallel line.
+12.
+Homework
+1
+In Fig. 5.3, if two intersecting lines form angle 
+∠
+𝑎
+=
+122
+∘
+∠a=122
+∘
+, find the measures of angles 
+∠
+𝑏
+∠b, 
+∠
+𝑐
+∠c, and 
+∠
+𝑑
+∠d.
+2
+Describe step-by-step how to draw a line parallel to line 
+𝑙
+l passing through an external point A using a ruler and a set-square.
+3
+On dot/grid paper, draw two pairs of parallel lines and one pair of perpendicular lines.
+13.
+Learning Outcome
+
+Students will be able to identify and differentiate between parallel, perpendicular, and intersecting lines, determine linear pairs and vertically opposite angles, and construct parallel lines using geometric tools.
+
+Subject: Mathematics
+
+Grade: 7
+
+Chapter: Parallel and Intersecting Lines
+
+Source: Ganita Prakash
+
+Generated on: 12/12/2026
+
+Publish & Share Creation
+
+Lesson Plan: Parallel and Intersecting Lines
+
+Publish to your public profile
+
+Publishing lets you generate a direct share link so colleagues or students can view this lesson plan. Anyone with the link sees the whole document, including answer keys and teacher notes.
+
+Publish to Profile & Get Link
+Home
+Workshops
+Elif
+AI Tools
+More

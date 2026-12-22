@@ -1,0 +1,9 @@
+
+        @page { size: A4; margin: 12mm; }
+        @media print {
+          body { background: var(--fixed-bg-fff,#fff) !important; }
+          .no-print { display: none !important; }
+          .worksheet-print-page { box-shadow: none !important; border: 0 !important; width: 100% !important; max-width: none !important; padding: 0 !important; }
+          .print-shell { padding: 0 !important; }
+        }
+      

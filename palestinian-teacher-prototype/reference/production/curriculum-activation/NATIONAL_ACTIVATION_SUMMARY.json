@@ -1,0 +1,431 @@
+{
+  "generatedAt": "2026-12-08T11:31:39.891Z",
+  "sourceTree": "curriculum-final/TEACHER-LIBRARY-TREE.json",
+  "totals": {
+    "assignmentsIterated": 354,
+    "assignmentsResolved": 354,
+    "uniqueBooks": 230,
+    "totalLessons": 49,
+    "humanReviewedLessons": 5,
+    "autoInferredLessons": 44,
+    "needsReviewLessons": 0
+  },
+  "activationStateDistribution": {
+    "CATALOG_ONLY": 0,
+    "SOURCE_AVAILABLE": 223,
+    "STRUCTURED": 0,
+    "REVIEW_REQUIRED": 6,
+    "PARTIALLY_REVIEWED": 1,
+    "GROUNDING_READY": 0,
+    "PARTIALLY_ACTIVATED": 0,
+    "ACTIVATED": 0,
+    "BLOCKED": 0,
+    "AMBIGUOUS_EDITION": 0
+  },
+  "activationPercentages": {
+    "CATALOG_ONLY": "0.00%",
+    "SOURCE_AVAILABLE": "96.89%",
+    "STRUCTURED": "0.00%",
+    "REVIEW_REQUIRED": "1.13%",
+    "PARTIALLY_REVIEWED": "1.98%",
+    "GROUNDING_READY": "0.00%",
+    "PARTIALLY_ACTIVATED": "0.00%",
+    "ACTIVATED": "0.00%",
+    "BLOCKED": "0.00%",
+    "AMBIGUOUS_EDITION": "0.00%"
+  },
+  "canGenerateCount": 0,
+  "activatedCount": 0,
+  "blockedCount": 0,
+  "byGrade": {
+    "grade-01": {
+      "total": 12,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-02": {
+      "total": 12,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-03": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-04": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-05": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-06": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-07": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-08": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-09": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-10": {
+      "total": 44,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-11": {
+      "total": 106,
+      "activated": 0,
+      "blocked": 0
+    },
+    "grade-12": {
+      "total": 52,
+      "activated": 0,
+      "blocked": 0
+    }
+  },
+  "bySubject": {
+    "islamic": {
+      "total": 34,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-aad37fef17ca931970cd": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "mathematics": {
+      "total": 42,
+      "activated": 0,
+      "blocked": 0
+    },
+    "english": {
+      "total": 44,
+      "activated": 0,
+      "blocked": 0
+    },
+    "arabic": {
+      "total": 34,
+      "activated": 0,
+      "blocked": 0
+    },
+    "christian": {
+      "total": 40,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-d6da6ead696903188955": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "science": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "social_studies": {
+      "total": 10,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-2210aff562127cf1143b": {
+      "total": 10,
+      "activated": 0,
+      "blocked": 0
+    },
+    "technology": {
+      "total": 28,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-2eef2203b6eac974f526": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-f0634f190bb7bd1850f3": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "biology": {
+      "total": 8,
+      "activated": 0,
+      "blocked": 0
+    },
+    "physics": {
+      "total": 8,
+      "activated": 0,
+      "blocked": 0
+    },
+    "chemistry": {
+      "total": 8,
+      "activated": 0,
+      "blocked": 0
+    },
+    "general_science": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-ac224dd8b71338b33ddb": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-d3230df5f7c49acbd323": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-5a205e6d436becd462c8": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-1b1f75b72d02779f4f9c": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-5dd5f9e3508fafea6dfc": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-d36fb72ce916b7ab6b27": {
+      "total": 3,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-c1d3278f4d1df2ee8165": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-768378d07994a863f544": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-116f8b608fefaa19e65b": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-2a06f2b4bbadd97ab915": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-89e9bbdb02451753e9f4": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-e47d1ee7e1a08300ce63": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-6bf5da66b8ac5e54ac17": {
+      "total": 4,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-8622120952c7ab73e370": {
+      "total": 1,
+      "activated": 0,
+      "blocked": 0
+    },
+    "subject-715534be58a273da4492": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    }
+  },
+  "byBranch": {
+    "path-a833885365632ac9": {
+      "total": 12,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-e3a74676b3821db4": {
+      "total": 12,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-eae40fc35640b019": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-7b9ed6f70875b114": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-ba3e84a7ba7658f2": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-7c0a25abda7bfeca": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-41519ad4c048bf4c": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-9ef432c9f5ea0406": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-10e51b64be622c03": {
+      "total": 20,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-50a08b265748fc56": {
+      "total": 22,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-32a3dead885f2ae1": {
+      "total": 22,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-da05060b5bee11d4": {
+      "total": 16,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-808c756e80b08ba5": {
+      "total": 13,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-d2327ce34bb3ce50": {
+      "total": 16,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-67365e6cc4c00e97": {
+      "total": 22,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-09b643e56a745dc8": {
+      "total": 18,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-c272ee64ba407346": {
+      "total": 21,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-dcc169dc719d7373": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-b984c0c283718df2": {
+      "total": 8,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-9d7ea2beb515c3a5": {
+      "total": 14,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-ff031f71aedab84a": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-ade03f2314abfe19": {
+      "total": 2,
+      "activated": 0,
+      "blocked": 0
+    },
+    "path-537fc2965fad880a": {
+      "total": 12,
+      "activated": 0,
+      "blocked": 0
+    }
+  },
+  "byArchetype": {
+    "ISLAMIC_STUDIES": {
+      "total": 66,
+      "activated": 0,
+      "blocked": 0
+    },
+    "EARLY_PRIMARY": {
+      "total": 8,
+      "activated": 0,
+      "blocked": 0
+    },
+    "MATHEMATICS": {
+      "total": 42,
+      "activated": 0,
+      "blocked": 0
+    },
+    "LANGUAGE_ENGLISH": {
+      "total": 44,
+      "activated": 0,
+      "blocked": 0
+    },
+    "LANGUAGE_ARABIC": {
+      "total": 41,
+      "activated": 0,
+      "blocked": 0
+    },
+    "HUMANITIES_SOCIAL": {
+      "total": 60,
+      "activated": 0,
+      "blocked": 0
+    },
+    "SCIENCE": {
+      "total": 42,
+      "activated": 0,
+      "blocked": 0
+    },
+    "COMPUTER_TECHNOLOGY": {
+      "total": 38,
+      "activated": 0,
+      "blocked": 0
+    },
+    "VOCATIONAL_THEORY": {
+      "total": 13,
+      "activated": 0,
+      "blocked": 0
+    }
+  },
+  "blockedByReason": {},
+  "errors": [],
+  "errorCount": 0
+}

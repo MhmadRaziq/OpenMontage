@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Musanid UI Capture</title><link rel="stylesheet" href="panel.css"></head><body>
+<main><h1>Musanid UI Capture</h1><p>Capture the original rendered HTML, styles, SVGs, images, fonts, static scripts and animations. All exports stay on this computer.</p>
+<p class="note">Use an already signed-in TeachPad tab. This tool blocks non-read requests except the normal TeachPad login refresh. It never clicks Generate, checkout, delete or save-account controls. Landing is excluded.</p>
+<label>Tab to inspect<select id="tab"></select></label><button id="refresh">Refresh tabs</button>
+<label>Capture target<select id="target"><option value="source">TeachPad source</option><option value="local">Local Musanid app</option></select></label>
+<label>Viewport widths<input id="widths" value="1440" placeholder="390,412,768,1024,1440"></label>
+<label>Theme<select id="themes"><option value="both">Light and dark</option><option>light</option><option>dark</option></select></label>
+<label><input type="checkbox" id="tools" checked> Include the six creation-tool forms</label>
+<label><input type="checkbox" id="assets" checked> Include exact loaded static assets (larger private archives)</label>
+<label><input type="checkbox" id="mhtml"> Include raw MHTML (full private browser snapshot, may contain inline account data)</label>
+<div class="actions"><button id="current">Capture current state</button><button id="all">Capture all sections</button><button id="stop" disabled>Stop after current capture</button></div>
+<p>For dropdowns, tabs, readers or menus: open that state manually, then use “Capture current state”. This captures the actual UI rather than guessing hidden states.</p>
+<h2>Progress</h2><pre id="status" role="status">Ready.</pre><h2>Sections</h2><ul id="sections"></ul>
+<p class="note">A screenshot match is evidence for that viewport/theme/state, not proof of all product behavior. Captures may contain visible account or document information; keep them private.</p></main><script type="module" src="panel.js"></script></body></html>

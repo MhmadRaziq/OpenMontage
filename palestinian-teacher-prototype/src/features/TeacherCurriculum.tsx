@@ -7,9 +7,9 @@ import { cleanArabic, curriculumEmpty, encodeTeachingPath, unavailableBook,
   type CurriculumCoordinates, type Label } from "../data/teacher-curriculum";
 import { useTeacherCurriculum, useTeachingChoices } from "../data/use-teacher-curriculum";
 
-type Props = { compact?:boolean; multiple?:boolean; selection: CurriculumCoordinates; change: (scope: CurriculumCoordinates) => void; onContinue?: (scope: CurriculumCoordinates) => void };
+type Props = { compact?:boolean; showBookContext?:boolean; multiple?:boolean; selection: CurriculumCoordinates; change: (scope: CurriculumCoordinates) => void; onContinue?: (scope: CurriculumCoordinates) => void };
 
-export function TeacherCurriculum({ selection, change, onContinue, multiple=true, compact=false }: Props) {
+export function TeacherCurriculum({ selection, change, onContinue, multiple=true, compact=false, showBookContext=false }: Props) {
   const { repository, error, pilotBookId, paths, developmentGeneration } = useTeacherCurriculum();
   if (error) return <p className="notice" role="alert">تعذر تحميل المنهاج. أعد تحميل الصفحة للمحاولة مرة أخرى.</p>;
   if (!repository) return <p role="status">جار تحميل المنهاج...</p>;
@@ -64,6 +64,14 @@ export function TeacherCurriculum({ selection, change, onContinue, multiple=true
       {state.bookChoices.length > 1 && <Field wizard name="الكتاب" hint="اختر الكتاب" value={selected?.id}
         items={state.bookChoices.map(({ id, book }) => ({ id, label: cleanArabic(book.title) + (book.editionLabel ? " · " + cleanArabic(book.editionLabel) : "") }))}
         choose={(assignmentId) => change({ ...subjectPath, assignmentId })} />}
+      {compact&&showBookContext&&selected&&<div className="exam-source-book">
+        <span className="exam-source-book-icon" aria-hidden="true"><Icon name="book" /></span>
+        <div>
+          <small>الكتاب المحدد</small>
+          <strong>{cleanArabic(selected.book.title)}</strong>
+          <small>{[subject?.label,selected.book.editionLabel].flatMap(label=>label?[cleanArabic(label)]:[]).join(' · ')}</small>
+        </div>
+      </div>}
       {!!units.length&&<ContentPicker compact={compact} units={units} selected={chosen} multiple={multiple}
         rememberKey={`creation-open-unit:${selection.gradeId}:${selection.subjectId}`}
         initialUnitId={selection.unitId}

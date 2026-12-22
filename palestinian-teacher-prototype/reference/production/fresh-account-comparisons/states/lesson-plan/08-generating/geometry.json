@@ -1,0 +1,101 @@
+{
+  "scrollY": 0,
+  "theme": "dark",
+  "elements": [
+    {
+      "selector": ".tool-generation-state",
+      "rect": {
+        "x": 64,
+        "y": 84,
+        "width": 1240,
+        "height": 836
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "86px 32px 24px"
+      }
+    },
+    {
+      "selector": ".tool-generation-art",
+      "rect": {
+        "x": 474,
+        "y": 170,
+        "width": 420,
+        "height": 280
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".tool-generation-state h2",
+      "rect": {
+        "x": 558.640625,
+        "y": 546,
+        "width": 250.734375,
+        "height": 31.984375
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "24px",
+        "gap": "normal",
+        "lineHeight": "31.992px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".tool-generation-state p",
+      "rect": {
+        "x": 516.09375,
+        "y": 593.984375,
+        "width": 335.828125,
+        "height": 24
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(165, 180, 203)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".tool-generation-pulse",
+      "rect": {
+        "x": 660,
+        "y": 657.984375,
+        "width": 48,
+        "height": 8
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "12px",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    }
+  ]
+}

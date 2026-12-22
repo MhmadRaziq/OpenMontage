@@ -19,7 +19,7 @@ export function openAIModels(env: Record<string, string | undefined>): OpenAIMod
 export type OpenAIUsage = { inputTokens?: number; cachedInputTokens?: number; outputTokens?: number };
 export type ResponsesCall = {
   model: string; instructions: string; input: ResponseCreateParamsNonStreaming["input"];
-  schema: Record<string, unknown>; name: string; outputLimit: number; cacheKey?: string; generationRequestId?: string; imagePaths?: string[];
+  schema: Record<string, unknown>; name: string; outputLimit: number; cacheKey?: string; generationRequestId?: string; groundingAttemptId?:string; imagePaths?: string[];
 };
 /** Safe, non-content provider metadata passed back to the ledger for diagnostics. */
 export type ResponsesMeasuredMetadata = {
@@ -49,8 +49,9 @@ export function classifyOpenAIError(error: unknown): string {
   return "UNKNOWN_PROVIDER_ERROR";
 }
 
-export function openAIResponses(key: string, transport?: typeof fetch, budget?: { path: string; limitMicroUsd: number }): ResponsesAdapter {
-  const client = new OpenAI({ apiKey: key, baseURL: "https://api.openai.com/v1", timeout: 85_000,
+export function openAIResponses(key: string, transport?: typeof fetch, budget?: { path?: string; limitMicroUsd: number }): ResponsesAdapter {
+  // Multi-lesson exams can legitimately take more than 85 seconds.
+  const client = new OpenAI({ apiKey: key, baseURL: "https://api.openai.com/v1", timeout: 240_000,
     maxRetries: 0, logLevel: "off", fetch: (url, init) => (transport ?? fetch)(url, { ...init, redirect: "error" }) });
   return async (call, measured) => {
     const serialized = JSON.stringify([call.instructions, call.input, call.schema]);

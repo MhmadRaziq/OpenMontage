@@ -1,0 +1,134 @@
+
+Running 6 tests using 1 worker
+
+(node:59463) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/landing-english.spec.ts:15:1 › EXACT_ENGLISH_CLONE — original DOM, CSS, WebP alpha, geometry and 1440x1000 pixels (6.7s)
+  ✓  2 tests/e2e/landing.spec.ts:53:1 › downloaded CSS is byte-identical and layout DOM/classes are preserved (991ms)
+  ✓  3 tests/e2e/landing.spec.ts:67:1 › Arabic copy, original assets, green and original public CTA destinations (488ms)
+  ✘  4 tests/e2e/landing.spec.ts:82:1 › desktop and all responsive widths retain original geometry (11.9s)
+(node:59646) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  5 tests/e2e/landing.spec.ts:129:1 › original dropdown, mobile menu, tabs and theme remain interactive (1.4s)
+  ✓  6 tests/e2e/landing.spec.ts:150:1 › original animation runtime handles reveal, parallax and card tilt (3.1s)
+
+
+  1) tests/e2e/landing.spec.ts:82:1 › desktop and all responsive widths retain original geometry ───
+
+    Error: text reflow at 390px
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 0.03
+    Received:   0.04667364432665307
+
+      102 |     // No spacer, width, height, padding or breakpoint is added to mask that reflow.
+      103 |     const footerDrift = port.footer.y - original.footer.y;
+    > 104 |     expect.soft(Math.abs(footerDrift) / original.footer.y, `text reflow at ${width}px`).toBeLessThan(.03);
+          |                                                                                         ^
+      105 |     if (width === 1440) {
+      106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+      107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:104:89
+
+    Error: text reflow at 412px
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 0.03
+    Received:   0.03630340713563379
+
+      102 |     // No spacer, width, height, padding or breakpoint is added to mask that reflow.
+      103 |     const footerDrift = port.footer.y - original.footer.y;
+    > 104 |     expect.soft(Math.abs(footerDrift) / original.footer.y, `text reflow at ${width}px`).toBeLessThan(.03);
+          |                                                                                         ^
+      105 |     if (width === 1440) {
+      106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+      107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:104:89
+
+    Error: text reflow at 1024px
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 0.03
+    Received:   0.04921867765067785
+
+      102 |     // No spacer, width, height, padding or breakpoint is added to mask that reflow.
+      103 |     const footerDrift = port.footer.y - original.footer.y;
+    > 104 |     expect.soft(Math.abs(footerDrift) / original.footer.y, `text reflow at ${width}px`).toBeLessThan(.03);
+          |                                                                                         ^
+      105 |     if (width === 1440) {
+      106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+      107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:104:89
+
+    Error: section 1 at 1440px
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 1
+    Received:   40
+
+      104 |     expect.soft(Math.abs(footerDrift) / original.footer.y, `text reflow at ${width}px`).toBeLessThan(.03);
+      105 |     if (width === 1440) {
+    > 106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+          |                                                                                                                                               ^
+      107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+      108 |     }
+      109 |
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:106:143
+
+    Error: section 2 at 1440px
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 1
+    Received:   56
+
+      104 |     expect.soft(Math.abs(footerDrift) / original.footer.y, `text reflow at ${width}px`).toBeLessThan(.03);
+      105 |     if (width === 1440) {
+    > 106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+          |                                                                                                                                               ^
+      107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+      108 |     }
+      109 |
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:106:143
+
+    Error: section 3 at 1440px
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 1
+    Received:   104
+
+      104 |     expect.soft(Math.abs(footerDrift) / original.footer.y, `text reflow at ${width}px`).toBeLessThan(.03);
+      105 |     if (width === 1440) {
+    > 106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+          |                                                                                                                                               ^
+      107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+      108 |     }
+      109 |
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:106:143
+
+    Error: 1440px footer drift
+
+    expect(received).toBeLessThan(expected)
+
+    Expected: < 40
+    Received:   192
+
+      105 |     if (width === 1440) {
+      106 |       for (const index of [0,1,2,3]) expect.soft(Math.abs(port.sections[index].y - original.sections[index].y), `section ${index} at 1440px`).toBeLessThan(1);
+    > 107 |       expect.soft(Math.abs(footerDrift), "1440px footer drift").toBeLessThan(40);
+          |                                                                 ^
+      108 |     }
+      109 |
+      110 |     // Visit the page as a person would so original once-in-view SVG strokes
+        at /Users/mac/OpenMontage/palestinian-teacher-prototype/tests/e2e/landing.spec.ts:107:65
+
+    Error Context: test-results/landing-literal/landing-desktop-and-all-re-e4418-hs-retain-original-geometry/error-context.md
+
+  1 failed
+    tests/e2e/landing.spec.ts:82:1 › desktop and all responsive widths retain original geometry ────
+  5 passed (27.4s)

@@ -1,0 +1,217 @@
+/* ─────────────────────────────────────────────────────────────────
+   Lesson Plan Result — TeachPad fidelity (893×648 CSS, DPR 2)
+   Target positions from TeachPad 09-result viewport:
+   - BACK TO INPUTS link:     y=150
+   - Document title (h1):     y=174  (mt-2 = 8px from link)
+   - First action (Copy):     y=254
+   Current Musaned deltas: heading ~18px low, title ~111px low
+   Fix: reduce vertical padding above the document content
+   ───────────────────────────────────────────────────────────────── */
+
+/* ─────────────────────────────────────────────────────────────────
+   Lesson Plan Result — TeachPad fidelity (893×648 CSS, DPR 2)
+   Target positions from TeachPad 09-result viewport:
+   - BACK TO INPUTS link:     y=150
+   - Document title (h1):     y=174  (mt-2 = 8px from link bottom)
+   - First action (Copy):     y=254
+   Current Musaned deltas: heading ~18px low, title ~111px low
+   Fix: reduce vertical padding above the document content
+   ───────────────────────────────────────────────────────────────── */
+
+/* Remove the save-status fixture notice from teacher-result layout.
+   It appears in main.tsx line 1077 as a <p className="save-status"> at the
+   top level of <main>, pushing the entire ExtractedShell down ~37-49px.
+   For worksheets, a rule limits its margin (worksheet-result.css L16-18).
+   For lesson plans, hide it from the visual flow — the SourceWorkspace
+   header already provides save status via its save button. */
+main:has([data-lesson-plan-result]) > .save-status {
+  display: none;
+}
+
+/* Workspace scroll area: match TeachPad geometry.
+   TeachPad: outer main pt-16 (64px), inner main py-6 (24px), BACK TO INPUTS at y=150.
+   Musaned: fixed header 64px, then workspace-scroll.
+   Target: BACK TO INPUTS at y=150 → 86px below header bottom.
+   workspace-scroll padding-top = 86px - (any outer gaps). */
+.workspace-scroll:has(> .lesson-plan-output) {
+  padding: 86px 20px 36px;  /* 86px top = TeachPad pt-16(64) + py-6(24) - header overlap */
+  /* Same scroll-chain fix as the worksheet/exam result: the shell scrolls the
+     document, so the workspace container must not contain the gesture. */
+  overscroll-behavior: auto;
+}
+
+.lesson-plan-output {
+  display: grid;
+  gap: 6px;                /* tighter overall rhythm */
+  inline-size: 100%;
+  min-inline-size: 0;
+}
+
+.lesson-plan-output-head {
+  display: grid;
+  justify-items: start;
+  gap: 2px;                /* tight nav→context→title→actions */
+  padding-block-end: 4px;
+  border-block-end: 1px solid var(--teachpad-cardBorder);
+}
+
+/* Navigation bar (BACK TO INPUTS / LESSON PLAN OUTPUT) — target y=150 */
+.lesson-plan-output-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  color: var(--teachpad-muted);
+  font-size: 13px;
+  line-height: 16px;       /* match TeachPad link line-height */
+  margin-block-start: 0;
+}
+.lesson-plan-output-nav button {
+  padding-inline: 0;
+  border: 0;
+  background: transparent;
+  min-block-size: 16px;    /* match TeachPad link height */
+  padding-block: 0;
+  line-height: 16px;
+}
+
+/* Document title (h1) — match TeachPad y=174 (8px from nav bottom) */
+.lesson-plan-output-head h1.context-title {
+  margin: 8px 0 0;         /* 8px from nav bottom (16px tall) → y=174 */
+  width: 100%;
+  font-size: clamp(22px, 4vw, 28px);
+  font-weight: 700;        /* TeachPad uses font-black (900), clamp to 700 available */
+  line-height: 36px;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+/* Context line (grade · subject · chapter · duration) — target y=218 */
+.lesson-plan-output-head .document-result-context {
+  margin: 8px 0 0;         /* 8px from title baseline → 44px from title top (36+8) */
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--teachpad-muted);
+  overflow-wrap: anywhere;
+}
+
+/* Primary actions row (Copy, PDF, Share, Save) — target Copy at y=254 */
+.lesson-plan-output-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-block-start: 16px;  /* from context bottom (218+20+16=254) */
+}
+.lesson-plan-output-actions button {
+  min-block-size: 36px;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;        /* TeachPad uses bold action labels */
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lesson-plan-output-actions button svg {
+  inline-size: 16px;
+  block-size: 16px;
+}
+
+/* Secondary actions (if shown) keep normal weight */
+.lesson-plan-output-secondary button {
+  min-block-size: 36px;
+  padding: 5px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.lesson-plan-output-secondary button svg {
+  inline-size: 16px;
+  block-size: 16px;
+}
+.lesson-plan-output-actions .lesson-plan-pdf {
+  color: var(--tool-accent-ink);
+  border-color: var(--tool-accent-border);
+}
+
+/* Secondary actions row (Edit, History, Feedback, Approve) */
+.lesson-plan-output-secondary {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+}
+
+/* Document canvas (inline editable sections) — match TeachPad geometry:
+   - Document card Y=335 (from action row Y=254 + 81px gap)
+   - Document title Y=376 (card top + 41px)
+   - Canvas width 760px (TeachPad max-w-[760px])
+   - Title font-size 30px */
+.lesson-plan-output .document-result-canvas {
+  display: block;
+  overflow: hidden;
+  min-inline-size: 0;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 16px;
+  background: var(--theme-surface);
+  margin-block-start: 81px;  /* from action row Y=254 → card Y=335 */
+  max-inline-size: 760px;    /* TeachPad max-w-[760px] */
+  margin-inline: auto;
+}
+
+.lesson-plan-output .a4-preview-viewport[data-continuous] {
+  border: 0;
+  background: transparent;
+}
+.lesson-plan-output .a4-preview-viewport[data-continuous] .a4-preview-source {
+  max-inline-size: 760px;    /* match canvas width */
+}
+
+/* Print/continuous view — match TeachPad inline geometry */
+.lesson-plan-output .print-document--lesson-plan {
+  font-family: inherit;
+  line-height: 1.7;
+  max-inline-size: 760px;
+  margin-inline: auto;
+}
+.lesson-plan-output .print-document--lesson-plan h1 {
+  margin-block: 41px 10px;   /* title Y=376 = card top(335) + 41px */
+  font-size: 30px;           /* TeachPad title size */
+  font-weight: 700;
+  line-height: 1.2;
+}
+.lesson-plan-output .print-document--lesson-plan section {
+  margin-block: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 12px;
+}
+.lesson-plan-output .print-document--lesson-plan section h3 {
+  margin-block: 0 4px;
+}
+.lesson-plan-output .print-document--lesson-plan section p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+.lesson-plan-output .print-document--lesson-plan [contenteditable]:focus {
+  outline: 2px solid var(--tool-accent-ink);
+  outline-offset: 3px;
+}
+
+.lesson-plan-output .document-view-picker { display: none; }
+.lesson-plan-output-details { font-size: 13px; }
+.lesson-plan-output-details > summary { cursor: pointer; }
+
+.lesson-plan-fixed-source {
+  margin: 0;
+  color: var(--teachpad-ink);
+  font-size: 13px;
+  line-height: 20px;
+  overflow-wrap: anywhere;
+}
+
+/* Base spacing for the output wrapper */
+.lesson-plan-output { padding: 0 4px 16px; }

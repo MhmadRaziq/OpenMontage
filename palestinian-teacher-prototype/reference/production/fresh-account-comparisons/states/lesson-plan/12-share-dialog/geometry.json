@@ -1,0 +1,234 @@
+{
+  "scrollY": 130,
+  "theme": "dark",
+  "elements": [
+    {
+      "selector": "dialog[open]",
+      "rect": {
+        "x": 496,
+        "y": 306.84375,
+        "width": 448,
+        "height": 286.296875
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "16px",
+        "boxShadow": "rgba(20, 36, 61, 0.14) 0px 16px 40px 0px",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "32px 24px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-head h1",
+      "rect": {
+        "x": 68,
+        "y": 544.984375,
+        "width": 1232,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "28px",
+        "gap": "normal",
+        "lineHeight": "36px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 1225.546875,
+        "y": 628.984375,
+        "width": 74.453125,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 1144.90625,
+        "y": 628.984375,
+        "width": 72.640625,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(147, 197, 253)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 1043.453125,
+        "y": 628.984375,
+        "width": 93.453125,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 959.015625,
+        "y": 628.984375,
+        "width": 76.4375,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 1224.40625,
+        "y": 691.984375,
+        "width": 75.59375,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 1174.40625,
+        "y": 691.984375,
+        "width": 42,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-actions button",
+      "rect": {
+        "x": 1124.40625,
+        "y": 691.984375,
+        "width": 42,
+        "height": 36
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "8px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "12px",
+        "gap": "6px",
+        "lineHeight": "18px",
+        "padding": "5px 12px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output-secondary",
+      "rect": {
+        "x": 68,
+        "y": 675.984375,
+        "width": 1232,
+        "height": 104
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "8px",
+        "lineHeight": "24px",
+        "padding": "0px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output .document-result-canvas",
+      "rect": {
+        "x": 304,
+        "y": 866.984375,
+        "width": 760,
+        "height": 1453.484375
+      },
+      "style": {
+        "backgroundColor": "rgb(21, 33, 54)",
+        "borderRadius": "16px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "16px",
+        "gap": "normal",
+        "lineHeight": "24px",
+        "padding": "16px"
+      }
+    },
+    {
+      "selector": ".lesson-plan-output .print-document--lesson-plan h1",
+      "rect": {
+        "x": 369,
+        "y": 1015.390625,
+        "width": 630,
+        "height": 30.390625
+      },
+      "style": {
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "color": "rgb(238, 243, 252)",
+        "fontSize": "25.3333px",
+        "gap": "normal",
+        "lineHeight": "30.4px",
+        "padding": "0px"
+      }
+    }
+  ]
+}

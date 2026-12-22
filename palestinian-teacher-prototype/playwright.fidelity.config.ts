@@ -5,5 +5,5 @@ export default defineConfig({testDir:'./tests/fidelity',testIgnore:['books.spec.
   use:{baseURL:'http://127.0.0.1:5257',deviceScaleFactor:1,colorScheme:'light',locale:'ar-PS',timezoneId:'Asia/Hebron'},
   projects:['chromium','webkit'].flatMap(browserName=>sizes.map(([width,height])=>({name:`${browserName}-${width}x${height}`,use:{browserName:browserName as 'chromium'|'webkit',viewport:{width,height}}}))),
   webServer:{command:'npm run dev -- --port 5257 --strictPort',url:'http://127.0.0.1:5257',reuseExistingServer:false,
-    env:{AI_PROVIDER:'mock',E2E_MOCK_ONLY:'1',ALLOW_EXTERNAL_TEXTBOOK_AI:'false',VITE_AUTH_TEST_MODE:'1',VITE_CURRICULUM_FIXTURE_MODE:'1',VITE_GENERATION_MODE:'mock'}}
+    env:{AI_PROVIDER:'mock',E2E_MOCK_ONLY:'1',ALLOW_EXTERNAL_TEXTBOOK_AI:'false',VITE_AUTH_TEST_MODE:'1',VITE_CURRICULUM_FIXTURE_MODE:'1',VITE_GENERATION_MODE:'mock',VITE_CAPTURED_SETUP:'1'}}
 });

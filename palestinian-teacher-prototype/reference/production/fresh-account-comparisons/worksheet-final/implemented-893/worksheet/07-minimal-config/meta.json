@@ -1,0 +1,21 @@
+{
+  "tool": "worksheet",
+  "step": "07-minimal-config",
+  "route": "http://127.0.0.1:5271/app/create/worksheet",
+  "title": "منصة المعلم",
+  "dir": "rtl",
+  "lang": "ar",
+  "bodyDirection": "rtl",
+  "scrollWidth": 893,
+  "scrollHeight": 1420,
+  "viewport": {
+    "width": 893,
+    "height": 648,
+    "dpr": 2
+  },
+  "overflow": false,
+  "palestinianCurriculum": true,
+  "bodyExcerpt": "🔥 رجوع مساند يساعدك في إعداد مواد من درسك عبر المحادثة. افتح مساند تخصيص ورقة العمل اختر أنواع الأسئلة ومستوى الصعوبة والأقسام المطلوبة. 2 1 أنواع الأسئلة ستظهر الأقسام المحددة فقط في ورقة العمل. اختيار من متعدد ✓ العدد - + العلامات - + صح أو خطأ ✓ أكمل الفرا",
+  "capturedAt": "2026-12-13T19:10:30.663Z",
+  "note": "All optional question types switched off, leaving the minimum worksheet configuration."
+}

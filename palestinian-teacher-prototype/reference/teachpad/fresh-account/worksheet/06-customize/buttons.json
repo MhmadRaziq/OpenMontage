@@ -1,0 +1,254 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1.5 text-sm font-black text-emerald-700 transition hover:text-emerald-800"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dismiss",
+    "disabled": false,
+    "className": "shrink-0 rounded-full p-1.5 text-fg-muted transition hover:bg-teachpad-input hover:text-fg"
+  },
+  {
+    "text": "MCQ\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-3 text-left"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": true,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "True/False\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-3 text-left"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": true,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "Fill in the Blanks\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-3 text-left"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": true,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "One Word Answer\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-3 text-left"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": true,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "Short Answer\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex w-full items-center justify-between gap-3 text-left"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "-",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "+",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-7 w-7 shrink-0 items-center justify-center rounded-control text-lg font-bold text-emerald-700 transition hover:bg-emerald-50 active:scale-95 disabled:opacity-30 disabled:hover:bg-transparent"
+  },
+  {
+    "text": "Long Answer\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "rounded-card border p-3.5 transition-all duration-200 flex items-center justify-between gap-3 text-left border-emerald-100 bg-white hover:border-emerald-200 hover:bg-emerald-50 active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+  },
+  {
+    "text": "Match the Following\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "rounded-card border p-3.5 transition-all duration-200 flex items-center justify-between gap-3 text-left border-emerald-100 bg-white hover:border-emerald-200 hover:bg-emerald-50 active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+  },
+  {
+    "text": "Application Based Questions\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "rounded-card border p-3.5 transition-all duration-200 flex items-center justify-between gap-3 text-left border-emerald-100 bg-white hover:border-emerald-200 hover:bg-emerald-50 active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+  },
+  {
+    "text": "Assertion–Reason\n✓",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "rounded-card border p-3.5 transition-all duration-200 flex items-center justify-between gap-3 text-left border-emerald-100 bg-white hover:border-emerald-200 hover:bg-emerald-50 active:scale-[0.98] outline-none focus-visible:ring-2 focus-visible:ring-emerald-700"
+  },
+  {
+    "text": "Easy",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-emerald-100 bg-white text-fg hover:border-emerald-100 hover:bg-emerald-50"
+  },
+  {
+    "text": "Balanced",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base bg-gradient-to-r from-emerald-500 to-emerald-700 text-white shadow-[0_4px_12px_rgba(34,201,119,0.25)]"
+  },
+  {
+    "text": "Hard",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "flex h-11 w-full items-center justify-center rounded-card text-sm font-bold transition-all duration-200 sm:text-base border border-emerald-100 bg-white text-fg hover:border-emerald-100 hover:bg-emerald-50"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card border border-emerald-100 bg-white px-5 text-sm font-semibold text-fg-muted shadow-sm transition-all duration-200 hover:border-emerald-700 hover:text-emerald-700 max-sm:px-3 max-sm:text-xs"
+  },
+  {
+    "text": "Generate Worksheet",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card bg-gradient-to-r from-emerald-500 to-emerald-700 px-6 text-sm font-bold text-white shadow-[0_10px_22px_rgba(21,149,101,0.2)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_rgba(21,149,101,0.3)] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0 max-sm:px-4 max-sm:text-xs"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]

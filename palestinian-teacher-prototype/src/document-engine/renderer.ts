@@ -29,13 +29,9 @@ import type {
 import { renderFormalExamHeaderHtml } from "./exam-header.ts";
 import { resolveAssessmentVisualResource } from "./visual-resource.ts";
 
-type Lookups = { answers: Map<string, string>; rubrics: Map<string, string> };
+import { escapeHtml, inlineText } from "./inline-text.ts";
 
-function escapeHtml(value: string | number | undefined | null): string {
-  return String(value ?? "").replace(/[&<>"']/g, (character) => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;",
-  })[character]!);
-}
+type Lookups = { answers: Map<string, string>; rubrics: Map<string, string> };
 
 function lookupsFor(document: AssessmentDocument): Lookups {
   return {
@@ -73,7 +69,7 @@ function renderLogo(profile: AssessmentTeacherProfile): string {
 function renderWorksheetHeader(document: AssessmentDocument, profile: AssessmentTeacherProfile): string {
   const { header } = document;
   const objectives = header.objectives?.length
-    ? `<div class="assessment-objectives"><strong>أهداف ورقة العمل:</strong><ul>${header.objectives.map((objective) => `<li>${escapeHtml(objective)}</li>`).join("")}</ul></div>`
+    ? `<div class="assessment-objectives"><strong>أهداف ورقة العمل:</strong><ul>${header.objectives.map((objective) => `<li>${inlineText(objective)}</li>`).join("")}</ul></div>`
     : "";
   const title = document.metadata.title || "ورقة عمل";
   return `<header class="assessment-header assessment-header--worksheet">
@@ -137,7 +133,7 @@ function renderInstructions(document: AssessmentDocument): string {
   return `<section class="assessment-instructions" aria-label="ملاحظات الامتحان">
     <strong>ملاحظة:</strong>
     <span>${escapeHtml(lead)}</span>
-    <ul>${document.instructions.map((instruction) => `<li>${escapeHtml(instruction)}</li>`).join("")}</ul>
+    <ul>${document.instructions.map((instruction) => `<li>${inlineText(instruction)}</li>`).join("")}</ul>
   </section>`;
 }
 
@@ -158,7 +154,7 @@ function renderOptionList(question: AssessmentQuestion, mode: RenderMode): strin
   const longOptions=questionNeedsSingleOptionColumn(options);
   return `<ol class="assessment-options unified-question-options${longOptions?" unified-question-options--single-column":""}">${options.map((option,optionIndex) => {
     const correct = mode === "TEACHER" && option === question.answer;
-    return `<li class="assessment-option unified-question-option${correct ? " assessment-option--correct unified-question-option--correct" : ""}"><span class="unified-option-label">${questionChoiceLabel(optionIndex)}</span><span class="unified-option-marker" aria-hidden="true">${correct ? "✓" : "○"}</span><bdi class="unified-option-text" dir="auto" data-edit-field="option:${optionIndex}">${escapeHtml(option)}</bdi></li>`;
+    return `<li class="assessment-option unified-question-option${correct ? " assessment-option--correct unified-question-option--correct" : ""}"><span class="unified-option-label">${questionChoiceLabel(optionIndex)}</span><span class="unified-option-marker" aria-hidden="true">${correct ? "✓" : "○"}</span><bdi class="unified-option-text" dir="auto" data-edit-field="option:${optionIndex}">${inlineText(option)}</bdi></li>`;
   }).join("")}</ol>`;
 }
 
@@ -176,7 +172,7 @@ function renderPairTable(question: AssessmentQuestion, mode: RenderMode): string
   if (!pairs.length) return answerLines(3,"long_answer");
   return `<table class="assessment-table assessment-table--matching">
     <thead><tr><th>من العمود الأول</th><th>اختر من العمود الثاني</th></tr></thead>
-    <tbody>${pairs.map((pair) => `<tr><td>${escapeHtml(pair.right)}</td><td>${mode === "TEACHER" ? escapeHtml(pair.left) : "........................"}</td></tr>`).join("")}</tbody>
+    <tbody>${pairs.map((pair) => `<tr><td>${inlineText(pair.right)}</td><td>${mode === "TEACHER" ? inlineText(pair.left) : "........................"}</td></tr>`).join("")}</tbody>
   </table>`;
 }
 
@@ -185,8 +181,8 @@ function renderDataTable(question: AssessmentQuestion, mode: RenderMode): string
   const rows = question.table?.rows ?? [];
   if (!headers.length && !rows.length) return answerLines(3);
   return `<table class="assessment-table assessment-table--data">
-    ${headers.length ? `<thead><tr>${headers.map((header) => `<th>${escapeHtml(header)}</th>`).join("")}</tr></thead>` : ""}
-    <tbody>${rows.map((row) => `<tr>${row.map((cell, index) => `<td>${mode === "TEACHER" || index === 0 ? escapeHtml(cell) : "................"}</td>`).join("")}</tr>`).join("")}</tbody>
+    ${headers.length ? `<thead><tr>${headers.map((header) => `<th>${inlineText(header)}</th>`).join("")}</tr></thead>` : ""}
+    <tbody>${rows.map((row) => `<tr>${row.map((cell, index) => `<td>${mode === "TEACHER" || index === 0 ? inlineText(cell) : "................"}</td>`).join("")}</tr>`).join("")}</tbody>
   </table>`;
 }
 
@@ -212,16 +208,16 @@ function renderComparisonTable(
       ...subjects.map((_, index) => sideLabels[index] ?? `الطرف ${arabicDigits(index + 1)}`),
     ];
     const subjectCells = `<tr class="assessment-comparison-subjects"><th scope="row">الطرف</th>${subjects
-      .map((subject) => `<td>${escapeHtml(subject)}</td>`)
+      .map((subject) => `<td>${inlineText(subject)}</td>`)
       .join("")}</tr>`;
     const dimensionRows = dimensions
       .map((dimension) => `<tr>
-        <th scope="row">${escapeHtml(dimension)}</th>
+        <th scope="row">${inlineText(dimension)}</th>
         ${subjects.map(() => "<td>....................</td>").join("")}
       </tr>`)
       .join("");
     return `<table class="assessment-table assessment-table--comparison assessment-table--two-sided">
-      <thead><tr>${headers.map((header) => `<th>${escapeHtml(header)}</th>`).join("")}</tr></thead>
+      <thead><tr>${headers.map((header) => `<th>${inlineText(header)}</th>`).join("")}</tr></thead>
       <tbody>${subjectCells}${dimensionRows}</tbody>
     </table>`;
   }
@@ -230,10 +226,10 @@ function renderComparisonTable(
   if (sides.length < 2 || !rows.length) return renderBlankComparisonTable();
   const headers = [comparison?.aspectLabel ?? "وجه المقارنة", ...sides];
   return `<table class="assessment-table assessment-table--comparison assessment-table--two-sided">
-    <thead><tr>${headers.map((header) => `<th>${escapeHtml(header)}</th>`).join("")}</tr></thead>
+    <thead><tr>${headers.map((header) => `<th>${inlineText(header)}</th>`).join("")}</tr></thead>
     <tbody>${rows.map((row) => `<tr>
-      <th scope="row">${escapeHtml(row.aspect)}</th>
-      ${sides.map((_, index) => `<td>${mode === "TEACHER" ? escapeHtml(row.values?.[index] ?? "—") : "...................."}</td>`).join("")}
+      <th scope="row">${inlineText(row.aspect)}</th>
+      ${sides.map((_, index) => `<td>${mode === "TEACHER" ? inlineText(row.values?.[index] ?? "—") : "...................."}</td>`).join("")}
     </tr>`).join("")}</tbody>
   </table>`;
 }
@@ -253,7 +249,7 @@ function renderAdaptiveAnswerSpace(question: AssessmentQuestion, mode: RenderMod
           ? `<figure class="assessment-figure">${question.image.src
             ? `<img src="${escapeHtml(question.image.src)}" alt="${escapeHtml(question.image.alt ?? "رسم توضيحي")}">`
             : `<div class="assessment-image-placeholder" aria-label="مساحة رسم من المصدر">مساحة رسم من المصدر</div>`}
-            <figcaption>${escapeHtml(question.image.caption ?? "")}</figcaption></figure>`
+            <figcaption>${inlineText(question.image.caption ?? "")}</figcaption></figure>`
           : "";
       return `${figure}${renderAnswerSpace({...plan,format:"flowchart",drawingArea:true})}`;
     }
@@ -278,16 +274,16 @@ function renderItem(
 ): string {
   const marks = safeMarks(() => itemMarks(item));
   const body = item.options?.length
-    ? `<span class="assessment-inline-options">${item.options.map((option) => escapeHtml(option)).join(" / ")}</span>`
+    ? `<span class="assessment-inline-options">${item.options.map((option) => inlineText(option)).join(" / ")}</span>`
     : item.kind === "comparison"
       ? renderComparisonTable(item, mode)
       : renderAdaptiveAnswerSpace({id:item.id,kind:item.kind??"short_answer",prompt:item.prompt,options:item.options},mode);
   const expected = mode === "TEACHER"
-    ? `<span class="assessment-teacher-answer">الإجابة: <span data-edit-field="answer">${escapeHtml(item.answer)}</span></span>`
+    ? `<span class="assessment-teacher-answer">الإجابة: <span data-edit-field="answer">${inlineText(item.answer)}</span></span>`
     : "";
   const prompt = options.suppressPrompt
     ? ""
-    : `<span class="assessment-item-prompt" data-edit-field="prompt">${escapeHtml(item.prompt)}</span>`;
+    : `<span class="assessment-item-prompt" data-edit-field="prompt">${inlineText(item.prompt)}</span>`;
   return `<div class="assessment-item" data-item-id="${escapeHtml(item.id)}" data-kind="${escapeHtml(item.kind ?? "short_answer")}">
     <span class="assessment-item-label">${escapeHtml(item.label ?? `${arabicDigits(index + 1)})`)}</span>
     ${prompt}
@@ -299,14 +295,14 @@ function renderItem(
 function renderPart(part: AssessmentPart, index: number, mode: RenderMode, practical=false): string {
   const marks = safeMarks(() => partMarks(part));
   const expected = mode === "TEACHER"
-    ? `<div class="assessment-teacher-answer">الإجابة المتوقعة: <span data-edit-field="answer">${escapeHtml(part.answer)}</span></div>
-       <div class="assessment-teacher-rubric">سلم التصحيح: <span data-edit-field="rubric">${escapeHtml(part.rubric)}</span></div>`
+    ? `<div class="assessment-teacher-answer">الإجابة المتوقعة: <span data-edit-field="answer">${inlineText(part.answer)}</span></div>
+       <div class="assessment-teacher-rubric">سلم التصحيح: <span data-edit-field="rubric">${inlineText(part.rubric)}</span></div>`
     : "";
   const practicalFormat=practical?(index===1?"algorithm":index===2?"flowchart":"short_answer"):undefined;
   const partSpace=mode==="STUDENT"&&!(part.items?.length)?renderAnswerSpace(unifiedAnswerSpace({questionType:practicalFormat??"short_answer",prompt:part.prompt??""})):"";
   return `<div class="assessment-part" data-part-id="${escapeHtml(part.id)}">
     <div class="assessment-part-header"><strong>${escapeHtml(part.label ?? `${arabicDigits(index + 1)}`)}${practical?` ${practicalPartTitles[index]??""}`:""}</strong>${marks ? `<span>(${escapeHtml(marks)})</span>` : ""}</div>
-    <p class="assessment-part-prompt" data-edit-field="prompt">${escapeHtml(displayPrompt(part.prompt??"",part.label,part.marks))}</p>
+    <p class="assessment-part-prompt" data-edit-field="prompt">${inlineText(displayPrompt(part.prompt??"",part.label,part.marks))}</p>
     ${(part.items ?? []).map((item, itemIndex) => renderItem(item, itemIndex, mode)).join("")}
     ${partSpace}
     ${expected}
@@ -326,7 +322,7 @@ function renderGroundedVisual(resource: NonNullable<AssessmentQuestion["visualRe
     const caption = resource.asset.caption ?? resource.description ?? "";
     return `<figure class="assessment-figure assessment-figure--grounded assessment-figure--asset">
       <img class="assessment-grounded-image" src="${escapeHtml(resource.asset.src)}" alt="${escapeHtml(resource.asset.alt ?? "رسم توضيحي")}">
-      ${caption ? `<figcaption>${escapeHtml(caption)}</figcaption>` : ""}
+      ${caption ? `<figcaption>${inlineText(caption)}</figcaption>` : ""}
     </figure>`;
   }
   if (resource.status === "description_only") {
@@ -334,7 +330,7 @@ function renderGroundedVisual(resource: NonNullable<AssessmentQuestion["visualRe
     return `<div class="assessment-figure assessment-figure--grounded assessment-figure--source-text">
       <div class="assessment-visual-source-task">
         <span class="assessment-visual-source-label">مهمة من المادة المصدرية</span>
-        <p>${escapeHtml(description)}</p>
+        <p>${inlineText(description)}</p>
       </div>
     </div>`;
   }
@@ -348,11 +344,12 @@ function renderQuestion(
   mode: RenderMode,
   lookups: Lookups,
   suppressHeader=false,
+  practicalOrdinal?:number,
 ): string {
   const marks = safeMarks(() => questionMarks(question));
   const expected = mode === "TEACHER"
-    ? `${answerFor(question, lookups) ? `<div class="assessment-teacher-answer">الإجابة المتوقعة: <span data-edit-field="answer">${escapeHtml(answerFor(question, lookups))}</span></div>` : ""}
-       ${rubricFor(question, lookups) ? `<div class="assessment-teacher-rubric">سلم التصحيح: <span data-edit-field="rubric">${escapeHtml(rubricFor(question, lookups))}</span></div>` : ""}`
+    ? `${answerFor(question, lookups) ? `<div class="assessment-teacher-answer">الإجابة المتوقعة: <span data-edit-field="answer">${inlineText(answerFor(question, lookups))}</span></div>` : ""}
+       ${rubricFor(question, lookups) ? `<div class="assessment-teacher-rubric">سلم التصحيح: <span data-edit-field="rubric">${inlineText(rubricFor(question, lookups))}</span></div>` : ""}`
     : "";
   const visualResource = question.visualResource ?? resolveAssessmentVisualResource(question);
   const canRenderVisual = Boolean(visualResource && visualResource.status !== "unsupported");
@@ -361,6 +358,15 @@ function renderQuestion(
     canRenderVisual && onlyItem && normalizePrompt(question.prompt) === normalizePrompt(onlyItem.prompt),
   );
   const visual = canRenderVisual && visualResource ? renderGroundedVisual(visualResource) : "";
+  const practicalTask=()=>{
+    const cleanedPrompt=question.prompt
+      .replace(/^السؤال\s+(?:الأول|الثاني|الثالث|الرابع|الخامس|السادس|السابع|الثامن|التاسع|العاشر|[0-9٠-٩]+)\s*[:：-]\s*/u,"")
+      .replace(/^بالاستناد إلى (?:تمرين|التمرين|درس|الدرس)[^،]*،\s*/u,"")
+      .replace(/\s*\(?[0-9٠-٩]+\s*علامات?\)?\s*$/u,"").trim();
+    const statement=question.problemStatement?.trim()??"";
+    return cleanedPrompt.length>=statement.length?{text:cleanedPrompt,field:"prompt"}:{text:statement||cleanedPrompt,field:statement?"problemStatement":"prompt"};
+  };
+  const task=practicalTask();
   const visualItems = visual && question.items?.length
     ? `<div class="assessment-visual-items">${question.items.map((item, itemIndex) => renderItem(
       item,
@@ -371,19 +377,22 @@ function renderQuestion(
     : "";
   const visualBlock = visual
     ? `${visual}
-       <p class="assessment-visual-instruction">${escapeHtml(question.prompt)}</p>
+       <p class="assessment-visual-instruction">${inlineText(question.prompt)}</p>
        ${visualItems || renderAdaptiveAnswerSpace(question, mode)}`
     : "";
-  const body = question.parts?.length
+  const isPractical=practicalOrdinal!==undefined;
+  const body = isPractical
+    ? `<div class="practical-task-statement"><strong>المهمة البرمجية:</strong><p data-edit-field="${task.field}">${inlineText(task.text)}</p><strong>المطلوب:</strong><ol><li>أنشئ البرنامج في IntelliJ IDEA.</li><li>اختبره بمدخلات مناسبة.</li><li>تحقق من صحة الناتج.</li></ol></div>`
+    : question.parts?.length
     ? `${document.template === "monthly_exam" ? visualBlock : ""}<div class="assessment-parts">${question.parts.map((part, partIndex) => renderPart(part, partIndex, mode,question.questionType==="practical_scenario")).join("")}</div>`
     : visualBlock || renderKindBody(question, mode);
-  const problemStatement = question.problemStatement
-    ? `<p class="assessment-problem-statement"><span class="assessment-problem-label">المسألة:</span> <span data-edit-field="problemStatement">${escapeHtml(question.problemStatement)}</span></p>`
+  const problemStatement = !isPractical&&question.problemStatement
+    ? `<p class="assessment-problem-statement"><span class="assessment-problem-label">المسألة:</span> <span data-edit-field="problemStatement">${inlineText(question.problemStatement)}</span></p>`
     : "";
-  const prompt = visual ? "" : `<p class="unified-question-prompt" data-edit-field="prompt">${escapeHtml(displayPrompt(question.prompt,question.label,question.marks))}</p>`;
+  const prompt = visual||isPractical ? "" : `<p class="unified-question-prompt" data-edit-field="prompt">${inlineText(displayPrompt(question.prompt,question.label,question.marks))}</p>`;
   const format=questionFormatOf(question);
   return `<div class="assessment-question unified-question unified-question--${format} assessment-question--${escapeHtml(question.kind)}" data-question-format="${format}" data-kind="${escapeHtml(question.kind)}" data-question-id="${escapeHtml(question.id)}">
-    ${suppressHeader?"":`<div class="assessment-question-header unified-question-heading"><strong>${escapeHtml(question.label ?? `${arabicDigits(index + 1)})`)}</strong>${marks ? `<span class="assessment-marks unified-question-marks">(${escapeHtml(marks)})</span>` : ""}</div>`}
+    ${suppressHeader?"":`<div class="assessment-question-header unified-question-heading${isPractical?" practical-question-heading":""}"><strong>${isPractical?`السؤال ${escapeHtml(["الأول","الثاني","الثالث","الرابع","الخامس","السادس","السابع","الثامن","التاسع","العاشر"][practicalOrdinal]??arabicDigits(practicalOrdinal+1))}`:escapeHtml(question.label ?? `${arabicDigits(index + 1)})`)}</strong>${marks ? `<span class="assessment-marks unified-question-marks">${isPractical?`— ${escapeHtml(marks)}`:`(${escapeHtml(marks)})`}</span>` : ""}</div>`}
     ${problemStatement}${prompt}${body}${expected}${renderSources(question, document, mode)}
   </div>`;
 }
@@ -393,16 +402,18 @@ function renderSection(
   document: AssessmentDocument,
   mode: RenderMode,
   lookups: Lookups,
+  practical=false,
+  ordinalStart=0,
 ): string {
   const marks = safeMarks(() => sectionMarks(section));
   return `<section class="assessment-section">
-    <h2 class="assessment-section-title"><span>${escapeHtml(displayPrompt(section.title,undefined,section.marks))}</span>${marks ? `<span class="assessment-marks">(${escapeHtml(marks)})</span>` : ""}</h2>
-    ${section.instructions ? `<p class="assessment-section-instructions">${escapeHtml(section.instructions)}</p>` : ""}
+    ${practical?"":`<h2 class="assessment-section-title"><span>${inlineText(displayPrompt(section.title,undefined,section.marks))}</span>${marks ? `<span class="assessment-marks">(${escapeHtml(marks)})</span>` : ""}</h2>`}
+    ${section.instructions ? `<p class="assessment-section-instructions">${inlineText(section.instructions)}</p>` : ""}
     ${mode === "TEACHER" && section.teacherPurpose
-      ? `<p class="assessment-teacher-purpose">الغرض التربوي: ${escapeHtml(section.teacherPurpose)}</p>`
+      ? `<p class="assessment-teacher-purpose">الغرض التربوي: ${inlineText(section.teacherPurpose)}</p>`
       : ""}
-    ${(section.sections ?? []).map((child) => renderSection(child, document, mode, lookups)).join("")}
-    ${(section.questions ?? []).map((question, index) => renderQuestion(question, index, document, mode, lookups,section.questions?.length===1&&question.questionType==="practical_scenario")).join("")}
+    ${(section.sections ?? []).map((child,index) => renderSection(child, document, mode, lookups,practical,ordinalStart+(section.questions?.length??0)+index)).join("")}
+    ${(section.questions ?? []).map((question, index) => renderQuestion(question, index, document, mode, lookups,false,practical?ordinalStart+index:undefined)).join("")}
   </section>`;
 }
 
@@ -422,15 +433,18 @@ export function renderAssessmentDocument(
   let total:number;
   try{total=validateAssessmentDocument(document);}catch(error){if(!options.draft)throw error;total=document.metadata.totalMarks??0;}
   const lookups = lookupsFor(document);
+  const practical=document.metadata.subjectId==="subject-practical-training";
+  let practicalOrdinal=0;
   const sections = document.sections.map((section, index) => {
-    const body = renderSection(section, document, mode, lookups);
+    const body = renderSection(section, document, mode, lookups,practical,practicalOrdinal);
+    practicalOrdinal+=section.questions?.length??0;
     const continued = document.template === "formal_exam" && index < document.sections.length - 1
       ? `<div class="assessment-continued">يتبع...</div>` : "";
     return body + continued;
   }).join("");
   const flatQuestions = (document.questions ?? []).length
     ? `<section class="assessment-section assessment-section--flat">${(document.questions ?? [])
-      .map((question, index) => renderQuestion(question, index, document, mode, lookups)).join("")}</section>`
+      .map((question, index) => renderQuestion(question, index, document, mode, lookups,false,practical?practicalOrdinal+index:undefined)).join("")}</section>`
     : "";
   const header = document.header.kind === "worksheet"
     ? renderWorksheetHeader(document, profile)

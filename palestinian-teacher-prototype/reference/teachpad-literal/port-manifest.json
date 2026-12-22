@@ -1,0 +1,42 @@
+{
+  "source": "/Users/mac/Desktop/TeachPad _ AI Lesson Plans & Worksheets for Teachers.html",
+  "sourceSha256": "9f093da85b11f33725ae644b67bd9912cda06cc9c2f448b357cebd22a576319a",
+  "css": {
+    "2z73yks7zdtuo.css": "ff54f7c0770a2a2ac77e8ae8604247fc7e7991a7ac22b9da4fc07c1a7003632a",
+    "3n2s9sre8cq_o.css": "79d7b5e53682b46f9b5f352c4922fde40b1d6a0fa3cfa10715581f1237750bb8",
+    "3zxe8p643h9qp.css": "59717591aa7f093eaebf5f3611247e50b632272805af39406616257c4ae07e51",
+    "1i4vgrx7lo5ff.css": "e650fabce3bdab795238a1174536ff8fd81c4a42b97c321d758f46863d93243f"
+  },
+  "backup": "reference/teachpad-literal/backup-before-literal-port",
+  "visualDomSource": "main (JSON-LD metadata removed; no layout elements removed)",
+  "wordSpans": 26,
+  "images": {
+    "output-quality-presentation.jpeg": "2910ca31bbeb164d1e4b19cd917be04713e3d8e2a9a84c1df82ffb331cc165af",
+    "teachpad-main-hero-centered.jpeg": "34041730f95d906e47c4094bb4edab20db5fe913d376608bcb6523f6710d7fd2",
+    "showcase-notes.jpeg": "b066fb51ff057ca4703177f85c8dfde8cfacdc1f961867372422673c529328fa",
+    "teachpad-logo.jpeg": "6a93b47f5217cc13bff2f27ce6e03f0cad0f59778a26c45be80b92b5c83744e2",
+    "showcase-activity.jpeg": "0ad648194bfe543abc57876fd7a04f623f83923077128118a2eb2ffa3f6e712f",
+    "backpack-globe-v2.jpeg": "63834cedf420d4ce4009d663dc741166678b8f3a56884305146e643a5e08e013",
+    "showcase-lesson-plan.jpeg": "699430f84f1cd1687563b07df0b408e3e55fafddc67ffb37010d2884ca614652",
+    "showcase-worksheet.jpeg": "4ec0dd66df92be2afdf371df284351bad1aac92ddc7f385a47941925f022c4de",
+    "school-3d-v2.jpeg": "7200b1e91a4deb472e06b31ce61f717ece9b34faf0e992a22264aed573fce65a",
+    "beautiful-content-lesson-plan.jpeg": "77bf4f63f87c2a19cf0692371cb3a95031c00f5910824f44e247f1e2b3f5cdbe",
+    "tool-icons.jpeg": "da2fa99b9dea496684ccaee32f5e8f023b306d1cc4648ca530aaeb1867a952e6",
+    "showcase-presentation.jpeg": "6219ab975ff20688e9ce568192017e9f1ec77d572001e05b2f7cef0f778c4866",
+    "textbook-library-header.jpeg": "6b563be501ac244dbd490851cd9eafe117dcf649ececc806b29e25ba16378b07",
+    "textbook-grounded-v2.jpeg": "132bc8686e5b8e5ca084f3f947b572c9a207897475d2b2531329f79f6f292f7f",
+    "teachpad-footer-logo-cropped.jpeg": "cd4a930583be101c43266d2301248d7ec683501c41fd580797d6c931cfcf17b1"
+  },
+  "animationSource": {
+    "motionAndParallax": "1dq_f621i6grq.js",
+    "motionRuntime": "2up1pbyi16jy-.js",
+    "homepageAndGsap": "1xffcpq42ri8b.js",
+    "packagingAdaptation": "static Turbopack factory loader; homepage exports original GSAP/ScrollTrigger",
+    "previewAdaptation": "Original Framer Motion animateMotionValue preserves 0.25s exit/enter and original easing; React host coordination binds to captured DOM"
+  },
+  "assetTransportAdaptations": [
+    "Next optimized srcset points to the saved local image at both densities",
+    "Downloaded worksheet-3d-v2.webp is absent; the interactive worksheet preview uses the downloaded showcase-worksheet.jpeg",
+    "Only header/footer wordmarks replaced with Alexandria SVG using original intrinsic aspect ratios"
+  ]
+}

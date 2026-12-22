@@ -7,6 +7,8 @@ export async function prepareFidelity(page: Page) {
   await page.route('**/*',async route=>{
     const request=route.request(); const url=new URL(request.url());
     if (url.protocol === 'blob:' && /^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?$/.test(url.origin)) return route.continue();
+    // Allow Supabase storage for book cover images (app assets)
+    if (url.hostname.includes('supabase.co') && url.pathname.includes('/books/')) return route.continue();
     if (!['127.0.0.1','localhost'].includes(url.hostname) || /\/api\/(?:generate|grounding\/generate|assessment.*generate)/.test(url.pathname)) {
       blocked.push(url.origin+url.pathname); return route.abort('blockedbyclient');
     }
@@ -45,7 +47,7 @@ export async function capture(page: Page, info: TestInfo, screen: string, state=
   const band=expected.width<=412?'mobile':expected.width<=1024?'tablet':'desktop';
   const dir=join('reference/teachpad/comparison',screen,'production',info.project.name); await mkdir(dir,{recursive:true});
   const name=`${screen}-production-${expected.width}x${expected.height}-${state}`;
-  const geometry=await probe(page,{header:'.tp-header',rail:'.tp-rail',main:'main.workspace',home:'.tp-home',greeting:'.tp-greeting',stats:'.tp-stat-card',ask:'.tp-ask-bar',mobileNav:'.tp-mobile-nav',toolsHeader:'.tp-tools-header',toolsGrid:'.tp-tools-grid',toolCard:'.tp-tool-card',toolIcon:'.tp-tool-icon',toolTitle:'.tp-tool-copy strong',toolDescription:'.tp-tool-copy p',booksHeading:'.shelf-heading',booksTitle:'.shelf-heading h1',booksSearch:'.shelf-controls input',booksFilters:'.shelf-filter-row',booksSelected:'.shelf-chips button[aria-pressed="true"]',booksGrid:'.library-grid',bookCard:'.library-card',bookCover:'.library-card .library-cover',bookTitle:'.shelf-card-caption strong',bookMetadata:'.shelf-card-caption small'});
+  const geometry=await probe(page,{header:'.tp-header',rail:'.tp-rail',main:'main.workspace',home:'.tp-home',greeting:'.tp-greeting',stats:'.tp-stat-card',ask:'.tp-ask-bar',mobileNav:'.mobile-bottom-nav',toolsHeader:'.reveal-card',toolsGrid:'.grid.gap-3',toolCard:'.group\\/card',toolIcon:'.shrink-0.flex',toolTitle:'.min-w-0 h2',toolDescription:'.min-w-0 p',booksHeading:'.shelf-heading',booksTitle:'.shelf-heading h1',booksSearch:'.shelf-controls input',booksFilters:'.shelf-filter-row',booksSelected:'.shelf-chips button[aria-pressed="true"]',booksGrid:'.library-grid',bookCard:'.library-card',bookCover:'.library-card .library-cover',bookTitle:'.shelf-card-caption strong',bookMetadata:'.shelf-card-caption small'});
   const health=await page.evaluate(()=>({dir:document.documentElement.dir,overflow:document.documentElement.scrollWidth>innerWidth,scrollWidth:document.documentElement.scrollWidth}));
   await writeFile(join(dir,name+'.json'),JSON.stringify({project:info.project.name,band,state,viewport,health,geometry,screenshotMotion:'animations disabled for raster stability; motion measured separately'},null,2));
   await page.screenshot({path:join(dir,name+'.png'),fullPage:true,animations:'disabled'});

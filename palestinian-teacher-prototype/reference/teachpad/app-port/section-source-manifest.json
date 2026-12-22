@@ -1,0 +1,145 @@
+{
+  "sections": {
+    "recent": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/recent/1440/light/page.html",
+      "sha256": "5746ac5087a557946278f0c2a719d50c9ecee4f5985214ae4d45ca875cfd8977",
+      "origin": "teachpad.in"
+    },
+    "saved": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/saved/1440/light/page.html",
+      "sha256": "af376a09219b26b0ea1aa4bbeb2c4158e5568c359f2caf91317aa317650f8609",
+      "origin": "teachpad.in"
+    },
+    "settings": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/settings/1440/light/page.html",
+      "sha256": "19d3be40949cf444ce061d081a9fa3be9a7b58bff4d2a0910dd24cbc8dd03624",
+      "origin": "teachpad.in"
+    },
+    "billing": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/billing/1440/light/page.html",
+      "sha256": "701dd16dd6f1cda05296025718522455be31d30b45936d27ad5cae9c064f1303",
+      "origin": "teachpad.in"
+    },
+    "books": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/books/1440/light/page.html",
+      "sha256": "eadbae189e50903f6001d4445ca01193d243df7a333d154d5896849545a25aab",
+      "origin": "teachpad.in"
+    },
+    "workshops": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/workshops/1440/light/page.html",
+      "sha256": "12a9c606fb6c00e129f9a959c30cbcb3542f40c4de8ca03a22c9c1dc914f46a3",
+      "origin": "teachpad.in"
+    },
+    "presentation": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/presentation/1440/light/page.html",
+      "sha256": "1183482a1ff828397a5ccd9d4f76de0c40fe67517b87caeb0859d85b5cd1a408",
+      "origin": "teachpad.in",
+      "capability": "PREVIEW_ONLY"
+    },
+    "notes": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/notes/1440/light/page.html",
+      "sha256": "b31bcc04787f4cc6b3b76e2aafcee883bdc67eb7398fa20855ba844bcf6f82f0",
+      "origin": "teachpad.in",
+      "capability": "PREVIEW_ONLY"
+    },
+    "activity": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/activity/1440/light/page.html",
+      "sha256": "ff30ac1951f95167d038a2d0fc66fe8dd0054757fbd5f8d56abe351dc51ab1ef",
+      "origin": "teachpad.in",
+      "capability": "PREVIEW_ONLY"
+    },
+    "writing": {
+      "source": "reference/teachpad/capture-runs/source-full-2026-12-10/source/writing/1440/light/page.html",
+      "sha256": "e8a5393bddd44d9df2a7343fdc18d0a2570418b9851df7787625c25b1177316b",
+      "origin": "teachpad.in",
+      "capability": "PREVIEW_ONLY"
+    },
+    "appearance": {
+      "source": "reference/teachpad/capture-runs/source-settings-2026-12-11/source/display/1440/light/page.html",
+      "sha256": "6b8b5debb14939de3b29428ce69f91bcf5ac986cddb93f595164e98c3f30b294",
+      "origin": "teachpad.in"
+    }
+  },
+  "images": [
+    {
+      "source": "https://teachpad.in/assets/teachpad-logo.webp",
+      "target": "public/teachpad-app/assets/teachpad-logo.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/headers/recent-3d-v1.webp",
+      "target": "public/teachpad-app/assets/headers/recent-3d-v1.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/teachpad-theme/teachpad_ai_tools_assets/pastel-icon-tiles/search-tile.svg",
+      "target": "public/teachpad-app/assets/teachpad-theme/teachpad_ai_tools_assets/pastel-icon-tiles/search-tile.svg"
+    },
+    {
+      "source": "https://teachpad.in/assets/headers/saved-3d-v1.webp",
+      "target": "public/teachpad-app/assets/headers/saved-3d-v1.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/teachpad-logo.webp",
+      "target": "public/teachpad-app/assets/teachpad-logo.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/teachpad-logo.webp",
+      "target": "public/teachpad-app/assets/teachpad-logo.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/headers/settings-3d-v1.webp",
+      "target": "public/teachpad-app/assets/headers/settings-3d-v1.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/teachpad-logo.webp",
+      "target": "public/teachpad-app/assets/teachpad-logo.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/headers/billing-3d-v1.webp",
+      "target": "public/teachpad-app/assets/headers/billing-3d-v1.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/teachpad-logo.webp",
+      "target": "public/teachpad-app/assets/teachpad-logo.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/headers/books-3d-v1.webp",
+      "target": "public/teachpad-app/assets/headers/books-3d-v1.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/teachpad-logo.webp",
+      "target": "public/teachpad-app/assets/teachpad-logo.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/headers/workshops-3d-v1.webp",
+      "target": "public/teachpad-app/assets/headers/workshops-3d-v1.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/avatars/elif-chatbot-avatar.webp",
+      "target": "public/teachpad-app/assets/avatars/elif-chatbot-avatar.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/illustrations/create-presentation-header.webp",
+      "target": "public/teachpad-app/assets/illustrations/create-presentation-header.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/avatars/elif-chatbot-avatar.webp",
+      "target": "public/teachpad-app/assets/avatars/elif-chatbot-avatar.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/illustrations/create-notes-header.webp",
+      "target": "public/teachpad-app/assets/illustrations/create-notes-header.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/illustrations/create-activity-header.webp",
+      "target": "public/teachpad-app/assets/illustrations/create-activity-header.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/avatars/elif-chatbot-avatar.webp",
+      "target": "public/teachpad-app/assets/avatars/elif-chatbot-avatar.webp"
+    },
+    {
+      "source": "https://teachpad.in/assets/illustrations/writing-assistant-header.webp",
+      "target": "public/teachpad-app/assets/illustrations/writing-assistant-header.webp"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "file": "reference/teachpad/capture-runs/source-full-2026-12-10/source/books/1440/light/assets/0015.js",
+      "sha256": "3326312afadb48ec450f19fa3dca9a0ca6f5fe318001de0f1b477224585ffbc1",
+      "symbols": [
+        "R (book details)",
+        "E (chapter tools)"
+      ]
+    },
+    {
+      "file": "reference/teachpad/capture-runs/source-full-2026-12-10/source/books/1440/light/assets/0011.js",
+      "sha256": "a9adbb3f6188cc284343b093943de49591120fff9e2b2b73b626e05cd0f8a52c",
+      "symbols": [
+        "ElifTextbookViewer",
+        "T (page-turn audio)"
+      ]
+    }
+  ],
+  "originalReaderSha256": "10ae61c0055304337e7466e6c63cab866bbeff1c231ac3e0abb2b1ea575d76cc",
+  "adaptations": [
+    "Module imports/exports and formatting",
+    "Arabic text bindings, RTL overrides, local asset URLs",
+    "Own authenticated PDF page data replaces foreign Markdown pagination/content",
+    "Canonical lesson id added to creation links; notes slot binds the existing Palestinian exam tool",
+    "Whole-book reading and URL page identity preserved",
+    "Foreign network/query functions isolated; no TeachPad backend executed"
+  ],
+  "visualVerification": "PENDING"
+}

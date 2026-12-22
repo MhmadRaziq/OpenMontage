@@ -1,0 +1,37 @@
+[
+  {
+    "source": "reference/teachpad/live/dashboard/stylesheets/039.css",
+    "sha256": "1ffb6cf322c640bd0bd20c8fd00b99b32fcbf7a4cd00027b2ce381089556f20a",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  },
+  {
+    "source": "reference/teachpad/live/dashboard/stylesheets/038.css",
+    "sha256": "e650fabce3bdab795238a1174536ff8fd81c4a42b97c321d758f46863d93243f",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  },
+  {
+    "source": "reference/teachpad/live/dashboard/stylesheets/040.css",
+    "sha256": "79d7b5e53682b46f9b5f352c4922fde40b1d6a0fa3cfa10715581f1237750bb8",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  },
+  {
+    "source": "reference/teachpad/live/elif/stylesheets/044.css",
+    "sha256": "57316f2d3d65e2947f58f9223fefbe1203f6b539c3bf17d481d6641c7d60c2ca",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  },
+  {
+    "source": "reference/teachpad/live/elif/stylesheets/045.css",
+    "sha256": "d01d4e13ef31890a82c28c6f0271afa7af64ffa3653c3f45b9591e0ae933c0b0",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  },
+  {
+    "source": "reference/teachpad/live/elif/stylesheets/047.css",
+    "sha256": "f9a46ad9860afed0f546f985b7fb23a41b95ca270c09960464cd7d246fd527de",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  },
+  {
+    "source": "reference/teachpad/live/elif/stylesheets/048.css",
+    "sha256": "42b1d4ef7a558e2bd392f1dbacee75dcbe8a19663f3138392a8d21cba49b0ada",
+    "adaptation": "Selector prefix only; declarations and keyframes unchanged"
+  }
+]

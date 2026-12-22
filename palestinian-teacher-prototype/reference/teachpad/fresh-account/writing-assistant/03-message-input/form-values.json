@@ -1,0 +1,50 @@
+[
+  {
+    "tag": "select",
+    "name": "",
+    "id": "",
+    "value": "WhatsApp Message",
+    "selectedOptions": [
+      "WhatsApp Message"
+    ]
+  },
+  {
+    "tag": "select",
+    "name": "",
+    "id": "",
+    "value": "English",
+    "selectedOptions": [
+      "English"
+    ]
+  },
+  {
+    "tag": "select",
+    "name": "",
+    "id": "",
+    "value": "Polite",
+    "selectedOptions": [
+      "Polite"
+    ]
+  },
+  {
+    "tag": "input",
+    "name": "",
+    "id": "",
+    "value": "Class 7 parents",
+    "placeholder": "Class 7B parents, Ayaan's parent"
+  },
+  {
+    "tag": "input",
+    "name": "",
+    "id": "",
+    "value": "Upcoming Maths classroom activity",
+    "placeholder": "Homework reminder, absence note, fee reminder"
+  },
+  {
+    "tag": "textarea",
+    "name": "",
+    "id": "",
+    "value": "Please remind students to bring a ruler and squared paper for tomorrow’s Maths activity on parallel lines. Keep the message polite and brief.",
+    "placeholder": "Enter details here..."
+  }
+]

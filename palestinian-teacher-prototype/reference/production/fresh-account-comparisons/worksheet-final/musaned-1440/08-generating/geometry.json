@@ -1,0 +1,315 @@
+{
+  "scrollY": 0,
+  "theme": "light",
+  "elements": [
+    {
+      "selector": "main",
+      "tag": "MAIN",
+      "text": "جارٍ التحقق من الدروس المحددة...نجمع المفاهيم الأساسية ونُعدّ محتوى جاهزاً للمعلمرجوعمساند يساعدك في إعداد مواد من درسك ",
+      "rect": {
+        "x": 0,
+        "y": 60,
+        "width": 1440,
+        "height": 900,
+        "top": 60,
+        "right": 1440,
+        "bottom": 960,
+        "left": 0
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "24px 96px 32px 24px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".tool-generation-state",
+      "tag": "SECTION",
+      "text": "جارٍ التحقق من الدروس المحددة...نجمع المفاهيم الأساسية ونُعدّ محتوى جاهزاً للمعلم",
+      "rect": {
+        "x": 64,
+        "y": 84,
+        "width": 1240,
+        "height": 600,
+        "top": 84,
+        "right": 1304,
+        "bottom": 684,
+        "left": 64
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "18px",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(255, 255, 255)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".tool-generation-state h2",
+      "tag": "H2",
+      "text": "جارٍ التحقق من الدروس المحددة...",
+      "rect": {
+        "x": 497.109375,
+        "y": 485.203125,
+        "width": 373.78125,
+        "height": 33.59375,
+        "top": 485.203125,
+        "right": 870.890625,
+        "bottom": 518.796875,
+        "left": 497.109375
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "24px",
+        "lineHeight": "33.6px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".tool-generation-state [role=\"status\"]",
+      "tag": "DIV",
+      "text": "جارٍ التحقق من الدروس المحددة...نجمع المفاهيم الأساسية ونُعدّ محتوى جاهزاً للمعلم",
+      "rect": {
+        "x": 284,
+        "y": 133.203125,
+        "width": 800,
+        "height": 501.59375,
+        "top": 133.203125,
+        "right": 1084,
+        "bottom": 634.796875,
+        "left": 284
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "40px 32px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".tool-generation-pulse",
+      "tag": "DIV",
+      "text": "",
+      "rect": {
+        "x": 660,
+        "y": 586.796875,
+        "width": 48,
+        "height": 8,
+        "top": 586.796875,
+        "right": 708,
+        "bottom": 594.796875,
+        "left": 660
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "12px",
+        "padding": "0px",
+        "borderRadius": "0px",
+        "boxShadow": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "animation": "none"
+      }
+    },
+    {
+      "selector": ".tool-generation-pulse span",
+      "tag": "SPAN",
+      "text": "",
+      "rect": {
+        "x": 660,
+        "y": 586.796875,
+        "width": 8,
+        "height": 8,
+        "top": 586.796875,
+        "right": 668,
+        "bottom": 594.796875,
+        "left": 660
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "50%",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(96, 165, 250)",
+        "animation": "2s ease-in-out infinite tool-generation-pulse"
+      }
+    },
+    {
+      "selector": ".tool-generation-pulse span",
+      "tag": "SPAN",
+      "text": "",
+      "rect": {
+        "x": 680,
+        "y": 586.796875,
+        "width": 8,
+        "height": 8,
+        "top": 586.796875,
+        "right": 688,
+        "bottom": 594.796875,
+        "left": 680
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "50%",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(52, 211, 153)",
+        "animation": "2s ease-in-out 0.2s infinite tool-generation-pulse"
+      }
+    },
+    {
+      "selector": ".tool-generation-pulse span",
+      "tag": "SPAN",
+      "text": "",
+      "rect": {
+        "x": 700,
+        "y": 586.796875,
+        "width": 8,
+        "height": 8,
+        "top": 586.796875,
+        "right": 708,
+        "bottom": 594.796875,
+        "left": 700
+      },
+      "style": {
+        "position": "static",
+        "fontFamily": "Alexandria, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "gap": "normal",
+        "padding": "0px",
+        "borderRadius": "50%",
+        "boxShadow": "none",
+        "backgroundColor": "rgb(251, 191, 36)",
+        "animation": "2s ease-in-out 0.4s infinite tool-generation-pulse"
+      }
+    }
+  ],
+  "animations": [
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 200,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "CSSTransition",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 150,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "endDelay": 0,
+        "fill": "backwards",
+        "iterationStart": 0,
+        "iterations": 1
+      }
+    },
+    {
+      "name": "tool-generation-pulse",
+      "timing": {
+        "delay": 0,
+        "direction": "normal",
+        "duration": 2000,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      }
+    },
+    {
+      "name": "tool-generation-pulse",
+      "timing": {
+        "delay": 200,
+        "direction": "normal",
+        "duration": 2000,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      }
+    },
+    {
+      "name": "tool-generation-pulse",
+      "timing": {
+        "delay": 400,
+        "direction": "normal",
+        "duration": 2000,
+        "easing": "linear",
+        "endDelay": 0,
+        "fill": "none",
+        "iterationStart": 0,
+        "iterations": null
+      }
+    }
+  ]
+}

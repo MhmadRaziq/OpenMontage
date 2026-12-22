@@ -113,12 +113,12 @@ test("student and teacher documents keep exact marks, formal hierarchy and hones
   assert.equal((student.match(/class="assessment-item-label"/gu) ?? []).length, 8);
   assert.match(student, /يتكون الاختبار من \(٣\) أسئلة رئيسية تضم \(٨\) فقرات\./u);
   for (const label of [
-    "اسم المدرسة", "مديرية التربية والتعليم", "اختبار شهري", "المبحث", "الصف", "الفصل الدراسي",
-    "العام الدراسي", "اليوم", "التاريخ", "الزمن", "العلامة", "اسم الطالب", "الشعبة",
+    "دولـــــــــة فلســــــــــــطين", "وزارة التربية و التعليم العالي", "مديرية التربية والتعليم",
+    "مدرسة", "اختبار شهري", "المبحث", "الصف", "الفصل الدراسي",
+    "العام الدراسي", "التاريخ", "المدة الزمنية", "العلامة الكلية", "اسم الطالب", "الشعبة",
   ]) assert.ok(student.includes(label), `missing header field ${label}`);
-  assert.match(student, /الوحدة: الخلية والحياة/u);
-  assert.doesNotMatch(student, /الوحدة: الوحدة/u);
-  assert.match(student, /الدرس: المجاهر/u);
+  // The formal exam header no longer carries the unit/lesson scope row.
+  assert.doesNotMatch(student, /assessment-exam-scope|الوحدة:|الدرس:/u);
   assert.match(student, /class="assessment-figure assessment-figure--grounded assessment-figure--source-text"/u);
   const examImages = student.match(/<img[^>]*>/gu) ?? [];
   assert.equal(examImages.length, 1, "only the static exam crest may be an image");

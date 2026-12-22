@@ -1,0 +1,11 @@
+/* Arabic direction only. Source measurements and transition values are retained. */
+.tool-flow .text-left { text-align:right; }
+.tool-flow .lucide-arrow-left,.tool-flow .lucide-arrow-right,.tool-flow .lucide-chevron-right { transform:scaleX(-1); }
+.tool-flow input,.tool-flow textarea { text-align:start; }
+/* Let the original reader fill the source workspace's textbook outlet. */
+.source-document-workspace .source-book-reader { display:contents; }
+
+.tool-flow [data-flow-art] { right:auto;left:0; }
+
+.tool-flow-writing .tat-select-trigger { padding-inline-start:.875rem;padding-inline-end:2.5rem; }
+.tool-flow-writing .tat-select-trigger+span { right:auto;left:.875rem; }

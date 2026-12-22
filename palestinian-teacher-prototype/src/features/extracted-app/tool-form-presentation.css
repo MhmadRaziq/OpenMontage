@@ -1,0 +1,196 @@
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="card"] {
+  min-inline-size: 0;
+  border-color: var(--teachpad-cardBorder);
+  background: var(--theme-surface);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="field"] {
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  background: var(--teachpad-inputBg);
+  color: var(--teachpad-ink);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] select[data-tool-form-part="field"] {
+  padding-inline: 14px 40px;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="field"][readonly] {
+  color: var(--teachpad-muted);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="required"] {
+  margin-inline-start: 2px;
+  color: light-dark(#b42318, #fda29b);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="counter"] {
+  gap: 2px;
+  min-inline-size: 0;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="counter"] input {
+  flex: 1 1 2rem;
+  min-inline-size: 0;
+  text-align: center;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="counter"]:focus-within {
+  outline: 2px solid var(--theme-action-bg);
+  outline-offset: 1px;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] :is(
+  [data-tool-action="duration_change"],
+  [data-tool-action="teaching_style_change"],
+  [data-tool-action="difficulty_preset"]
+)[aria-pressed="true"] {
+  background: var(--tool-accent-soft);
+  color: var(--teachpad-ink);
+  box-shadow: inset 0 0 0 2px var(--tool-accent);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-action="component_toggle"][aria-checked="true"] {
+  box-shadow: inset 3px 0 0 var(--tool-accent);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] :is([data-tool-action], [data-tool-form-part="field"]):focus-visible {
+  outline: 2px solid var(--theme-action-bg);
+  outline-offset: 2px;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-action]:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="actions"] {
+  gap: 8px;
+  flex-wrap: wrap;
+  border-color: var(--teachpad-cardBorder);
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="actions"] > :last-child {
+  margin-inline-start: auto;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+}
+
+html[data-teachpad-app] [data-shared-tool-form] [data-tool-form-part="actions"] :is([data-tool-action="generate"], [data-tool-action="step_next"]) {
+  background: var(--theme-action-bg);
+  color: #fff;
+  min-block-size: 44px;
+  height: auto;
+  padding-block: 8px;
+  white-space: normal;
+  text-align: start;
+}
+
+html[data-teachpad-app] [data-source-section="tool-lesson_plan"] [data-lesson-plan-readiness] {
+  background: var(--theme-surface);
+  border-inline-start: 3px solid var(--teachpad-cardBorder);
+}
+
+html[data-teachpad-app] [data-source-section="tool-lesson_plan"] [data-lesson-plan-readiness="ready"] {
+  background: var(--tool-accent-soft);
+  border-inline-start-color: var(--tool-accent);
+}
+
+html[data-teachpad-app] [data-lesson-plan-readiness] :is(h4,p) {
+  color: var(--teachpad-ink);
+}
+
+html[data-teachpad-app] .tool-flow[data-source-section="tool-presentation"] {
+  max-inline-size: 1240px;
+  margin-inline: auto;
+}
+
+html[data-teachpad-app] .tool-flow[data-shared-tool-form] .tool-page-header {
+  border-color: var(--tool-accent-border);
+  background: linear-gradient(115deg, var(--tool-accent-soft), var(--theme-surface));
+}
+
+html[data-teachpad-app] [data-tool-form-part="choice"] {
+  min-block-size: 44px;
+  background: var(--theme-surface);
+  border-color: var(--tool-accent-border);
+  color: var(--teachpad-ink);
+}
+
+html[data-teachpad-app] [data-tool-form-part="choice"][aria-pressed="true"] {
+  background: var(--tool-accent-soft);
+  border-color: var(--tool-accent);
+  box-shadow: inset 0 0 0 1px var(--tool-accent);
+}
+
+html[data-teachpad-app] [data-presentation-themes] > button {
+  min-inline-size: 0;
+}
+
+html[data-teachpad-app] [data-presentation-themes] > button > div.absolute.top-3 {
+  inset-inline-start: 0.75rem;
+  inset-inline-end: auto;
+}
+
+@media (max-width: 480px) {
+  html[data-teachpad-app] [data-presentation-themes] {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+html[data-teachpad-app] .tool-source-cover-icon {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--tool-accent-border);
+  border-radius: 6px;
+  background: var(--tool-accent-soft);
+  color: var(--tool-accent-ink);
+}
+
+html[data-teachpad-app] .tool-flow:is([data-source-section="tool-notes"], [data-source-section="tool-activity"]) {
+  max-inline-size: 1240px;
+  margin-inline: auto;
+}
+
+html[data-teachpad-app] [data-source-section="tool-notes"] select[data-tool-form-part="field"] + span {
+  inset-inline-start: auto;
+  inset-inline-end: 0.875rem;
+}
+
+html[data-teachpad-app] .tool-preview-availability {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 12px;
+  background: var(--teachpad-inputBg);
+  color: var(--teachpad-ink);
+}
+
+.tool-preview-availability svg { flex: none; }
+.tool-preview-availability h4 { margin: 0; font-weight: 700; }
+.tool-preview-availability p { margin: 4px 0 0; color: var(--teachpad-muted); }
+
+html[data-teachpad-app] .tool-flow[data-shared-tool-form] [data-tool-action="back"] { color: var(--teachpad-ink); }
+
+html[data-teachpad-app] .tool-flow[data-shared-tool-form] :is([data-tool-action="back"], .tp-field-label) svg {
+  color: var(--tool-accent-ink);
+}
+
+html[data-teachpad-app] .tool-flow[data-shared-tool-form] :is([data-tool-action="option_toggle"], [data-tool-action="component_toggle"])[aria-checked="true"] {
+  border-color: var(--tool-accent-border);
+  background: var(--tool-accent-soft);
+}
+
+html[data-teachpad-app] .tool-flow[data-shared-tool-form] :is([data-tool-action="option_toggle"], [data-tool-action="component_toggle"]) > div:first-child {
+  background: var(--tool-accent-soft);
+  color: var(--tool-accent-ink);
+}
+
+html[data-teachpad-app] [data-presentation-themes] [aria-pressed="true"] {
+  border-color: var(--tool-accent);
+  --tw-ring-color: color-mix(in srgb, var(--tool-accent-ink) 45%, transparent);
+}

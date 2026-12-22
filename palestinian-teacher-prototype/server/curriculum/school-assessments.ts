@@ -11,6 +11,8 @@ export function schoolPolicyForScope(scope:Grounding){
 }
 export function withSchoolAssessment(artifact:Artifact,scope:Grounding):Artifact{
  const schoolAssessment=schoolPolicyForScope(scope);
- return schoolAssessment?{...artifact,generationMeta:{...artifact.generationMeta!,schoolAssessment}}:artifact;
+ if(!schoolAssessment)return artifact;
+ const title=artifact.title.replace(/^اختبار\s+شهري/u,`اختبار ${schoolAssessment.label}`);
+ return {...artifact,title,generationMeta:{...artifact.generationMeta!,schoolAssessment}};
 }
 

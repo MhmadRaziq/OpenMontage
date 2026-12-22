@@ -45,7 +45,14 @@ export type TeacherOptions = {
   includeStudentInfo?: boolean;
   includeTeacherAnswerKey?: boolean;
   visualActivitiesEnabled?: boolean;
+  /** Free-text directions the teacher added on the customize step. */
+  instructions?: string;
+  /** The teaching approach the teacher selected for this document. */
+  approach?: string;
 };
+
+/** One enabled question family selected by the teacher: count and per-question marks. */
+export type WorksheetQuestionRow = { type: string; count: number; marks: number };
 
 export type AssessmentPromptInput = {
   groundingPack: GroundingPack;
@@ -66,6 +73,12 @@ export type AssessmentPromptInput = {
   requestedMarks: number;
   requestedDuration: number;
   requestedQuestionCount?: number;
+  /**
+   * The teacher's selected question mix. When present it is the structure
+   * authority: one blueprint section per row, with the row's own count,
+   * per-question marks and section total. Disabled families never appear.
+   */
+  worksheetQuestionRows?: readonly WorksheetQuestionRow[];
   difficulty: Difficulty;
   assessmentStyleVersion: AssessmentStyleVersion;
   subjectProfileVersion: string;

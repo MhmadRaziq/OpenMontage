@@ -1,4 +1,3 @@
-import { createHash } from 'node:crypto';
 import type { ResponsesAdapter, OpenAIUsage } from '../openai-responses.ts';
 import { estimatedUsd } from '../local/openai-ledger.ts';
 import { estimateVisionRequestMaxCost } from '../local/vision-cost-profile.ts';
@@ -18,10 +17,27 @@ export function teacherCostAdapter(adapter:ResponsesAdapter,store:ReturnType<typ
       const cost=estimatedUsd(call.model,{inputTokens:JSON.stringify([call.instructions,call.input,call.schema]).length*4+1024,outputTokens:call.outputLimit});
       if(cost===undefined)throw new GenerationError('PILOT_COST_ESTIMATE_UNAVAILABLE');maximum=Math.max(1,Math.ceil(cost*1e6));
     }
-    const attempt=createHash('sha256').update(JSON.stringify([request,call.generationRequestId])).digest('hex');
-    store.reserve(teacher,request,attempt,call.model===groundingModel?'terra':'luna',maximum);
+    const attempt=call.generationRequestId;
+    const provider=call.model===groundingModel?'terra':'luna';
+    store.reserveProviderAttempt(teacher,{logicalRequestId:request,...(provider==='terra'&&call.groundingAttemptId?{groundingAttemptId:call.groundingAttemptId}:{}),providerAttemptId:attempt,provider,reservation:maximum});
     let usage:OpenAIUsage|undefined;
-    try{return await adapter(call,(u,m,meta)=>{usage=u;measured(u,m,meta);});}
-    finally{const cost=usage&&estimatedUsd(call.model,usage);store.settle(teacher,attempt,cost===undefined?undefined:Math.ceil(cost*1e6));}
+    let providerRequestId:string|undefined;
+    let completed=false;
+    try{
+      const result=await adapter(call,(u,m,meta)=>{usage=u;providerRequestId=meta?.providerRequestId;measured(u,m,meta);});
+      completed=true;
+      return result;
+    }catch(error){
+      const code=error instanceof GenerationError?error.code:'PROVIDER_ATTEMPT_FAILED';
+      store.finishProviderAttempt(teacher,attempt,{status:usage?'failed':'uncertain',...(providerRequestId?{providerRequestId}:{}),
+        ...(usage&&estimatedUsd(call.model,usage)!==undefined?{actualCost:Math.ceil(estimatedUsd(call.model,usage)!*1e6)}:{}),errorCode:code});
+      throw error;
+    }finally{
+      const cost=usage&&estimatedUsd(call.model,usage);
+      store.settle(teacher,attempt,cost===undefined?undefined:Math.ceil(cost*1e6));
+      if(completed)store.finishProviderAttempt(teacher,attempt,{status:'completed',...(providerRequestId?{providerRequestId}:{}),
+        ...(cost!==undefined?{actualCost:Math.ceil(cost*1e6)}:{})});
+      else if(!usage)store.providerResponsePersistence(teacher,attempt,'not_received');
+    }
   };
 }

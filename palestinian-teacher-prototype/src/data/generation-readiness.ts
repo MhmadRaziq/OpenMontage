@@ -6,7 +6,7 @@ export type GenerationReadiness={ready:boolean;canPrepare?:boolean;lessons:Lesso
 export function canGenerateFromReadiness(readiness:GenerationReadiness|null|undefined){
  return readiness?.ready===true||readiness?.canPrepare===true;
 }
-const retryableGenerationFailures=new Set(['network_error','backend_unavailable','backend_busy','ai_timeout','provider_rate_limited','ollama_unreachable','model_error']);
+const retryableGenerationFailures=new Set(['network_error','backend_unavailable','backend_busy','ai_timeout','provider_rate_limited','ollama_unreachable','model_error','REPLACEMENT_ID_REQUIRED','OUTPUT_LIMIT_EXCEEDED']);
 export function canRetryGenerationFailure(code:string|null|undefined){return !!code&&retryableGenerationFailures.has(code);}
 export const lessonReadinessLabels:Record<LessonReadinessStatus,string>={READY:'جاهز للتوليد',MISSING_GROUNDING_PACK:'حزمة الدرس غير موجودة',INVALID_PACK:'حزمة الدرس غير صالحة أو لا تطابق المصدر',SOURCE_UNREVIEWED:'مصدر الدرس لم يجتز المراجعة',BOOK_UNCONFIRMED:'الكتاب غير معتمد حاليا'};
 export function readinessPageLabel(pages:readonly number[]){

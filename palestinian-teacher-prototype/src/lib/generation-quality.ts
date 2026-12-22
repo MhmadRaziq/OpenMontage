@@ -12,7 +12,7 @@ export type QualityReport={version:'2';status:'PASS'|'WARNING'|'BLOCKED'|'NEEDS_
  repairs:{kind:'question'|'section';id:string}[];contentFingerprint:string;humanReviewRequired:true;
  originalContent?:Pick<Artifact,'title'|'instructions'|'questions'|'sections'>};
 export type QualityContext={config:Config;packs?:GroundingPack[];allowedPages?:number[];lessonIds:string[];
- documentType?:string;structured?:boolean;upstreamAssessmentValidated?:boolean;
+ documentType?:string;structured?:boolean;upstreamAssessmentValidated?:boolean;exactWorksheetSelection?:boolean;exactQuestionMix?:boolean;
  preferences?:Preference[];preferenceScope?:PreferenceScope;explicitFields?:ReadonlySet<keyof Config>};
 export type RepairTarget={kind:'question'|'section';id:string;issues:QualityIssue[]};
 export type PartialRegenerator=(target:RepairTarget,document:Readonly<Artifact>)=>Promise<Question|Section>;
@@ -27,9 +27,24 @@ export function qualityFingerprint(a:Artifact){
  let hash=2166136261;for(let i=0;i<value.length;i++){hash^=value.charCodeAt(i);hash=Math.imul(hash,16777619);}
  return `${value.length}:${(hash>>>0).toString(16)}`;
 }
+function worksheetComparisonComplete(prompt: string, answer: string, questionType?: string) {
+ const comparison = questionType === 'comparison' || /قارن|مقارنة بين|الفرق بين/u.test(prompt);
+ if (!comparison) return true;
+ const clause = /من حيث\s*[:：]?\s*(.+)/u.exec(prompt)?.[1];
+ if (!clause) return false;
+ const dimensions = clause.replace(/\s*\([^()]*علام[^()]*\)\s*$/u, '').split(/\s*[،,]\s*|\s+و\s*/u)
+  .map(normalizeArabicText).filter(Boolean);
+ const coverage = new Set(answer.split(/\r?\n/u).flatMap(line => {
+  const match = /^([^:：]+)[:：]([^؛;]+)[؛;]([^؛;]+)$/u.exec(line);
+  if (!match || !normalizeArabicText(match[2]) || !normalizeArabicText(match[3])) return [];
+  return [normalizeArabicText(match[1])];
+ }));
+ return dimensions.length > 0 && dimensions.every(dimension => coverage.has(dimension));
+}
 export function evaluateGenerationQuality(input:Artifact,context:QualityContext):{artifact:Artifact;report:QualityReport}{
  const a=structuredClone(input),issues:QualityIssue[]=[],fixes:QualityReport['autoFixes']=[];
  const mock=a.generationMeta?.mode==='mock';
+ const exactWorksheet=a.type==='worksheet'&&context.exactWorksheetSelection===true;
   const issue=(code:string,path:string,block=false,repairable=false,hint?:{level:'info'|'warning';confidence:QualityConfidence})=>{
   const policy=qualityIssuePolicy(code,block,mock);
   issues.push({code,path,severity:block&&!mock?'BLOCK':'WARNING',repairable,...policy,...(!block&&hint?hint:{})});
@@ -99,10 +114,14 @@ export function evaluateGenerationQuality(input:Artifact,context:QualityContext)
   }
   if(q.type==='true_false'&&!['صحيح','خطأ'].includes(q.answer))issue('invalid_true_false_answer',path,true,true);
   if(!positive(q.marks))issue('invalid_marks',path,true,true);
+  if(exactWorksheet&&q.type!=='mcq'&&q.type!=='true_false'&&!worksheetComparisonComplete(q.prompt,q.answer,q.questionType))
+   issue('incomplete_comparison_answer',path,true);
+
   if(q.items?.length){
    if(seenIds.has(q.id))issue('duplicate_item_identity',path,true);seenIds.add(q.id);
    q.items.forEach((item,n)=>{const p=path+`.items.${n}`;item.prompt=tidy(item.prompt,p+'.prompt');checkText(item.prompt,p+'.prompt');register(item.id,item.prompt+' '+(item.label??''),p,q.sourceEvidence);
     if(!item.answer?.trim()||!item.rubric?.trim())issue('item_answer_key_incomplete',p,true,true);
+    if(exactWorksheet&&!worksheetComparisonComplete(item.prompt,item.answer??''))issue('incomplete_comparison_answer',p,true);
     if(!positive(item.marks))issue('invalid_marks',p,true,true);
     const support=(q.answerEvidence??[]).map(ref=>catalog.get(ref)?.text??'').join(' ');
     if(item.answer&&!norm(support).includes(norm(item.answer)))issue('item_answer_semantics_requires_review',p);
@@ -131,12 +150,15 @@ export function evaluateGenerationQuality(input:Artifact,context:QualityContext)
   if(a.target!==expected&&sum===expected){a.target=expected;fixes.push({code:'declared_marks_reconciled',path:'target'});}
   if(a.generationMeta?.schoolAssessment&&sum!==a.generationMeta.schoolAssessment.marks)issue('assessment_rule_marks_mismatch','target',true);
   if(sum!==expected||a.target!==expected)issue('marks_total_mismatch','target',true);
-  if(!context.structured)for(const row of context.config.rows){
+  // The teacher's selected mix is binding for worksheets and for every live
+  // school assessment compiled from it; disabled families must stay empty.
+  const exactMix=context.exactQuestionMix===true||exactWorksheet;
+  if(!context.structured||exactMix)for(const row of context.config.rows){
    const group=a.questions.filter(q=>q.type===row.type);
    if(group.length!==(row.enabled?row.count:0)||group.some(q=>q.marks!==row.marks))issue('requested_question_mix_mismatch','questions',true);
   }
   if(a.scope.subjectId==='subject-practical-training'&&a.generationMeta?.schoolAssessment?.documentType==='monthly_exam'){
-   if(a.questions.length!==4||a.questions.some(q=>q.marks!==10||q.parts?.length!==3||q.parts.some((p,i)=>p.marks!==[3,3,4][i])||!q.problemStatement?.trim()||!q.sourceExercise))issue('practical_assessment_structure','questions',true);
+   if(a.questions.length!==4||a.questions.some(q=>q.type!=='problem'||q.questionType!=='practical_scenario'||q.marks!==10||!q.problemStatement?.trim()||!q.sourceExercise||!q.practicalReference?.code?.trim()||!q.rubric?.trim()))issue('practical_assessment_structure','questions',true);
   }
   if(!a.questions.length)issue('empty_assessment','questions',true);
   const requestedTypes=context.config.rows.filter(row=>row.enabled).length;

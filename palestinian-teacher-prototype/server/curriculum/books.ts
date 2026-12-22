@@ -38,11 +38,11 @@ import { openAIPilotStore } from "../local/openai-ledger.ts";
 import { visualArtifactStore, visualDbPath } from "../local/visual-artifacts.ts";
 import type { ModelUsage } from "../visual-provider.ts";
 import { isLocal } from "../local/session.ts";
-import { textbookRepository } from "./textbook.ts";
+import { textbookRepository, makeTextbookRepository, worksheetTextbookRepository } from "./textbook.ts";
 import { GenerationError, resolveLiveDocumentType } from "../../src/lib/generation-contract.ts";
 import type { CurriculumCoordinates } from "../../src/data/teacher-curriculum.ts";
 import type { PilotLesson, PilotUnit } from "../../src/data/textbook-pilot.ts";
-import { defaultOpenAIModels } from "../openai-responses.ts";
+import { approvedExamPrint, approvedLessonPlanPrint, approvedWorksheetPrint, renderExamPdf, renderLessonPlanPdf, renderWorksheetPdf } from "./worksheet-pdf.ts";
 
 type FileRecord = { sha256: string; path: string; pageCount: number; sizeBytes?: number };
 type Edition = { official: boolean; resourceType?: string; file?: FileRecord };
@@ -64,6 +64,38 @@ function canonical(value: unknown): string {
 }
 const storage = "curriculum-data";
 export const coverPath = (root: string, sha: string) => resolve(root, "cache/book-covers-v1", sha + ".webp");
+
+/** Assignment/book/edition resolution trace. Development only; never part of a teacher response. */
+export type BookResolutionTrace = {
+  stage: string; assignmentId?: string; bookEditionId?: string; lessonId?: string;
+  task?: string; documentType?: string; packs?: number; model?: string; reason?: string;
+  code?: string; validator?: string; path?: string; lessonIds?: string[];
+};
+export function traceBookResolution(trace: BookResolutionTrace) {
+  if (process.env.NODE_ENV === "production") return;
+  console.warn("[book-resolution]", JSON.stringify(trace));
+}
+
+/**
+ * Exams always generate through OpenAI. Manual/test settings that only carry
+ * `models`/`adapter` keep working via the fallback.
+ */
+function examGenerationProvider(settings: VisualPilotSettings | undefined) {
+  const cached = settings?.cachedOpenAI;
+  if (!cached) return undefined;
+  if (cached.examModels) return cached.examAdapter ? { models: cached.examModels, adapter: cached.examAdapter } : undefined;
+  return cached.adapter ? { models: cached.models, adapter: cached.adapter } : undefined;
+}
+
+/** Canonical assignment → book edition mapping. Fails closed; never substitutes another book or edition. */
+export function resolveAssignmentBookEdition(
+  assignments: Record<string, { bookEditionId?: string } | undefined>,
+  assignmentId: string,
+): { assignmentId: string; bookEditionId: string } {
+  const bookEditionId = assignments[assignmentId]?.bookEditionId;
+  if (!bookEditionId) throw new GenerationError("source_missing");
+  return { assignmentId, bookEditionId };
+}
 
 export function bookVisible(row: Assignment) {
   return row.teacherSelectable === true && row.teacherBookVisible !== false &&
@@ -204,14 +236,18 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
   const localStatus = url.pathname === "/api/dev/grounding/local-status";
   const reviewRoute = /^\/api\/grounding\/artifacts\/([0-9a-f-]{36})\/review$/.exec(url.pathname);
   const historyRoute = /^\/api\/grounding\/artifacts\/([0-9a-f-]{36})\/history$/.exec(url.pathname);
+  const documentPdfRoute = /^\/api\/grounding\/artifacts\/([0-9a-f-]{36})\/(worksheet-pdf|lesson-plan-pdf|exam-pdf)$/.exec(url.pathname);
   const artifactRoute = /^\/api\/grounding\/artifacts(?:\/([0-9a-f-]{36}))?$/.exec(url.pathname);
-  if (!readinessRoute && !reviewCalibrationRoute && !preferencesRoute && !library && !setup && !personal && !generation && !artifactRoute && !reviewRoute && !historyRoute && !localStatus && !cachedStatus) return next();
+  if (!readinessRoute && !reviewCalibrationRoute && !preferencesRoute && !library && !setup && !personal && !generation && !artifactRoute && !reviewRoute && !historyRoute && !documentPdfRoute && !localStatus && !cachedStatus) return next();
   const send = (status: number, value: unknown, diagnostic?:unknown) => {
     onSend?.(status,value,diagnostic);
     res.writeHead(status, { "Content-Type": "application/json", "Cache-Control": "no-store" });
     res.end(JSON.stringify(value));
   };
   const unavailable = () => send(404, { error: "book_unavailable" });
+  // Tracks the last completed resolution stage so an unexpected failure can be
+  // reported in development without exposing internals to the teacher.
+  let resolutionTrace: BookResolutionTrace = { stage: "request_received" };
   try {
     const principal = await authenticate(req);
     if (!principal) return send(401, { error: "sign_in_required" });
@@ -292,6 +328,38 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
       try{const result=store.historyAction(principal.id,historyRoute[1],input);return result?send(200,result):unavailable();}
       catch(error){if(error instanceof QuickEditError)return send(422,{error:'quick_edit_failed',reason:error.message});throw error;}
     }
+    if (documentPdfRoute) {
+      if (!principal.local || !isLocal(req)) return unavailable();
+      if (req.method !== "POST") return unavailable();
+      if (!sameOrigin()) return send(403, { error: "invalid_origin" });
+      if (req.headers["content-type"]?.split(";")[0] !== "application/json") return send(415, { error: "invalid_request" });
+      const [, artifactId, kind] = documentPdfRoute;
+      const documentType = kind === "worksheet-pdf" ? "worksheet" : kind === "lesson-plan-pdf" ? "lesson_plan" : "exam";
+      const raw = await readJson(req, 16000);
+      if (!raw || typeof raw !== "object") return send(400, { error: "invalid_request" });
+      const { view, version, fingerprint } = raw as { view?: unknown; version?: unknown; fingerprint?: unknown };
+      const allowedViews = documentType === "lesson_plan" ? [0] : [0, 1, 2];
+      if (typeof view !== "number" || !Number.isInteger(view) || !allowedViews.includes(view)
+        || typeof version !== "number" || !Number.isSafeInteger(version) || version < 1
+        || typeof fingerprint !== "string" || !fingerprint) return send(400, { error: "invalid_request" });
+      const artifact = ownedArtifacts().list(principal.id).find((item) => item.id === artifactId);
+      if (!artifact || artifact.type !== documentType) return unavailable();
+      const approved = documentType === "worksheet" ? approvedWorksheetPrint(artifact, version, fingerprint)
+        : documentType === "lesson_plan" ? approvedLessonPlanPrint(artifact, version, fingerprint)
+        : approvedExamPrint(artifact, version, fingerprint);
+      if (!approved) return send(409, { error: "document_not_approved" });
+      const pdf = documentType === "worksheet" ? await renderWorksheetPdf(artifact, view)
+        : documentType === "lesson_plan" ? await renderLessonPlanPdf(artifact)
+        : await renderExamPdf(artifact, view);
+      if (!pdf) return send(503, { error: "pdf_renderer_busy" });
+      res.writeHead(200, {
+        "Content-Type": "application/pdf",
+        "Content-Disposition": `attachment; filename="${documentType}-${artifactId}.pdf"`,
+        "Cache-Control": "private, no-store",
+        "Content-Length": pdf.length,
+      });
+      return res.end(pdf);
+    }
     if (artifactRoute) {
       if (!principal.local || !isLocal(req)) return unavailable();
       if (!artifactRoute[1] && req.method === "GET") return send(200, ownedArtifacts().list(principal.id));
@@ -314,21 +382,57 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
     if(readinessRoute){
       if(req.method!=='POST'||!sameOrigin())return send(403,{error:'invalid_origin'});
       if(req.headers['content-type']?.split(';')[0]!=='application/json')return send(415,{error:'invalid_request'});
-      const payload=await readJson(req,25000) as {selection?:CurriculumCoordinates};
+      const payload=await readJson(req,25000) as ({selection?:CurriculumCoordinates; task?: string;
+        documentType?: string; config?: { lessonIds?: string[] }});
+      resolutionTrace = { stage: "readiness_request",
+        ...(payload.task ? { task: payload.task } : {}),
+        ...(payload.documentType ? { documentType: payload.documentType } : {}),
+        ...(payload.selection?.assignmentId ? { assignmentId: payload.selection.assignmentId } : {}),
+        ...(payload.selection?.lessonId ? { lessonId: payload.selection.lessonId } : {}),
+        ...(payload.config?.lessonIds ? { lessonIds: payload.config.lessonIds } : {}) };
       if(!payload?.selection?.assignmentId||!canTeacherAccessAssignment(shelf.tree,payload.selection.assignmentId,payload.selection))return unavailable();
       const dev=!!developmentGeneration&&developmentSelectionAllowed(developmentGeneration,payload.selection,principal.id);
-      const repo=dev?undefined:textbookRepository();
+      // Resolve assignment and bookEditionId from payload to create the correct repository
+      const selection = payload?.selection;
+      let repo;
+      if (!dev) {
+        const assignmentId = selection?.assignmentId;
+        if (!assignmentId) return unavailable();
+        let resolved;
+        try {
+          resolved = resolveAssignmentBookEdition(safe.assignments, assignmentId);
+        } catch {
+          traceBookResolution({ stage: "readiness_assignment_missing", assignmentId, reason: "assignment_has_no_book_edition" });
+          return unavailable();
+        }
+        resolutionTrace = { stage: "readiness_assignment", assignmentId,
+          bookEditionId: resolved.bookEditionId,
+          ...(selection?.lessonId ? { lessonId: selection.lessonId } : {}),
+          ...(payload?.task ? { task: payload.task } : {}) };
+        const repositoryFor = payload?.task === 'worksheet' || payload?.task === 'lesson_plan'
+          ? worksheetTextbookRepository : makeTextbookRepository;
+        repo = repositoryFor({ assignmentId, bookEditionId: resolved.bookEditionId, lessonId: selection?.lessonId });
+      }
       // allowUnreviewed here only resolves source metadata for diagnostics, never execution.
       const scope=dev?developmentGrounding(payload,principal,true):resolveVisualGrounding(payload,true,repo);
+      resolutionTrace = { ...resolutionTrace, stage: "readiness_grounding_resolved",
+        bookEditionId: scope.provenance.bookEditionId, lessonId: scope.provenance.lessonIds?.[0] };
+      traceBookResolution(resolutionTrace);
       const result=inspectGenerationReadiness(scope,visualDbPath(options.profileDb),{developmentOverride:dev,reviewed:id=>repo!.getLessonReviewReadiness(id).lessonGroundingReady});
       const preparationSettings=options.developmentProvider??options.visual;
       return send(200,{ready:result.ready,lessons:result.lessons,...(dev&&preparationSettings?.authorizedExternalUse&&preparationSettings.cachedOpenAI?.adapter&&result.lessons.every(l=>["READY","MISSING_GROUNDING_PACK"].includes(l.status))?{canPrepare:true}:{})});
     }
     if (generation && req.method === "POST") {
       if (req.headers["content-type"]?.split(";")[0] !== "application/json") return send(415, { error: "invalid_request" });
-      const payload = (generationPayload ?? await readJson(req, 25000)) as ({ selection?: CurriculumCoordinates } & {
-        task?: string; documentType?: "worksheet" | "monthly_exam";
+      const payload = (generationPayload ?? await readJson(req, 25000)) as ({ selection?: CurriculumCoordinates; config?: { lessonIds?: string[] } } & {
+        task?: string; documentType?: "worksheet" | "lesson_plan" | "monthly_exam" | "daily_exam" | "daily_exam_2" | "final_exam" | "midterm_exam";
       }) | null;
+      resolutionTrace = { stage: "generation_request",
+        ...(payload?.task ? { task: payload.task } : {}),
+        ...(payload?.documentType ? { documentType: payload.documentType } : {}),
+        ...(payload?.selection?.assignmentId ? { assignmentId: payload.selection.assignmentId } : {}),
+        ...(payload?.selection?.lessonId ? { lessonId: payload.selection.lessonId } : {}),
+        ...(payload?.config?.lessonIds ? { lessonIds: payload.config.lessonIds } : {}) };
       if (developmentGeneration && payload?.selection&&developmentSelectionAllowed(developmentGeneration,payload.selection,principal.id)) {
         if (!canTeacherAccessAssignment(shelf.tree,payload.selection.assignmentId!,payload.selection)) return unavailable();
         if (!sameOrigin()) return send(403,{error:'invalid_origin'});
@@ -336,8 +440,10 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
         schoolPolicyForScope(grounding);
         grounding.provenance.requestId=createHash('sha256').update(canonical([grounding.provenance.requestId,cachedGenerationEvidenceVersion])).digest('hex');
         const settings=options.developmentProvider??options.visual;
-        if(!settings?.cachedOpenAI?.adapter)throw new GenerationError('provider_unconfigured');
-        if(!settings.authorizedExternalUse)throw new GenerationError('external_use_not_authorized');
+        const examRequest=!!payload.documentType&&isSchoolAssessment(payload.documentType);
+        const generationProvider=examRequest?examGenerationProvider(settings):settings?.cachedOpenAI;
+        if(!generationProvider?.adapter)throw new GenerationError('provider_unconfigured');
+        if(!settings?.authorizedExternalUse)throw new GenerationError('external_use_not_authorized');
         {
           const inspected=inspectGenerationReadiness(grounding,visualDbPath(options.profileDb),{developmentOverride:true});
           if(inspected.lessons.some(l=>!['READY','MISSING_GROUNDING_PACK'].includes(l.status)))throw new GenerationError('invalid_grounding_pack');
@@ -350,14 +456,18 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
         const store=openAIPilotStore(visualDbPath(options.profileDb));
         try {
           let monthlyExamPlan;
-          if(payload.documentType==='monthly_exam'){
+          // Every school-assessment subtype (daily/monthly/daily-2/final) is
+          // generated by the same assessment engine; the concrete type only
+          // changes the marks policy and the document title. The monthly
+          // canary flag gates monthly exams only, never the other subtypes.
+          if(examRequest){
             const packs=Object.values(cachedPackKeys).map(key=>JSON.parse(store.read(key)!.payload!) as LessonGroundingPack);
-            monthlyExamPlan=planMonthlyExamLiveRouteFromScope({scope:grounding,packs,model:settings.cachedOpenAI.models.generation,enabled:options.monthlyExamLiveGenerationEnabled??monthlyExamLiveGenerationEnabled,readiness:id=>({lessonGroundingReady:true,sourcePages:grounding.lessons.find(l=>l.id===id)?.pages})});
+            monthlyExamPlan=planMonthlyExamLiveRouteFromScope({scope:grounding,packs,model:generationProvider.models.generation,enabled:true,readiness:id=>({lessonGroundingReady:true,sourcePages:grounding.lessons.find(l=>l.id===id)?.pages})});
             if(monthlyExamPlan.status!=='READY')throw new GenerationError('invalid_output',{path:'gates.plan',validator:'monthly_exam_plan',expected:'READY',actual:monthlyExamPlan.blockers.join('; ')});
           }
-          const generated=await generateCachedOpenAI(grounding,'',{pages:36,images:36,chars:24000},settings.cachedOpenAI.models,settings.cachedOpenAI.adapter,store,principal.id,{cachedPackKeys,monthlyExamPlan,singleGenerationAttempt:true,legacyWorksheetPilotQuality:false,normalizeEvidencePages:true,targetedEvidenceRepair:true,maxEvidenceRepairs:5});
+          const generated=await generateCachedOpenAI(grounding,'',{pages:36,images:36,chars:24000},generationProvider.models,generationProvider.adapter,store,principal.id,{cachedPackKeys,monthlyExamPlan,singleGenerationAttempt:true,legacyWorksheetPilotQuality:false,normalizeEvidencePages:true,targetedEvidenceRepair:true,maxEvidenceRepairs:5});
           const artifact=withSchoolAssessment(generated,grounding);
-          ownedArtifacts().record({requestId:grounding.provenance.requestId,teacherId:principal.id,task:artifact.type,bookEditionId:developmentGeneration.bookEditionId,lessonIds:artifact.scope.lessonIds,pageCount:grounding.pages.length,groundingMode:'VALIDATED_CACHED_PACK',provider:'openai',model:settings.cachedOpenAI.models.generation,requestedAt:artifact.createdAt,durationMs:0,status:'completed',modelCalls:1},artifact);
+          ownedArtifacts().record({requestId:grounding.provenance.requestId,teacherId:principal.id,task:artifact.type,bookEditionId:developmentGeneration.bookEditionId,lessonIds:artifact.scope.lessonIds,pageCount:grounding.pages.length,groundingMode:'VALIDATED_CACHED_PACK',provider:'openai',model:generationProvider.models.generation,requestedAt:artifact.createdAt,durationMs:0,status:'completed',modelCalls:1},artifact);
           return send(200,artifact);
         } finally {store.close();}
       }
@@ -369,6 +479,9 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
       // live assessment route. Never infer monthly_exam from task="exam".
       if (payload?.task === "exam" && requestedDocumentType === undefined)
         throw new GenerationError("unsupported_document_type");
+      // Lesson Plan requires explicit documentType="lesson_plan" with task="lesson_plan"
+      if (payload?.task === "lesson_plan" && requestedDocumentType !== "lesson_plan")
+        throw new GenerationError("unsupported_document_type");
       const selection = payload?.selection;
       if (!selection?.assignmentId || !canTeacherAccessAssignment(shelf.tree, selection.assignmentId, selection))
         return unavailable();
@@ -377,8 +490,11 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
       if (!principal.local || !isLocal(req)) return unavailable();
       if (!sameOrigin()) return send(403, { error: "invalid_origin" });
       if (settings.cachedOpenAI) {
-        const { adapter, models } = settings.cachedOpenAI;
-        if (!adapter) throw new GenerationError("provider_unconfigured");
+        const examRequest = requestedDocumentType !== undefined && isSchoolAssessment(requestedDocumentType);
+        const selectedProvider = examRequest ? examGenerationProvider(settings) : settings.cachedOpenAI;
+        const adapter = selectedProvider?.adapter;
+        const models = selectedProvider?.models;
+        if (!adapter || !models) throw new GenerationError("provider_unconfigured");
         if (!settings.authorizedExternalUse) throw new GenerationError("external_use_not_authorized");
         const token = req.headers["x-generation-request-id"];
         if (typeof token !== "string" || !/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token))
@@ -391,8 +507,8 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
           if (claim.status === "CONFLICT") return send(409, { error: "GENERATION_REQUEST_ID_CONFLICT" });
           if (claim.status === "IN_PROGRESS") return send(409, { error: "REQUEST_ALREADY_IN_PROGRESS" });
           if (claim.status === "COMPLETED") {
-            const previous = ownedArtifacts().list(principal.id).find((entry) => entry.id === claim.artifact_id);
-            return previous ? send(200, previous) : send(409, { error: "REQUEST_ALREADY_COMPLETED" });
+            const previous = claim.artifact_id ? ownedArtifacts().list(principal.id).find((entry) => entry.id === claim.artifact_id) : undefined;
+            if (previous) return send(200, previous);
           }
           if (claim.status === "FAILED") return send(409, { error: "REPLACEMENT_ID_REQUIRED" });
           if (cachedTeachers.has(principal.id) || cachedTeachers.size >= 3) {
@@ -403,11 +519,36 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
           try {
           const startedAt = new Date().toISOString();
           const started = performance.now();
+          // Resolve assignment and bookEditionId from payload to create the correct repository
+          if (!selection?.assignmentId) throw new GenerationError("invalid_request");
+          let resolvedIdentity;
+          try {
+            resolvedIdentity = resolveAssignmentBookEdition(safe.assignments, selection.assignmentId);
+          } catch {
+            traceBookResolution({ stage: "generation_assignment_missing", assignmentId: selection.assignmentId,
+              ...(selection.lessonId ? { lessonId: selection.lessonId } : {}),
+              ...(payload?.task ? { task: payload.task } : {}), reason: "assignment_has_no_book_edition" });
+            throw new GenerationError("source_missing");
+          }
+          const { bookEditionId: resolvedBookEditionId } = resolvedIdentity;
+          resolutionTrace = { stage: "generation_assignment", assignmentId: selection.assignmentId,
+            bookEditionId: resolvedBookEditionId,
+            ...(selection.lessonId ? { lessonId: selection.lessonId } : {}),
+            ...(payload?.task ? { task: payload.task } : {}),
+            ...(payload?.documentType ? { documentType: payload.documentType } : {}) };
+          const repositoryFor = payload?.task === 'worksheet' || payload?.task === 'lesson_plan'
+            ? worksheetTextbookRepository : makeTextbookRepository;
+          const repository = options.resolveGrounding ? undefined
+            : repositoryFor({ assignmentId: selection.assignmentId, bookEditionId: resolvedBookEditionId, lessonId: selection.lessonId });
           const resolved = options.resolveGrounding ? options.resolveGrounding(payload, allowUnreviewed) : (() => {
-            const repository = textbookRepository();
-            return { grounding: resolveVisualGrounding(payload, true, repository), pdf: repository.pdf };
+            const repo = repository || textbookRepository();
+            return { grounding: resolveVisualGrounding(payload, true, repo), pdf: repo.pdf };
           })();
           const { grounding } = resolved;
+          resolutionTrace = { ...resolutionTrace, stage: "generation_grounding_resolved",
+            bookEditionId: grounding.provenance.bookEditionId,
+            ...(grounding.provenance.lessonIds?.[0] ? { lessonId: grounding.provenance.lessonIds[0] } : {}) };
+          traceBookResolution(resolutionTrace);
           if (requestId) grounding.provenance.requestId = requestId;
             const documentType = monthlyExamDocumentFromScope(grounding);
             if (documentType === "monthly_exam") {
@@ -423,7 +564,7 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
                 if (row?.status !== "VALID" || !row.payload) throw new GenerationError("grounding_pack_missing");
                 return JSON.parse(row.payload) as LessonGroundingPack;
               });
-              const monthlyModels = { ...models, generation: defaultOpenAIModels.generation };
+              const monthlyModels = { ...models };
               const plan = planMonthlyExamLiveRouteFromScope({
                 scope: grounding,
                 packs,
@@ -444,7 +585,7 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
               const artifact = await generateCachedOpenAI(grounding, resolved.pdf, settings.limits, monthlyModels, adapter, store, principal.id,
                 { render: options.renderPage, cachedPackKeys, singleGenerationAttempt: true, useAssessmentEngine: false,
                   monthlyExamPlan: plan });
-              const completed = { ...artifact, schoolName: principal.school ?? "" };
+              const completed = withSchoolAssessment({ ...artifact, schoolName: principal.school ?? "" }, grounding);
               const meta = completed.generationMeta!;
               const { bookEditionId, lessonIds, physicalPages, groundingMode } = grounding.provenance;
               ownedArtifacts().record({ requestId: grounding.provenance.requestId, teacherId: principal.id, task: completed.type,
@@ -457,18 +598,37 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
             if(documentType&&isSchoolAssessment(documentType)){
               schoolPolicyForScope(grounding);
               const cachedPackKeys=cachedLessonPackKeys(grounding,visualDbPath(options.profileDb));
-              const generated=await generateCachedOpenAI(grounding,resolved.pdf,settings.limits,models,adapter,store,principal.id,
-                {cachedPackKeys,singleGenerationAttempt:true,legacyWorksheetPilotQuality:false,normalizeEvidencePages:true,targetedEvidenceRepair:true,maxEvidenceRepairs:2});
+              // Non-monthly school assessments (daily/daily-2/final) share the
+              // same assessment engine; the monthly canary gates only monthly.
+              const packs=Object.values(cachedPackKeys).map(key=>{
+                const row=store.read(key);
+                if(row?.status!=='VALID'||!row.payload)throw new GenerationError('grounding_pack_missing');
+                return JSON.parse(row.payload) as LessonGroundingPack;
+              });
+              const assessmentModels={...models};
+              const assessmentPlan=planMonthlyExamLiveRouteFromScope({scope:grounding,packs,model:assessmentModels.generation,enabled:true});
+              if(assessmentPlan.status!=='READY')throw new GenerationError(assessmentPlan.blockers[0]??'invalid_output',{path:'school_assessment_live_route',validator:'school_assessment_live_route_dry_run',expected:'READY',actual:assessmentPlan.blockers.join(',')||assessmentPlan.status});
+              const generated=await generateCachedOpenAI(grounding,resolved.pdf,settings.limits,assessmentModels,adapter,store,principal.id,
+                {cachedPackKeys,singleGenerationAttempt:true,legacyWorksheetPilotQuality:false,normalizeEvidencePages:true,targetedEvidenceRepair:true,maxEvidenceRepairs:2,monthlyExamPlan:assessmentPlan});
               const artifact=withSchoolAssessment({...generated,schoolName:principal.school??''},grounding);
               ownedArtifacts().record({requestId:grounding.provenance.requestId,teacherId:principal.id,task:artifact.type,bookEditionId:grounding.provenance.bookEditionId,
                 lessonIds:artifact.scope.lessonIds,pageCount:grounding.pages.length,groundingMode:'VALIDATED_CACHED_PACK',provider:'openai',model:artifact.generationMeta!.model!,requestedAt:artifact.createdAt,durationMs:0,status:'completed',modelCalls:store.events(principal.id,grounding.provenance.requestId).filter(e=>e.operation!=='cache_hit').length},artifact);
               store.finishLogical(principal.id,token,artifact.id);return send(200,artifact);
             }
-            if (documentType !== "worksheet") throw new GenerationError("unsupported_document_type");
+            const lessonPlan = documentType === "lesson_plan" && grounding.context.task === "lesson_plan";
+            if (documentType !== "worksheet" && !lessonPlan) throw new GenerationError("unsupported_document_type");
+            resolutionTrace = { ...resolutionTrace, stage: "generation_document_type_resolved",
+              ...(documentType ? { documentType } : {}) };
+            traceBookResolution(resolutionTrace);
             const cachedPackKeys = options.resolveGrounding ? undefined : cachedLessonPackKeys(grounding, visualDbPath(options.profileDb));
+            resolutionTrace = { ...resolutionTrace, stage: "generation_cached_packs_ready",
+              ...(cachedPackKeys ? { packs: Object.keys(cachedPackKeys).length } : {}) };
+            traceBookResolution(resolutionTrace);
             const artifact = await generateCachedOpenAI(grounding, resolved.pdf, settings.limits, models, adapter, store, principal.id,
               { render: options.renderPage, cachedPackKeys, singleGenerationAttempt: !options.resolveGrounding,
-                useAssessmentEngine: !options.resolveGrounding });
+                useAssessmentEngine: !lessonPlan && !options.resolveGrounding });
+            traceBookResolution({ ...resolutionTrace, stage: "generation_completed",
+              ...(artifact.generationMeta?.model ? { model: artifact.generationMeta.model } : {}) });
             const completed = { ...artifact, schoolName: principal.school ?? "" };
             const meta = completed.generationMeta!;
             const { bookEditionId, lessonIds, physicalPages, groundingMode } = grounding.provenance;
@@ -587,7 +747,12 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
     if (req.method === "HEAD") return res.end();
     await pipeline(createReadStream(book.filename, range), res);
   } catch (error) {
-    if (!res.headersSent && error instanceof GenerationError) send(({ assessment_not_available: 403, document_history_conflict: 409, invalid_request: 400, request_too_large: 413, provider_unconfigured: 503, external_use_not_authorized: 403,
+    if (!res.headersSent && error instanceof GenerationError) {
+      // Development diagnostic: name the failing request stage and validator so
+      // a 400/422 on readiness or generate is never a bare status code.
+      traceBookResolution({ ...resolutionTrace, stage: "request_failed", code: error.code,
+        ...(error.diagnostic ? { validator: error.diagnostic.validator, path: error.diagnostic.path } : {}) });
+      send(({ assessment_not_available: 403, document_history_conflict: 409, invalid_request: 400, request_too_large: 413, provider_unconfigured: 503, external_use_not_authorized: 403,
       provider_rate_limited: 429, provider_temporarily_unavailable: 503, invalid_grounding_pack: 502,
       suspect_grounding_pack: 422, unsupported_evidence: 502, unsupported_notation: 502, low_confidence: 422, source_render_failed: 503, ollama_unreachable: 503, ollama_model_missing: 503, ollama_model_not_vision: 503,
       ollama_version_unsupported: 503, ollama_remote_model: 503, ollama_invalid_config: 503, model_error: 502, invalid_output: 502,
@@ -596,8 +761,13 @@ async function booksHttpInternal(req: IncomingMessage, res: ServerResponse, next
       MULTI_LESSON_MONTHLY_EXAM_NOT_YET_ENABLED: 422, cached_grounding_pack_missing: 422 } as Record<string, number>)[error.code] ?? 422,
       { error: error.code,
         ...(error.diagnostic?.validator.startsWith("monthly_exam_") ? { diagnostic: error.diagnostic } : {}) },error.diagnostic);
+    }
     else if (!res.headersSent && error instanceof SyntaxError) send(400, { error: "invalid_request" });
-    else if (!res.headersSent) send(503, { error: "book_unavailable" });
+    else if (!res.headersSent) {
+      traceBookResolution({ ...resolutionTrace, stage: "unhandled_error",
+        reason: error instanceof Error ? (error.name + ": " + error.message).slice(0, 300) : "unknown_error" });
+      send(503, { error: "book_unavailable" });
+    }
     else if (!res.destroyed) res.destroy();
   }
 }

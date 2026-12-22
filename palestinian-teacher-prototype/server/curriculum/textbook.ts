@@ -1,5 +1,5 @@
-import { createHash } from "node:crypto";
 import { existsSync, readFileSync, realpathSync, writeFileSync, renameSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { join, sep } from "node:path";
 import { cleanArabic, makeCurriculumRepository, type TeacherTree } from "../../src/data/teacher-curriculum.ts";
 import { withPilotIndex, type GroundingReview, type PilotIndex, type PilotLesson, type PilotUnit, type TextbookGenerationRequest } from "../../src/data/textbook-pilot.ts";
@@ -13,13 +13,14 @@ import { resolveRegisteredGroundingSource } from "./lesson-grounding-source.ts";
 import { buildReviewedLesson } from "./activation.ts";
 import { approvalIsCurrent, applyPageDecision, atomicReviewWrite, effectivePageText, lessonApproval, pageApproved,
   readAuditedPages, readRepairProposals, saveReviewSummaries, sourceHash, textProvenance, type ProposalDecision, type VisualDependency } from "./text-review.ts";
+import { resolveTextbookSource, type TextbookSourceIdentity } from "./textbook-source.ts";
 
 type Page = { page: number; printedPage: number | null; text: string; charCount: number; extractionQuality: string; glyphErrors: number; hasFigures: boolean };
 type Source = { assignmentId: string; bookEditionId: string; fileSha256: string; officialUrl: string; physicalFile: string; pageCount: number; rights: string };
 type Review = { status: "HUMAN_REVIEWED" | "REJECTED"; titleAr: string; startPdfPage: number; endPdfPage: number; reviewedAt: string; reviewer: string; sourceTextHash?: string; reviewVersion?: string | null; titleApproved?: boolean; boundaryApproved?: boolean };
 const pilot = JSON.parse(readFileSync("textbook-grounding/pilot.json", "utf8")) as { assignmentId: string; bookEditionId: string; fileSha256: string; lessonAliases?: Record<string, { displayTitleAr: string; aliasesAr: string[] }> };
-const root = join("curriculum-data/catalog/lesson-spans", pilot.bookEditionId);
-const load = <T>(name: string): T => JSON.parse(readFileSync(join(root, name), "utf8")) as T;
+const pilotRoot = join("curriculum-data/catalog/lesson-spans", pilot.bookEditionId);
+const loadPilot = <T>(name: string): T => JSON.parse(readFileSync(join(pilotRoot, name), "utf8")) as T;
 const missing = () => new GenerationError("source_missing");
 
 export function applyReview(lesson: PilotLesson, review: Review | undefined, pages: readonly Page[]): PilotLesson {
@@ -31,14 +32,15 @@ export function applyReview(lesson: PilotLesson, review: Review | undefined, pag
 }
 
 export function refreshLessonIndex(lessons: PilotLesson[]) {
-  const pending = join(root, "lesson-index.json.tmp");
+  const pilotRoot = join("curriculum-data/catalog/lesson-spans", pilot.bookEditionId);
+  const pending = join(pilotRoot, "lesson-index.json.tmp");
   writeFileSync(pending, JSON.stringify(lessons.filter((l) => l.status === "HUMAN_REVIEWED" || l.status === "AUTO_EXTRACTED"), null, 2) + "\n");
-  renameSync(pending, join(root, "lesson-index.json"));
+  renameSync(pending, join(pilotRoot, "lesson-index.json"));
 }
 
 export function textbookRepository() {
   const tree = JSON.parse(readFileSync("curriculum-final/TEACHER-LIBRARY-TREE.json", "utf8")) as TeacherTree;
-  const source = load<Source>("source.json");
+  const source = loadPilot<Source>("source.json");
   const assignment = tree.assignments[pilot.assignmentId];
   const book = tree.books[pilot.bookEditionId];
   const store = realpathSync("curriculum-data");
@@ -48,9 +50,9 @@ export function textbookRepository() {
       !book?.file_verified || !book.current_applicability_verified || book.rights !== source.rights ||
       assignment.officialPdfUrl !== source.officialUrl || !pdf.startsWith(store + sep) ||
       createHash("sha256").update(readFileSync(pdf)).digest("hex") !== source.fileSha256) throw missing();
-  const pages = readFileSync(join(root, "pages.jsonl"), "utf8").trimEnd().split("\n").map((line) => JSON.parse(line) as Page);
+  const pages = readFileSync(join(pilotRoot, "pages.jsonl"), "utf8").trimEnd().split("\n").map((line) => JSON.parse(line) as Page);
   if (pages.length !== source.pageCount || pages.some((page, i) => page.page !== i + 1 || [...page.text].length !== page.charCount)) throw missing();
-  const proposals = readRepairProposals(root);
+  const proposals = readRepairProposals(pilotRoot);
   const fileSha256 = source.fileSha256;
   const fingerprint = (page: Parameters<typeof readReviewReconstruction>[1], reconstruction = readReviewReconstruction(source.bookEditionId, page)) => {
     if (!reconstruction) return null;
@@ -63,18 +65,18 @@ export function textbookRepository() {
       ? ["structured_v2", ...legacy, reconstruction.structuredCandidate.fingerprint]
       : legacy));
   };
-  const audited = readAuditedPages(root).map((page) => page.reviewStatus === "HUMAN_REVIEWED" &&
+  const audited = readAuditedPages(pilotRoot).map((page) => page.reviewStatus === "HUMAN_REVIEWED" &&
       !approvalIsCurrent(page, fileSha256, fingerprint(page) ?? undefined,
         readReviewReconstruction(source.bookEditionId, page)?.structuredCandidate?.fingerprint)
     ? { ...page, reviewStatus: "REVIEW_REQUIRED_AGAIN" as const } : page);
   if (audited.length !== pages.length || audited.some((entry, i) => entry.pdfPage !== i + 1 ||
     entry.printedPage !== pages[i].printedPage || sourceHash(entry.normalizedText) !== entry.normalizedTextHash)) throw missing();
-  const raw = load<PilotLesson[]>("lessons.json");
-  const units = load<PilotUnit[]>("units.json");
-  const review = load<Record<string, Review>>("review.json");
+  const raw = loadPilot<PilotLesson[]>("lessons.json");
+  const units = loadPilot<PilotUnit[]>("units.json");
+  const review = loadPilot<Record<string, Review>>("review.json");
   const lessons = raw.map((lesson) => applyReview(lesson, review[lesson.id], pages));
   const eligible = lessons.filter((lesson) => lesson.status === "AUTO_EXTRACTED" || lesson.status === "HUMAN_REVIEWED");
-  const valid = load<PilotLesson[]>("lesson-index.json");
+  const valid = loadPilot<PilotLesson[]>("lesson-index.json");
   if (JSON.stringify(valid) !== JSON.stringify(eligible)) throw missing();
   const displayLesson = (lesson: PilotLesson, overrides = review) => {
     const identity = pilot.lessonAliases?.[lesson.id];
@@ -100,7 +102,7 @@ export function textbookRepository() {
       assignmentId: source.assignmentId, bookEditionId: source.bookEditionId, fileSha256: source.fileSha256,
       sourceSpans: selected.map((page) => ({ pdfPage: page.page, startChar: 0, endChar: page.charCount })) };
   }
-  const requireSources = () => verifiedPilotSources(root, source, lessons.map((lesson) => displayLesson(lesson)), audited, approvals, raw);
+  const requireSources = () => verifiedPilotSources(pilotRoot, source, lessons.map((lesson) => displayLesson(lesson)), audited, approvals, raw);
   function getLessonReviewReadiness(id: string): { lessonId: string; lessonGroundingReady: false; reason: string } | { lessonId: string; lessonGroundingReady: true } {
     const lesson = lessons.find((entry) => entry.id === id);
     if (!lesson) return { lessonId: id, lessonGroundingReady: false, reason: "lesson_not_found" as const };
@@ -113,7 +115,7 @@ export function textbookRepository() {
     } catch {
       return { lessonId: id, lessonGroundingReady: false, reason: "lesson/page human review incomplete" as const };
     }
-    const sourceFile = join(root, "lesson-source", `${id}.json`);
+    const sourceFile = join(pilotRoot, "lesson-source", `${id}.json`);
     if (!existsSync(sourceFile) || JSON.stringify(JSON.parse(readFileSync(sourceFile, "utf8"))) !== JSON.stringify(reviewed))
       return { lessonId: id, lessonGroundingReady: false, reason: "approved lesson source snapshot is stale or missing" as const };
     return { lessonId: id, lessonGroundingReady: true as const };
@@ -124,7 +126,7 @@ export function textbookRepository() {
     const lesson = lessons.find((entry) => entry.id === id)!;
     let providerSource;
     try {
-      providerSource = resolveRegisteredGroundingSource(source, lesson, join(root, "lesson-source"));
+      providerSource = resolveRegisteredGroundingSource(source, lesson, join(pilotRoot, "lesson-source"));
     } catch {
       return { lessonId: id, lessonGroundingReady: false, reason: "Nuqta provider source bundle missing or ineligible" as const };
     }
@@ -132,10 +134,10 @@ export function textbookRepository() {
       providerSource };
   }
   function activeSources() {
-    if (!existsSync(join(root, "activation.json"))) return [];
+    if (!existsSync(join(pilotRoot, "activation.json"))) return [];
     try {
       const sources = requireSources();
-      const stamp = load<ReturnType<typeof pilotStamp>>("activation.json");
+      const stamp = loadPilot<ReturnType<typeof pilotStamp>>("activation.json");
       return Number.isFinite(Date.parse(stamp.activatedAt)) &&
         JSON.stringify(stamp) === JSON.stringify(pilotStamp(source, sources, stamp.activatedAt)) ? sources : [];
     } catch (error) {
@@ -154,7 +156,7 @@ export function textbookRepository() {
     },
     activate() {
       const stamp = pilotStamp(source, requireSources());
-      atomicReviewWrite(join(root, "activation.json"), JSON.stringify(stamp, null, 2) + "\n");
+      atomicReviewWrite(join(pilotRoot, "activation.json"), JSON.stringify(stamp, null, 2) + "\n");
       return stamp;
     },
     getLessonPages: (id: string) => getLessonSource(id).pages,
@@ -219,8 +221,8 @@ export function textbookRepository() {
           structuredCandidateFingerprint: structured?.fingerprint };
       }
       const next = applyPageDecision(audited, [page], input, basis);
-      atomicReviewWrite(join(root, "reviewed/pages.jsonl"), next.map((record) => JSON.stringify(record)).join("\n") + "\n");
-      saveReviewSummaries(root, next, approvalsFor(lessons, next));
+      atomicReviewWrite(join(pilotRoot, "reviewed/pages.jsonl"), next.map((record) => JSON.stringify(record)).join("\n") + "\n");
+      saveReviewSummaries(pilotRoot, next, approvalsFor(lessons, next));
     },
     saveReview(id: string, input: unknown) {
       if (!input || typeof input !== "object") throw new GenerationError("invalid_request");
@@ -240,14 +242,115 @@ export function textbookRepository() {
       if (status === "HUMAN_REVIEWED" && (!records.every(pageApproved) || titleApproved !== true || boundaryApproved !== true)) throw new GenerationError("source_unreviewed");
       const next = { ...review, [id]: { status, titleAr: titleAr.trim(), startPdfPage, endPdfPage,
         reviewedAt: new Date().toISOString(), reviewer: reviewer.trim(), titleApproved, boundaryApproved, ...textProvenance(records) } };
-      const pending = join(root, "review.json.tmp");
+      const pending = join(pilotRoot, "review.json.tmp");
       writeFileSync(pending, JSON.stringify(next, null, 2) + "\n", { mode: 0o600 });
-      renameSync(pending, join(root, "review.json"));
+      renameSync(pending, join(pilotRoot, "review.json"));
       const updated = raw.map((lesson) => applyReview(lesson, next[lesson.id], pages));
       refreshLessonIndex(updated);
       const finalApprovals = approvalsFor(updated, audited, next);
-      writeReviewedLessons(root, updated.map((item) => displayLesson(item, next)), audited, finalApprovals, source);
-      saveReviewSummaries(root, audited, finalApprovals);
+      writeReviewedLessons(pilotRoot, updated.map((item) => displayLesson(item, next)), audited, finalApprovals, source);
+      saveReviewSummaries(pilotRoot, audited, finalApprovals);
+    },
+  };
+}
+
+export function worksheetTextbookRepository(identity: TextbookSourceIdentity) {
+  if (identity.assignmentId === pilot.assignmentId && identity.bookEditionId === pilot.bookEditionId)
+    return textbookRepository();
+  return makeTextbookRepository(identity);
+}
+
+export function makeTextbookRepository(identity: TextbookSourceIdentity) {
+  const resolved = resolveTextbookSource(identity);
+  const { pages, lessons, units, review, audited, pdfPath } = resolved;
+  const tree = JSON.parse(readFileSync("curriculum-final/TEACHER-LIBRARY-TREE.json", "utf8")) as TeacherTree;
+
+  const missing = () => new GenerationError("source_missing");
+
+  const displayLesson = (lesson: { id: string; unitId: string; titleAr: string; startPdfPage: number; endPdfPage: number | null; startPrintedPage: number; endPrintedPage: number | null; status: GroundingReview; confidence?: string; needsReview?: boolean; [key: string]: unknown }, overrides = review) => {
+    const identity2 = pilot.lessonAliases?.[lesson.id];
+    const ov = overrides[lesson.id];
+    const endPage = lesson.endPdfPage ?? lesson.startPdfPage;
+    const endPrintedPage = lesson.endPrintedPage ?? lesson.startPrintedPage;
+    const confidence = (lesson.confidence as "HIGH" | "MEDIUM") ?? "MEDIUM";
+    const needsReview = lesson.needsReview ?? false;
+    return identity2
+      ? { ...lesson, titleAr: ov ? lesson.titleAr : identity2.displayTitleAr,
+        aliasesAr: [...new Set([identity2.displayTitleAr, ...identity2.aliasesAr])], endPdfPage: endPage, endPrintedPage, confidence, needsReview }
+      : { ...lesson, endPdfPage: endPage, endPrintedPage, confidence, needsReview };
+  };
+
+  const rawLessons = lessons as unknown as PilotLesson[];
+  const rawUnits = units as unknown as PilotUnit[];
+
+  const approvalsFor = (spans: typeof rawLessons, records = audited, overrides = review) =>
+    Object.fromEntries(spans.map((lesson) => [lesson.id, lessonApproval(displayLesson(lesson, overrides), records, overrides[lesson.id])]));
+  const approvals = approvalsFor(rawLessons);
+
+  function getLessonSource(id: string) {
+    const lesson = rawLessons.find((entry) => entry.id === id);
+    if (!lesson) throw missing();
+    const start = lesson.startPdfPage;
+    const end = lesson.endPdfPage ?? start;
+    const records = audited.slice(start - 1, end);
+    const selected = pages.slice(start - 1, end).map((page, i) => {
+      const text = effectivePageText(records[i]);
+      return { ...page, text, charCount: [...text].length };
+    });
+    return { ...displayLesson(lesson), approval: approvals[id], textProvenance: textProvenance(records),
+      pages: selected, text: selected.map((page) => page.text).join("\n\n"),
+      assignmentId: resolved.assignmentId, bookEditionId: resolved.bookEditionId, fileSha256: resolved.fileSha256,
+      sourceSpans: selected.map((page) => ({ pdfPage: page.page, startChar: 0, endChar: page.charCount })) };
+  }
+
+  function getLessonReviewReadiness(id: string): { lessonId: string; lessonGroundingReady: false; reason: string } | { lessonId: string; lessonGroundingReady: true } {
+    const lesson = rawLessons.find((entry) => entry.id === id);
+    if (!lesson) return { lessonId: id, lessonGroundingReady: false, reason: "lesson_not_found" as const };
+    const approval = approvals[id];
+    if (approval?.status !== "HUMAN_REVIEWED" || !approval.textApproved || !approval.boundaryApproved)
+      return { lessonId: id, lessonGroundingReady: false, reason: "lesson/page human review incomplete" as const };
+    return { lessonId: id, lessonGroundingReady: true as const };
+  }
+
+  function activeSources() {
+    return rawLessons.filter(l => l.status === "HUMAN_REVIEWED").map(l => ({ lessonId: l.id }));
+  }
+
+  return {
+    pdf: pdfPath, tree, pages,
+    source: {
+      assignmentId: resolved.assignmentId,
+      bookEditionId: resolved.bookEditionId,
+      fileSha256: resolved.fileSha256,
+      officialUrl: resolved.officialUrl,
+      physicalFile: resolved.physicalFile,
+      pageCount: resolved.pageCount,
+      rights: resolved.rights,
+    },
+    lessons: rawLessons.map((lesson) => displayLesson(lesson)), units: rawUnits,
+    review, audited,
+    getLessonSource,
+    activeSources,
+    getLessonGroundingReadiness: getLessonReviewReadiness,
+    getLessonReviewReadiness,
+    activationReady() {
+      return rawLessons.some(l => l.status === "HUMAN_REVIEWED");
+    },
+    getLessonPages: (id: string) => getLessonSource(id).pages,
+    getLessonText: (id: string) => getLessonSource(id).text,
+    getUnits: () => rawUnits,
+    getLessons: (unitId: string) => rawLessons.filter((entry) => entry.unitId === unitId),
+    index(allowAuto: boolean): PilotIndex {
+      const active = new Set(allowAuto ? [] : activeSources().map((entry) => entry.lessonId));
+      return { assignmentId: resolved.assignmentId, bookEditionId: resolved.bookEditionId,
+        units: rawUnits.map((unit) => ({ ...unit, status: "AUTO_EXTRACTED" as const, lessonCount: rawLessons.filter((lesson) => lesson.unitId === unit.id).length })),
+        lessons: rawLessons.filter((lesson) => {
+          const start = lesson.startPdfPage;
+          const end = lesson.endPdfPage ?? start;
+          const blocked = audited.slice(start - 1, end).some((page) => (page as { reviewStatus?: string }).reviewStatus === "BLOCKED");
+          return !blocked && (active.has(lesson.id) || allowAuto);
+        }).map((lesson) => ({ ...displayLesson(lesson as PilotLesson),
+          status: approvals[lesson.id].status === "HUMAN_REVIEWED" ? "HUMAN_REVIEWED" : "AUTO_EXTRACTED" as const })) };
     },
   };
 }
@@ -273,7 +376,7 @@ export function splitSource(pages: readonly Page[], maxPages: number, maxChars: 
   return chunks;
 }
 
-export function buildTextbookContext(value: unknown, allowAuto: boolean, repository = textbookRepository(), visual = false) {
+export function buildTextbookContext(value: unknown, allowAuto: boolean, repository: ReturnType<typeof textbookRepository> = textbookRepository(), visual = false) {
   if (!value || typeof value !== "object") throw new GenerationError("invalid_request");
   const { selection, config, task, documentType } = value as TextbookGenerationRequest;
   if (!selection || selection.assignmentId !== repository.source.assignmentId) throw missing();

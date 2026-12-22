@@ -4,8 +4,8 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { demoTeacherCatalog } from '../server/local/demo-catalog.ts';
 import { readTeacherCatalog } from '../server/local/profile-db.ts';
-import { developmentGenerationCapability,developmentGrounding,developmentPackKeys } from '../server/local/development-generation.ts';
-import { developmentSelectionAllowed } from '../src/data/development-generation.ts';
+import { developmentGenerationCapability,developmentGrounding,developmentPackKeys,developmentProviderRequestId } from '../server/local/development-generation.ts';
+import { developmentContextAllowed, developmentSelectionAllowed } from '../src/data/development-generation.ts';
 import { defaultConfig } from '../src/lib/generation.ts';
 import { getBookForAssignment } from '../server/curriculum/books.ts';
 import { developmentLessonPreparationRequest } from '../server/local/prepare-development-packs.ts';
@@ -29,6 +29,8 @@ for(const task of ['worksheet','exam','lesson_plan'] as const)test(`DEV ${task} 
 });
 test('capability is account/DEV/book-scoped; production publication remains blocked',()=>{
  const cap=developmentGenerationCapability(principal,true);assert.ok(cap);
+ assert.equal(developmentContextAllowed(cap,{...selection,lessonId:undefined},principal.id),true);
+ assert.equal(developmentSelectionAllowed(cap,{...selection,lessonId:undefined},principal.id),false);
  assert.equal(developmentSelectionAllowed(cap,selection,principal.id),true);
  assert.equal(developmentSelectionAllowed(cap,selection,'local-teacher-2'),false);
  assert.equal(developmentSelectionAllowed(cap,{...selection,assignmentId:'other'},principal.id),false);
@@ -91,4 +93,14 @@ test('invalid cached source and unavailable pages block before the fake groundin
  const missingSourceIO={prepare:async()=>{const {GenerationError}=await import('../src/lib/generation-contract.ts');throw new GenerationError('source_missing');},verify:async()=>{}};
  const cleanPath=join(dir,'clean.sqlite3');await assert.rejects(prepareDevelopmentLessonPacks(targetScope,principal,settings,cleanPath,missingSourceIO),e=>(e as {code?:string}).code==='source_missing');
  assert.equal(terraCalls,0);
+});
+
+test('new local worksheet requests with the same settings have separate provider identities',()=>{
+ const base={scopeRequestId:'same-settings',evidenceVersion:'v1',task:'worksheet' as const,teacherId:'teacher-1',requestToken:'request-1'};
+ const first=developmentProviderRequestId(base);
+ assert.equal(developmentProviderRequestId({...base}),first);
+ assert.notEqual(developmentProviderRequestId({...base,requestToken:'request-2'}),first);
+ assert.notEqual(developmentProviderRequestId({...base,teacherId:'teacher-2'}),first);
+ const exam={...base,task:'exam' as const};
+ assert.equal(developmentProviderRequestId({...exam,requestToken:'request-2'}),developmentProviderRequestId(exam));
 });

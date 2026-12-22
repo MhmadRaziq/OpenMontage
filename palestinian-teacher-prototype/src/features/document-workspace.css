@@ -1,5 +1,7 @@
 .document-final-actions,.workspace-versions{display:flex;flex-wrap:wrap;gap:8px;margin-block:12px}
 .document-final-actions button,.workspace-versions button{min-height:44px}
+.document-approved{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid #7ba98b;border-radius:999px;background:#edf7f0;color:#245f39}
+.approval-checklist-hint{margin:12px 0;padding:10px 12px;border-inline-start:3px solid #a66b00;background:#fff8e8;color:#604200;border-radius:6px;line-height:1.65}
 .workspace-versions [aria-pressed=true]{background:#eaf2ff;color:#1467d9}
 .inline-question-tools{border:1px solid #dce2ea;border-radius:12px;padding:14px;margin-block:16px;display:flex;gap:12px;flex-wrap:wrap;align-items:start;min-width:0}
 .inline-question-tools>label{display:grid;gap:6px;flex:1 1 220px;min-width:0}.inline-question-tools :is(input:not([type=checkbox]),select,textarea){max-width:100%;width:100%;box-sizing:border-box}.inline-question-tools input[type=checkbox]{width:auto}
@@ -13,3 +15,230 @@
 @media print{.document-editing-workspace,.inline-question-tools,.workspace-more-tools{display:none!important}}
 
 .question-properties{flex-basis:100%;min-width:0}.question-properties>label{display:block;margin-block:10px}.question-properties summary,.workspace-quality summary{cursor:pointer;padding-block:10px}.question-properties textarea{width:100%}.workspace-quality{margin-block:12px;overflow-wrap:anywhere}
+
+/* Result navigation and paper share an inset surface while the print renderer owns A4 sizing. */
+.document-editing-workspace {
+  box-sizing: border-box;
+  min-inline-size: 0;
+  max-inline-size: 1240px;
+  margin-inline: auto;
+  padding: clamp(8px, 2vw, 24px);
+}
+
+.document-result-toolbar,
+.document-result-canvas {
+  min-inline-size: 0;
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 16px;
+  background: var(--theme-surface);
+}
+
+.document-result-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  margin-block-end: 16px;
+}
+
+.document-result-toolbar .document-result-state {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 4px 10px;
+  font-size: 13px;
+  color: var(--teachpad-ink);
+  background: var(--teachpad-inputBg);
+  border: 1px solid var(--teachpad-cardBorder);
+  border-radius: 8px;
+}
+
+.document-result-toolbar .document-result-state.document-approved {
+  color: var(--teachpad-ink);
+  background: color-mix(in srgb, #059669 14%, var(--theme-surface));
+}
+
+.document-result-toolbar .document-final-actions {
+  margin: 0;
+  min-inline-size: 0;
+}
+
+.document-result-toolbar button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding-inline: 10px;
+}
+
+.document-result-toolbar button svg {
+  inline-size: 16px;
+  block-size: 16px;
+  flex: none;
+}
+
+.document-result-toolbar .document-result-primary {
+  background: var(--theme-action-bg);
+  color: #fff;
+  border-color: transparent;
+}
+
+.document-result-toolbar button:disabled { opacity: 0.55; }
+
+.document-result-canvas {
+  padding: clamp(8px, 1.5vw, 16px);
+}
+
+.document-view-picker {
+  margin: 0 0 12px;
+  padding: 4px;
+  gap: 4px;
+  border-radius: 10px;
+  border: 1px solid var(--teachpad-cardBorder);
+  background: var(--teachpad-inputBg);
+}
+
+.document-view-picker > button {
+  flex: 1 1 128px;
+  min-inline-size: 0;
+  padding: 6px 8px;
+  color: var(--teachpad-muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  white-space: normal;
+  text-align: center;
+}
+
+.document-view-picker > button[aria-pressed="true"] {
+  color: var(--teachpad-ink);
+  background: var(--theme-surface);
+  border-color: var(--teachpad-cardBorder);
+  box-shadow: inset 0 -2px var(--theme-action-bg);
+}
+
+.document-result-canvas .a4-preview-viewport {
+  border-radius: 10px;
+  border-color: var(--teachpad-cardBorder);
+  background: var(--teachpad-inputBg);
+}
+
+.document-result-dialog .document-view-picker { margin-block: 12px; }
+
+.document-result-dialog .document-result-review {
+  display: grid;
+  gap: 8px;
+  min-inline-size: 0;
+  margin-block: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid var(--teachpad-cardBorder);
+}
+
+.document-result-review > label {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.document-result-review input[type="checkbox"] { flex: none; }
+
+html[data-teachpad-app] .workspace-dialog.document-result-dialog {
+  background: var(--theme-surface);
+  color: var(--teachpad-ink);
+  border-color: var(--teachpad-cardBorder);
+}
+
+.document-result-dialog > h2 {
+  margin-block: 0 12px;
+}
+
+.document-result-summary {
+  display: grid;
+  justify-items: start;
+  gap: 6px;
+  min-inline-size: 0;
+}
+
+.document-result-summary .document-result-context {
+  margin: 0;
+  color: var(--teachpad-muted);
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.document-view-picker[data-worksheet-views] {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.document-view-picker[data-worksheet-views] > button[aria-pressed="true"] {
+  box-shadow: inset 0 -2px var(--tool-accent-ink);
+}
+
+.document-view-picker[data-worksheet-views] > [data-bundled-view] {
+  grid-column: 1 / -1;
+  justify-self: start;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .document-view-picker[data-worksheet-views] > button {
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+}
+
+@media screen {
+  .document-result-canvas .a4-preview-viewport[data-continuous] {
+    max-block-size: none;
+    overflow: visible;
+    padding: 0;
+    background: var(--theme-surface);
+  }
+
+  .a4-preview-viewport[data-continuous] .a4-preview-pages {
+    min-block-size: 0;
+  }
+
+  .a4-preview-viewport[data-continuous] .a4-preview-source {
+    box-sizing: border-box;
+    inline-size: 100%;
+    max-inline-size: 840px;
+    margin-inline: auto;
+    padding: clamp(16px, 4vw, 48px);
+  }
+
+  .a4-preview-viewport[data-continuous] .a4-preview-source > .print-document--lesson-plan {
+    inline-size: 100%;
+    block-size: auto;
+    columns: auto;
+    color: var(--teachpad-ink);
+    overflow-wrap: anywhere;
+  }
+
+  .a4-preview-viewport[data-continuous] .print-document--lesson-plan h1 {
+    text-align: start;
+  }
+
+  .a4-preview-viewport[data-continuous] .print-plan-section-number {
+    color: var(--theme-action-bg);
+  }
+}
+
+.document-editing-workspace .document-view-picker > button[aria-pressed="true"] {
+  box-shadow: inset 0 -2px var(--tool-accent-ink);
+}
+
+/* The workspace's captured print target is hidden in print mode. Show the approved Worksheet's own print body. */
+@media print {
+  html[data-teachpad-app] body:has(.elif-print-target) [data-worksheet-print],
+  html[data-teachpad-app] body:has(.elif-print-target) [data-worksheet-print] * {
+    visibility: visible !important;
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-08T11:37:58.466Z",
+  "cohorts": [
+    {
+      "cohortId": "grades-1-4",
+      "grades": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "totalAssignments": 52,
+      "sourceAvailableAssignments": 49,
+      "reviewRequiredAssignments": 2,
+      "partiallyReviewedAssignments": 1,
+      "activatedAssignments": 0,
+      "totalLessons": 13,
+      "humanReviewedLessons": 2,
+      "activationRate": "0.00%"
+    },
+    {
+      "cohortId": "grades-5-7",
+      "grades": [
+        5,
+        6,
+        7
+      ],
+      "totalAssignments": 60,
+      "sourceAvailableAssignments": 56,
+      "reviewRequiredAssignments": 2,
+      "partiallyReviewedAssignments": 2,
+      "activatedAssignments": 0,
+      "totalLessons": 46,
+      "humanReviewedLessons": 4,
+      "activationRate": "0.00%"
+    },
+    {
+      "cohortId": "grades-8-10",
+      "grades": [
+        8,
+        9,
+        10
+      ],
+      "totalAssignments": 84,
+      "sourceAvailableAssignments": 82,
+      "reviewRequiredAssignments": 0,
+      "partiallyReviewedAssignments": 2,
+      "activatedAssignments": 0,
+      "totalLessons": 6,
+      "humanReviewedLessons": 4,
+      "activationRate": "0.00%"
+    },
+    {
+      "cohortId": "grades-11-12-academic",
+      "grades": [
+        11,
+        12
+      ],
+      "totalAssignments": 135,
+      "sourceAvailableAssignments": 133,
+      "reviewRequiredAssignments": 0,
+      "partiallyReviewedAssignments": 2,
+      "activatedAssignments": 0,
+      "totalLessons": 20,
+      "humanReviewedLessons": 4,
+      "activationRate": "0.00%"
+    },
+    {
+      "cohortId": "grades-11-12-vocational",
+      "grades": [
+        11,
+        12
+      ],
+      "totalAssignments": 23,
+      "sourceAvailableAssignments": 23,
+      "reviewRequiredAssignments": 0,
+      "partiallyReviewedAssignments": 0,
+      "activatedAssignments": 0,
+      "totalLessons": 0,
+      "humanReviewedLessons": 0,
+      "activationRate": "0.00%"
+    }
+  ]
+}

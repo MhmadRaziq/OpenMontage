@@ -98,3 +98,9 @@ reference/teachpad/live/_session/
 /landing-color-review/**/*.png
 /landing-color-review/**/*.jpg
 /landing-color-review/**/*.jpeg
+
+# Private browser UI capture evidence; never commit account/session snapshots.
+/reference/teachpad/capture-runs/
+/reference/teachpad/port-candidates/
+
+/tools/teachpad-forensic/dist/

@@ -1,0 +1,98 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1.5 text-sm font-black text-rose-500 transition hover:text-rose-700"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dismiss",
+    "disabled": false,
+    "className": "shrink-0 rounded-full p-1.5 text-fg-muted transition hover:bg-teachpad-input hover:text-fg"
+  },
+  {
+    "text": "🌿\nLight\nA light touch",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative aspect-[16/10] overflow-hidden rounded-[20px] border p-5 text-center flex flex-col justify-center items-center transition-all duration-300 bg-white text-fg border-teachpad-red/80 hover:border-rose-500/50 hover:shadow-[0_8px_20px_rgba(0,0,0,0.03)]"
+  },
+  {
+    "text": "🦒\n🦁\n🌳\nPlains\nRoarrrr",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative aspect-[16/10] overflow-hidden rounded-[20px] border p-5 text-center flex flex-col justify-center items-center transition-all duration-300 bg-[var(--fixed-bg-eef2f7,#eef2f7)] text-slate-800 border-teachpad-red/80 hover:border-rose-500/50 hover:shadow-[0_8px_20px_rgba(0,0,0,0.03)]"
+  },
+  {
+    "text": "🧬\n🧪\n🔬\nScience\nFor curious minds",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative aspect-[16/10] overflow-hidden rounded-[20px] border p-5 text-center flex flex-col justify-center items-center transition-all duration-300 bg-[var(--fixed-bg-f0f7ff,#f0f7ff)] text-slate-800 border-teachpad-red/80 hover:border-rose-500/50 hover:shadow-[0_8px_20px_rgba(0,0,0,0.03)]"
+  },
+  {
+    "text": "✏️\n🧮\n📐\nMaths\nNumbers are fun",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative aspect-[16/10] overflow-hidden rounded-[20px] border p-5 text-center flex flex-col justify-center items-center transition-all duration-300 bg-amber-50 text-slate-800 ring-4 ring-rose-500/45 border-rose-500 shadow-[0_12px_28px_rgba(235,59,90,0.12)] scale-[1.02] z-10"
+  },
+  {
+    "text": "Simple\nLess is more",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative aspect-[16/10] overflow-hidden rounded-[20px] border p-5 text-center flex flex-col justify-center items-center transition-all duration-300 bg-[var(--fixed-bg-fcfcfd,#fcfcfd)] text-slate-900 border-teachpad-red/80 hover:border-rose-500/50 hover:shadow-[0_8px_20px_rgba(0,0,0,0.03)]"
+  },
+  {
+    "text": "🐋\n🐟\n🐟\nDeep\nInto the blue",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative aspect-[16/10] overflow-hidden rounded-[20px] border p-5 text-center flex flex-col justify-center items-center transition-all duration-300 bg-[#1e3a8a] text-white border-teachpad-red/80 hover:border-rose-500/50 hover:shadow-[0_8px_20px_rgba(0,0,0,0.03)]"
+  },
+  {
+    "text": "Back",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card border border-teachpad-red bg-white px-5 text-sm font-semibold text-fg-muted shadow-sm transition-all duration-200 hover:border-rose-500 hover:text-rose-500 max-sm:px-3 max-sm:text-xs"
+  },
+  {
+    "text": "Generate Presentation",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex h-11 items-center gap-2 rounded-card bg-gradient-to-r from-rose-500 to-rose-400 px-6 text-sm font-bold text-white shadow-[0_10px_22px_rgba(235,59,90,0.2)] transition-all duration-200 hover:-translate-y-0.5 hover:shadow-[0_14px_28px_rgba(235,59,90,0.3)] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:translate-y-0 max-sm:px-4 max-sm:text-xs"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/generated/teacher-workspace-cutout.png",
+    "file": "teachpad-public/original/generated/teacher-workspace-cutout.png",
+    "sha256": "2db2a223cc4d44d7978b9864a975c2b56503e1bb517c34ab8250f273a02cb147",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/generated/leadership-dashboard-cutout.png",
+    "file": "teachpad-public/original/generated/leadership-dashboard-cutout.png",
+    "sha256": "06c340e3792e82d17fbf33d2d0b593a2f8e6dec0decf9c1c437adef94dcf4001",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/generated/learning-progress-cutout.png",
+    "file": "teachpad-public/original/generated/learning-progress-cutout.png",
+    "sha256": "1192eef74b5a4d77168e1d6a722ec280bd2ced1d5f96eb5f3e21d9c07b2e3168",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/generated/school-team-cutout.png",
+    "file": "teachpad-public/original/generated/school-team-cutout.png",
+    "sha256": "33f72bc49f5886c3496e17f60901954ec6962c730db70479e66c427ea3c7bc64",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/generated/measurable-impact-cutout.png",
+    "file": "teachpad-public/original/generated/measurable-impact-cutout.png",
+    "sha256": "e1fb5f5a3087438fafbf7cecfdc4adea7d8d4e83c6faaf761e242ee29359fb87",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/generated/connected-system-cutout.png",
+    "file": "teachpad-public/original/generated/connected-system-cutout.png",
+    "sha256": "4db237f6b4680f7630e97bb76a41a1964ee6ca8f0f7091ee43549532811511ea",
+    "mime": "image/png"
+  },
+  {
+    "url": "https://teachpad.in/landing/school-excellence-2026/program-emblem.png",
+    "file": "teachpad-public/original/program-emblem.png",
+    "sha256": "aea5bd94626f8cac09dd58e12da4a80a93ae82926153db5393fb20e48f3c4978",
+    "mime": "image/png"
+  }
+]

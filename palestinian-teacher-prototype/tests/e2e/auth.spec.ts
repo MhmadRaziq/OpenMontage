@@ -7,6 +7,7 @@ test.beforeEach(async ({ page }) => {
 });
 
 async function finishOnboarding(page: import('@playwright/test').Page) {
+  await expect(page.getByText(/من ٤/)).toBeVisible();
   const fields=page.locator('fieldset.onboard-fields');
   await page.getByRole('button',{name:'الصف السابع',exact:true}).click();
   await page.getByRole('button',{name:'متابعة',exact:true}).click();
@@ -16,8 +17,6 @@ async function finishOnboarding(page: import('@playwright/test').Page) {
   if(await specialization.count())await specialization.click();
   await page.getByRole('button',{name:'متابعة',exact:true}).click();
   await fields.getByRole('group',{name:'المواد'}).locator('.onboard-chip').first().click();
-  await page.getByRole('button',{name:'متابعة',exact:true}).click();
-  await page.getByRole('button',{name:'سنوي (الفصلان)',exact:true}).click();
   await page.getByRole('button',{name:'متابعة',exact:true}).click();
   await page.getByRole('button',{name:'ابدأ الآن',exact:true}).click();
 }

@@ -1,0 +1,4941 @@
+{
+  "generatedAt": "2026-12-08T13:41:18.362Z",
+  "sourceTree": "curriculum-final/TEACHER-LIBRARY-TREE.json",
+  "dataV2Root": "curriculum-data-v2",
+  "totals": {
+    "booksProcessed": 230,
+    "totalUnitsInferred": 0,
+    "totalLessonsInferred": 49,
+    "totalInvalidBoundaries": 8
+  },
+  "confidenceDistribution": {
+    "HIGH_CONFIDENCE": 0,
+    "MEDIUM_CONFIDENCE": 44,
+    "LOW_CONFIDENCE": 0,
+    "UNRESOLVED": 0
+  },
+  "books": [
+    {
+      "bookId": "ps-edition-eccacac065840bc72d67",
+      "bookEditionId": "ps-edition-eccacac065840bc72d67",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-c7c61c84958a9f0b9570",
+      "bookEditionId": "ps-edition-c7c61c84958a9f0b9570",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 6,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-1-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الثاني: أنا وأ ْس َرتي",
+          "startPage": 24,
+          "endPage": 34,
+          "confidence": "HUMAN_REVIEWED",
+          "reviewState": "HUMAN_REVIEWED",
+          "page": 24
+        },
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-1-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثالث: زِيا َرة إِلى َب ْي ِت َجدّي",
+          "startPage": 35,
+          "endPage": 42,
+          "confidence": "HUMAN_REVIEWED",
+          "reviewState": "HUMAN_REVIEWED",
+          "page": 35
+        },
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول: أنا َو َم ْد َر َستي",
+          "startPage": 44,
+          "endPage": 54,
+          "confidence": "HUMAN_REVIEWED",
+          "reviewState": "HUMAN_REVIEWED",
+          "page": 44
+        },
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-2-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني: أنا َو ُم ْج َت َمعي",
+          "startPage": 55,
+          "endPage": 68,
+          "confidence": "HUMAN_REVIEWED",
+          "reviewState": "HUMAN_REVIEWED",
+          "page": 55
+        },
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-3-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الثالث: في َب ْي ِتنا بِئْر ماء",
+          "startPage": 87,
+          "endPage": 92,
+          "confidence": "HUMAN_REVIEWED",
+          "reviewState": "HUMAN_REVIEWED",
+          "page": 87
+        },
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-3-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الرابع: تُ ْر َب ُة بِلادي خصبة",
+          "startPage": 93,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 93
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 1,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 1,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-c7c61c84958a9f0b9570-unit-3-lesson-2",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 93,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-d7f7a6b35b6056ad6d2a",
+      "bookEditionId": "ps-edition-d7f7a6b35b6056ad6d2a",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-66c40a30cf0ab9e88ab1",
+      "bookEditionId": "ps-edition-66c40a30cf0ab9e88ab1",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f227c6d099f24802aaa5",
+      "bookEditionId": "ps-edition-f227c6d099f24802aaa5",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-31926503433333c1b87a",
+      "bookEditionId": "ps-edition-31926503433333c1b87a",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-dfb5222da5e66316af95",
+      "bookEditionId": "ps-edition-dfb5222da5e66316af95",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b1e180045728645b8031",
+      "bookEditionId": "ps-edition-b1e180045728645b8031",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 6,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-1-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول: نباتات بلادي",
+          "startPage": 7,
+          "endPage": 16,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 7
+        },
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-1-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني: تُ ِع ُّد أمي َفطائِ َر ال َّزعتر",
+          "startPage": 17,
+          "endPage": 30,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 17
+        },
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-1-lesson-3",
+          "lessonNumber": "3",
+          "title": "الدرس الثالث: ال ُمحاف َظ ُة عَلى ال ِغ َطا ِء النَّباتي",
+          "startPage": 31,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 31
+        },
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول: َحولَ ال ِمد َفأة",
+          "startPage": 80,
+          "endPage": 93,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 80
+        },
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-2-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني: رِح َل ٌة َمد َرس َّية",
+          "startPage": 94,
+          "endPage": 104,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 94
+        },
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-2-lesson-3",
+          "lessonNumber": "3",
+          "title": "الدرس الثالث: عُط َل ٌة َصيف َّية",
+          "startPage": 105,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 105
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 6,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 2,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-1-lesson-3",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 31,
+          "endPage": null
+        },
+        {
+          "lessonId": "ps-edition-b1e180045728645b8031-unit-2-lesson-3",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 105,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-b5bc38ec09e35f7c04c1",
+      "bookEditionId": "ps-edition-b5bc38ec09e35f7c04c1",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1427723878062dfa49e2",
+      "bookEditionId": "ps-edition-1427723878062dfa49e2",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6c26589ec69bb0d215f2",
+      "bookEditionId": "ps-edition-6c26589ec69bb0d215f2",
+      "bookTitle": "Unknown",
+      "grade": 1,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-387337fd61799385117f",
+      "bookEditionId": "ps-edition-387337fd61799385117f",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1c03459a592b6e81a78d",
+      "bookEditionId": "ps-edition-1c03459a592b6e81a78d",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-5d2a4067cc5076cf3a8f",
+      "bookEditionId": "ps-edition-5d2a4067cc5076cf3a8f",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-22f1167f7c6f1220bf0f",
+      "bookEditionId": "ps-edition-22f1167f7c6f1220bf0f",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-057e26fe36fea1950956",
+      "bookEditionId": "ps-edition-057e26fe36fea1950956",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-add6e53f05ea0313b98d",
+      "bookEditionId": "ps-edition-add6e53f05ea0313b98d",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7f409240d5b8b2b5d75e",
+      "bookEditionId": "ps-edition-7f409240d5b8b2b5d75e",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e1a11eef9e9bb7f1ac98",
+      "bookEditionId": "ps-edition-e1a11eef9e9bb7f1ac98",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 1,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-e1a11eef9e9bb7f1ac98-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الثاني ال َق َمر",
+          "startPage": 70,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 70
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 1,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 1,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-e1a11eef9e9bb7f1ac98-unit-2-lesson-1",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 70,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-c4f85abf9ecfdc63d086",
+      "bookEditionId": "ps-edition-c4f85abf9ecfdc63d086",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-00c6592a37c61b5211e6",
+      "bookEditionId": "ps-edition-00c6592a37c61b5211e6",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6d8f508bb8a0b655dbbf",
+      "bookEditionId": "ps-edition-6d8f508bb8a0b655dbbf",
+      "bookTitle": "Unknown",
+      "grade": 2,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-256967501c62d24b7000",
+      "bookEditionId": "ps-edition-256967501c62d24b7000",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b213f2a3ceb87637e1c2",
+      "bookEditionId": "ps-edition-b213f2a3ceb87637e1c2",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e458be0268d3c425230d",
+      "bookEditionId": "ps-edition-e458be0268d3c425230d",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f7be7d5917d91172d736",
+      "bookEditionId": "ps-edition-f7be7d5917d91172d736",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-da252b0b146004e84516",
+      "bookEditionId": "ps-edition-da252b0b146004e84516",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-3a3499c7d0a1f83788d8",
+      "bookEditionId": "ps-edition-3a3499c7d0a1f83788d8",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1ae960303d2a5f6d289d",
+      "bookEditionId": "ps-edition-1ae960303d2a5f6d289d",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f3325ca5ca18a7825a1d",
+      "bookEditionId": "ps-edition-f3325ca5ca18a7825a1d",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-be7166c5fff5d41fcf05",
+      "bookEditionId": "ps-edition-be7166c5fff5d41fcf05",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b086f30fa13a72a97fcb",
+      "bookEditionId": "ps-edition-b086f30fa13a72a97fcb",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ee27714138ccc39b0165",
+      "bookEditionId": "ps-edition-ee27714138ccc39b0165",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d3e056e4b8bf54f45ad9",
+      "bookEditionId": "ps-edition-d3e056e4b8bf54f45ad9",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-cd72a6c28900516d8907",
+      "bookEditionId": "ps-edition-cd72a6c28900516d8907",
+      "bookTitle": "Unknown",
+      "grade": 3,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-0c63ba40de2d3397429c",
+      "bookEditionId": "ps-edition-0c63ba40de2d3397429c",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-bb072d6bca71c47bd105",
+      "bookEditionId": "ps-edition-bb072d6bca71c47bd105",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-5ab0b1bead844cd26eda",
+      "bookEditionId": "ps-edition-5ab0b1bead844cd26eda",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f6ae9c015b25892a1f48",
+      "bookEditionId": "ps-edition-f6ae9c015b25892a1f48",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d4cb6ec579723d6917d2",
+      "bookEditionId": "ps-edition-d4cb6ec579723d6917d2",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1dd94b398cc8f1013e8b",
+      "bookEditionId": "ps-edition-1dd94b398cc8f1013e8b",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-0db6f60fef6c6b58721a",
+      "bookEditionId": "ps-edition-0db6f60fef6c6b58721a",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fbb699cc7de1269d9f2a",
+      "bookEditionId": "ps-edition-fbb699cc7de1269d9f2a",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-099d999e5f2a145633b6",
+      "bookEditionId": "ps-edition-099d999e5f2a145633b6",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-732c0ba4cd765013c2a3",
+      "bookEditionId": "ps-edition-732c0ba4cd765013c2a3",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7acd9b1244c81ed43a00",
+      "bookEditionId": "ps-edition-7acd9b1244c81ed43a00",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fe702073a09ef26102db",
+      "bookEditionId": "ps-edition-fe702073a09ef26102db",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-221e3aa39d8dd184c589",
+      "bookEditionId": "ps-edition-221e3aa39d8dd184c589",
+      "bookTitle": "Unknown",
+      "grade": 4,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ef9c2352f0eeb3362df8",
+      "bookEditionId": "ps-edition-ef9c2352f0eeb3362df8",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-bfc6014fa0b50d048506",
+      "bookEditionId": "ps-edition-bfc6014fa0b50d048506",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-afd67f4d1c31484186d1",
+      "bookEditionId": "ps-edition-afd67f4d1c31484186d1",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-618cdc18d61b5cbc07b1",
+      "bookEditionId": "ps-edition-618cdc18d61b5cbc07b1",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-4a834c0dee055250be33",
+      "bookEditionId": "ps-edition-4a834c0dee055250be33",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-137db770e20acfd34196",
+      "bookEditionId": "ps-edition-137db770e20acfd34196",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f938320da28491537833",
+      "bookEditionId": "ps-edition-f938320da28491537833",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-795ac1dca95ea2984be5",
+      "bookEditionId": "ps-edition-795ac1dca95ea2984be5",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-97e4c391add09a250435",
+      "bookEditionId": "ps-edition-97e4c391add09a250435",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-0c8da6c12d54ac88ca3d",
+      "bookEditionId": "ps-edition-0c8da6c12d54ac88ca3d",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-8e932e17d3ae51dd26c7",
+      "bookEditionId": "ps-edition-8e932e17d3ae51dd26c7",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-3d14562b3611815ce62a",
+      "bookEditionId": "ps-edition-3d14562b3611815ce62a",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-070707fa8cbc4085ac30",
+      "bookEditionId": "ps-edition-070707fa8cbc4085ac30",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-dbf5a98b7790b7b5316b",
+      "bookEditionId": "ps-edition-dbf5a98b7790b7b5316b",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-922ec2249f0b01ca85e0",
+      "bookEditionId": "ps-edition-922ec2249f0b01ca85e0",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-aa06c55b83587c5ffcbf",
+      "bookEditionId": "ps-edition-aa06c55b83587c5ffcbf",
+      "bookTitle": "Unknown",
+      "grade": 5,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d5a270712c150003bff5",
+      "bookEditionId": "ps-edition-d5a270712c150003bff5",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d436f531f9cbbeecba7e",
+      "bookEditionId": "ps-edition-d436f531f9cbbeecba7e",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fc1d7e88908798f1cd19",
+      "bookEditionId": "ps-edition-fc1d7e88908798f1cd19",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f30a0f03597761c7b79a",
+      "bookEditionId": "ps-edition-f30a0f03597761c7b79a",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fe0d48aa23fa2f200588",
+      "bookEditionId": "ps-edition-fe0d48aa23fa2f200588",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d73fe9d89e4becea41d5",
+      "bookEditionId": "ps-edition-d73fe9d89e4becea41d5",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-372638aef194a9b68244",
+      "bookEditionId": "ps-edition-372638aef194a9b68244",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 13,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول :برنامج سكراتش",
+          "startPage": 8,
+          "endPage": 10,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 8
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني :حركة الكائن",
+          "startPage": 11,
+          "endPage": 21,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 11
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-3",
+          "lessonNumber": "3",
+          "title": "الدرس الثالث :القلم",
+          "startPage": 22,
+          "endPage": 27,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 22
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-4",
+          "lessonNumber": "4",
+          "title": "الدرس الرابع :إدراج الخلفيات من المكتبة",
+          "startPage": 28,
+          "endPage": 33,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 28
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-5",
+          "lessonNumber": "5",
+          "title": "الدرس الخامس :رسم الأشكال الهندسية باستخدام حلقات ال َّتكرار",
+          "startPage": 34,
+          "endPage": 38,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 34
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-6",
+          "lessonNumber": "6",
+          "title": "الدرس السادس :الكائنات تكرر حركتها ،وتغير مظهرها",
+          "startPage": 39,
+          "endPage": 43,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 39
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-7",
+          "lessonNumber": "7",
+          "title": "الدرس السابع :التنقل بين الخلفيات",
+          "startPage": 44,
+          "endPage": 46,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 44
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-8",
+          "lessonNumber": "8",
+          "title": "الدرس الثامن :الأحداث",
+          "startPage": 47,
+          "endPage": 51,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 47
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-1-lesson-9",
+          "lessonNumber": "9",
+          "title": "الدرس التاسع :حركة مع رسم",
+          "startPage": 52,
+          "endPage": 54,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 52
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس العاشر :الأصوات",
+          "startPage": 57,
+          "endPage": 65,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 57
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-2-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الحادي عشر :بث الرسائل ،واستقبالها",
+          "startPage": 66,
+          "endPage": 71,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 66
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-3-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الثاني عشر :االكائنات تتحدث",
+          "startPage": 74,
+          "endPage": 78,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 74
+        },
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-3-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثالث عشر :تطبيقات عا ّمة",
+          "startPage": 79,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 79
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 13,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 1,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-372638aef194a9b68244-unit-3-lesson-2",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 79,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-4e7d4465f1ee63784d77",
+      "bookEditionId": "ps-edition-4e7d4465f1ee63784d77",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fcfe719446721cb4738f",
+      "bookEditionId": "ps-edition-fcfe719446721cb4738f",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e74347d24379c5d74e0b",
+      "bookEditionId": "ps-edition-e74347d24379c5d74e0b",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ddece50e1cc0a1a35cf0",
+      "bookEditionId": "ps-edition-ddece50e1cc0a1a35cf0",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-099ecc5726d4d291de85",
+      "bookEditionId": "ps-edition-099ecc5726d4d291de85",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e8296254cb1c79913887",
+      "bookEditionId": "ps-edition-e8296254cb1c79913887",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-58845f75a83a94f550a4",
+      "bookEditionId": "ps-edition-58845f75a83a94f550a4",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-40883b3bae45a2ec2450",
+      "bookEditionId": "ps-edition-40883b3bae45a2ec2450",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-83d97fcb45f207f35209",
+      "bookEditionId": "ps-edition-83d97fcb45f207f35209",
+      "bookTitle": "Unknown",
+      "grade": 6,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-80cb98f240daad4f2533",
+      "bookEditionId": "ps-edition-80cb98f240daad4f2533",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-adb2bf38c6721d9c1fcd",
+      "bookEditionId": "ps-edition-adb2bf38c6721d9c1fcd",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6e926a16c0e0712310e0",
+      "bookEditionId": "ps-edition-6e926a16c0e0712310e0",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a846cc8c25f09cc5cfa6",
+      "bookEditionId": "ps-edition-a846cc8c25f09cc5cfa6",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-44bf2a1cf01d38dd4c8f",
+      "bookEditionId": "ps-edition-44bf2a1cf01d38dd4c8f",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-366dd75228620d9a4b5c",
+      "bookEditionId": "ps-edition-366dd75228620d9a4b5c",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ce16a04cb0d45feb1c93",
+      "bookEditionId": "ps-edition-ce16a04cb0d45feb1c93",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-1-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول :منصّ ة العمل سكراتش ()Scratch",
+          "startPage": 8,
+          "endPage": 9,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 8
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-1-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني :القـلــم",
+          "startPage": 10,
+          "endPage": 23,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 10
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-1-lesson-3",
+          "lessonNumber": "3",
+          "title": "الدرس الثالث :التّـكرارات (الحلقة الدورانية) وفترة الانتظار",
+          "startPage": 24,
+          "endPage": 29,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 24
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-1-lesson-4",
+          "lessonNumber": "4",
+          "title": "الدرس الرابع :التّعامل مع المل ّفات في سكراتش",
+          "startPage": 30,
+          "endPage": 35,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 30
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول :الكائنات والخلف ّيات على المنصّ ة",
+          "startPage": 38,
+          "endPage": 49,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 38
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-2-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني :أصوات الكائنات و أحداث التّنفيذ",
+          "startPage": 50,
+          "endPage": 56,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 50
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-2-lesson-3",
+          "lessonNumber": "3",
+          "title": "الدرس الثالث :مظاهر الكائن المتعددة",
+          "startPage": 57,
+          "endPage": 61,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 57
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-3-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول :الكائنات تتحدّث!",
+          "startPage": 64,
+          "endPage": 66,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 64
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-3-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس الثاني :أكثر من كائن على المنصّ ة",
+          "startPage": 67,
+          "endPage": 68,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 67
+        },
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-3-lesson-3",
+          "lessonNumber": "3",
+          "title": "الدرس الثالث :حوار الكائنات",
+          "startPage": 69,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 69
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 10,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 1,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-ce16a04cb0d45feb1c93-unit-3-lesson-3",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 69,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-0b1a456dc8ee323d2198",
+      "bookEditionId": "ps-edition-0b1a456dc8ee323d2198",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-c7d98eebcb483af7be62",
+      "bookEditionId": "ps-edition-c7d98eebcb483af7be62",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-61af1a50ee1838f970b4",
+      "bookEditionId": "ps-edition-61af1a50ee1838f970b4",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-409d995c78e3e50fed29",
+      "bookEditionId": "ps-edition-409d995c78e3e50fed29",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ac29b2ebc65bb2ed6693",
+      "bookEditionId": "ps-edition-ac29b2ebc65bb2ed6693",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e366226e15c3a1a388fb",
+      "bookEditionId": "ps-edition-e366226e15c3a1a388fb",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-257c532832debab7ef9d",
+      "bookEditionId": "ps-edition-257c532832debab7ef9d",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2c112c83ccb838b1d92a",
+      "bookEditionId": "ps-edition-2c112c83ccb838b1d92a",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a85de2395241bef25cd7",
+      "bookEditionId": "ps-edition-a85de2395241bef25cd7",
+      "bookTitle": "Unknown",
+      "grade": 7,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-8c429624e268cbc71ea4",
+      "bookEditionId": "ps-edition-8c429624e268cbc71ea4",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-218bf516fbaec2dd5308",
+      "bookEditionId": "ps-edition-218bf516fbaec2dd5308",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a632bad1b2a300e498c9",
+      "bookEditionId": "ps-edition-a632bad1b2a300e498c9",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-af90ad4f440bab1d9789",
+      "bookEditionId": "ps-edition-af90ad4f440bab1d9789",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-facce34715050e7985d1",
+      "bookEditionId": "ps-edition-facce34715050e7985d1",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a75ca7e0b9663a115864",
+      "bookEditionId": "ps-edition-a75ca7e0b9663a115864",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-710c12dd1c27155c938a",
+      "bookEditionId": "ps-edition-710c12dd1c27155c938a",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-45f89e018dae361ddd12",
+      "bookEditionId": "ps-edition-45f89e018dae361ddd12",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7bf7e981d69caaf2a81d",
+      "bookEditionId": "ps-edition-7bf7e981d69caaf2a81d",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-3ac9e6485c66ab299fb9",
+      "bookEditionId": "ps-edition-3ac9e6485c66ab299fb9",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a4686ec2432f96bbe4b8",
+      "bookEditionId": "ps-edition-a4686ec2432f96bbe4b8",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-98bd2d8bfe48f1c36e52",
+      "bookEditionId": "ps-edition-98bd2d8bfe48f1c36e52",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-991a45bf040f144f1c45",
+      "bookEditionId": "ps-edition-991a45bf040f144f1c45",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-87827fef620f398669d7",
+      "bookEditionId": "ps-edition-87827fef620f398669d7",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-601cd7d06ec8f89de833",
+      "bookEditionId": "ps-edition-601cd7d06ec8f89de833",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e49baf4f2d0667560ad0",
+      "bookEditionId": "ps-edition-e49baf4f2d0667560ad0",
+      "bookTitle": "Unknown",
+      "grade": 8,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6ad5272ed77c567711bb",
+      "bookEditionId": "ps-edition-6ad5272ed77c567711bb",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d497fe4e56b701e39ac5",
+      "bookEditionId": "ps-edition-d497fe4e56b701e39ac5",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6aae6cd7159053929031",
+      "bookEditionId": "ps-edition-6aae6cd7159053929031",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1a7dcf7c93ee50e9bba4",
+      "bookEditionId": "ps-edition-1a7dcf7c93ee50e9bba4",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-57aab6d8a2f1a2c19c8f",
+      "bookEditionId": "ps-edition-57aab6d8a2f1a2c19c8f",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-03ecec1eb499640aa65e",
+      "bookEditionId": "ps-edition-03ecec1eb499640aa65e",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-bded334495cbb24e2add",
+      "bookEditionId": "ps-edition-bded334495cbb24e2add",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-18f8ea2c51932912e448",
+      "bookEditionId": "ps-edition-18f8ea2c51932912e448",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-878ad3df7bf013b175e9",
+      "bookEditionId": "ps-edition-878ad3df7bf013b175e9",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b780ccd3b33a39761c2b",
+      "bookEditionId": "ps-edition-b780ccd3b33a39761c2b",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-769d7c7c3e4e65125426",
+      "bookEditionId": "ps-edition-769d7c7c3e4e65125426",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ce076d04a535f6fe67c7",
+      "bookEditionId": "ps-edition-ce076d04a535f6fe67c7",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-82fe0d9e70e955f8f761",
+      "bookEditionId": "ps-edition-82fe0d9e70e955f8f761",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b9a4176115a4cb6d10d3",
+      "bookEditionId": "ps-edition-b9a4176115a4cb6d10d3",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-4d1aaa819b0801d6e9a5",
+      "bookEditionId": "ps-edition-4d1aaa819b0801d6e9a5",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-314be604397089c5f773",
+      "bookEditionId": "ps-edition-314be604397089c5f773",
+      "bookTitle": "Unknown",
+      "grade": 9,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7917a7d418bd74f7b4a4",
+      "bookEditionId": "ps-edition-7917a7d418bd74f7b4a4",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2e0c17b5e358f2aba092",
+      "bookEditionId": "ps-edition-2e0c17b5e358f2aba092",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fbb8834ad19317172db6",
+      "bookEditionId": "ps-edition-fbb8834ad19317172db6",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2bedeee676ce78c283de",
+      "bookEditionId": "ps-edition-2bedeee676ce78c283de",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a717b63656612d1737d2",
+      "bookEditionId": "ps-edition-a717b63656612d1737d2",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-bc30bd16c3dc26fc2853",
+      "bookEditionId": "ps-edition-bc30bd16c3dc26fc2853",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-633ee62f9b720a4be165",
+      "bookEditionId": "ps-edition-633ee62f9b720a4be165",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-15b3e871f134ba1e31a2",
+      "bookEditionId": "ps-edition-15b3e871f134ba1e31a2",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-bf9a7a08b78d20d5d643",
+      "bookEditionId": "ps-edition-bf9a7a08b78d20d5d643",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-af7b7faca790dd2641cd",
+      "bookEditionId": "ps-edition-af7b7faca790dd2641cd",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7e5f095fb91f2c404e9b",
+      "bookEditionId": "ps-edition-7e5f095fb91f2c404e9b",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-20879716e7aa609dfa5b",
+      "bookEditionId": "ps-edition-20879716e7aa609dfa5b",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 3,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-1-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس الأول :أسباب النّزول",
+          "startPage": 8,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 8
+        },
+        {
+          "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الدرس التّاسع :المسؤول ّية الجماع ّية في الإ سلام",
+          "startPage": 60,
+          "endPage": 64,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 60
+        },
+        {
+          "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-2-lesson-2",
+          "lessonNumber": "2",
+          "title": "الدرس العاشر :فضل ال ّرباط",
+          "startPage": 65,
+          "endPage": 68,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 65
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 3,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 1,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-20879716e7aa609dfa5b-unit-1-lesson-1",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 8,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-b451c9ed7014fb29e4c6",
+      "bookEditionId": "ps-edition-b451c9ed7014fb29e4c6",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ff64ad7fb2ef06dbcb74",
+      "bookEditionId": "ps-edition-ff64ad7fb2ef06dbcb74",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-adf7ed9f6a749a8c245b",
+      "bookEditionId": "ps-edition-adf7ed9f6a749a8c245b",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-17644840299025edc816",
+      "bookEditionId": "ps-edition-17644840299025edc816",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6ca1d3dbe3ea5ee68161",
+      "bookEditionId": "ps-edition-6ca1d3dbe3ea5ee68161",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-3d9d1d698fbfd1f3a865",
+      "bookEditionId": "ps-edition-3d9d1d698fbfd1f3a865",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-eaeaaecfe837c43f880c",
+      "bookEditionId": "ps-edition-eaeaaecfe837c43f880c",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-85eb275bdf3516357066",
+      "bookEditionId": "ps-edition-85eb275bdf3516357066",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-73141c1acc8e55ce2edf",
+      "bookEditionId": "ps-edition-73141c1acc8e55ce2edf",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-4213bffb854f69b45942",
+      "bookEditionId": "ps-edition-4213bffb854f69b45942",
+      "bookTitle": "Unknown",
+      "grade": 10,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-eb881af84f01b8c980e7",
+      "bookEditionId": "ps-edition-eb881af84f01b8c980e7",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-93c851b22594608e0b67",
+      "bookEditionId": "ps-edition-93c851b22594608e0b67",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-aa0275211e539029d24c",
+      "bookEditionId": "ps-edition-aa0275211e539029d24c",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a05b06fe68d11b1c3dfa",
+      "bookEditionId": "ps-edition-a05b06fe68d11b1c3dfa",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-c52b9b436b25070a986f",
+      "bookEditionId": "ps-edition-c52b9b436b25070a986f",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-3f9a49567e6d72ebdd38",
+      "bookEditionId": "ps-edition-3f9a49567e6d72ebdd38",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-68b2ceb06fd7cda5e43d",
+      "bookEditionId": "ps-edition-68b2ceb06fd7cda5e43d",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-21a2612ebaec335fca2f",
+      "bookEditionId": "ps-edition-21a2612ebaec335fca2f",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-545a95bddd41d3f83a15",
+      "bookEditionId": "ps-edition-545a95bddd41d3f83a15",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-033b0e93f4f2a0e70f74",
+      "bookEditionId": "ps-edition-033b0e93f4f2a0e70f74",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2700ebf5fe712c45d849",
+      "bookEditionId": "ps-edition-2700ebf5fe712c45d849",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-82db9c23d09b402e1aef",
+      "bookEditionId": "ps-edition-82db9c23d09b402e1aef",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e0cd9490e096ed20c6fc",
+      "bookEditionId": "ps-edition-e0cd9490e096ed20c6fc",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-58b78c6e058d03c4da12",
+      "bookEditionId": "ps-edition-58b78c6e058d03c4da12",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-aa26ecff5b67048ad3b9",
+      "bookEditionId": "ps-edition-aa26ecff5b67048ad3b9",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2a59807f7b1800e51280",
+      "bookEditionId": "ps-edition-2a59807f7b1800e51280",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-46936e62fae4e338eb9d",
+      "bookEditionId": "ps-edition-46936e62fae4e338eb9d",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6900f749cf88489d8398",
+      "bookEditionId": "ps-edition-6900f749cf88489d8398",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d5eed997cd1c17bf1639",
+      "bookEditionId": "ps-edition-d5eed997cd1c17bf1639",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6275b95725a9c57c1bb0",
+      "bookEditionId": "ps-edition-6275b95725a9c57c1bb0",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-9965204e7bcdcd70a518",
+      "bookEditionId": "ps-edition-9965204e7bcdcd70a518",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7d8c2832178e76a6657b",
+      "bookEditionId": "ps-edition-7d8c2832178e76a6657b",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-fae2e0dade20e25008b8",
+      "bookEditionId": "ps-edition-fae2e0dade20e25008b8",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a53e9528c5867dc18a22",
+      "bookEditionId": "ps-edition-a53e9528c5867dc18a22",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-8c164ae0b1c9c927adf4",
+      "bookEditionId": "ps-edition-8c164ae0b1c9c927adf4",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-44fbc502b8bdec03d21a",
+      "bookEditionId": "ps-edition-44fbc502b8bdec03d21a",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-21a04ea514eca2cd424a",
+      "bookEditionId": "ps-edition-21a04ea514eca2cd424a",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-77a67520f5b82ccab031",
+      "bookEditionId": "ps-edition-77a67520f5b82ccab031",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-5c7aa242ed3ccd2995a5",
+      "bookEditionId": "ps-edition-5c7aa242ed3ccd2995a5",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2cefd2e7f4da17214bf0",
+      "bookEditionId": "ps-edition-2cefd2e7f4da17214bf0",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-dd41f59eea3dc0535392",
+      "bookEditionId": "ps-edition-dd41f59eea3dc0535392",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b11d568cc0834066965e",
+      "bookEditionId": "ps-edition-b11d568cc0834066965e",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ece70d237c7e9401e6e2",
+      "bookEditionId": "ps-edition-ece70d237c7e9401e6e2",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-81aa7f9c7a1968d891dd",
+      "bookEditionId": "ps-edition-81aa7f9c7a1968d891dd",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f11ba01d3dc1ce9173eb",
+      "bookEditionId": "ps-edition-f11ba01d3dc1ce9173eb",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e9934e1b4ac56c4ac584",
+      "bookEditionId": "ps-edition-e9934e1b4ac56c4ac584",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-c638333d6aaf2534c204",
+      "bookEditionId": "ps-edition-c638333d6aaf2534c204",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-75f92d782b74edbe6066",
+      "bookEditionId": "ps-edition-75f92d782b74edbe6066",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-11f26c8473c2efae8376",
+      "bookEditionId": "ps-edition-11f26c8473c2efae8376",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b3d4cc244f966ff985d5",
+      "bookEditionId": "ps-edition-b3d4cc244f966ff985d5",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-84a6fd418f258b0db6e8",
+      "bookEditionId": "ps-edition-84a6fd418f258b0db6e8",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-df609ea72fda4cdb0aec",
+      "bookEditionId": "ps-edition-df609ea72fda4cdb0aec",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d882c3a71dd6c9dae046",
+      "bookEditionId": "ps-edition-d882c3a71dd6c9dae046",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-8eff42534b015cd7f064",
+      "bookEditionId": "ps-edition-8eff42534b015cd7f064",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a5d85edb7d0b21e2124d",
+      "bookEditionId": "ps-edition-a5d85edb7d0b21e2124d",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-7bc05a4bfb3ea5e4ca03",
+      "bookEditionId": "ps-edition-7bc05a4bfb3ea5e4ca03",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-4ebdaabbacbd1fe55bfd",
+      "bookEditionId": "ps-edition-4ebdaabbacbd1fe55bfd",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-74ca2eed1bc01aa72961",
+      "bookEditionId": "ps-edition-74ca2eed1bc01aa72961",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-cf4756c95ab27cf41b80",
+      "bookEditionId": "ps-edition-cf4756c95ab27cf41b80",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-74a7030223180369ac3a",
+      "bookEditionId": "ps-edition-74a7030223180369ac3a",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-305034f86f43f997df6c",
+      "bookEditionId": "ps-edition-305034f86f43f997df6c",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-996de8494dddd6c2497b",
+      "bookEditionId": "ps-edition-996de8494dddd6c2497b",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1972f2f896d634d24bdd",
+      "bookEditionId": "ps-edition-1972f2f896d634d24bdd",
+      "bookTitle": "Unknown",
+      "grade": 11,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-aa2e43f43e15c535d873",
+      "bookEditionId": "ps-edition-aa2e43f43e15c535d873",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-61e86773d50eeaec1960",
+      "bookEditionId": "ps-edition-61e86773d50eeaec1960",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2c0cc216116d4d64fbea",
+      "bookEditionId": "ps-edition-2c0cc216116d4d64fbea",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-cf849fd902c2ef7beda0",
+      "bookEditionId": "ps-edition-cf849fd902c2ef7beda0",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-12cdb71a8cdff47e8b73",
+      "bookEditionId": "ps-edition-12cdb71a8cdff47e8b73",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-a27bae201797ec21800c",
+      "bookEditionId": "ps-edition-a27bae201797ec21800c",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-854bc5bff009eed45880",
+      "bookEditionId": "ps-edition-854bc5bff009eed45880",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2f3226e744fdeabf6443",
+      "bookEditionId": "ps-edition-2f3226e744fdeabf6443",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-d4f0c01fb95c686c37df",
+      "bookEditionId": "ps-edition-d4f0c01fb95c686c37df",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-b9464a377f65cda7ddd8",
+      "bookEditionId": "ps-edition-b9464a377f65cda7ddd8",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-1c45a3941b20cbbc310c",
+      "bookEditionId": "ps-edition-1c45a3941b20cbbc310c",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-0f52ce7b6aa2abda98d5",
+      "bookEditionId": "ps-edition-0f52ce7b6aa2abda98d5",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-566ad215b04c4fd5e60c",
+      "bookEditionId": "ps-edition-566ad215b04c4fd5e60c",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-c318e2e0b5c9192e1b42",
+      "bookEditionId": "ps-edition-c318e2e0b5c9192e1b42",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-0c5089eeea5db32fa1a7",
+      "bookEditionId": "ps-edition-0c5089eeea5db32fa1a7",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-6722c5b761c96c02861a",
+      "bookEditionId": "ps-edition-6722c5b761c96c02861a",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-5bc009103a9edbb96b7a",
+      "bookEditionId": "ps-edition-5bc009103a9edbb96b7a",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 10,
+      "lessons": [
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-1-lesson-1",
+          "lessonNumber": "1",
+          "title": "الفصل الأول: الزخم (كمية التحرك) الخطي والدفع",
+          "startPage": 8,
+          "endPage": 18,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 8
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-1-lesson-2",
+          "lessonNumber": "2",
+          "title": "الفصل الثاني: التصادمات",
+          "startPage": 19,
+          "endPage": 36,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 19
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-1-lesson-3",
+          "lessonNumber": "3",
+          "title": "الفصل الثالث: الحركة الدورانية",
+          "startPage": 37,
+          "endPage": 58,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 37
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-2-lesson-1",
+          "lessonNumber": "1",
+          "title": "الفصل الرابع: التيار الكهربائي والمقاومة",
+          "startPage": 61,
+          "endPage": 75,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 61
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-2-lesson-2",
+          "lessonNumber": "2",
+          "title": "الفصل الخامس: دارات التيار المستمر",
+          "startPage": 76,
+          "endPage": 97,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 76
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-3-lesson-1",
+          "lessonNumber": "1",
+          "title": "الفصل السادس: المجال المغناطيسي",
+          "startPage": 100,
+          "endPage": 113,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 100
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-3-lesson-2",
+          "lessonNumber": "2",
+          "title": "الفصل السابع: القوة المغناطيسية",
+          "startPage": 114,
+          "endPage": 126,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 114
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-3-lesson-3",
+          "lessonNumber": "3",
+          "title": "الفصل الثامن: الحث الكهرو مغناطيسي",
+          "startPage": 127,
+          "endPage": 147,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 127
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-4-lesson-1",
+          "lessonNumber": "1",
+          "title": "الفصل التاسع: نظرية الكم",
+          "startPage": 150,
+          "endPage": 169,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 150
+        },
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-4-lesson-2",
+          "lessonNumber": "2",
+          "title": "الفصل العاشر: بنية النواة والإ شعاع النووي",
+          "startPage": 170,
+          "endPage": null,
+          "confidence": "MEDIUM_CONFIDENCE",
+          "reviewState": "AUTO_INFERRED",
+          "page": 170
+        }
+      ],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 10,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 1,
+      "units": [],
+      "invalidBoundaries": [
+        {
+          "lessonId": "ps-edition-5bc009103a9edbb96b7a-unit-4-lesson-2",
+          "issue": "missing_or_invalid_end_page",
+          "startPage": 170,
+          "endPage": null
+        }
+      ]
+    },
+    {
+      "bookId": "ps-edition-ae765a04c7288dfc8a97",
+      "bookEditionId": "ps-edition-ae765a04c7288dfc8a97",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ca21f25208a865a25cfe",
+      "bookEditionId": "ps-edition-ca21f25208a865a25cfe",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-e29e8e64c0030107d680",
+      "bookEditionId": "ps-edition-e29e8e64c0030107d680",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-f80e83714926bb6c0f34",
+      "bookEditionId": "ps-edition-f80e83714926bb6c0f34",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-2e33b898e281416a0d82",
+      "bookEditionId": "ps-edition-2e33b898e281416a0d82",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-4e95a8138aed677d81a8",
+      "bookEditionId": "ps-edition-4e95a8138aed677d81a8",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-77dee9c826b3c0ed6c12",
+      "bookEditionId": "ps-edition-77dee9c826b3c0ed6c12",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-ad18b2153b39b62dd5b8",
+      "bookEditionId": "ps-edition-ad18b2153b39b62dd5b8",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-c11e498b7a031389f2ff",
+      "bookEditionId": "ps-edition-c11e498b7a031389f2ff",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    },
+    {
+      "bookId": "ps-edition-4116299cc7fa232030c7",
+      "bookEditionId": "ps-edition-4116299cc7fa232030c7",
+      "bookTitle": "Unknown",
+      "grade": 12,
+      "subjectId": "unknown",
+      "unitCount": 0,
+      "lessonCount": 0,
+      "lessons": [],
+      "confidenceDistribution": {
+        "HIGH_CONFIDENCE": 0,
+        "MEDIUM_CONFIDENCE": 0,
+        "LOW_CONFIDENCE": 0,
+        "UNRESOLVED": 0
+      },
+      "invalidBoundariesCount": 0,
+      "units": [],
+      "invalidBoundaries": []
+    }
+  ]
+}

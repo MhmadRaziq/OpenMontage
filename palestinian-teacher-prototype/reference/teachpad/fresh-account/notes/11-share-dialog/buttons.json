@@ -1,0 +1,86 @@
+[
+  {
+    "text": "",
+    "ariaLabel": "Open navigation",
+    "disabled": false,
+    "className": "grid h-10 w-10 shrink-0 place-items-center rounded-2xl border border-teachpad-cardBorder bg-white/90 text-teachpad-muted shadow-md backdrop-blur-sm transition-all hover:bg-white hover:text-teachpad-blue"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "🔥",
+    "ariaLabel": "🔥 1-day streak",
+    "disabled": false,
+    "className": "inline-flex shrink-0 whitespace-nowrap items-center justify-center rounded-full border border-orange-200 bg-gradient-to-r from-orange-50 to-amber-50 font-extrabold text-orange-700 shadow-sm transition hover:-translate-y-0.5 hover:border-orange-300 hover:from-orange-100 hover:to-amber-100 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-400 focus-visible:ring-offset-2 active:translate-y-px h-8 min-w-8 px-1.5 text-micro min-[390px]:px-2.5"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Dark mode",
+    "disabled": false,
+    "className": "theme-toggle-module__f4CsAa__toggle"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Hide this for now",
+    "disabled": false,
+    "className": "grid h-7 w-7 place-items-center rounded-card text-amber-600 transition-colors hover:bg-amber-100 hover:text-amber-800"
+  },
+  {
+    "text": "BACK TO INPUTS",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "inline-flex items-center gap-1 text-xs font-bold uppercase tracking-[0.08em] text-pink-700 transition hover:text-pink-600"
+  },
+  {
+    "text": "Handwritten",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2"
+  },
+  {
+    "text": "Copy",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2"
+  },
+  {
+    "text": "PDF",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2"
+  },
+  {
+    "text": "Share",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2"
+  },
+  {
+    "text": "Save",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-control font-bold transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-9 px-3 text-micro border border-teachpad-cardBorder bg-white text-teachpad-ink shadow-e1 hover:border-blue-200 hover:text-brand-text hover:shadow-e2"
+  },
+  {
+    "text": "",
+    "ariaLabel": "Close",
+    "disabled": false,
+    "className": "absolute right-4 top-4 rounded-xl p-1 text-slate-400 transition hover:bg-slate-100 hover:text-slate-700"
+  },
+  {
+    "text": "Publish to Profile & Get Link",
+    "ariaLabel": null,
+    "disabled": false,
+    "className": "relative inline-flex items-center justify-center overflow-hidden transition-all duration-200 active:scale-95 max-sm:min-h-11 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 h-11 px-4 hover:shadow-e2 w-full gap-2 rounded-xl bg-teachpad-blue py-2.5 text-xs font-bold text-white shadow-xs hover:bg-blue-600"
+  },
+  {
+    "text": "More",
+    "ariaLabel": "More",
+    "disabled": false,
+    "className": "mobile-tab mobile-tab-more"
+  }
+]
